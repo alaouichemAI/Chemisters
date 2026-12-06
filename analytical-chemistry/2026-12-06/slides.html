@@ -1,0 +1,998 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Analytical Chemistry · 44 new Q1 papers · Sun, 6 Dec 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#7dacf2;--a2:#a189f0;--tile:#15213d;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40'><path d='M0 20c15-18 45-18 60 0s45 18 60 0' stroke='%237dacf2' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/120px 40px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">An</div><div class="eyebrow">Chemisters Daily<br>Sun, 6 Dec 2026</div></div>
+    <h1>Plasmonic chirality boosts enantioselective SERS</h1>
+    
+    <div class="stats"><div><b>44</b><span>new papers</span></div><div><b>4</b><span>with no transition metal</span></div><div><b>5</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#2FC19A"><div class="t3n">01</div><div class="t3t">Chiral Ag nanostructures boost enantio SERS</div><div class="t3j"><i class="dot" style="background:#2FC19A"></i>ACS Appl. Mater. Interfaces</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">02</div><div class="t3t">TiO2‑MALDI cycloaddition for lipid isomers</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>J. Am. Chem. Soc.</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">03</div><div class="t3t">35-plex TMT quantification via multi-pass Astral</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Anal. Chem.</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#CC79A7"></i><span class="ix">04</span><span class="t">ECL sensor detects miRNA-423 at 93 aM</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">05</span><span class="t">Dual-channel AuNPs sensor for tetracyclines</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">06</span><span class="t">Nanopore resolves competitive DNA‑drug binding</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">07</span><span class="t">MOFs for multiplex antibiotic detection</span><span class="jt">TrAC Trends in Analytical Chemistry</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">08</span><span class="t">Fluorescent MOFs detect PFAS ultra‑sensitively</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">09</span><span class="t">qNMR of inorganic ions via BMS shift</span><span class="jt">J. Phys. Chem. Lett.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">10</span><span class="t">DNA‑Pt nanozyme sensor array</span><span class="jt">Inorg. Chem.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">11</span><span class="t">COF/TiO2 nanotube sensor for DMMP</span><span class="jt">Advanced Materials</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">12</span><span class="t">Cepstrum mapping of ScAlN thin film</span><span class="jt">Nano Lett.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">13</span><span class="t">Helix/SiNx nanopore tracks single-molecule redox</span><span class="jt">Nano Lett.</span></li></ol><div class="more">+ 31 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Chromatography <b>1</b></span><span><i class="dot" style="background:#56B4E9"></i>Mass spectrometry <b>4</b></span><span><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy <b>11</b></span><span><i class="dot" style="background:#F0E442"></i>NMR spectroscopy <b>1</b></span><span><i class="dot" style="background:#CC79A7"></i>Electroanalysis <b>13</b></span><span><i class="dot" style="background:#FF7A3D"></i>Quality control <b>7</b></span><span><i class="dot" style="background:#3D9BE0"></i>Forensic &amp; environmental analysis <b>4</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>3</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe"><span class="qchip">Quiz inside</span>Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">01 / 53</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">14</span><span class="t">Lead‑free perovskite captures NO2</span><span class="jt">Journal of Hazardous Materials</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">15</span><span class="t">ML aided electrochemical insecticide sensor</span><span class="jt">Food Chemistry</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">16</span><span class="t">ELS maps heterogeneity in TPP polymers</span><span class="jt">ACS Appl. Mater. Interfaces</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">17</span><span class="t">Closed-to-open-shell sensing of CWAs</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">18</span><span class="t">COF nanozyme array detects PFCA</span><span class="jt">Talanta</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">19</span><span class="t">Syringe electrochemical detection &amp; cleanup</span><span class="jt">Talanta</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">20</span><span class="t">Mass transfer accelerated ECL biosensor</span><span class="jt">Analytica Chimica Acta</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">21</span><span class="t">Free glycerol analysis in biodiesel</span><span class="jt">TrAC Trends in Analytical Chemistry</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">22</span><span class="t">Lipid droplet NIR probe monitors polarity</span><span class="jt">Talanta</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">23</span><span class="t">Deep learning quantifies breath gases</span><span class="jt">Talanta</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">24</span><span class="t">LC-MS/MS column-switching for cyanotoxins</span><span class="jt">Talanta</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">25</span><span class="t">Cas12a biosensor detects ginseng DNA visually</span><span class="jt">Talanta</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">26</span><span class="t">ML finds antibiotics in water</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">27</span><span class="t">Hydrogen optical changes in Pd‑AAO membranes</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">28</span><span class="t">Cellulose NIR sensor for sulfur in animals</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">29</span><span class="t">Micro-disc optical fiber sensor for o-xylene</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">30</span><span class="t">DNAzyme walker on star scaffold detects FEN1</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">31</span><span class="t">Photothermal interface boosts LIBS signal</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">32</span><span class="t">Construction of ultra-sensitive hydrogen sulfide</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">33</span><span class="t">Optical sensor arrays identify threats</span><span class="jt">Sensors and Actuators B: Chemical</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">02 / 53</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#CC79A7"></i><span class="ix">34</span><span class="t">MoS2/Bi2S3 heterostructure senses NO2</span><span class="jt">Applied Surface Science</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">35</span><span class="t">Magnetic AIE antibody nanoprobes</span><span class="jt">Food Chemistry</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">36</span><span class="t">Withering light wavelength affects tea aroma</span><span class="jt">Food Chemistry</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">37</span><span class="t">Lipid remodeling in astaxanthin eggs</span><span class="fr">FREE</span><span class="jt">Food Chemistry</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">38</span><span class="t">Raman + ML map melanoma metabolic zones</span><span class="jt">Chemical Engineering Journal</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">39</span><span class="t">Differentiate methylquinoline isomers in FCC</span><span class="jt">Chemical Engineering Science</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">40</span><span class="t">Pore size gradient &amp; column coupling</span><span class="jt">Analytica Chimica Acta</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">41</span><span class="t">FTIR dating of Sudarium of Oviedo</span><span class="jt">Analytica Chimica Acta</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">42</span><span class="t">LaNbO4 sensor more sensitive with Ca</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">43</span><span class="t">Lead resistance artifact in polymer conductivity</span><span class="jt">Electrochimica Acta</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">44</span><span class="t">Patulin in Czech apple puree</span><span class="jt">Food Chemistry</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">03 / 53</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Today's papers highlight advanced spectroscopic and mass‑spectrometric platforms: chiral silver nanostructures enable enantioselective CT‑SERS at micromolar levels; TiO₂‑MALDI cycloaddition resolves oxidized lipid isomers at picomolar concentrations; Astral multi‑pass mode expands TMT multiplexing to 35‑plex with doubled…</p>
+  <div class="bar"><div style="flex:1;background:#E69F00"><span>1</span></div><div style="flex:4;background:#56B4E9"><span>4</span></div><div style="flex:11;background:#2FC19A"><span>11</span></div><div style="flex:1;background:#F0E442"><span>1</span></div><div style="flex:13;background:#CC79A7"><span>13</span></div><div style="flex:7;background:#FF7A3D"><span>7</span></div><div style="flex:4;background:#3D9BE0"><span>4</span></div><div style="flex:3;background:#8b97b5"><span>3</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Chromatography <b>1</b></span><span><i class="dot" style="background:#56B4E9"></i>Mass spectrometry <b>4</b></span><span><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy <b>11</b></span><span><i class="dot" style="background:#F0E442"></i>NMR spectroscopy <b>1</b></span><span><i class="dot" style="background:#CC79A7"></i>Electroanalysis <b>13</b></span><span><i class="dot" style="background:#FF7A3D"></i>Quality control <b>7</b></span><span><i class="dot" style="background:#3D9BE0"></i>Forensic &amp; environmental analysis <b>4</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>3</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ff8a7a"><div class="awl">Breakthrough</div><div class="awt">Lead‑free perovskite captures NO2</div><div class="aws">slide 18 →</div></div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Chiral Ag nanostructures boost enantio SERS</div><div class="aws">slide 05 →</div></div><div class="aw" style="--c:#d9a8ff"><div class="awl">Mechanism</div><div class="awt">Helix/SiNx nanopore tracks single-molecule redox</div><div class="aws">slide 17 →</div></div><div class="awn">No record today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">04 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:1;background:#2FC19A"></i><i style="flex:43;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">ACS Appl. Mater. Interfaces <b>Q1</b></span></div>
+  <h2>Plasmonic chirality amplifies enantioselective CT‑SERS</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Beijing Institute of Technology · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Chiral Ag nanostructures</div><div style="--c:#2FC19A">CT‑SERS amplification</div><div style="--c:#2FC19A">Micromolar chiral sensing</div></div>
+  <div class="for"><b>For</b> Analytical chemists and nanochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We combined chiral silver nanostructures with an achiral Raman probe to create a CT‑SERS platform where <strong>plasmonic chirality amplifies enantioselective Raman signals</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach provides <strong>enantiospecific detection of chiral molecules at micromolar levels</strong> with reproducible signals, because chiral near‑fields and asymmetric charge‑transfer modulate Raman intensity.</p></div></div>
+  <div class="facts"><span>Chiral Ag nanostructures</span><span>CT‑SERS amplification</span><span>Micromolar chiral sensing</span></div>
+  <div class="term"><b>Term to know</b><span><em>Charge-transfer-assisted SERS (CT‑SERS):</em> SERS enhancement that arises from electronic charge transfer between metal surface and adsorbed molecule, adding to electromagnetic effect.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Applied Materials &amp;amp; Interfaces</div><div class="ti">Plasmonic Chirality Amplifies Enantioselective Charge-Transfer-Assisted SERS for Sensitive and Reproducible Chiral Discrimination</div>
+    <div class="au">Corresponding: Rongyao Wang · 6 authors · doi.org/10.1021/acsami.6c16785</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">05 / 53</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:2;background:#56B4E9"></i><i style="flex:42;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Mass spectrometry</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>TiO2‑MALDI cycloaddition resolves oxidized lipid isomers</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Jiangnan University · State Administration for Market Regulation <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">TiO2‑MALDI cycloaddition</div><div style="--c:#56B4E9">30 s analysis time</div><div style="--c:#56B4E9">Picomolar detection limit</div></div>
+  <div class="for"><b>For</b> Lipidomics researchers &amp; analytical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A TiO₂‑promoted online [2+2] cycloaddition inside the MALDI chamber <strong>preserves native lipid oxidation states</strong> and <strong>produces characteristic fragments for isomer discrimination</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Accurate isomer‑resolved oxidized lipid profiling</strong> avoids artifactual oxidation, enabling picomolar detection and <strong>revealing enzymatic vs non‑enzymatic hydroxylation pathways</strong> in steatotic liver disease.</p></div></div>
+  <div class="facts"><span>TiO2‑MALDI cycloaddition</span><span>30 s analysis time</span><span>Picomolar detection limit</span></div>
+  <div class="term"><b>Term to know</b><span><em>[2+2] cycloaddition:</em> A photochemical reaction forming a four‑membered ring by joining two double bonds in a single step.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Steatosis-Associated Hydroxylation Site Heterogeneity Revealed by Native-Preserving Isomer-Resolved Oxidized Lipid Profiling</div>
+    <div class="au">Corresponding: Xiu-Ping Yan · 5 authors · doi.org/10.1021/jacs.6c17724</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">06 / 53</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:3;background:#56B4E9"></i><i style="flex:41;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Mass spectrometry</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Accurate 35-plex proteomics using Astral multi-pass mode</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Thermo Fisher Scientific · Harvard Medical School</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">35‑plex TMT quantification</div><div style="--c:#56B4E9">Ion path tripled to 90 m</div><div style="--c:#56B4E9">Resolving power ~100k</div></div>
+  <div class="for"><b>For</b> Proteomics researchers and mass spec…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A <strong>multi‑pass mode triples the ion path to 90 m</strong>, more than doubling resolving power, and is integrated into a TMT workflow that <strong>quantifies 35‑plex labeled samples</strong> with high accuracy.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Adding deuterated reporter channels <strong>expands TMT multiplexing from 18 to 35‑plex</strong>, and the higher resolving power delivers <strong>deeper proteome coverage</strong> compared with standard Orbitrap methods.</p></div></div>
+  <div class="facts"><span>35‑plex TMT quantification</span><span>Ion path tripled to 90 m</span><span>Resolving power ~100k</span></div>
+  <div class="term"><b>Term to know</b><span><em>Tandem mass tag (TMT):</em> Isobaric chemical labels that enable simultaneous quantification of multiple samples in a single mass spectrometry run.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">High Resolution Multi-Pass Astral Analyzer Quantification Enables Highly Multiplexed 35-Plex Tandem Mass Tag Proteomics</div>
+    <div class="au">Corresponding: Steven P. Gygi · 28 authors · doi.org/10.1021/acs.analchem.6c01771</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">07 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:4;background:#CC79A7"></i><i style="flex:40;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>ECL sensor detects miRNA-423 at 93 aM in 3 h</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>199 Ren’ai Road · Xi’an Jiaotong-Liverpool University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">93 aM detection limit</div><div style="--c:#CC79A7">3 h response time</div><div style="--c:#CC79A7">DNA hairpin selectivity</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; bio‑sensors…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built an ultra‑sensitive ECL sensor that employs a <strong>DNA dual‑hairpin recognition</strong> system, doxorubicin as a quencher, and a poly(1,4‑phenylene vinylene) emitter, achieving a <strong>limit of detection of 93 aM</strong> for miRNA‑423.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The sensor provides a <strong>response within 3 h</strong>, far earlier than traditional renal injury markers (~48 h), enabling <strong>early screening of uranium‑induced nephrotoxicity</strong> and rapid public‑health monitoring.</p></div></div>
+  <div class="facts"><span>93 aM detection limit</span><span>3 h response time</span><span>DNA hairpin selectivity</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electrochemiluminescence (ECL):</em> Light emission generated by electrochemical reactions at an electrode surface.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Ultra-Sensitive Electrochemiluminescent Detection of miRNA-423 for Early Screening of Uranium-Induced Nephrotoxicity</div>
+    <div class="au">Corresponding: Daoben Hua · 7 authors · doi.org/10.1021/acs.analchem.6c07084</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">08 / 53</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:5;background:#8b97b5"></i><i style="flex:39;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>AuNPs‑Cu²⁺ sensor discriminates six tetracyclines, 85.1%</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Xiamen University · Minnan Normal University · China</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Six TCs, three generations</div><div style="--c:#8b97b5">Dual-channel AuNPs‑Cu²⁺</div><div style="--c:#8b97b5">85.1% gen. accuracy</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; chemoinformatics</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We <strong>developed a dual‑channel AuNPs‑Cu²⁺ platform</strong> that yields <strong>distinct optical signals</strong> in Cu²⁺‑free and Cu²⁺‑containing states, enabling machine‑learning discrimination of six tetracyclines across three generations.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Because tetracyclines have high structural similarity and overlapping spectra, conventional assays cannot differentiate all generations; the dual‑channel approach <strong>provides complementary spectral data</strong> that <strong>enables accurate machine‑learning classification</strong>.</p></div></div>
+  <div class="facts"><span>Six TCs, three generations</span><span>Dual-channel AuNPs‑Cu²⁺</span><span>85.1% gen. accuracy</span></div>
+  <div class="term"><b>Term to know</b><span><em>Graph neural network (GNN):</em> A neural network that operates on graph‑structured data, learning from nodes and edges to capture molecular topology.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ci</i>Chemoinformatics</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Machine Learning-Assisted Cross-Generational Discrimination of Tetracyclines Using a Dual-Channel AuNPs-Cu2+ Sensing Platform</div>
+    <div class="au">Corresponding: Shunxing Li · 7 authors · doi.org/10.1021/acs.analchem.6c05008</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">09 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:6;background:#CC79A7"></i><i style="flex:38;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Nanopore distinguishes free DNA, Dau‑DNA, ActD‑DNA</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Missouri · USA</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Free vs drug‑DNA signals</div><div style="--c:#CC79A7">ActD displaces Dau</div><div style="--c:#CC79A7">Constants from events</div></div>
+  <div class="for"><b>For</b> Analytical chemists, nanotech researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A hairpin DNA with a single intercalation site was combined with an engineered α‑hemolysin nanopore, <strong>producing distinct ionic current signatures for free DNA and each drug‑bound complex</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Single‑molecule resolution</strong> reveals asymmetric ligand exchange, showing ActD can displace Dau while Dau cannot replace ActD, highlighting differences in binding affinity and enabling quantitative analysis of DNA occupancy in mixed‑ligand systems.</p></div></div>
+  <div class="facts"><span>Free vs drug‑DNA signals</span><span>ActD displaces Dau</span><span>Constants from events</span></div>
+  <div class="term"><b>Term to know</b><span><em>α‑hemolysin nanopore:</em> A protein pore that allows ionic current measurement of translocating molecules, used here for single‑molecule DNA‑drug detection.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Nanopore-Based Single-Molecule Resolution of Competitive DNA−Drug Interactions</div>
+    <div class="au">Corresponding: Xiyun Guan · 9 authors · doi.org/10.1021/acs.analchem.6c05602</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">10 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:7;background:#FF7A3D"></i><i style="flex:37;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Quality control</span><span class="jt big">TrAC Trends in Analytical Chemistry <b>Q1</b></span></div>
+  <h2>MOFs enable multiplex detection of antibiotics via AI</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>TrAC Trends in Analytical Chemistry</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">MOFs as antibiotic sensors</div><div style="--c:#FF7A3D">Simultaneous detection</div><div style="--c:#FF7A3D">AI‑guided structure‑func</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; material scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Metal–Organic Frameworks were employed for <strong>simultaneous detection of multiple antibiotics</strong>, and <strong>AI methods</strong> were used to relate structure to function.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Multiplexed detection <strong>enables analysis of multiple antibiotics</strong>, and <strong>AI links structure to function</strong>.</p></div></div>
+  <div class="facts"><span>MOFs as antibiotic sensors</span><span>Simultaneous detection</span><span>AI‑guided structure‑func</span></div>
+  <div class="term"><b>Term to know</b><span><em>Metal–Organic Framework (MOF):</em> A porous crystalline material composed of metal nodes linked by organic ligands, creating high surface area for adsorption.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ci</i>Chemoinformatics</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">TrAC Trends in Analytical Chemistry</div><div class="ti">Metal–Organic Frameworks for Multiplexed Antibiotic Detection: Structure–Function Insights and AI-driven Strategies</div>
+    <div class="au">Corresponding: Divagar Murugan · 11 authors · doi.org/10.1016/j.trac.2026.119342</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">11 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:8;background:#2FC19A"></i><i style="flex:36;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>Ligand‑tuned MOFs boost fluorescence for PFAS detection</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Ligand‑functionalized MOFs</div><div style="--c:#2FC19A">Fluorescence enhanced</div><div style="--c:#2FC19A">Ultra‑sensitive PFAS test</div></div>
+  <div class="for"><b>For</b> Analytical &amp; environmental chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Ligand functionalization <strong>enhances MOF fluorescence</strong>, enabling <strong>ultra‑sensitive PFAS detection</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Fluorescence readout</strong> offers rapid, low‑cost analysis of PFAS, a class of persistent pollutants that threaten water safety.</p></div></div>
+  <div class="facts"><span>Ligand‑functionalized MOFs</span><span>Fluorescence enhanced</span><span>Ultra‑sensitive PFAS test</span></div>
+  <div class="term"><b>Term to know</b><span><em>metal‑organic framework:</em> Crystalline porous solid made of metal nodes connected by organic ligands, creating an extended network.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">Ligand-functionalized regulation of fluorescence-enhanced metal-organic frameworks for ultra-sensitive detection of PFAS</div>
+    <div class="au">Corresponding: Wen Yao · 7 authors · doi.org/10.1016/j.snb.2026.141366</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">12 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:9;background:#F0E442"></i><i style="flex:35;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#F0E442"></i>NMR spectroscopy</span><span class="jt big">J. Phys. Chem. Lett. <b>Q1</b></span></div>
+  <h2>BMS shift separates signals for Na+,K+,Cl-,Mg2+ qNMR</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>The University of Texas Medical Branch at Galveston · USA</span></div>
+  <div class="tiles"><div style="--c:#F0E442">BMS shift splits signals</div><div style="--c:#F0E442">Quantifies Na+,K+,Cl-,Mg2+</div><div style="--c:#F0E442">Coaxial tube setup</div></div>
+  <div class="for"><b>For</b> Analytical chemists and biophysicists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>They added gadodiamide to the reference tube, creating a predictable bulk magnetic susceptibility shift that <strong>separates analyte and reference resonances</strong> in coaxial NMR, enabling <strong>quantitative measurement of Na⁺, K⁺, Cl⁻, Mg²⁺</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Separating signals avoids overlap from single‑peak ion spectra, allowing <strong>direct quantification</strong> and facilitating studies of ion exchange and Donnan equilibrium in biomolecular systems.</p></div></div>
+  <div class="facts"><span>BMS shift splits signals</span><span>Quantifies Na+,K+,Cl-,Mg2+</span><span>Coaxial tube setup</span></div>
+  <div class="term"><b>Term to know</b><span><em>bulk magnetic susceptibility shift:</em> Shift in NMR resonance caused by the overall magnetic susceptibility of the sample solution.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Ph</i>Physical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Physical Chemistry Letters</div><div class="ti">Quantitative NMR of Inorganic Ions Facilitated by Bulk Magnetic Susceptibility Shift</div>
+    <div class="au">Corresponding: Junji Iwahara · 3 authors · doi.org/10.1021/acs.jpclett.6c03434</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">13 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:10;background:#CC79A7"></i><i style="flex:34;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Inorg. Chem. <b>Q1</b></span></div>
+  <h2>DNA‑nanozyme array identifies six phenolics at once</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Jiangsu University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">DNA‑Pt nanozyme sensor</div><div style="--c:#CC79A7">Detects six chlorophenols</div><div style="--c:#CC79A7">ML‑based quantification</div></div>
+  <div class="for"><b>For</b> Environmental analysts &amp; sensor chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A sensor array of Pt nanozymes programmed with four DNA strands <strong>modulated laccase‑like activity</strong> and <strong>differentiated six chlorophenols</strong> through distinct response patterns.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Rapid, simultaneous detection of phenolic pollutants is essential for water safety; the DNA‑regulated nanozyme platform <strong>offers tunable activity</strong> and, combined with machine learning, <strong>enables accurate classification in real samples</strong>.</p></div></div>
+  <div class="facts"><span>DNA‑Pt nanozyme sensor</span><span>Detects six chlorophenols</span><span>ML‑based quantification</span></div>
+  <div class="term"><b>Term to know</b><span><em>laccase‑mimicking activity:</em> Enzymatic activity that oxidizes phenols similar to the copper‑containing enzyme laccase.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Uc</i>AI in Chemistry: Real Use Cases</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Inorganic Chemistry</div><div class="ti">Machine Learning-Assisted Sensor Array Based on DNA-Engineered Nanozymes for Simultaneous Identification of Multiple Phenolic Pollutants</div>
+    <div class="au">Corresponding: Dali Wei · 6 authors · doi.org/10.1021/acs.inorgchem.6c04394</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">14 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:11;background:#CC79A7"></i><i style="flex:33;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Advanced Materials <b>Q1</b></span></div>
+  <h2>Co‑COF/TiO2 nanotubes give 194% DMMP response at 100 ppm</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>College of Sciences Northeastern University  Shenyang China · Criminal Investigation Police University of China <em>+3</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">194% response at 100 ppm</div><div style="--c:#CC79A7">Detects DMMP to 20 ppb</div><div style="--c:#CC79A7">Coordination activation</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; sensor chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A <strong>pyridine‑linked porphyrinic COF grown on TiO₂ nanotubes</strong> was grown in situ on vertically aligned TiO₂ nanotube arrays and post‑metalated with Co, Cu, Zn or Ni, creating <strong>metal‑center‑tunable chemiresistive interfaces</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>DMMP binds to the Co center through its phosphoryl oxygen</strong>, causing Co‑O orbital coupling and charge redistribution that perturbs the COF/TiO₂ interface, <strong>producing a measurable resistance change</strong> at room temperature.</p></div></div>
+  <div class="facts"><span>194% response at 100 ppm</span><span>Detects DMMP to 20 ppb</span><span>Coordination activation</span></div>
+  <div class="term"><b>Term to know</b><span><em>porphyrinic COF:</em> A porous, crystalline polymer where porphyrin units are covalently linked into a network.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Materials</div><div class="ti">Coordination–Activated Molecular‐to‐Interface Transduction in Metalloporphyrinic COF/TiO 2 Nanotubes for Selective Nerve Agent Simulant Sensing</div>
+    <div class="au">Corresponding: Xiaona Li · 9 authors · doi.org/10.1002/adma.76003</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">15 / 53</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:12;background:#8b97b5"></i><i style="flex:32;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Nano Lett. <b>Q1</b></span></div>
+  <h2>Cepstrum dictionary maps phase evolution in ScAlN film</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Center for Basic Research on Materials · National Institute of Advanced Industrial Science and Technology · Japan</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Cepstrum gives compact…</div><div style="--c:#8b97b5">Finds rocksalt, wurtzite, h‑BN</div><div style="--c:#8b97b5">Tracks texture ⟨100⟩→⟨111⟩…</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; electron…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We <strong>developed a cepstrum‑based dictionary‑matching workflow</strong> that uses cosine‑similarity screening and LASSO regression to identify crystal structures and orientations from 4D‑STEM data.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Because <strong>quantitative crystallographic mapping of 4D‑STEM data</strong> is challenging, the workflow <strong>detects multiple phases and texture changes</strong> that are hard to capture with conventional methods.</p></div></div>
+  <div class="facts"><span>Cepstrum gives compact…</span><span>Finds rocksalt, wurtzite, h‑BN</span><span>Tracks texture ⟨100⟩→⟨111⟩…</span></div>
+  <div class="term"><b>Term to know</b><span><em>Cepstrum:</em> Cepstrum: a signal‑processing transform that reveals periodicities by taking the Fourier transform of the logarithm of a spectrum.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nano Letters</div><div class="ti">Microstructural Characterization of ScAlN Thin Film by Cepstrum-Based Dictionary Matching of 4D-STEM Data</div>
+    <div class="au">Corresponding: Morito Akiyama · 7 authors · doi.org/10.1021/acs.nanolett.6c04133</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">16 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:13;background:#CC79A7"></i><i style="flex:31;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="awb" style="--c:#d9a8ff">Mechanism of the day</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Nano Lett. <b>Q1</b></span></div>
+  <h2>Hybrid nanopore shows ICB-like conductance, tracks redox</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Chinese Academy of Sciences · First Affiliated Hospital of Kunming Medical University <em>+4</em> · China · USA</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">0.75 nm confined cavity</div><div style="--c:#CC79A7">ICB-like suppression</div><div style="--c:#CC79A7">Oxidation of antioxidants</div></div>
+  <div class="for"><b>For</b> Nanochemists and electroanalysts</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built a helix/SiNx hybrid nanopore with a 0.75 nm cavity and measured its ion transport, observing <strong>ICB-like conductance suppression</strong> at low bias and <strong>photoinduced current modulation</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>These findings show <strong>size‑exclusion and ion‑dehydration effects</strong> dominate transport in angstrom pores, and <strong>real‑time monitoring of single‑molecule redox</strong> enables tracking antioxidant oxidation unattainable in bare SiNx.</p></div></div>
+  <div class="facts"><span>0.75 nm confined cavity</span><span>ICB-like suppression</span><span>Oxidation of antioxidants</span></div>
+  <div class="term"><b>Term to know</b><span><em>Ionic Coulomb blockade:</em> Phenomenon where ion flow is hindered in nanoscale pores, leading to conductance suppression similar to electronic Coulomb blockade.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nano Letters</div><div class="ti">Angstrom-Confined Helix/SiN x Nanopore: Nonlinear Ion Transport and Single-Molecule Redox Monitoring</div>
+    <div class="au">Corresponding: Ken Chen · 10 authors · doi.org/10.1021/acs.nanolett.6c04864</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">17 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:14;background:#3D9BE0"></i><i style="flex:30;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="awb" style="--c:#ff8a7a">Breakthrough of the day</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Forensic &amp; environmental analysis</span><span class="jt big">Journal of Hazardous Materials <b>Q1</b></span></div>
+  <h2>Lead‑free perovskite selectively detects trace NO2</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Hazardous Materials</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Lead‑free perovskite</div><div style="--c:#3D9BE0">Nanoconfined interface</div><div style="--c:#3D9BE0">Selective NO2 monitoring</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; analytical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Nanoconfined lead‑free perovskite heterointerfaces <strong>capture NO2 molecules</strong> and <strong>transfer charge</strong> to enable selective trace NO2 monitoring.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Combining molecular capture with charge transfer provides a <strong>direct electrical signal</strong>, allowing selective detection even at <strong>trace levels</strong>.</p></div></div>
+  <div class="facts"><span>Lead‑free perovskite</span><span>Nanoconfined interface</span><span>Selective NO2 monitoring</span></div>
+  <div class="term"><b>Term to know</b><span><em>heterointerface:</em> interface between two different materials at the nanoscale, enabling combined properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Hazardous Materials</div><div class="ti">Nanoconfined Lead-Free Perovskite Heterointerfaces Couple Molecular Capture and Charge Transfer for Selective Trace NO2 Monitoring</div>
+    <div class="au">Corresponding: Chenxi Zhao · 8 authors · doi.org/10.1016/j.jhazmat.2026.144451</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">18 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:15;background:#CC79A7"></i><i style="flex:29;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Food Chemistry <b>Q1</b></span></div>
+  <h2>ML assisted detection of phosphorothioate insecticide</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Food Chemistry</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">ML‑assisted detection</div><div style="--c:#CC79A7">Electrochemical sensor</div><div style="--c:#CC79A7">Bimetallic spinel carbon</div></div>
+  <div class="for"><b>For</b> Food safety analysts &amp; data scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Developed an electrochemical sensor based on <strong>bimetallic spinel/biomass‑derived carbon material</strong>, and applied <strong>machine‑learning models</strong> to interpret signals for detecting phosphorothioate organophosphate insecticides in food.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach provides <strong>detection</strong> of pesticide residues in food samples.</p></div></div>
+  <div class="facts"><span>ML‑assisted detection</span><span>Electrochemical sensor</span><span>Bimetallic spinel carbon</span></div>
+  <div class="term"><b>Term to know</b><span><em>bimetallic spinel:</em> A mixed‑metal oxide with the spinel crystal structure, containing two different metal cations.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Fd</i>Food Chemistry</span><span class="ap"><i>Ci</i>Chemoinformatics</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Food Chemistry</div><div class="ti">Machine learning-assisted electrochemical detection of Phosphorothioate organophosphate insecticide in food samples using a bimetallic spinel/biomass-derived carbon platform: Experimental and DFT investigations</div>
+    <div class="au">Corresponding: Shen-Ming Chen · 3 authors · doi.org/10.1016/j.foodchem.2026.152515</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">19 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:16;background:#2FC19A"></i><i style="flex:28;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">ACS Appl. Mater. Interfaces <b>Q1</b></span></div>
+  <h2>Electronic light scattering reveals polymer order</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Kazan Federal University · ITER · Russia · France</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">ELS maps heterogeneity</div><div style="--c:#2FC19A">Strong ELS in branched</div><div style="--c:#2FC19A">Quenched ELS in ordered</div></div>
+  <div class="for"><b>For</b> Polymer scientists and spectroscopists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We used electronic light scattering spectroscopy to characterize two‑photon polymerized microstructures, finding <strong>enhanced ELS signal</strong> in highly branched polymers and <strong>quenched ELS response</strong> in ordered polymers.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>ELS offers <strong>highly sensitive, all‑optical defect inspection</strong> of soft nano‑ and microelectronics, because <strong>chemical heterogeneity modulates the polymer band structure</strong> by introducing electronic states within the bandgap.</p></div></div>
+  <div class="facts"><span>ELS maps heterogeneity</span><span>Strong ELS in branched</span><span>Quenched ELS in ordered</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electronic light scattering:</em> Inelastic Raman scattering from electronic excitations, giving a broadband emission without distinct vibrational peaks.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Applied Materials &amp;amp; Interfaces</div><div class="ti">Mapping Structural Heterogeneities in Two-Photon Polymerized Microstructures via Electronic Light Scattering</div>
+    <div class="au">Corresponding: Sergey S. Kharintsev · 4 authors · doi.org/10.1021/acsami.6c19066</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">20 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:17;background:#3D9BE0"></i><i style="flex:27;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Forensic &amp; environmental analysis</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>Dithienylethene radicals provide analyte‑specific signals</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nature Communications</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Closed‑to‑open‑shell</div><div style="--c:#3D9BE0">Luminescent radicals</div><div style="--c:#3D9BE0">Analyte‑specific optical</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; sensor developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The authors designed dithienylethene derivatives that <strong>undergo a closed‑to‑open‑shell transformation</strong> upon reacting with chemical‑warfare simulants, producing <strong>stable luminescent radicals</strong> with distinct fluorescence and color.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The selectivity stems from <strong>competition between Kasha‑ and anti‑Kasha‑rule radical emissions</strong>, giving each analyte a unique optical fingerprint for real‑time detection.</p></div></div>
+  <div class="facts"><span>Closed‑to‑open‑shell</span><span>Luminescent radicals</span><span>Analyte‑specific optical</span></div>
+  <div class="term"><b>Term to know</b><span><em>Kasha rule:</em> Fluorescence generally occurs from the lowest excited electronic state, regardless of higher‑energy excitation.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents</div>
+    <div class="au">Corresponding: Geyu Lu · 10 authors · doi.org/10.1038/s41467-026-79915-6</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">21 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:18;background:#3D9BE0"></i><i style="flex:26;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Forensic &amp; environmental analysis</span><span class="jt big">Talanta <b>Q1</b></span></div>
+  <h2>COF peroxidase nanozyme array identifies PFCA</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Talanta</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Metal‑COF nanozyme</div><div style="--c:#3D9BE0">Peroxidase‑like activity</div><div style="--c:#3D9BE0">Detects PFCA</div></div>
+  <div class="for"><b>For</b> Analytical, environmental &amp; nanochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A sensor array built from metal‑COF nanozymes <strong>mimics peroxidase activity</strong> to <strong>detect perfluorocarboxylic acids</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Perfluorocarboxylic acids are persistent pollutants; a rapid, enzyme‑like sensor <strong>enables on‑site screening</strong> and <strong>reduces reliance on complex instrumentation</strong>.</p></div></div>
+  <div class="facts"><span>Metal‑COF nanozyme</span><span>Peroxidase‑like activity</span><span>Detects PFCA</span></div>
+  <div class="term"><b>Term to know</b><span><em>Covalent organic framework (COF):</em> Crystalline porous polymer built from strong covalent bonds, used as scaffold for functional materials.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Talanta</div><div class="ti">Metal covalent organic frameworks-based peroxidase-like nanozyme sensor array for the identification of perfluorocarboxylic acids</div>
+    <div class="au">Corresponding: Zian Lin · 6 authors · doi.org/10.1016/j.talanta.2026.131068</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">22 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:19;background:#CC79A7"></i><i style="flex:25;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Talanta <b>Q1</b></span></div>
+  <h2>Detect and remove pollutants with syringe electrochemistry</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Talanta</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Syringe electrochemical</div><div style="--c:#CC79A7">Fractional 3D‑printed</div><div style="--c:#CC79A7">Recycled adsorbent cleanup</div></div>
+  <div class="for"><b>For</b> Analytical and environmental chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A syringe integrates electrochemical sensing and fractional 3D‑printed components to <strong>detect emerging pollutants</strong> and <strong>remediate wastewater</strong> using recycled adsorbents.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>On‑site analysis</strong> and treatment reduce sampling steps, enabling <strong>rapid response</strong> to contaminant spikes in water systems.</p></div></div>
+  <div class="facts"><span>Syringe electrochemical</span><span>Fractional 3D‑printed</span><span>Recycled adsorbent cleanup</span></div>
+  <div class="term"><b>Term to know</b><span><em>fractional 3D printing:</em> A 3D‑printing approach that builds objects layer‑by‑layer using only portions of the full geometry at a time.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Talanta</div><div class="ti">All-in-a-syringe electrochemical detection and remediation of emerging pollutants in wastewater via fractional 3D printing and recycled adsorbents</div>
+    <div class="au">Corresponding: Stefano Cinti · 13 authors · doi.org/10.1016/j.talanta.2026.131063</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">23 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:20;background:#CC79A7"></i><i style="flex:24;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">20</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Analytica Chimica Acta <b>Q1</b></span></div>
+  <h2>ECL biosensor for precise cerebral hemorrhage diagnosis</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Analytica Chimica Acta</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Mass‑transfer acceleration</div><div style="--c:#CC79A7">ECL detection</div><div style="--c:#CC79A7">Brain bleed diagnosis</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; bioelectrochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The device <strong>accelerates mass transfer</strong> in an electrochemiluminescence sensor, delivering <strong>precise detection of cerebral hemorrhage biomarkers</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Rapid, accurate diagnosis of brain bleed reduces treatment delay; the biosensor’s enhanced mass transport improves signal strength, making point‑of‑care testing feasible.</p></div></div>
+  <div class="facts"><span>Mass‑transfer acceleration</span><span>ECL detection</span><span>Brain bleed diagnosis</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electrochemiluminescence:</em> Light emission produced when electrochemical reactions generate excited states that relax radiatively.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytica Chimica Acta</div><div class="ti">The Mass Transfer Acceleration Electrochemiluminescence biosensor towards the Precision Diagnosis of Cerebral Hemorrhage,</div>
+    <div class="au">Corresponding: Jiu-Ju Feng · 6 authors · doi.org/10.1016/j.aca.2026.346657</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">24 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:21;background:#FF7A3D"></i><i style="flex:23;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">21</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Quality control</span><span class="jt big">TrAC Trends in Analytical Chemistry <b>Q1</b></span></div>
+  <h2>Methods to quantify free glycerol in biodiesel</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>TrAC Trends in Analytical Chemistry</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Chromatography methods</div><div style="--c:#FF7A3D">Spectroscopy methods</div><div style="--c:#FF7A3D">Electrochemical methods</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; fuel quality labs</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The review <strong>covers chromatographic, spectroscopic, and electrochemical techniques</strong> for measuring free glycerol in biodiesel.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate glycerol quantification ensures fuel quality and prevents engine problems; <strong>standardized methods aid regulatory compliance</strong>.</p></div></div>
+  <div class="facts"><span>Chromatography methods</span><span>Spectroscopy methods</span><span>Electrochemical methods</span></div>
+  <div class="term"><b>Term to know</b><span><em>Free glycerol:</em> Glycerol not esterified, remaining after transesterification in biodiesel.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">TrAC Trends in Analytical Chemistry</div><div class="ti">A comprehensive review of analytical methods for determining free glycerol in biodiesel samples</div>
+    <div class="au">Corresponding: Anizio Marcio de Faria · 2 authors · doi.org/10.1016/j.trac.2026.119343</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">25 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:22;background:#2FC19A"></i><i style="flex:22;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">22</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Talanta <b>Q1</b></span></div>
+  <h2>NIR probe tracks polarity during ferroptosis therapy</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Talanta</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Lipid‑droplet targeting</div><div style="--c:#2FC19A">Near‑IR fluorescence</div><div style="--c:#2FC19A">Large Stokes shift</div></div>
+  <div class="for"><b>For</b> Chemical biologists &amp; imaging chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A <strong>lipid‑droplet‑targeting NIR fluorescent probe</strong> with a <strong>large Stokes shift</strong> enables real‑time monitoring of polarity remodeling in ferroptosis‑based tumor therapy.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Monitoring polarity changes helps understand lipid‑droplet dynamics and oxidative stress during ferroptosis, aiding optimization of tumor therapies that rely on this cell‑death pathway.</p></div></div>
+  <div class="facts"><span>Lipid‑droplet targeting</span><span>Near‑IR fluorescence</span><span>Large Stokes shift</span></div>
+  <div class="term"><b>Term to know</b><span><em>Stokes shift:</em> Difference between absorption and emission maxima of a fluorophore, measured in wavelength units.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bc</i>Biological Chemistry</span><span class="ap"><i>Or</i>Organic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Talanta</div><div class="ti">A lipid droplet-targeting near-infrared fluorescent probe with a large stokes shift for real-time monitoring of polarity remodeling during ferroptosis-based tumor therapy</div>
+    <div class="au">Corresponding: Dong Sun · 7 authors · doi.org/10.1016/j.talanta.2026.131067</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">26 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:23;background:#2FC19A"></i><i style="flex:21;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">23</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Talanta <b>Q1</b></span></div>
+  <h2>Two-stage DL quantifies breath gases via broadband LWIR</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Talanta</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Two-stage deep learning</div><div style="--c:#2FC19A">Multi‑gas quantification</div><div style="--c:#2FC19A">Broadband LWIR spectroscopy</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; ML researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Interpretable <strong>two-stage deep learning</strong> was applied to quantify multiple gases in exhaled breath using <strong>broadband long-wave infrared spectroscopy</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Simultaneously quantifies several breath gases</strong> aids non‑invasive diagnostics; the <strong>interpretable model</strong> provides insight into spectral contributions, supporting reliable clinical use.</p></div></div>
+  <div class="facts"><span>Two-stage deep learning</span><span>Multi‑gas quantification</span><span>Broadband LWIR spectroscopy</span></div>
+  <div class="term"><b>Term to know</b><span><em>Long-wave infrared (LWIR):</em> Infrared radiation with wavelengths ~8–15 µm, used for molecular vibrational absorption.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ci</i>Chemoinformatics</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Talanta</div><div class="ti">Interpretable two-stage deep learning for multi-gas quantification in exhaled breath by broadband long-wave infrared spectroscopy</div>
+    <div class="au">Corresponding: Simona M. Cristescu · 7 authors · doi.org/10.1016/j.talanta.2026.131064</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">27 / 53</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:24;background:#E69F00"></i><i style="flex:20;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">24</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Chromatography</span><span class="jt big">Talanta <b>Q1</b></span></div>
+  <h2>Rapid simultaneous LC-MS/MS detection of cyanotoxins</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Talanta</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Column-switching LC-MS/MS</div><div style="--c:#E69F00">Rapid analysis</div><div style="--c:#E69F00">Multi-class cyanotoxins</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; water quality labs</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A column‑switching LC‑MS/MS method <strong>enables rapid analysis</strong> and <strong>simultaneous quantification of multiple cyanotoxin classes</strong> in water samples.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Monitoring cyanotoxins is essential for water safety; this method <strong>provides fast, multi‑toxin coverage</strong> using a single run, supporting <strong>environmental surveillance and regulatory compliance</strong>.</p></div></div>
+  <div class="facts"><span>Column-switching LC-MS/MS</span><span>Rapid analysis</span><span>Multi-class cyanotoxins</span></div>
+  <div class="term"><b>Term to know</b><span><em>Column‑switching:</em> Column‑switching: a chromatography technique that transfers eluate from one column to another for cleanup or separation before detection.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Talanta</div><div class="ti">Development of Column-Switching LC-MS/MS Method for Rapid and Simultaneous Determination of Multiclass Cyanotoxins in Aqueous Samples</div>
+    <div class="au">Corresponding: Weihua Song · 8 authors · doi.org/10.1016/j.talanta.2026.131074</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">28 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:25;background:#FF7A3D"></i><i style="flex:19;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">25</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Quality control</span><span class="jt big">Talanta <b>Q1</b></span></div>
+  <h2>Dual‑locked Cas12a sensor gives naked‑eye DNA detection</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Talanta</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Dual‑locked Cas12a sensor</div><div style="--c:#FF7A3D">Highly specific DNA detection</div><div style="--c:#FF7A3D">Naked‑eye readout</div></div>
+  <div class="for"><b>For</b> Analytical chemists and QC labs</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The <strong>dual‑locked Cas12a biosensor</strong> provides <strong>highly specific DNA detection</strong> in ginseng products that can be read by the naked eye.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Visual detection</strong> eliminates instrumentation, enabling rapid on‑site quality control of ginseng products.</p></div></div>
+  <div class="facts"><span>Dual‑locked Cas12a sensor</span><span>Highly specific DNA detection</span><span>Naked‑eye readout</span></div>
+  <div class="term"><b>Term to know</b><span><em>Cas12a:</em> RNA‑guided endonuclease used in CRISPR diagnostics for target DNA cleavage.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Talanta</div><div class="ti">Dual-Locked Cas12a biosensor for Highly Specific Detection of DNA in Ginseng Products by the Naked Eye</div>
+    <div class="au">Corresponding: Yue Zhang · 6 authors · doi.org/10.1016/j.talanta.2026.131048</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">29 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:26;background:#3D9BE0"></i><i style="flex:18;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">26</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Forensic &amp; environmental analysis</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>Machine learning identifies antibiotics in water</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">ML model trained</div><div style="--c:#3D9BE0">Antibiotics detected</div><div style="--c:#3D9BE0">Complex water matrices</div></div>
+  <div class="for"><b>For</b> Environmental chemists &amp; data scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A machine‑learning model <strong>recognizes antibiotic signatures</strong> in <strong>complex aquatic samples</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Rapid, data‑driven detection supports monitoring of water safety and helps address antibiotic pollution.</p></div></div>
+  <div class="facts"><span>ML model trained</span><span>Antibiotics detected</span><span>Complex water matrices</span></div>
+  <div class="term"><b>Term to know</b><span><em>Machine learning:</em> Use of algorithms that learn patterns from data to make predictions.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ci</i>Chemoinformatics</span><span class="ap"><i>Ev</i>Environmental Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">Machine learning-Assisted Identification of Antibiotics in Complex Aquatic Environments</div>
+    <div class="au">Corresponding: Yingqiu Gu · 8 authors · doi.org/10.1016/j.snb.2026.141364</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">30 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:27;background:#2FC19A"></i><i style="flex:17;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">27</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>PCA video tracks H₂‑induced optical shifts in Pd‑AAO</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">PCA video analysis</div><div style="--c:#2FC19A">Hydrogen‑induced optics</div><div style="--c:#2FC19A">Pd‑AAO nanoporous membrane</div></div>
+  <div class="for"><b>For</b> Materials scientists and sensor developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Performed spatiotemporal video analysis using principal component analysis to monitor <strong>hydrogen‑induced optical dynamics</strong> in <strong>Pd‑coated AAO nanoporous membranes</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding how hydrogen interacts with Pd‑AAO membranes informs sensor design and material performance, as optical changes provide a <strong>non‑contact readout</strong> of <strong>hydrogen uptake</strong>.</p></div></div>
+  <div class="facts"><span>PCA video analysis</span><span>Hydrogen‑induced optics</span><span>Pd‑AAO nanoporous membrane</span></div>
+  <div class="term"><b>Term to know</b><span><em>Principal component analysis:</em> Statistical method that reduces data dimensionality by extracting orthogonal components capturing most variance.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">Spatiotemporal PCA-based video analysis of hydrogen induced optical dynamics in Pd-coated AAO nanoporous membranes</div>
+    <div class="au">Corresponding: Dusan Galusek · 7 authors · doi.org/10.1016/j.snb.2026.141317</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">31 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:28;background:#2FC19A"></i><i style="flex:16;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">28</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>Cellulose NIR platform detects sulfur in vivo</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Cellulose NIR sensor</div><div style="--c:#2FC19A">Selective sulfur detection</div><div style="--c:#2FC19A">Works in living animals</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; bioimaging</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A cellulose‑based NIR fluorescent platform was constructed to <strong>discriminatively detect sulfur species</strong> in living animals.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Detecting sulfur species in vivo enables monitoring of physiological and pathological processes, and the <strong>cellulose matrix provides biocompatibility and multifunctionality</strong> for animal studies.</p></div></div>
+  <div class="facts"><span>Cellulose NIR sensor</span><span>Selective sulfur detection</span><span>Works in living animals</span></div>
+  <div class="term"><b>Term to know</b><span><em>Near-Infrared fluorescence:</em> Emission of light in the 700–900 nm range, useful for deep tissue imaging.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bc</i>Biological Chemistry</span><span class="ap"><i>Or</i>Organic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">A Cellulose-Based Multifunctional Near-Infrared Fluorescent Platform for the Discriminative Detection of Sulfur Species in Living Animals</div>
+    <div class="au">Corresponding: Fangong Kong · 7 authors · doi.org/10.1016/j.snb.2026.141365</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">32 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:29;background:#FF7A3D"></i><i style="flex:15;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">29</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Quality control</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>Disc-shaped fiber sensor detects o-xylene via MOF</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Micro‑columnar disc sensor</div><div style="--c:#FF7A3D">Optical fiber platform</div><div style="--c:#FF7A3D">MOF‑based sensing</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; environmental monitors</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A <strong>micro‑columnar disc‑shaped optical fiber</strong> was functionalized with a <strong>metal‑organic framework</strong> to sense o‑xylene.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Detecting <strong>o‑xylene</strong> is important for monitoring industrial emissions; the <strong>MOF‑coated fiber</strong> provides a compact, selective optical platform.</p></div></div>
+  <div class="facts"><span>Micro‑columnar disc sensor</span><span>Optical fiber platform</span><span>MOF‑based sensing</span></div>
+  <div class="term"><b>Term to know</b><span><em>Metal‑organic framework:</em> A crystalline porous material composed of metal nodes linked by organic ligands, offering tunable cavities for guest molecules.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">A micro-columnar disc-shaped optical fiber sensor for o-xylene based on metal-organic frameworks</div>
+    <div class="au">Corresponding: Mao-qing Chen · 7 authors · doi.org/10.1016/j.snb.2026.141371</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">33 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:30;background:#CC79A7"></i><i style="flex:14;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">30</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>DNAzyme walker on star scaffold detects FEN1 activity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">FEN1‑initiated assembly</div><div style="--c:#CC79A7">Multipedal DNAzyme walker</div><div style="--c:#CC79A7">Star‑shaped scaffold</div></div>
+  <div class="for"><b>For</b> Analytical chemists and DNA researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>FEN1 triggers the in situ assembly</strong> of a multipedal DNAzyme walker on a star‑shaped circular scaffold, <strong>enabling sensitive detection of its activity</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Detecting FEN1 activity</strong> is important for studying DNA repair; the assembled walker provides a <strong>signal amplification platform</strong> for rapid, low‑background assays.</p></div></div>
+  <div class="facts"><span>FEN1‑initiated assembly</span><span>Multipedal DNAzyme walker</span><span>Star‑shaped scaffold</span></div>
+  <div class="term"><b>Term to know</b><span><em>DNAzyme walker:</em> A nucleic‑acid catalyst that moves along a scaffold, performing sequential reactions.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">FEN1-initiated in situ assembly of a multipedal DNAzyme walker on a star-shaped circular scaffold for sensitive detection of FEN1 activity</div>
+    <div class="au">Corresponding: Shicai Xu · 7 authors · doi.org/10.1016/j.snb.2026.141338</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">34 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:31;background:#2FC19A"></i><i style="flex:13;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">31</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>rGO photothermal interface amplifies LIBS signal</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Photothermal interface</div><div style="--c:#2FC19A">Reduced graphene oxide</div><div style="--c:#2FC19A">Signal‑amplified LIBS</div></div>
+  <div class="for"><b>For</b> Analytical chemists and nanochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Created a <strong>photothermal sensing interface</strong> using reduced graphene oxide that <strong>amplifies the LIBS signal</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Enhanced LIBS sensitivity enables detection of lower analyte concentrations, improving <strong>analytical performance</strong> for trace analysis.</p></div></div>
+  <div class="facts"><span>Photothermal interface</span><span>Reduced graphene oxide</span><span>Signal‑amplified LIBS</span></div>
+  <div class="term"><b>Term to know</b><span><em>laser-induced breakdown spectroscopy:</em> A technique that uses a high‑energy laser pulse to create plasma, whose emission provides elemental composition information.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">A photothermal sensing interface for signal-amplified laser-induced breakdown spectroscopy using reduced graphene oxide</div>
+    <div class="au">Corresponding: Rongsheng Lu · 11 authors · doi.org/10.1016/j.snb.2026.141368</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">35 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:32;background:#CC79A7"></i><i style="flex:12;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">32</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>Construction of ultra-sensitive hydrogen sulfide sensor</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Array monitors freshness</div><div style="--c:#CC79A7">Ultra‑sensitive detection</div><div style="--c:#CC79A7">Sensors and Actuators B: Chemical</div></div>
+  <div class="for"><b>For</b> Analytical chemists, food safety experts</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Constructed <strong>ultra‑sensitive hydrogen sulfide sensor</strong> and <strong>sensing array</strong> for monitoring fish freshness.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Detecting <strong>hydrogen sulfide</strong> allows monitoring of <strong>fish freshness</strong>.</p></div></div>
+  <div class="facts"><span>Array monitors freshness</span><span>Ultra‑sensitive detection</span><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="term"><b>Term to know</b><span><em>sensing array:</em> a set of multiple sensors operating together to provide spatial or multiplexed detection.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Fd</i>Food Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">Construction of ultra-sensitive hydrogen sulfide sensor and sensing array for fish freshness monitoring</div>
+    <div class="au">Corresponding: Dongzhi Zhang · 5 authors · doi.org/10.1016/j.snb.2026.141370</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">36 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:33;background:#2FC19A"></i><i style="flex:11;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">33</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>Optical sensor arrays detect chemical threats via ML</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Optical sensor arrays</div><div style="--c:#2FC19A">Chemical‑threat ID</div><div style="--c:#2FC19A">ML integration</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; data scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Developed <strong>optical sensor arrays</strong> that combine <strong>sensing chemistry</strong> with <strong>machine‑learning analysis</strong> for reliable chemical‑threat identification.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Integrating chemistry and AI enables rapid, trustworthy detection of hazardous agents in real‑world settings, supporting field deployment.</p></div></div>
+  <div class="facts"><span>Optical sensor arrays</span><span>Chemical‑threat ID</span><span>ML integration</span></div>
+  <div class="term"><b>Term to know</b><span><em>sensor array:</em> A set of multiple sensors arranged to collect spatially resolved data simultaneously.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span><span class="ap"><i>Ci</i>Chemoinformatics</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">Trustworthy optical sensor arrays for chemical-threat identification: Connecting sensing chemistry, machine learning, and field-ready validation</div>
+    <div class="au">Corresponding: Ku Kang · 7 authors · doi.org/10.1016/j.snb.2026.141330</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">37 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:34;background:#CC79A7"></i><i style="flex:10;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">34</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Applied Surface Science <b>Q1</b></span></div>
+  <h2>Sheet‑rod MoS2/Bi2S3 heterostructure detects NO2 at RT</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Applied Surface Science</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Sulfur‑vacancy‑rich</div><div style="--c:#CC79A7">Hierarchical sheet‑rod</div><div style="--c:#CC79A7">Room‑temp NO₂ sensing</div></div>
+  <div class="for"><b>For</b> Researchers in gas sensors</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The <strong>sulfur‑vacancy‑rich hierarchical sheet‑rod MoS2/Bi2S3 heterostructure</strong> was fabricated and <strong>detects NO₂ at room temperature</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Room‑temperature NO₂ detection</strong> is vital for environmental monitoring; the sulfur‑vacancy‑rich architecture provides <strong>high sensitivity</strong> without heating.</p></div></div>
+  <div class="facts"><span>Sulfur‑vacancy‑rich</span><span>Hierarchical sheet‑rod</span><span>Room‑temp NO₂ sensing</span></div>
+  <div class="term"><b>Term to know</b><span><em>Heterostructure:</em> Composite material formed by stacking different semiconductor layers with distinct properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Applied Surface Science</div><div class="ti">Sulfur-vacancy-rich hierarchical sheet-rod MoS2/Bi2S3 heterostructures for room-temperature NO2 sensing</div>
+    <div class="au">Corresponding: Keying Shi · 10 authors · doi.org/10.1016/j.apsusc.2026.169168</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">38 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:35;background:#FF7A3D"></i><i style="flex:9;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">35</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Quality control</span><span class="jt big">Food Chemistry <b>Q1</b></span></div>
+  <h2>Magnetic AIE nanoprobes clean matrix, screen synergists</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Food Chemistry</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Magnetic nanoprobes</div><div style="--c:#FF7A3D">AIE fluorescence</div><div style="--c:#FF7A3D">Synergist detection</div></div>
+  <div class="for"><b>For</b> Food safety analysts &amp; nanochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We prepared magnetic AIE‑heavy‑chain antibody nanoprobes that <strong>clean sample matrices</strong> and <strong>provide rapid fluorescence screening</strong> of antibacterial synergists in animal‑derived foods.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Matrix cleanup</strong> reduces interferences, while <strong>fluorescence screening</strong> offers fast detection, improving food safety analysis.</p></div></div>
+  <div class="facts"><span>Magnetic nanoprobes</span><span>AIE fluorescence</span><span>Synergist detection</span></div>
+  <div class="term"><b>Term to know</b><span><em>AIE:</em> Aggregation‑Induced Emission, a phenomenon where molecules become highly fluorescent upon aggregation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Fd</i>Food Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Food Chemistry</div><div class="ti">Magnetic AIE-heavy-chain antibody nanoprobes enabling matrix cleanup and rapid fluorescence screening of antibacterial synergists in animal-derived foods</div>
+    <div class="au">Corresponding: Huilin Liu · 9 authors · doi.org/10.1016/j.foodchem.2026.152548</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">39 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:36;background:#FF7A3D"></i><i style="flex:8;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">36</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Quality control</span><span class="jt big">Food Chemistry <b>Q1</b></span></div>
+  <h2>Withering light wavelength influences tea aroma quality</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Food Chemistry</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Aroma metabolomics used</div><div style="--c:#FF7A3D">Molecular docking applied</div><div style="--c:#FF7A3D">Wavelength affects aroma</div></div>
+  <div class="for"><b>For</b> Food chemists and aroma analysts</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Aroma metabolomics <strong>identified volatile changes</strong> and molecular docking <strong>showed how light wavelength modulates aroma‑related enzymes</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding the wavelength effect helps <strong>optimize withering conditions</strong> to enhance desired tea aroma profiles.</p></div></div>
+  <div class="facts"><span>Aroma metabolomics used</span><span>Molecular docking applied</span><span>Wavelength affects aroma</span></div>
+  <div class="term"><b>Term to know</b><span><em>Molecular docking:</em> Computational method that predicts how a molecule, such as a ligand, fits into a target protein’s binding site.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Fd</i>Food Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Food Chemistry</div><div class="ti">Aroma metabolomics and molecular docking reveal the influence mechanism of withering light wavelength on tea aroma quality</div>
+    <div class="au">Corresponding: 滑金杰 · 12 authors · doi.org/10.1016/j.foodchem.2026.152574</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">40 / 53</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:37;background:#56B4E9"></i><i style="flex:7;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">37</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Mass spectrometry</span><span class="free">Free to read</span><span class="jt big">Food Chemistry <b>Q1</b></span></div>
+  <h2>Algal feed changes egg lipids linked to quality</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>ZheJiang Academy of Agricultural Sciences · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Astaxanthin‑enriched eggs</div><div style="--c:#56B4E9">Algal supplementation</div><div style="--c:#56B4E9">Lipidomic remodeling</div></div>
+  <div class="for"><b>For</b> Food chemists and lipid analysts</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Researchers applied <strong>compartment‑resolved lipidomics</strong> to astaxanthin‑enriched eggs after algal supplementation and identified <strong>associations with quality and sensory traits</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding how dietary algae remodel egg lipids can guide <strong>nutritional strategies</strong> to improve <strong>egg quality and flavor</strong>.</p></div></div>
+  <div class="facts"><span>Astaxanthin‑enriched eggs</span><span>Algal supplementation</span><span>Lipidomic remodeling</span></div>
+  <div class="term"><b>Term to know</b><span><em>Compartment‑resolved lipidomics:</em> Lipid analysis that distinguishes lipid profiles in different cellular or tissue compartments.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Fd</i>Food Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Food Chemistry</div><div class="ti">Compartment-resolved lipidomic remodeling in astaxanthin-enriched eggs following algal supplementation and its associations with quality and sensory traits</div>
+    <div class="au">Corresponding: Xiaofeng Ji · 7 authors · doi.org/10.1016/j.foodchem.2026.152536</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">41 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:38;background:#2FC19A"></i><i style="flex:6;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">38</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Chemical Engineering Journal <b>Q1</b></span></div>
+  <h2>Raman + ML reveal metabolic zones in melanoma spheroids</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chemical Engineering Journal</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Raman spectroscopy</div><div style="--c:#2FC19A">ML classification</div><div style="--c:#2FC19A">Thrombomodulin zones</div></div>
+  <div class="for"><b>For</b> Spectroscopists and cancer biologists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Spatiotemporal Raman spectroscopy <strong>captures spatial metabolic patterns</strong>, and machine‑learning classification <strong>identifies thrombomodulin‑mediated compartmentalization</strong> in hypoxic melanoma spheroids.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Knowing <strong>how thrombomodulin shapes metabolism</strong> in hypoxic tumors guides <strong>targeted therapy development</strong> and refines Raman‑based metabolic imaging.</p></div></div>
+  <div class="facts"><span>Raman spectroscopy</span><span>ML classification</span><span>Thrombomodulin zones</span></div>
+  <div class="term"><b>Term to know</b><span><em>Spatiotemporal Raman spectroscopy:</em> Raman imaging that records spectra over both space and time to monitor dynamic chemical changes.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Engineering Journal</div><div class="ti">Spatiotemporal Raman spectroscopy and machine learning classification reveal thrombomodulin-mediated metabolic compartmentalization in hypoxic melanoma spheroids</div>
+    <div class="au">Corresponding: Yeau-Ren Jeng · 11 authors · doi.org/10.1016/j.cej.2026.184973</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">42 / 53</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:39;background:#56B4E9"></i><i style="flex:5;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">39</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Mass spectrometry</span><span class="jt big">Chemical Engineering Science <b>Q1</b></span></div>
+  <h2>ESI‑MS/MS separates quinoline isomers, deactivation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chemical Engineering Science</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Isomers resolved in FCC</div><div style="--c:#56B4E9">Direct ESI‑MS/MS of slurry</div><div style="--c:#56B4E9">Deactivation indicator</div></div>
+  <div class="for"><b>For</b> Analytical chemists and refinery staff</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>ESI‑MS/MS <strong>rapidly differentiates methylquinoline isomers</strong> directly in FCC slurry, providing a <strong>molecular indicator of catalyst deactivation</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Identifying specific isomers helps <strong>monitor catalyst health</strong> in fluid catalytic cracking, enabling timely interventions to <strong>maintain refinery performance</strong>.</p></div></div>
+  <div class="facts"><span>Isomers resolved in FCC</span><span>Direct ESI‑MS/MS of slurry</span><span>Deactivation indicator</span></div>
+  <div class="term"><b>Term to know</b><span><em>ESI‑MS/MS:</em> Electrospray ionization tandem mass spectrometry, a technique coupling ionization with sequential mass analysis for structural info.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Id</i>Industrial Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Engineering Science</div><div class="ti">Rapid differentiation of methylquinoline isomers in FCC slurry by ESI-MS/MS: a potential molecular indicator associated with catalyst deactivation</div>
+    <div class="au">Corresponding: Anshan Xiao · 7 authors · doi.org/10.1016/j.ces.2026.125863</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">43 / 53</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:40;background:#8b97b5"></i><i style="flex:4;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">40</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Analytica Chimica Acta <b>Q1</b></span></div>
+  <h2>SEC using pore size gradient and column coupling</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Analytica Chimica Acta</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Pore size gradient</div><div style="--c:#8b97b5">Column coupling</div><div style="--c:#8b97b5">SEC</div></div>
+  <div class="for"><b>For</b> Chromatography researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Implemented a <strong>pore‑size gradient</strong> and <strong>coupled columns</strong> within size‑exclusion chromatography to modify separation behavior.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>A <strong>gradient in pore size</strong> can fine‑tune molecular sieving, while <strong>column coupling</strong> extends column length without increasing back‑pressure, improving resolution.</p></div></div>
+  <div class="facts"><span>Pore size gradient</span><span>Column coupling</span><span>SEC</span></div>
+  <div class="term"><b>Term to know</b><span><em>Size exclusion chromatography:</em> A chromatographic technique that separates molecules based on their ability to enter pores of a stationary phase; larger molecules elute first.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytica Chimica Acta</div><div class="ti">Pore size gradient and column coupling in size exclusion chromatography</div>
+    <div class="au">Corresponding: Attila Felinger · 3 authors · doi.org/10.1016/j.aca.2026.346613</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">44 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:41;background:#2FC19A"></i><i style="flex:3;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">41</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Analytica Chimica Acta <b>Q1</b></span></div>
+  <h2>FTIR dating of Sudarium differs from radiocarbon</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Analytica Chimica Acta</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">FTIR dating applied</div><div style="--c:#2FC19A">Non‑destructive analysis</div><div style="--c:#2FC19A">Radiocarbon discrepancy</div></div>
+  <div class="for"><b>For</b> Conservation scientists and chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>FTIR spectroscopy <strong>dated the Sudarium of Oviedo without damage</strong> and the age <strong>did not match radiocarbon dating</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>A gentle method is needed to <strong>preserve the relic</strong> while obtaining an age, and comparing with <strong>radiocarbon results</strong> reveals possible methodological differences.</p></div></div>
+  <div class="facts"><span>FTIR dating applied</span><span>Non‑destructive analysis</span><span>Radiocarbon discrepancy</span></div>
+  <div class="term"><b>Term to know</b><span><em>FTIR:</em> Fourier‑transform infrared spectroscopy, a technique that measures molecular vibrations to identify functional groups.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytica Chimica Acta</div><div class="ti">Non-destructive FTIR dating of the Sudarium of Oviedo and its discrepancy with radiocarbon results</div>
+    <div class="au">Corresponding: Elisa María Ruiz-Navas · 3 authors · doi.org/10.1016/j.aca.2026.346649</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">45 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:42;background:#CC79A7"></i><i style="flex:2;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">42</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>Ca doping boosts sensitivity of LaNbO4 ammonia sensor</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">LaNbO4 sensor</div><div style="--c:#CC79A7">Ca doping</div><div style="--c:#CC79A7">Sensors and Actuators B: Chemical</div></div>
+  <div class="for"><b>For</b> Sensor developers &amp; analytical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Ca doping <strong>increases sensor sensitivity</strong> for detecting ammonia at high temperature using LaNbO4 material.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Lower detection limits</strong> enable more reliable ammonia monitoring in harsh environments, important for industrial safety and process control.</p></div></div>
+  <div class="facts"><span>LaNbO4 sensor</span><span>Ca doping</span><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="term"><b>Term to know</b><span><em>Amperometric:</em> Amperometric: measurement technique that monitors electric current produced by oxidation or reduction of an analyte at an electrode.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">Sensitivity enhancement of LaNbO4-based high-temperature amperometric ammonia sensor via Ca doping</div>
+    <div class="au">Corresponding: Xiaofeng Ye · 9 authors · doi.org/10.1016/j.snb.2026.141369</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">46 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:43;background:#CC79A7"></i><i style="flex:1;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">43</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electroanalysis</span><span class="jt big">Electrochimica Acta <b>Q1</b></span></div>
+  <h2>Lead resistance yields artifact in conductivity data</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Electrochimica Acta</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Lead resistance effect</div><div style="--c:#CC79A7">Conductivity artifact</div><div style="--c:#CC79A7">Conductive polymers</div></div>
+  <div class="for"><b>For</b> Polymer electrochemists and analysts</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The study shows <strong>lead resistance introduces an artifact</strong> in the <strong>conductivity profiles of conductive polymers</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate conductivity data are essential for evaluating polymer performance, and identifying the artifact <strong>prevents misinterpretation of material properties</strong>.</p></div></div>
+  <div class="facts"><span>Lead resistance effect</span><span>Conductivity artifact</span><span>Conductive polymers</span></div>
+  <div class="term"><b>Term to know</b><span><em>lead resistance:</em> Electrical resistance introduced by the measurement lead, affecting recorded conductivity values.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Electrochimica Acta</div><div class="ti">On lead resistance artifact in conductivity profile measurements of conductive polymers</div>
+    <div class="au">Corresponding: Oleg V. Levin · 4 authors · doi.org/10.1016/j.electacta.2026.150591</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">47 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:44;background:#FF7A3D"></i><i style="flex:0;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">44</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Quality control</span><span class="jt big">Food Chemistry <b>Q1</b></span></div>
+  <h2>Patulin: organic vs conventional, jars vs pouches</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Food Chemistry</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Organic lower patulin</div><div style="--c:#FF7A3D">Jars vs pouches</div><div style="--c:#FF7A3D">Czech apple puree</div></div>
+  <div class="for"><b>For</b> Food safety analysts &amp; chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Measured patulin</strong> in apple puree from the Czech market, comparing <strong>organic vs conventional</strong> production and jars vs pouches packaging.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Mycotoxin affecting food safety</strong> and <strong>risk assessment</strong> are addressed by comparing production methods and packaging.</p></div></div>
+  <div class="facts"><span>Organic lower patulin</span><span>Jars vs pouches</span><span>Czech apple puree</span></div>
+  <div class="term"><b>Term to know</b><span><em>Patulin:</em> Patulin – a toxic secondary metabolite produced by Penicillium fungi, contaminating fruit products.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Fd</i>Food Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Food Chemistry</div><div class="ti">Organic vs. conventional and jars vs. pouches: a dual comparison of patulin in apple puree available on the Czech market</div>
+    <div class="au">Corresponding: Frantisek Malir · 6 authors · doi.org/10.1016/j.foodchem.2026.152480</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">48 / 53</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/2</div>
+  <h2>29 institutions · 5 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>7 papers · 15 inst.</span></span><span class="ic"><b>199 Ren’ai Road</b><i style="color:#CC79A7">04</i></span><span class="ic"><b>Beijing Institute of Technology</b><i style="color:#2FC19A">01</i></span><span class="ic"><b>College of Sciences Northeastern University  Shenyang China</b><i style="color:#CC79A7">11</i></span><span class="ic"><b>Criminal Investigation Police University of China</b><i style="color:#CC79A7">11</i></span><span class="ic"><b>Food Safety Detection Key Laboratory of Sichuan Province</b><i style="color:#56B4E9">02</i></span><span class="ic"><b>Jiangnan University</b><i style="color:#56B4E9">02</i></span><span class="ic"><b>Jiangsu University</b><i style="color:#CC79A7">10</i></span><span class="ic"><b>Minnan Normal University</b><i style="color:#8b97b5">05</i></span><span class="ic"><b>School of Basic Medical Sciences China Medical University  Shenyang Liaoning China</b><i style="color:#CC79A7">11</i></span><span class="ic"><b>School of Forensic Medicine China Medical University  Shenyang Liaoning China</b><i style="color:#CC79A7">11</i></span><span class="ic"><b>School of Medical Humanities China Medical University  Shenyang Liaoning China</b><i style="color:#CC79A7">11</i></span><span class="ic"><b>State Administration for Market Regulation</b><i style="color:#56B4E9">02</i></span><span class="ic"><b>Xi’an Jiaotong-Liverpool University</b><i style="color:#CC79A7">04</i></span><span class="ic"><b>Xiamen University</b><i style="color:#8b97b5">05</i></span><span class="ic"><b>ZheJiang Academy of Agricultural Sciences</b><i style="color:#56B4E9">37</i></span></div><div class="tcb"><span class="tcn">USA <span>2 papers · 2 inst.</span></span><span class="ic"><b>The University of Texas Medical Branch at Galveston</b><i style="color:#F0E442">09</i></span><span class="ic"><b>University of Missouri</b><i style="color:#CC79A7">06</i></span></div><div class="tcb"><span class="tcn">Japan <span>1 paper · 2 inst.</span></span><span class="ic"><b>Center for Basic Research on Materials</b><i style="color:#8b97b5">12</i></span><span class="ic"><b>National Institute of Advanced Industrial Science and Technology</b><i style="color:#8b97b5">12</i></span></div><div class="tcb"><span class="tcn">China · USA <span>1 paper · 6 inst.</span></span><span class="ic"><b>Army Medical University</b><i style="color:#CC79A7">13</i></span><span class="ic"><b>Chongqing Institute of Cardiology</b><i style="color:#CC79A7">13</i></span><span class="ic"><b>First Affiliated Hospital of Kunming Medical University</b><i style="color:#CC79A7">13</i></span><span class="ic"><b>Huazhong University of Science and Technology</b><i style="color:#CC79A7">13</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">49 / 53</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/2</div>
+  <h2>29 institutions · 5 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China · USA <i>continued</i> <span>1 paper · 6 inst.</span></span><span class="ic"><b>Johns Hopkins University</b><i style="color:#CC79A7">13</i></span><span class="ic"><b>University of Chinese Academy of Sciences</b><i style="color:#CC79A7">13</i></span></div><div class="tcb"><span class="tcn">Russia · France <span>1 paper · 2 inst.</span></span><span class="ic"><b>ITER</b><i style="color:#2FC19A">16</i></span><span class="ic"><b>Kazan Federal University</b><i style="color:#2FC19A">16</i></span></div><div class="tcb"><span class="tcn">Country not stated <span>1 paper · 2 inst.</span></span><span class="ic"><b>Harvard Medical School</b><i style="color:#56B4E9">03</i></span><span class="ic"><b>Thermo Fisher Scientific</b><i style="color:#56B4E9">03</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">50 / 53</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>What type of reaction does TiO₂ promote inside the MALDI chamber?</h2><div class="qos"><div class="qo"><span>A</span>[2+2] cycloaddition</div><div class="qo"><span>B</span>Electrospray ionization</div><div class="qo"><span>C</span>Photodissociation</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">51 / 53</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>A · [2+2] cycloaddition</h2><div class="qos"><div class="qo ok"><span>A</span>[2+2] cycloaddition</div><div class="qo no"><span>B</span>Electrospray ionization</div><div class="qo no"><span>C</span>Photodissociation</div></div>
+    <p class="qwhy">TiO₂ promotes an online [2+2] cycloaddition that preserves native lipid oxidation states and generates characteristic fragments. <span class="qref">Paper 02 is on slide 06 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">52 / 53</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 44 papers, with clickable links: <span class="u">chemisters.com/analytical-chemistry/2026-12-06</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="on">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="">Hc</i></div>
+    <div><b>Not quite analytical chemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">53 / 53</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function fit(){
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>

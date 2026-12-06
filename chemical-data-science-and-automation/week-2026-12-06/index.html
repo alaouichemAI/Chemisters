@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chemical Data Science &amp; Automation · Best of the week · 30 Nov – 6 Dec | Chemisters</title>
+<meta name="description" content="Papers this week highlight rapid workflow automation, conditional‑distribution modeling of electronic properties, and differentiable SAXS analysis, each cutting compute time by orders of magnitude while preserving chemical specificity.">
+<link rel="canonical" href="https://chemisters.com/chemical-data-science-and-automation/week-2026-12-06/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Chemical Data Science & Automation · Best of the week · 30 Nov – 6 Dec","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"ScholarlyArticle","headline":"SmartReact: an open-source Python package for scalable forward synthesis enumeration built on interpretable SMARTS templates","url":"https://doi.org/10.1186/s13321-026-01319-x","isPartOf":"Journal of Cheminformatics"}},{"@type":"ListItem","position":2,"item":{"@type":"ScholarlyArticle","headline":"Reconstructing Electronic Property Distributions from the Coarse-Grained Resolution with Conditional Flow Matching","url":"https://doi.org/10.1021/acs.jctc.6c02205","isPartOf":"Journal of Chemical Theory and Computation"}},{"@type":"ListItem","position":3,"item":{"@type":"ScholarlyArticle","headline":"A differentiable machine learning small-angle X-ray scattering analysis framework for structure elucidation of lipid nanoparticles","url":"https://doi.org/10.1038/s41524-026-02379-1","isPartOf":"npj Computational Materials"}},{"@type":"ListItem","position":4,"item":{"@type":"ScholarlyArticle","headline":"Anion‐Affinity Programming of Synaptic Memory Timescales in Organic Electrochemical Transistors","url":"https://doi.org/10.1002/adfm.80084","isPartOf":"Advanced Functional Materials"}},{"@type":"ListItem","position":5,"item":{"@type":"ScholarlyArticle","headline":"ChemPrompt: a genetic algorithm-based prompt engineering framework for enhanced QSAR prediction with large language models","url":"https://doi.org/10.1186/s13321-026-01341-z","isPartOf":"Journal of Cheminformatics"}},{"@type":"ListItem","position":6,"item":{"@type":"ScholarlyArticle","headline":"Data source heterogeneity, not algorithm choice, is associated with performance gaps in QSAR mutagenicity prediction","url":"https://doi.org/10.1186/s13321-026-01343-x","isPartOf":"Journal of Cheminformatics"}},{"@type":"ListItem","position":7,"item":{"@type":"ScholarlyArticle","headline":"Nanopore-Based Single-Molecule Resolution of Competitive DNA−Drug Interactions","url":"https://doi.org/10.1021/acs.analchem.6c05602","isPartOf":"Analytical Chemistry"}},{"@type":"ListItem","position":8,"item":{"@type":"ScholarlyArticle","headline":"Adaptive Ionic Dynamics in Graphene‐Channel Ion‐Gel Synaptic Transistors for Neuromorphic Reservoir Computing and Noise‐Robust Speech Recognition","url":"https://doi.org/10.1002/adfm.79947","isPartOf":"Advanced Functional Materials"}},{"@type":"ListItem","position":9,"item":{"@type":"ScholarlyArticle","headline":"Machine-learning molecular dynamics and first-principles insights into carbon-confined Mg nanoparticles with dual-site atomic Fe for moderate-temperature hydrogen storage","url":"https://doi.org/10.1016/j.cej.2026.184967","isPartOf":"Chemical Engineering Journal"}},{"@type":"ListItem","position":10,"item":{"@type":"ScholarlyArticle","headline":"A film-based cEWOD microfluidic platform with capacitive timing feedback for closed-loop multichannel droplet sorting","url":"https://doi.org/10.1016/j.snb.2026.141360","isPartOf":"Sensors and Actuators B: Chemical"}}]}</script>
+<style>
+:root{--a:#b47df2;--a2:#f089e6;--tile:#1e1936}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.55}
+a{color:var(--a2)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:46px}nav a{text-decoration:none}
+.hero{display:flex;gap:24px;align-items:center;margin-bottom:22px}
+.tile{width:96px;height:96px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 40px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+h1{font:800 clamp(28px,5vw,44px)/1.1 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:10px 0 18px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#cdd6ee;margin-bottom:34px}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--b);border-radius:16px;padding:22px 24px;margin-bottom:16px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--b)}.br{color:#fff;border:1px solid var(--b);border-radius:99px;padding:3px 10px;text-transform:uppercase;letter-spacing:.05em}
+.free{background:#5be3a8;color:#062b1d;font-weight:700;border-radius:99px;padding:3px 10px;text-transform:uppercase}
+.j{margin-left:auto}.j b{background:#ffd36e;color:#0b1020;border-radius:4px;padding:0 5px}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:6px}
+.inst{font-weight:600;color:#cdd6ee;font-size:15px;margin-bottom:8px}
+article p{margin-bottom:8px}.ti{font-style:italic;color:#93a0bf;font-size:15px}.au{font:500 13px 'JetBrains Mono';color:#93a0bf}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px;font-weight:700}.links .oa{color:#5be3a8}.doi{font:500 12px 'JetBrains Mono';color:#93a0bf}
+.kit{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px dashed #1f2a45;font-size:14px;color:#93a0bf}.kit a{font-weight:700;text-decoration:none;border:1px solid var(--a2);border-radius:8px;padding:5px 10px}
+.retracted{background:#3a1218;border:1px solid #ff7d8a;color:#ffd4d9;border-radius:10px;padding:10px 14px;margin-bottom:10px;font-weight:700}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 16%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 22px Unbounded;margin-bottom:8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a2);border:1px solid var(--a2)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a href="/">← chemisters.com</a><a href="/chemical-data-science-and-automation/">Chemical Data Science &amp; Automation</a></nav>
+<div class="hero"><div class="tile">Dt</div><div><div class="eyebrow">Best of the week · Week of Mon 30 Nov – Sun 6 Dec</div><h1>Half‑million products enumerated in 14 seconds</h1></div></div>
+<p class="lead">Papers this week highlight rapid workflow automation, conditional‑distribution modeling of electronic properties, and differentiable SAXS analysis, each cutting compute time by orders of magnitude while preserving chemical specificity. <strong>10 papers from Q1 journals</strong>, each with a link to the original. <a href="slides.html">See the carousel</a>.</p>
+<div class="legend"><span><i style="background:#E69F00"></i>Analytical data processing</span><span><i style="background:#56B4E9"></i>Workflow automation</span><span><i style="background:#2FC19A"></i>Text &amp; data mining</span><span><i style="background:#F0E442"></i>Statistics &amp; uncertainty</span><span><i style="background:#8b97b5"></i>Other</span></div>
+
+  <article id="p1" data-doi="10.1186/s13321-026-01319-x" style="--b:#56B4E9">
+    <div class="top"><span class="n">01</span><span class="br">Workflow automation</span><span class="free">Free to read</span><span class="j">Journal of Cheminformatics <b>Q1</b></span></div>
+    <h2>536k products from 1k blocks in 14.1 s</h2>
+    <p class="inst">Helmholtz Munich · AstraZeneca (Sweden) · Technical University of Munich · Chalmers University of Technology · University of Gothenburg · Sweden · Germany · published Tue 1 Dec</p>
+    <p>SmartReact generated 9,770 reaction templates from a functional‑group ontology and enumerated over half a million products from 1,000 building blocks in seconds. Provides scalable forward synthesis enumeration without sacrificing coverage or specificity, enabling rapid library design and easy auditability for chemists.</p>
+    <p class="ti">“SmartReact: an open-source Python package for scalable forward synthesis enumeration built on interpretable SMARTS templates”</p>
+    <p class="au">Corresponding: Fabian Krüger, Thierry Kogej · 5 authors</p>
+    <div class="links"><a href="https://doi.org/10.1186/s13321-026-01319-x" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://doi.org/10.1186/s13321-026-01319-x" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1186/s13321-026-01319-x</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s03">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p1" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p2" data-doi="10.1021/acs.jctc.6c02205" style="--b:#F0E442">
+    <div class="top"><span class="n">02</span><span class="br">Statistics &amp; uncertainty</span><span class="j">Journal of Chemical Theory and Computation <b>Q1</b></span></div>
+    <h2>CFM predicts electronic observables from CG</h2>
+    <p class="inst">University of Illinois Urbana-Champaign · USA · published Sun 6 Dec</p>
+    <p>CFM learns the conditional distribution of an electronic observable from each CG configuration without a preset functional form. Directly predicting electronic properties from CG saves expensive backmapping and quantum calculations, enabling fast, temperature‑transferable property estimation.</p>
+    <p class="ti">“Reconstructing Electronic Property Distributions from the Coarse-Grained Resolution with Conditional Flow Matching”</p>
+    <p class="au">Corresponding: Nicholas E. Jackson · 2 authors</p>
+    <div class="links"><a href="https://doi.org/10.1021/acs.jctc.6c02205" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1021/acs.jctc.6c02205</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s04">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p2" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p3" data-doi="10.1038/s41524-026-02379-1" style="--b:#E69F00">
+    <div class="top"><span class="n">03</span><span class="br">Analytical data processing</span><span class="j">npj Computational Materials <b>Q1</b></span></div>
+    <h2>A differentiable machine learning small-angle X-ray sca</h2>
+    
+    <p>We built a differentiable SAXS analysis framework that merges a core‑shell model, a Gaussian random‑field interior, and a neural surrogate, reducing forward‑model cost by ~10⁴ for LNPs. Rapid, cheap fitting enables extensive multi‑start searches and sensitivity analysis, revealing which structural parameters are robust and which are ambiguous in lipid nanoparticle models.</p>
+    <p class="ti">“A differentiable machine learning small-angle X-ray scattering analysis framework for structure elucidation of lipid nanoparticles”</p>
+    <p class="au">Corresponding: Sepideh Pashami · 14 authors</p>
+    <div class="links"><a href="https://doi.org/10.1038/s41524-026-02379-1" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1038/s41524-026-02379-1</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s05">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p3" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p4" data-doi="10.1002/adfm.80084" style="--b:#F0E442">
+    <div class="top"><span class="n">04</span><span class="br">Statistics &amp; uncertainty</span><span class="j">Advanced Functional Materials <b>Q1</b></span></div>
+    <h2>Silanol IPN gives long OECT memory; NH₂ IPN short</h2>
+    <p class="inst">Hanyang University · South Korea · published Sun 6 Dec</p>
+    <p>Embedding Si‑OH groups via a silanol‑rich IPN in P3HT promotes anion injection and retention, yielding long‑term potentiation; converting them to NH₂ reverses affinity, producing short‑term behavior. Sets memory timescales; microstructure.</p>
+    <p class="ti">“Anion‐Affinity Programming of Synaptic Memory Timescales in Organic Electrochemical Transistors”</p>
+    <p class="au">Corresponding: Do Hwan Kim · 7 authors</p>
+    <div class="links"><a href="https://doi.org/10.1002/adfm.80084" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1002/adfm.80084</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s06">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p4" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p5" data-doi="10.1186/s13321-026-01341-z" style="--b:#2FC19A">
+    <div class="top"><span class="n">05</span><span class="br">Text &amp; data mining</span><span class="free">Free to read</span><span class="j">Journal of Cheminformatics <b>Q1</b></span></div>
+    <h2>ChemPrompt lowers RMSE and raises F1 in QSAR</h2>
+    <p class="inst">Hallym University · South Korea · published Tue 1 Dec</p>
+    <p>ChemPrompt integrates physicochemical descriptors into SMILES via prompt engineering and uses a genetic algorithm to find optimal prompts for each QSAR task. Adding property information to SMILES improves prediction accuracy without fine‑tuning, making LLM‑based QSAR practical for resource‑limited labs.</p>
+    <p class="ti">“ChemPrompt: a genetic algorithm-based prompt engineering framework for enhanced QSAR prediction with large language models”</p>
+    <p class="au">Corresponding: Jonghwan Choi · 3 authors</p>
+    <div class="links"><a href="https://doi.org/10.1186/s13321-026-01341-z" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://doi.org/10.1186/s13321-026-01341-z" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1186/s13321-026-01341-z</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s07">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p5" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p6" data-doi="10.1186/s13321-026-01343-x" style="--b:#F0E442">
+    <div class="top"><span class="n">06</span><span class="br">Statistics &amp; uncertainty</span><span class="free">Free to read</span><span class="j">Journal of Cheminformatics <b>Q1</b></span></div>
+    <h2>Data source heterogeneity drives larger QSAR gaps</h2>
+    <p class="inst">Kyungsung University · South Korea · published Tue 1 Dec</p>
+    <p>We evaluated 225 QSAR configurations (7 algorithms, 5 feature sets, 3 preprocessing) on three mutagenicity datasets. Source heterogeneity caused a performance drop of up to 0.390 MCC, far larger than split‑method effects. Understanding source‑driven gaps is crucial for reliable regulatory QSAR. A source‑aware evaluation cascade is recommended to ensure consistent performance across drug and industrial chemical domains.</p>
+    <p class="ti">“Data source heterogeneity, not algorithm choice, is associated with performance gaps in QSAR mutagenicity prediction”</p>
+    <p class="au">Corresponding: Hyunpyo Jeon · 3 authors</p>
+    <div class="links"><a href="https://doi.org/10.1186/s13321-026-01343-x" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://doi.org/10.1186/s13321-026-01343-x" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1186/s13321-026-01343-x</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s08">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p6" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p7" data-doi="10.1021/acs.analchem.6c05602" style="--b:#E69F00">
+    <div class="top"><span class="n">07</span><span class="br">Analytical data processing</span><span class="j">Analytical Chemistry <b>Q1</b></span></div>
+    <h2>Nanopore distinguishes free DNA, Dau‑DNA, ActD‑DNA</h2>
+    <p class="inst">University of Missouri · USA · published Sun 6 Dec</p>
+    <p>A hairpin DNA with a single intercalation site was combined with an engineered α‑hemolysin nanopore, producing distinct ionic current signatures for free DNA and each drug‑bound complex. Single‑molecule resolution reveals asymmetric ligand exchange, showing ActD can displace Dau while Dau cannot replace ActD, highlighting differences in binding affinity and enabling quantitative analysis of DNA occupancy in mixed‑ligand systems.</p>
+    <p class="ti">“Nanopore-Based Single-Molecule Resolution of Competitive DNA−Drug Interactions”</p>
+    <p class="au">Corresponding: Xiyun Guan · 9 authors</p>
+    <div class="links"><a href="https://doi.org/10.1021/acs.analchem.6c05602" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1021/acs.analchem.6c05602</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s09">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p7" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p8" data-doi="10.1002/adfm.79947" style="--b:#F0E442">
+    <div class="top"><span class="n">08</span><span class="br">Statistics &amp; uncertainty</span><span class="j">Advanced Functional Materials <b>Q1</b></span></div>
+    <h2>Adaptive Ionic Dynamics in Graphene‐Channel Ion‐Gel Syn</h2>
+    <p class="inst">Dongguk University · South Korea · published Sun 6 Dec</p>
+    <p>They built graphene‑channel ion‑gel synaptic transistors that separate ionic memory from electronic transduction, providing adaptive fading memory in the gel and nearly linear conductance gating in graphene. Separating memory and transduction preserves input contrast, enabling a single device to process bipolar multi‑level signals and achieve noise‑robust speech recognition with high accuracy.</p>
+    <p class="ti">“Adaptive Ionic Dynamics in Graphene‐Channel Ion‐Gel Synaptic Transistors for Neuromorphic Reservoir Computing and Noise‐Robust Speech Recognition”</p>
+    <p class="au">Corresponding: Sejoon Lee · 5 authors</p>
+    <div class="links"><a href="https://doi.org/10.1002/adfm.79947" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1002/adfm.79947</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s10">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p8" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p9" data-doi="10.1016/j.cej.2026.184967" style="--b:#8b97b5">
+    <div class="top"><span class="n">09</span><span class="br">Other</span><span class="j">Chemical Engineering Journal <b>Q1</b></span></div>
+    <h2>ML MD shows Fe‑dual‑site Mg NPs for moderate H₂ storage</h2>
+    
+    <p>Applied machine‑learning molecular dynamics and first‑principles calculations to study carbon‑confined Mg nanoparticles with dual‑site atomic Fe for hydrogen storage. These insights help design materials for moderate-temperature hydrogen storage, where carbon‑confined Mg nanoparticles with Fe sites can improve energy density and safety.</p>
+    <p class="ti">“Machine-learning molecular dynamics and first-principles insights into carbon-confined Mg nanoparticles with dual-site atomic Fe for moderate-temperature hydrogen storage”</p>
+    <p class="au">Corresponding: Jingcai Chang · 6 authors</p>
+    <div class="links"><a href="https://doi.org/10.1016/j.cej.2026.184967" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1016/j.cej.2026.184967</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s11">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p9" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p10" data-doi="10.1016/j.snb.2026.141360" style="--b:#56B4E9">
+    <div class="top"><span class="n">10</span><span class="br">Workflow automation</span><span class="j">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+    <h2>Closed-loop droplet sorting via capacitive feedback</h2>
+    
+    <p>The device uses capacitive timing feedback to control cEWOD actuation, enabling closed‑loop sorting of droplets across multiple channels. Feedback controls closed‑loop droplet sorting.</p>
+    <p class="ti">“A film-based cEWOD microfluidic platform with capacitive timing feedback for closed-loop multichannel droplet sorting”</p>
+    <p class="au">Corresponding: Ki-Ho Han · 2 authors</p>
+    <div class="links"><a href="https://doi.org/10.1016/j.snb.2026.141360" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1016/j.snb.2026.141360</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s12">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fchemical-data-science-and-automation%2Fweek-2026-12-06%2F%23p10" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Chemical Data Science &amp; Automation · Week of Mon 30 Nov – Sun 6 Dec</footer>
+</div>
+<script>
+fetch('/data/daily/retractions.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(list=>{(list||[]).forEach(x=>{const el=document.querySelector('article[data-doi="'+x.doi+'"]');if(el&&!el.querySelector('.retracted')){const d=document.createElement('div');d.className='retracted';d.textContent='This paper has since been retracted (notice: doi.org/'+x.notice+').';el.prepend(d);}});}).catch(()=>{});
+</script></body></html>
