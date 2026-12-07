@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Computational Chemistry · 7 new Q1 papers · Mon, 7 Dec 2026 | Chemisters</title>
+<meta name="description" content="Today's highlights show computational efficiency and data‑efficient modeling: FourierD3 delivers O(N log N) D3 dispersion without cutoffs, a soap‑film platform reveals geometry‑driven diffusion, and a physics‑informed neural network predicts Inconel 740 microstructure from sparse data.">
+<link rel="canonical" href="https://chemisters.com/computational-chemistry/2026-12-07/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Computational Chemistry · 7 new Q1 papers · Mon, 7 Dec 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"ScholarlyArticle","headline":"A Fast Summation Method for the DFT-D3 Dispersion Correction","url":"https://doi.org/10.1021/acs.jctc.6c01843","isPartOf":"Journal of Chemical Theory and Computation"}},{"@type":"ListItem","position":2,"item":{"@type":"ScholarlyArticle","headline":"Modeling Voltammetry and Determining Molecular Time of Flight in a Soap Microfilm","url":"https://doi.org/10.1002/smll.76116","isPartOf":"Small"}},{"@type":"ListItem","position":3,"item":{"@type":"ScholarlyArticle","headline":"Sparse-data microstructure evolution prediction during hot deformation of Inconel 740 using a pseudo-label-assisted physics-informed neural network","url":"https://doi.org/10.1007/s10853-026-14251-0","isPartOf":"Journal of Materials Science"}},{"@type":"ListItem","position":4,"item":{"@type":"ScholarlyArticle","headline":"Assessment of trends in variations of mutation-induced protein–protein interactions using a protein language-driven method","url":"https://doi.org/10.1038/s41467-026-80260-x","isPartOf":"Nature Communications"}},{"@type":"ListItem","position":5,"item":{"@type":"ScholarlyArticle","headline":"Powering next-generation synthetic biology by de novo protein design","url":"https://doi.org/10.1038/s41467-026-80023-8","isPartOf":"Nature Communications"}},{"@type":"ListItem","position":6,"item":{"@type":"ScholarlyArticle","headline":"Dipole-driven evolution of interfacial fluid microstructures via coarse-grained cluster density functional theory","url":"https://doi.org/10.1016/j.ces.2026.125830","isPartOf":"Chemical Engineering Science"}},{"@type":"ListItem","position":7,"item":{"@type":"ScholarlyArticle","headline":"Multiscale simulation study on the mechanism of high-pressure ethylene radical polymerization induced by peroxide initiators and driving chain growth initiating species","url":"https://doi.org/10.1016/j.ces.2026.125864","isPartOf":"Chemical Engineering Science"}}]}</script>
+<style>
+:root{--a:#7d7df2;--a2:#ca89f0;--tile:#1e1936}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.55}
+a{color:var(--a2)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:46px}nav a{text-decoration:none}
+.hero{display:flex;gap:24px;align-items:center;margin-bottom:22px}
+.tile{width:96px;height:96px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 40px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+h1{font:800 clamp(28px,5vw,44px)/1.1 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:10px 0 18px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#cdd6ee;margin-bottom:34px}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--b);border-radius:16px;padding:22px 24px;margin-bottom:16px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--b)}.br{color:#fff;border:1px solid var(--b);border-radius:99px;padding:3px 10px;text-transform:uppercase;letter-spacing:.05em}
+.free{background:#5be3a8;color:#062b1d;font-weight:700;border-radius:99px;padding:3px 10px;text-transform:uppercase}
+.j{margin-left:auto}.j b{background:#ffd36e;color:#0b1020;border-radius:4px;padding:0 5px}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:6px}
+.inst{font-weight:600;color:#cdd6ee;font-size:15px;margin-bottom:8px}
+article p{margin-bottom:8px}.ti{font-style:italic;color:#93a0bf;font-size:15px}.au{font:500 13px 'JetBrains Mono';color:#93a0bf}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px;font-weight:700}.links .oa{color:#5be3a8}.doi{font:500 12px 'JetBrains Mono';color:#93a0bf}
+.kit{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px dashed #1f2a45;font-size:14px;color:#93a0bf}.kit a{font-weight:700;text-decoration:none;border:1px solid var(--a2);border-radius:8px;padding:5px 10px}
+.retracted{background:#3a1218;border:1px solid #ff7d8a;color:#ffd4d9;border-radius:10px;padding:10px 14px;margin-bottom:10px;font-weight:700}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 16%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 22px Unbounded;margin-bottom:8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a2);border:1px solid var(--a2)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a href="/">← chemisters.com</a><a href="/computational-chemistry/">Computational Chemistry</a></nav>
+<div class="hero"><div class="tile">Cp</div><div><div class="eyebrow">Chemisters Daily · Monday, 7 December 2026</div><h1>FourierD3 achieves O(N log N) dispersion sums</h1></div></div>
+<p class="lead">Today's highlights show computational efficiency and data‑efficient modeling: FourierD3 delivers O(N log N) D3 dispersion without cutoffs, a soap‑film platform reveals geometry‑driven diffusion, and a physics‑informed neural network predicts Inconel 740 microstructure from sparse data. <strong>7 papers from Q1 journals</strong>, each with a link to the original. <a href="slides.html">See the carousel</a>.</p>
+<div class="legend"><span><i style="background:#E69F00"></i>Density functional theory</span><span><i style="background:#56B4E9"></i>Materials simulation</span><span><i style="background:#2FC19A"></i>Machine-learned potentials</span><span><i style="background:#8b97b5"></i>Other</span></div>
+
+  <article id="p1" data-doi="10.1021/acs.jctc.6c01843" style="--b:#2FC19A">
+    <div class="top"><span class="n">01</span><span class="br">Machine-learned potentials</span><span class="j">Journal of Chemical Theory and Computation <b>Q1</b></span></div>
+    <h2>FourierD3 enables O(N log N) D3 dispersion sums</h2>
+    <p class="inst">University of British Columbia · NVIDIA · Max Planck Institute for Polymer Research · University of Cambridge · Canada · Germany</p>
+    <p>We introduce FourierD3, a method that uses a functional low‑rank decomposition to restore atom‑centered separability and enable particle‑mesh evaluation in O(N log N) time without a real‑space cutoff. Fast O(N log N) summation removes the need for a real‑space cutoff, allowing accurate dispersion corrections in machine‑learned potentials while keeping low computational cost.</p>
+    <p class="ti">“A Fast Summation Method for the DFT-D3 Dispersion Correction”</p>
+    <p class="au">Corresponding: Christoph Ortner · 7 authors</p>
+    <div class="links"><a href="https://doi.org/10.1021/acs.jctc.6c01843" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1021/acs.jctc.6c01843</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s03">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2F2026-12-07%2F%23p1" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p2" data-doi="10.1002/smll.76116" style="--b:#8b97b5">
+    <div class="top"><span class="n">02</span><span class="br">Other</span><span class="j">Small <b>Q1</b></span></div>
+    <h2>Soap microfilm reveals geometry‑dependent diffusion</h2>
+    <p class="inst">Purdue University West Lafayette · USA</p>
+    <p>We built a platinum microwire electrode interfaced with a suspended soap microfilm and combined it with finite‑element simulations to relate wet‑ting geometry to the electrochemical response. The platform reveals diffusion regimes beyond bulk expectations, showing how microscale liquid geometry shapes mass transport.</p>
+    <p class="ti">“Modeling Voltammetry and Determining Molecular Time of Flight in a Soap Microfilm”</p>
+    <p class="au">Corresponding: Jeffrey E. Dick · 5 authors</p>
+    <div class="links"><a href="https://doi.org/10.1002/smll.76116" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1002/smll.76116</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s04">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2F2026-12-07%2F%23p2" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p3" data-doi="10.1007/s10853-026-14251-0" style="--b:#8b97b5">
+    <div class="top"><span class="n">03</span><span class="br">Other</span><span class="j">Journal of Materials Science <b>Q1</b></span></div>
+    <h2>NN predicts microstructure in hot‑deformed Inconel 740</h2>
+    
+    <p>A pseudo‑label‑assisted physics‑informed neural network was used to predict microstructure evolution during hot deformation of Inconel 740. The approach works with sparse data for hot‑deformed Inconel 740.</p>
+    <p class="ti">“Sparse-data microstructure evolution prediction during hot deformation of Inconel 740 using a pseudo-label-assisted physics-informed neural network”</p>
+    <p class="au">Corresponding: Peipei Li · 5 authors</p>
+    <div class="links"><a href="https://doi.org/10.1007/s10853-026-14251-0" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1007/s10853-026-14251-0</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s05">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2F2026-12-07%2F%23p3" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p4" data-doi="10.1038/s41467-026-80260-x" style="--b:#8b97b5">
+    <div class="top"><span class="n">04</span><span class="br">Other</span><span class="j">Nature Communications <b>Q1</b></span></div>
+    <h2>Protein language model reveals PPI variation trends</h2>
+    
+    <p>A protein language model was applied to analyze how mutations alter protein–protein interaction patterns and to assess overall trends. Understanding mutation‑driven changes in PPIs helps predict disease mechanisms and guide therapeutic design. The language‑driven method was used to capture interaction trends across many proteins.</p>
+    <p class="ti">“Assessment of trends in variations of mutation-induced protein–protein interactions using a protein language-driven method”</p>
+    <p class="au">Corresponding: Han Wang · 7 authors</p>
+    <div class="links"><a href="https://doi.org/10.1038/s41467-026-80260-x" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1038/s41467-026-80260-x</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s06">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2F2026-12-07%2F%23p4" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p5" data-doi="10.1038/s41467-026-80023-8" style="--b:#8b97b5">
+    <div class="top"><span class="n">05</span><span class="br">Other</span><span class="j">Nature Communications <b>Q1</b></span></div>
+    <h2>De novo protein design enables synthetic biology</h2>
+    
+    <p>Created de novo protein designs to power synthetic biology. Supports next‑generation synthetic biology with de novo protein design.</p>
+    <p class="ti">“Powering next-generation synthetic biology by de novo protein design”</p>
+    <p class="au">Corresponding: Long Liu · 6 authors</p>
+    <div class="links"><a href="https://doi.org/10.1038/s41467-026-80023-8" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1038/s41467-026-80023-8</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s07">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2F2026-12-07%2F%23p5" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p6" data-doi="10.1016/j.ces.2026.125830" style="--b:#E69F00">
+    <div class="top"><span class="n">06</span><span class="br">Density functional theory</span><span class="j">Chemical Engineering Science <b>Q1</b></span></div>
+    <h2>Dipole-driven evolution of interfacial fluid structures</h2>
+    
+    <p>The study shows dipole interactions drive the evolution of interfacial fluid microstructures and uses coarse-grained cluster density functional theory to model the process. Understanding dipole‑driven microstructure changes helps predict fluid behavior at interfaces, aiding design of engineered systems where interfacial properties are critical.</p>
+    <p class="ti">“Dipole-driven evolution of interfacial fluid microstructures via coarse-grained cluster density functional theory”</p>
+    <p class="au">Corresponding: Jiahua Zhu · 7 authors</p>
+    <div class="links"><a href="https://doi.org/10.1016/j.ces.2026.125830" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1016/j.ces.2026.125830</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s08">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2F2026-12-07%2F%23p6" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p7" data-doi="10.1016/j.ces.2026.125864" style="--b:#56B4E9">
+    <div class="top"><span class="n">07</span><span class="br">Materials simulation</span><span class="j">Chemical Engineering Science <b>Q1</b></span></div>
+    <h2>Simulation uncovers ethylene radical polymerization</h2>
+    
+    <p>Multiscale simulations probe the mechanism of high‑pressure ethylene radical polymerization initiated by peroxides and identify the species that drive chain growth. The study investigates the mechanism of high‑pressure ethylene radical polymerization and identifies driving species.</p>
+    <p class="ti">“Multiscale simulation study on the mechanism of high-pressure ethylene radical polymerization induced by peroxide initiators and driving chain growth initiating species”</p>
+    <p class="au">Corresponding: Wei Xu · 7 authors</p>
+    <div class="links"><a href="https://doi.org/10.1016/j.ces.2026.125864" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1016/j.ces.2026.125864</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s09">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2F2026-12-07%2F%23p7" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Computational Chemistry · Monday, 7 December 2026</footer>
+</div>
+<script>
+fetch('/data/daily/retractions.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(list=>{(list||[]).forEach(x=>{const el=document.querySelector('article[data-doi="'+x.doi+'"]');if(el&&!el.querySelector('.retracted')){const d=document.createElement('div');d.className='retracted';d.textContent='This paper has since been retracted (notice: doi.org/'+x.notice+').';el.prepend(d);}});}).catch(()=>{});
+</script></body></html>

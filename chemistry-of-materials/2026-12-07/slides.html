@@ -1,0 +1,708 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Chemistry of Materials · 26 new Q1 papers · Mon, 7 Dec 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#7df2db;--a2:#89c4f0;--tile:#0e2a29;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><path d='M0 30h60M30 0v60' stroke='%237df2db' stroke-opacity='0.10' fill='none' stroke-width='1.4'/><circle cx='30' cy='30' r='3' fill='%237df2db' fill-opacity='0.12'/></svg>") 0 0/60px 60px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Mr</div><div class="eyebrow">Chemisters Daily<br>Mon, 7 Dec 2026</div></div>
+    <h1>Zr‑doping and FEC form ultrathin LiF‑rich CEI</h1>
+    
+    <div class="stats"><div><b>26</b><span>new papers</span></div><div><b>4</b><span>with no transition metal</span></div><div><b>8</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#2FC19A"><div class="t3n">01</div><div class="t3t">Zr‑doped LCO with FEC gives robust 4.6 V</div><div class="t3j"><i class="dot" style="background:#2FC19A"></i>Small</div></div><div class="t3" style="--b:#2FC19A"><div class="t3n">02</div><div class="t3t">Fluorinated carbonate electrolyte for 4.8 V LMBs</div><div class="t3j"><i class="dot" style="background:#2FC19A"></i>Small</div></div><div class="t3" style="--b:#CC79A7"><div class="t3n">03</div><div class="t3t">Asymmetric solid electrolyte for Li metal</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>Small</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">04</span><span class="t">MoOx volatile memristor with tunable dynamics</span><span class="jt">Small</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">05</span><span class="t">Covalent MXene sheet interconnection</span><span class="jt">Small</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">06</span><span class="t">Hydrogel suction joint for robotic shoulders</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">07</span><span class="t">Low-cobalt LRM cathode with high stability</span><span class="jt">Nano Lett.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">08</span><span class="t">Magnetic field improves LiMn2O4 cycling</span><span class="jt">Small</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">09</span><span class="t">Hierarchical ZIF‐8 Microparticles Integrating Ox</span><span class="jt">Small</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">10</span><span class="t">Ferroelectricity from hBN boundaries</span><span class="jt">Small</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">11</span><span class="t">CuS/FeS2 in carbon for Na storage</span><span class="jt">J Mater Sci</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">12</span><span class="t">Conductive MOF film for wearable gas sensor</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">13</span><span class="t">O-passivated grain boundaries stabilize Na-PbTe</span><span class="jt">Nat Commun</span></li></ol><div class="more">+ 13 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Semiconductors <b>2</b></span><span><i class="dot" style="background:#56B4E9"></i>Porous materials <b>3</b></span><span><i class="dot" style="background:#2FC19A"></i>Energy materials <b>9</b></span><span><i class="dot" style="background:#F0E442"></i>Ceramics &amp; glasses <b>1</b></span><span><i class="dot" style="background:#CC79A7"></i>Polymers &amp; composites <b>6</b></span><span><i class="dot" style="background:#FF7A3D"></i>Magnetic &amp; electronic materials <b>2</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>3</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe"><span class="qchip">Quiz inside</span>Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">01 / 34</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#2FC19A"></i><span class="ix">14</span><span class="t">Defect engineering of LiFe0.5Mn1.5O4 cathodes</span><span class="jt">Energy Storage Materials</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">15</span><span class="t">Mn-rich cathodes show structural convergence</span><span class="jt">Energy Storage Materials</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">16</span><span class="t">Molecular engineering in pyrene-based covalent o</span><span class="jt">Applied Surface Science</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">17</span><span class="t">Maximum packing fraction in ceramic suspensions</span><span class="jt">Chemistry A European J</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">18</span><span class="t">QD‑decorated TiO2 for dual‑mode displays</span><span class="jt">J Mater Sci</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">19</span><span class="t">Predict microstructure evolution in Inconel 740</span><span class="jt">J Mater Sci</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">20</span><span class="t">Graphene sponge removes metals degrades organics</span><span class="jt">Chemical Engineering Journal</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">21</span><span class="t">Cu‑diamond composites via data-driven design</span><span class="jt">Chemical Engineering Journal</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">22</span><span class="t">Continuous-wave lasing in organic semiconductors</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">23</span><span class="t">WO3 nano‑islands boost Ru‑W‑Ce oxidation</span><span class="jt">Chemical Engineering Science</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">24</span><span class="t">TiP‑reinforced Mg‑Y‑Cu‑Ni composite</span><span class="jt">J Mater Sci</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">25</span><span class="t">Acid‑induced color films from lignin</span><span class="jt">Chemical Engineering Journal</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">26</span><span class="t">Electrum gratings for extreme lasers</span><span class="jt">Nat Commun</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">02 / 34</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Today's papers highlight fluorine‑rich interphases for high‑voltage stability and gradient solid electrolytes for long‑term Li plating, with 95.6 % capacity retention at 4.6 V and 1800 h plating durability.</p>
+  <div class="bar"><div style="flex:2;background:#E69F00"><span>2</span></div><div style="flex:3;background:#56B4E9"><span>3</span></div><div style="flex:9;background:#2FC19A"><span>9</span></div><div style="flex:1;background:#F0E442"><span>1</span></div><div style="flex:6;background:#CC79A7"><span>6</span></div><div style="flex:2;background:#FF7A3D"><span>2</span></div><div style="flex:3;background:#8b97b5"><span>3</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Semiconductors <b>2</b></span><span><i class="dot" style="background:#56B4E9"></i>Porous materials <b>3</b></span><span><i class="dot" style="background:#2FC19A"></i>Energy materials <b>9</b></span><span><i class="dot" style="background:#F0E442"></i>Ceramics &amp; glasses <b>1</b></span><span><i class="dot" style="background:#CC79A7"></i>Polymers &amp; composites <b>6</b></span><span><i class="dot" style="background:#FF7A3D"></i>Magnetic &amp; electronic materials <b>2</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>3</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ff8a7a"><div class="awl">Breakthrough</div><div class="awt">Ferroelectricity from hBN boundaries</div><div class="aws">slide 13 →</div></div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Zr‑doped LCO with FEC gives robust 4.6 V</div><div class="aws">slide 04 →</div></div><div class="aw" style="--c:#d9a8ff"><div class="awl">Mechanism</div><div class="awt">Mn-rich cathodes show structural convergence</div><div class="aws">slide 18 →</div></div><div class="awn">No record today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">03 / 34</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Energy materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Zr‑doped LiCoO₂ + FEC retains 95.6 % capacity at 4.6 V</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>State Key Laboratory of Tropic Ocean Engineering Materials and Materials Evaluation School of Materials Science and Engineering Hainan University  Haikou China · Shanghai University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Zr‑doped LiCoO₂</div><div style="--c:#2FC19A">FEC‑derived LiF‑rich CEI</div><div style="--c:#2FC19A">95.6 % capacity retained</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; materials scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We applied <strong>Zr doping</strong> together with <strong>FEC additive</strong> to form an ultrathin LiF‑rich CEI that immobilizes lattice oxygen.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>robust CEI insulates</strong> the cathode, preserving bulk structure and delivering <strong>unprecedented cycling stability</strong> at 4.6 V, even at 60 °C.</p></div></div>
+  <div class="facts"><span>Zr‑doped LiCoO₂</span><span>FEC‑derived LiF‑rich CEI</span><span>95.6 % capacity retained</span></div>
+  <div class="term"><b>Term to know</b><span><em>cathode electrolyte interphase (CEI):</em> A thin layer formed on the cathode surface that separates it from the electrolyte, influencing stability and performance.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Breaking the Degradation Feedback Loop: Zr Doping and FEC Synergy Enables Thermally Robust 4.6 V LiCoO 2 Cathodes</div>
+    <div class="au">Corresponding: Yingqiang Wu · 11 authors · doi.org/10.1002/smll.77013</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">04 / 34</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Energy materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Fluorinated carbonate electrolyte powers 4.8 V Li||NCM811</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Xi'an Shiyou University · Shanghai Jiao Tong University <em>+1</em> · China · Japan</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Nonflammable electrolyte</div><div style="--c:#2FC19A">Operates to 4.8 V</div><div style="--c:#2FC19A">80% after 500 cycles</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; electrochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We introduced a <strong>nonflammable fluorinated‑carbonate electrolyte</strong> that <strong>supports stable Li||NCM811 cycling up to 4.8 V</strong> with high Coulombic efficiency.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>weakly solvating Li+ environment</strong> forms <strong>LiF‑rich interphases</strong>, giving intrinsic high‑voltage resistance and improving safety and cycle life.</p></div></div>
+  <div class="facts"><span>Nonflammable electrolyte</span><span>Operates to 4.8 V</span><span>80% after 500 cycles</span></div>
+  <div class="term"><b>Term to know</b><span><em>Aurbach method:</em> A galvanostatic cycling protocol for measuring Coulombic efficiency of Li metal plating/stripping in Li||Cu cells.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">A Weakly Solvating and Nonflammable Fluorinated‐carbonate Electrolyte for 4.8 V Lithium Metal Batteries</div>
+    <div class="au">Corresponding: Xuzixu Cui · 8 authors · doi.org/10.1002/smll.77109</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">05 / 34</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Polymers &amp; composites</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Asymmetric electrolyte gives 1800 h Li plating stability</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Indian Institute of Technology Indore · Yonsei University <em>+1</em> · South Korea · India</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Asymmetric electrolyte</div><div style="--c:#CC79A7">Polymer‑rich cathode side</div><div style="--c:#CC79A7">Ceramic‑rich anode side</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; materials scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>They fabricated an <strong>asymmetric solid electrolyte</strong> with a polymer‑rich cathode‑facing layer and a ceramic‑rich anode‑facing layer, achieving <strong>stable Li plating/stripping for &gt;1800 h</strong> in symmetric cells.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The gradient design improves interfacial compatibility, providing larger cathode contact and continuous ion pathways, resulting in <strong>ionic conductivity 5.8 times higher</strong> than rigid ceramics and <strong>suppressed dendrite growth</strong>.</p></div></div>
+  <div class="facts"><span>Asymmetric electrolyte</span><span>Polymer‑rich cathode side</span><span>Ceramic‑rich anode side</span></div>
+  <div class="term"><b>Term to know</b><span><em>asymmetric solid electrolyte:</em> A solid electrolyte composed of distinct regions with different compositions to tailor interfacial properties for each electrode.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Asymmetric Electrolyte with Engineered Interfacial Layers for High‐Performance Solid‐State Lithium Metal Batteries</div>
+    <div class="au">Corresponding: Sunil Kumar · 6 authors · doi.org/10.1002/smll.77076</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">06 / 34</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#FF7A3D"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Magnetic &amp; electronic materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>MoOx memristor achieves 98% digit classification</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Centre for Nano and Soft Matter Sciences · Academy of Scientific and Innovative Research <em>+2</em> · India · UK</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Forming‑free switching</div><div style="--c:#FF7A3D">Second‑order relaxation</div><div style="--c:#FF7A3D">98% digit classification</div></div>
+  <div class="for"><b>For</b> Materials &amp; neuromorphic engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A <strong>forming‑free, non‑filamentary</strong> MoOₓ memristor (Au/Ti/MoOₓ/TiN) was fabricated, showing <strong>second‑order volatile current relaxation</strong> driven by charge trapping/detrapping and oxygen‑ion migration.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The tunable relaxation enables <strong>nociceptive functions</strong> and analog synaptic plasticity, allowing <strong>reservoir computing with 98% accuracy</strong>, demonstrating integrated neuromorphic processing and computing.</p></div></div>
+  <div class="facts"><span>Forming‑free switching</span><span>Second‑order relaxation</span><span>98% digit classification</span></div>
+  <div class="term"><b>Term to know</b><span><em>reservoir computing:</em> A computing paradigm that uses a dynamic system’s transient responses to process information, often for pattern recognition.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Multifunctional MoO x ‐Based Volatile Memristor with Tunable Relaxation Dynamics Enabling Artificial Nociception and Neuromorphic Computing</div>
+    <div class="au">Corresponding: Angappane Subramanian · 8 authors · doi.org/10.1002/smll.77047</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">07 / 34</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Polymers &amp; composites</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>MXene fabrics keep &gt;95% coating after washing</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Convergence Research Center for Solutions to Electromagnetic Interference in Future Mobility Korea Institute of Science and Technology  Seoul Republic of Korea · Electronic and Hybrid Materials Research Center Korea Institute of Science and Technology  Seoul Republic of Korea <em>+4</em> · South Korea</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Carboxylation</div><div style="--c:#CC79A7">Amide cross‑linking</div><div style="--c:#CC79A7">95% MXene kept after wash</div></div>
+  <div class="for"><b>For</b> Materials scientists and engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Introduced <strong>carboxyl groups</strong> onto Ti₃C₂Tₓ MXene with 4‑carboxybenzenediazonium chloride, then <strong>covalently cross‑linked</strong> sheets using ethylenediamine, hexamethylenediamine or tris(2‑aminoethyl)amine.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Covalent interconnection</strong> improves stability</p></div></div>
+  <div class="facts"><span>Carboxylation</span><span>Amide cross‑linking</span><span>95% MXene kept after wash</span></div>
+  <div class="term"><b>Term to know</b><span><em>diazonium functionalization:</em> Use of a diazonium salt to graft aryl groups onto a surface via covalent C–C bond formation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Sf</i>Surface Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Two‐Step Covalent Interconnection of MXene Nanosheets for Conformal and Deformation Resilient Surface Integration</div>
+    <div class="au">Corresponding: Seon Joon Kim · 5 authors · doi.org/10.1002/smll.77043</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">08 / 34</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Polymers &amp; composites</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>Robotic shoulder joint: 2.7× resistance, μ=0.0042</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nature Communications</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">2.7× lateral resistance</div><div style="--c:#CC79A7">Friction μ = 0.0042</div><div style="--c:#CC79A7">180° 3‑D rotation</div></div>
+  <div class="for"><b>For</b> Robotics engineers and material scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We fabricated artificial glenoid shapes and integrated slippery, highly entangled hydrogels as cartilage analogues, creating a lubricated suction joint that <strong>strongly centers the humeral head</strong> and <strong>enables low‑friction rotation</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The design mimics the human shoulder’s self‑centering adhesive‑enhanced rotation, offering <strong>high stability and ultra‑low friction</strong> for humanoid robots, which can improve energy efficiency and motion flexibility.</p></div></div>
+  <div class="facts"><span>2.7× lateral resistance</span><span>Friction μ = 0.0042</span><span>180° 3‑D rotation</span></div>
+  <div class="term"><b>Term to know</b><span><em>hydrogel suction cup:</em> A hydrogel formed into a cup shape that adheres via fluid‑mediated suction, providing strong attachment with low friction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Sf</i>Surface Chemistry</span><span class="ap"><i>Ap</i>Applied Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Super-lubricated suction for stable and flexible joints inspired by human shoulder</div>
+    <div class="au">Corresponding: Jonathan Rossiter · 6 authors · doi.org/10.1038/s41467-026-80347-5</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">09 / 34</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Energy materials</span><span class="jt big">Nano Lett. <b>Q1</b></span></div>
+  <h2>2 mol % Co-doped LRM cathode: 173 mAh g-1, 0.38 mV fade</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Tianjin University · Quzhou Institute for Innovation in Resource Chemical Engineering <em>+3</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">2 mol % Co doping</div><div style="--c:#2FC19A">173 mAh g⁻¹ @ 1 C</div><div style="--c:#2FC19A">0.38 mV/cycle fade</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; materials scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>2 mol % cobalt‑doped cathode <strong>delivers 173.3 mAh g⁻¹ at 1 C</strong> and <strong>93.59 % capacity retention after 300 cycles</strong> with an ultralow voltage fade of 0.38 mV per cycle.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Moderate cobalt <strong>suppresses Li/Ni antisite defects</strong> and <strong>stabilizes Mn–O bonding</strong>, giving low voltage fade and long cycle life.</p></div></div>
+  <div class="facts"><span>2 mol % Co doping</span><span>173 mAh g⁻¹ @ 1 C</span><span>0.38 mV/cycle fade</span></div>
+  <div class="term"><b>Term to know</b><span><em>Li/Ni antisite:</em> Li/Ni antisite defect: a lithium ion occupying a nickel site (or vice versa) in the layered oxide lattice.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nano Letters</div><div class="ti">Tuning Cobalt Content for High-Stability Lithium-Rich Mn-Based Cathodes within a Cost-Competitive Window</div>
+    <div class="au">Corresponding: Jie Sun · 9 authors · doi.org/10.1021/acs.nanolett.6c05226</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">10 / 34</div></footer></section>
+<section class="art" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Energy materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>LiMn2O4 cathode keeps ~100% capacity after 200 cycles</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Tianjin University · Quzhou Institute for Innovation in Resource Chemical Engineering  Zhejiang China <em>+3</em> · China</span></div>
+  <div class="scheme motif vis" data-check="{&quot;keeps&quot;:&quot;&quot;,&quot;hl&quot;:&quot;&quot;,&quot;color&quot;:&quot;#2FC19A&quot;}"><div class="row"><div class="mol" data-m="{&quot;smi&quot;:&quot;[Li+].[O-][Mn](=O)O[Mn]=O&quot;}" data-name="LiMn2O4"></div></div><div class="change">Spinel LiMn2O4 cathode</div></div><template class="fb"><div class="tiles"><div style="--c:#2FC19A">Magnetic field cycling</div><div style="--c:#2FC19A">Capacity after 200 cycles</div><div style="--c:#2FC19A">Suppresses J–T distortion</div></div></template>
+  <div class="for"><b>For</b> Battery researchers and chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We applied an external magnetic field to induce a magnetohydrodynamic flow, <strong>enhancing Li⁺ transport</strong> and <strong>oxidizing Mn³⁺ to Mn⁴⁺</strong>, which suppresses Jahn–Teller distortion.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Reducing Jahn–Teller distortion stabilizes the spinel structure, preventing capacity fade and Mn dissolution, thus enabling <strong>high‑temperature, long‑life battery performance</strong>.</p></div></div>
+  <div class="facts"><span>Magnetic field cycling</span><span>Capacity after 200 cycles</span><span>Suppresses J–T distortion</span></div>
+  <div class="term"><b>Term to know</b><span><em>magnetohydrodynamic (MHD) effect:</em> Fluid motion induced by Lorentz force on moving ions in a magnetic field, enhancing ion transport.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Non‐Invasive Magnetohydrodynamic Regulation of Mn‐Based Cathodes to Suppress Jahn–Teller Distortion for Enhanced High‐Temperature Cycling Performance</div>
+    <div class="au">Corresponding: Jie Sun · 8 authors · doi.org/10.1002/smll.77108</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">11 / 34</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Porous materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Hierarchical ZIF‐8 Microparticles Integrating Oxygen Tr</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Technical University of Denmark · Denmark</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Hierarchical ZIF‑8 MPs</div><div style="--c:#56B4E9">High hemoglobin loading</div><div style="--c:#56B4E9">Reversible O₂ binding</div></div>
+  <div class="for"><b>For</b> Materials &amp; bioinorganic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A template‑directed strategy creates hierarchically porous ZIF‑8 microparticles with tunable size and macropores, achieving <strong>high hemoglobin loading</strong> and <strong>reversible oxygen binding</strong> over multiple cycles.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The particles act as <strong>multifunctional HBOC platforms</strong>, coupling hemoglobin‑based oxygen transport with intrinsic <strong>carbonic anhydrase‑like esterase activity</strong>, expanding bioengineering applications.</p></div></div>
+  <div class="facts"><span>Hierarchical ZIF‑8 MPs</span><span>High hemoglobin loading</span><span>Reversible O₂ binding</span></div>
+  <div class="term"><b>Term to know</b><span><em>Carbonic anhydrase‑like esterase…:</em> Catalytic conversion of CO₂ to bicarbonate, mimicking the enzyme carbonic anhydrase.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Hierarchical ZIF‐8 Microparticles Integrating Oxygen Transport and Carbonic Anhydrase‐Like Activity</div>
+    <div class="au">Corresponding: Leticia Hosta‐Rigau · 8 authors · doi.org/10.1002/smll.77045</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">12 / 34</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#FF7A3D"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="awb" style="--c:#ff8a7a">Breakthrough of the day</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Magnetic &amp; electronic materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>hBN boundaries trigger unconventional ferroelectricity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Hong Kong · National Institute for Materials Science <em>+1</em> · Hong Kong SAR China · Japan</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Ferroelectric hysteresis</div><div style="--c:#FF7A3D">No alignment required</div><div style="--c:#FF7A3D">hBN boundaries host defects</div></div>
+  <div class="for"><b>For</b> Materials scientists and physicists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We introduced optically visible hBN boundaries near monolayer graphene <strong>without deliberate lattice alignment</strong> and observed <strong>unconventional ferroelectric hysteresis</strong> in three devices under top‑ and back‑gate sweeps.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The behavior differs from conventional ferroelectric switching, showing <strong>resistance hysteresis</strong> linked to <strong>defect‑induced localized states</strong> and a displacement‑field‑dependent response, offering a quantitative framework for unconventional ferroelectricity.</p></div></div>
+  <div class="facts"><span>Ferroelectric hysteresis</span><span>No alignment required</span><span>hBN boundaries host defects</span></div>
+  <div class="term"><b>Term to know</b><span><em>displacement field:</em> Electric field applied across a dielectric that influences charge distribution in a layered device.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ph</i>Physical Chemistry</span><span class="ap"><i>Sf</i>Surface Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Observation of Unconventional Ferroelectricity in Non‐moiré Graphene on Hexagonal Boron Nitride Boundaries and Interfaces</div>
+    <div class="au">Corresponding: Dong‐Keun Ki · 7 authors · doi.org/10.1002/smll.76995</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">13 / 34</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Energy materials</span><span class="jt big">J Mater Sci <b>Q1</b></span></div>
+  <h2>Electro‑spraying makes CuS/FeS2/carbon for Na storage</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Materials Science</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">CuS/FeS2 heterostructure</div><div style="--c:#2FC19A">Alginate‑derived carbon</div><div style="--c:#2FC19A">Electro‑spraying synthesis</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; nanochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Electro‑spraying <strong>assembles CuS/FeS2 heterostructures</strong> within a <strong>carbon framework from alginate hydrogel</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The heterostructure provides synergistic electrochemical activity, and the carbon matrix improves conductivity, leading to <strong>enhanced sodium storage performance</strong>.</p></div></div>
+  <div class="facts"><span>CuS/FeS2 heterostructure</span><span>Alginate‑derived carbon</span><span>Electro‑spraying synthesis</span></div>
+  <div class="term"><b>Term to know</b><span><em>heterostructure:</em> A material composed of two distinct phases joined at an interface, combining properties of each.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Materials Science</div><div class="ti">Electro-spraying assisted construction of CuS/FeS2 heterostructures confined in carbon framework derived from alginate hydrogel for enhanced sodium storage</div>
+    <div class="au">Corresponding: Yefeng Yang · 9 authors · doi.org/10.1007/s10853-026-14276-5</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">14 / 34</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>2‑inch conductive MOF film powers wireless NH3 sensor</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nature Communications</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">2‑inch conductive MOF film</div><div style="--c:#8b97b5">≤5% loss after bending</div><div style="--c:#8b97b5">NH3 detection 140 ppb</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; sensor engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>An <strong>organic‑solvent‑free synthesis</strong> produced centimeter‑scale (2‑inch) bimetallic 2D MOF thin films with <strong>high conductivity (5.2 × 10⁻⁶ S·cm⁻¹)</strong> and flexibility under 120° bending.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The film’s <strong>combined conductivity and mechanical robustness</strong> enables a <strong>wearable gas‑sensing patch</strong> that retains performance after repeated bending, allowing continuous, wireless detection of trace NH₃.</p></div></div>
+  <div class="facts"><span>2‑inch conductive MOF film</span><span>≤5% loss after bending</span><span>NH3 detection 140 ppb</span></div>
+  <div class="term"><b>Term to know</b><span><em>metal‑organic framework (MOF):</em> Crystalline porous material composed of metal nodes linked by organic ligands, forming extended networks.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Centimeter-scale, flexible, conductive metal-organic framework thin films for wireless gas-sensing system</div>
+    <div class="au">Corresponding: Geyu Lu · 9 authors · doi.org/10.1038/s41467-026-80104-8</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">15 / 34</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Energy materials</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>O-passivation gives moisture-stable Na-doped PbTe</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nature Communications</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">O-passivated grain boundaries</div><div style="--c:#2FC19A">Moisture-stable Na-PbTe</div><div style="--c:#2FC19A">High thermoelectric output</div></div>
+  <div class="for"><b>For</b> Thermoelectric materials researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Oxygen <strong>passivates grain boundaries</strong>, enabling moisture stability of sodium‑doped PbTe, which shows <strong>high thermoelectric performance</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Stabilizing Na‑doped PbTe against moisture</strong> allows practical use of its <strong>superior thermoelectric properties</strong>, expanding material options for energy‑conversion devices.</p></div></div>
+  <div class="facts"><span>O-passivated grain boundaries</span><span>Moisture-stable Na-PbTe</span><span>High thermoelectric output</span></div>
+  <div class="term"><b>Term to know</b><span><em>grain boundary:</em> Interface where crystals of different orientations meet in a polycrystalline material.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Oxygen passivated grain boundaries enable moisture stable sodium doped PbTe with high thermoelectric performance</div>
+    <div class="au">Corresponding: Chongjian Zhou · 12 authors · doi.org/10.1038/s41467-026-80103-9</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">16 / 34</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Energy materials</span><span class="jt big">Energy Storage Materials <b>Q1</b></span></div>
+  <h2>Fe defects boost LiFe0.5Mn1.5O4 cathode performance</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Energy Storage Materials</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">High‑throughput defect…</div><div style="--c:#2FC19A">LiFe0.5Mn1.5O4 spinel cathode</div><div style="--c:#2FC19A">Fe defects raise output</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; materials scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>High‑throughput screening <strong>engineered Fe point defects</strong> in LiFe0.5Mn1.5O4 spinel cathodes and <strong>correlated them with electrochemical performance</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding how Fe defects affect capacity and stability guides <strong>defect‑tuning strategies</strong> for better battery cathodes, enabling <strong>targeted performance optimization</strong>.</p></div></div>
+  <div class="facts"><span>High‑throughput defect…</span><span>LiFe0.5Mn1.5O4 spinel cathode</span><span>Fe defects raise output</span></div>
+  <div class="term"><b>Term to know</b><span><em>Spinel:</em> A cubic crystal structure AB2X4 where A and B are metal cations, common in battery cathodes.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Energy Storage Materials</div><div class="ti">High-Throughput Defect Engineering of LiFe0.5Mn1.5O4 Spinel Cathodes: Linking Fe point defects to electrochemical performance</div>
+    <div class="au">Corresponding: Montse Casas-Cabanas · 9 authors · doi.org/10.1016/j.ensm.2026.105717</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">17 / 34</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="awb" style="--c:#d9a8ff">Mechanism of the day</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Energy materials</span><span class="jt big">Energy Storage Materials <b>Q1</b></span></div>
+  <h2>Mn‑rich cathodes partially disordered converge</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Energy Storage Materials</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Mn‑rich cathodes</div><div style="--c:#2FC19A">partial disorder</div><div style="--c:#2FC19A">structural convergence</div></div>
+  <div class="for"><b>For</b> Battery materials researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The study shows <strong>partial disorder</strong> in Mn‑rich cathodes results in <strong>convergent structures</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Because <strong>disorder influences structure</strong>, insights can guide the design of more stable Mn‑rich cathodes for energy storage.</p></div></div>
+  <div class="facts"><span>Mn‑rich cathodes</span><span>partial disorder</span><span>structural convergence</span></div>
+  <div class="term"><b>Term to know</b><span><em>Partial disorder:</em> Partial disorder: a crystal state where some atomic sites lack long‑range order while others remain ordered.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Energy Storage Materials</div><div class="ti">Structural convergence of partially disordered Mn-rich cathodes</div>
+    <div class="au">Corresponding: Dong-Hwa Seo · 21 authors · doi.org/10.1016/j.ensm.2026.105713</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">18 / 34</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Porous materials</span><span class="jt big">Applied Surface Science <b>Q1</b></span></div>
+  <h2>Molecular engineering in pyrene-based covalent organic </h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Applied Surface Science</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">pyrene COFs</div><div style="--c:#56B4E9">electron injection tuned</div><div style="--c:#56B4E9">Applied Surface Science</div></div>
+  <div class="for"><b>For</b> Photocatalysis and materials chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Molecular engineering <strong>modulated electron injection</strong> and <strong>transport</strong> in pyrene‑based COFs, leading to efficient photocatalytic H2O2 production.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Improved electron dynamics <strong>enhance charge separation</strong> and <strong>facilitate H2O2 formation</strong>, making the COFs effective photocatalysts.</p></div></div>
+  <div class="facts"><span>pyrene COFs</span><span>electron injection tuned</span><span>Applied Surface Science</span></div>
+  <div class="term"><b>Term to know</b><span><em>Covalent organic frameworks:</em> Covalent organic frameworks (COFs) are crystalline porous polymers linked by strong covalent bonds forming extended 2D/3D networks.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Applied Surface Science</div><div class="ti">Molecular engineering in pyrene-based covalent organic frameworks: synergistic modulation of electron injection and transport for efficient photocatalytic hydrogen peroxide production</div>
+    <div class="au">Corresponding: Hao Chen · 12 authors · doi.org/10.1016/j.apsusc.2026.169155</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">19 / 34</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Ceramics &amp; glasses</span><span class="jt big">Chemistry A European J <b>Q1</b></span></div>
+  <h2>Framework to interpret φm values in suspension rheology</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Brno University of Technology · Czechia</span></div>
+  <div class="tiles"><div style="--c:#F0E442">φm in viscosity models</div><div style="--c:#F0E442">Meaning tied to definition</div><div style="--c:#F0E442">Structural role in scaling</div></div>
+  <div class="for"><b>For</b> Rheologists and ceramic engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Shows that <strong>φm meaning depends on its definition and model introduction</strong>, distinguishing fitted, reference‑state, and model‑derived origins, and <strong>highlights its structural role in normalized concentration coordinates</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Because <strong>φm values are widely used to predict viscosity</strong>, understanding whether they reflect particle packing or are merely fitting parameters is <strong>essential for accurate rheological modeling</strong>.</p></div></div>
+  <div class="facts"><span>φm in viscosity models</span><span>Meaning tied to definition</span><span>Structural role in scaling</span></div>
+  <div class="term"><b>Term to know</b><span><em>Krieger–Dougherty model:</em> An empirical viscosity‑concentration equation relating suspension viscosity to particle volume fraction and maximum packing fraction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemistry – A European Journal</div><div class="ti">A Perspective on Maximum Packing Fraction in Ceramic Suspension Rheology</div>
+    <div class="au">Corresponding: Petr Ptáček · 2 authors · doi.org/10.1002/chem.71989</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">20 / 34</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Semiconductors</span><span class="jt big">J Mater Sci <b>Q1</b></span></div>
+  <h2>Dual‑mode electrophoretic display with quantum‑dot TiO2</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Materials Science</span></div>
+  <div class="tiles"><div style="--c:#E69F00">QD‑decorated TiO2</div><div style="--c:#E69F00">Dual‑mode display</div><div style="--c:#E69F00">Fast response &amp; contrast</div></div>
+  <div class="for"><b>For</b> Display engineers &amp; materials scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Prepared TiO2 particles decorated with quantum dots and incorporated them into electrophoretic displays, achieving <strong>fast response</strong> and <strong>high contrast ratio</strong> in a dual‑mode operation.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>fast response</strong> shortens refresh time, and the <strong>high contrast ratio</strong> improves visibility, making the dual‑mode format useful for varied display applications.</p></div></div>
+  <div class="facts"><span>QD‑decorated TiO2</span><span>Dual‑mode display</span><span>Fast response &amp; contrast</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electrophoretic display:</em> A display that forms images by moving charged pigment particles in a fluid under an electric field.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Ap</i>Applied Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Materials Science</div><div class="ti">Dual-mode electrophoretic displays based on quantum dot-decorated TiO2 particles with fast response and high contrast ratio</div>
+    <div class="au">Corresponding: Yun Ye · 9 authors · doi.org/10.1007/s10853-026-14244-z</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">21 / 34</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">J Mater Sci <b>Q1</b></span></div>
+  <h2>NN predicts microstructure in hot‑deformed Inconel 740</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Materials Science</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Sparse data used</div><div style="--c:#8b97b5">Hot deformation of Inconel</div><div style="--c:#8b97b5">Physics‑informed NN</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; data scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A <strong>pseudo‑label‑assisted physics‑informed neural network</strong> was used to <strong>predict microstructure evolution</strong> during hot deformation of Inconel 740.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach works with <strong>sparse data</strong> for hot‑deformed Inconel 740.</p></div></div>
+  <div class="facts"><span>Sparse data used</span><span>Hot deformation of Inconel</span><span>Physics‑informed NN</span></div>
+  <div class="term"><b>Term to know</b><span><em>pseudo‑label:</em> A label generated from model predictions used as training data when true labels are unavailable.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span><span class="ap"><i>Cp</i>Computational Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Materials Science</div><div class="ti">Sparse-data microstructure evolution prediction during hot deformation of Inconel 740 using a pseudo-label-assisted physics-informed neural network</div>
+    <div class="au">Corresponding: Peipei Li · 5 authors · doi.org/10.1007/s10853-026-14251-0</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">22 / 34</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">20</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Porous materials</span><span class="jt big">Chemical Engineering Journal <b>Q1</b></span></div>
+  <h2>Graphene sponge removes heavy metals, degrades organics</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chemical Engineering Journal</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Heavy metal removal</div><div style="--c:#56B4E9">Organic pollutant decay</div><div style="--c:#56B4E9">Engineered graphene sponge</div></div>
+  <div class="for"><b>For</b> Environmental engineers &amp; material…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A graphene sponge was engineered via coordination chemistry to <strong>simultaneously capture heavy metal ions</strong> and <strong>photocatalytically degrade organic pollutants</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Combining metal removal with pollutant degradation in one material <strong>simplifies water treatment</strong> and <strong>reduces process steps</strong>, offering a more efficient remediation strategy.</p></div></div>
+  <div class="facts"><span>Heavy metal removal</span><span>Organic pollutant decay</span><span>Engineered graphene sponge</span></div>
+  <div class="term"><b>Term to know</b><span><em>Coordination engineering:</em> Designing a material’s structure by arranging metal‑ligand interactions to create specific functional properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Engineering Journal</div><div class="ti">Coordination-engineered graphene sponge enables simultaneous heavy metal removal and organic pollutant degradation</div>
+    <div class="au">Corresponding: Yi-Ting Lai · 6 authors · doi.org/10.1016/j.cej.2026.185126</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">23 / 34</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">21</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Polymers &amp; composites</span><span class="jt big">Chemical Engineering Journal <b>Q1</b></span></div>
+  <h2>Data-driven design enhances Cu‑diamond performance</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chemical Engineering Journal</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Cu‑diamond composites</div><div style="--c:#CC79A7">Multiscale data design</div><div style="--c:#CC79A7">Thermo‑mechanical gain</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A data-driven multiscale approach <strong>designed Cu‑diamond composites</strong> that <strong>synergistically improve thermo‑mechanical performance</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>By using a data‑driven multiscale design, the method guides Cu‑diamond composite development.</p></div></div>
+  <div class="facts"><span>Cu‑diamond composites</span><span>Multiscale data design</span><span>Thermo‑mechanical gain</span></div>
+  <div class="term"><b>Term to know</b><span><em>Multiscale design:</em> Combining data or models from different length/energy scales to optimize material structure and properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Engineering Journal</div><div class="ti">Data-driven multiscale design of Cu-diamond composites for synergistically enhanced thermo-mechanical performance</div>
+    <div class="au">Corresponding: Guihua Tang · 7 authors · doi.org/10.1016/j.cej.2026.185036</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">24 / 34</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">22</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Semiconductors</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>Organic cw lasing via triplet‑phonon decoupling</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nature Communications</span></div>
+  <div class="tiles"><div style="--c:#E69F00">continuous-wave lasing</div><div style="--c:#E69F00">organic semiconductors</div><div style="--c:#E69F00">triplet‑phonon decoupling</div></div>
+  <div class="for"><b>For</b> Organic electronics researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The study demonstrates <strong>continuous-wave lasing</strong> in organic semiconductors achieved through <strong>triplet‑phonon decoupling</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>It allows <strong>cw operation</strong> by <strong>reducing non‑radiative losses</strong> through decoupling triplet states from phonons, improving device efficiency.</p></div></div>
+  <div class="facts"><span>continuous-wave lasing</span><span>organic semiconductors</span><span>triplet‑phonon decoupling</span></div>
+  <div class="term"><b>Term to know</b><span><em>triplet‑phonon decoupling:</em> Separation of triplet exciton energy from lattice vibrations to suppress non‑radiative decay.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Or</i>Organic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Continuous-wave lasing in organic semiconductors through triplet–phonon decoupling</div>
+    <div class="au">Corresponding: Yong Sheng Zhao · 15 authors · doi.org/10.1038/s41467-026-80202-7</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">25 / 34</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">23</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Energy materials</span><span class="jt big">Chemical Engineering Science <b>Q1</b></span></div>
+  <h2>WO3 nano‑islands boost Ru‑W‑Ce oxidation of toluene</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chemical Engineering Science</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">WO3 nano‑islands built</div><div style="--c:#2FC19A">Ru‑W‑Ce bond boosted</div><div style="--c:#2FC19A">Rapid toluene oxidation</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; material scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Construction of <strong>WO3 nano‑islands</strong> <strong>strengthens Ru‑W‑Ce interaction</strong>, leading to <strong>efficient catalytic oxidation</strong> of toluene (and chlorobenzene).</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Enhanced metal interaction</strong> improves activation of aromatic substrates, offering a route to <strong>effective oxidation catalysts</strong> for industrial VOC removal.</p></div></div>
+  <div class="facts"><span>WO3 nano‑islands built</span><span>Ru‑W‑Ce bond boosted</span><span>Rapid toluene oxidation</span></div>
+  <div class="term"><b>Term to know</b><span><em>nano‑islands:</em> nanoscale clusters of a material that form isolated islands on a support surface.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Engineering Science</div><div class="ti">Strengthen Ru-W-Ce interaction via construction of WO3 nano-islands for efficient toluene and chlorobenzene catalytic oxidation</div>
+    <div class="au">Corresponding: Yu Wang · 7 authors · doi.org/10.1016/j.ces.2026.125854</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">26 / 34</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">24</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Polymers &amp; composites</span><span class="jt big">J Mater Sci <b>Q1</b></span></div>
+  <h2>TiP particles boost strength in Mg‑Y‑Cu‑Ni alloy</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Materials Science</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">TiP reinforcement</div><div style="--c:#CC79A7">Semi‑solid stir casting</div><div style="--c:#CC79A7">Improved strength</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; alloy engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Semi‑solid stir casting produced a <strong>TiP‑reinforced</strong> Mg‑Y‑Cu‑Ni composite with <strong>enhanced particle dispersion</strong> and refined microstructure.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Better TiP dispersion <strong>enables stronger load transfer</strong>, raising the composite’s mechanical strength.</p></div></div>
+  <div class="facts"><span>TiP reinforcement</span><span>Semi‑solid stir casting</span><span>Improved strength</span></div>
+  <div class="term"><b>Term to know</b><span><em>TiP:</em> Titanium phosphide, a hard ceramic used to strengthen metal matrices.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cg</i>Chemical Engineering</span><span class="ap"><i>Id</i>Industrial Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Materials Science</div><div class="ti">Particle dispersion, microstructure, and mechanical properties of a TiP-reinforced Mg-Y-Cu-Ni composite fabricated by semi-solid stir casting</div>
+    <div class="au">Corresponding: Tijun Chen · 7 authors · doi.org/10.1007/s10853-026-14202-9</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">27 / 34</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">25</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Polymers &amp; composites</span><span class="jt big">Chemical Engineering Journal <b>Q1</b></span></div>
+  <h2>Lignin films change color with acid strength</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chemical Engineering Journal</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Lignin‑rich source</div><div style="--c:#CC79A7">Acid‑induced color</div><div style="--c:#CC79A7">Tunable hue</div></div>
+  <div class="for"><b>For</b> Polymer scientists &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Prepared chromogenic films from Camellia oleifera shell lignin‑rich material that <strong>change color upon acid exposure</strong> and whose hue is <strong>adjustable by formulation</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Visual pH sensing</strong> is enabled by these acid‑responsive films, and they provide a <strong>sustainable material</strong> derived from agricultural waste.</p></div></div>
+  <div class="facts"><span>Lignin‑rich source</span><span>Acid‑induced color</span><span>Tunable hue</span></div>
+  <div class="term"><b>Term to know</b><span><em>Chromogenic:</em> A substance that develops color when subjected to a chemical or physical stimulus.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Gr</i>Green Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Engineering Journal</div><div class="ti">Tunable acid-induced chromogenic films from Camellia oleifera shell lignin-rich preparations</div>
+    <div class="au">Corresponding: Shao-Yuan Leu · 10 authors · doi.org/10.1016/j.cej.2026.184931</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">28 / 34</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i></div>
+  <div class="meta"><span class="k">26</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>Electrum gratings enable extreme laser applications</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nature Communications</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Electrum alloy used</div><div style="--c:#8b97b5">Grating fabricated</div><div style="--c:#8b97b5">For extreme lasers</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; laser engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Electrum gratings <strong>fabricated</strong> for <strong>extreme laser</strong> use.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Gratings of electrum provide <strong>high reflectivity</strong> and <strong>damage threshold</strong>, beneficial for high‑intensity laser systems.</p></div></div>
+  <div class="facts"><span>Electrum alloy used</span><span>Grating fabricated</span><span>For extreme lasers</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electrum:</em> natural alloy of gold and silver, often used for conductive or optical applications.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Electrum gratings for Extreme lasers</div>
+    <div class="au">Corresponding: Jianda Shao · 6 authors · doi.org/10.1038/s41467-026-80537-1</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">29 / 34</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/2</div>
+  <h2>32 institutions · 8 countries</h2><div class="tcs"><div class="tc"><div class="tcn">China <span>3 papers · 11 institutions</span></div><div class="tr d"><i class="dot" style="background:#2FC19A"></i><span class="tk">01</span><span class="ti2"><b>State Key Laboratory of Tropic Ocean Engineering Materials and Materials Evaluation School of Materials Science and Engineering Hainan University  Haikou China · Shanghai University · Tsinghua University</b> · Yingqiang Wu<span class="tp">Zr‑doped LCO with FEC gives robust 4.6 V</span></span></div><div class="tr d"><i class="dot" style="background:#2FC19A"></i><span class="tk">07</span><span class="ti2"><b>Tianjin University · Quzhou Institute for Innovation in Resource Chemical Engineering · LTD.</b> <em>+2</em> · Jie Sun<span class="tp">Low-cobalt LRM cathode with high stability</span></span></div><div class="tr d"><i class="dot" style="background:#2FC19A"></i><span class="tk">08</span><span class="ti2"><b>Tianjin University · Quzhou Institute for Innovation in Resource Chemical Engineering  Zhejiang China · Nankai University</b> <em>+2</em> · Jie Sun<span class="tp">Magnetic field improves LiMn2O4 cycling</span></span></div></div><div class="tc"><div class="tcn">China · Japan <span>1 paper · 3 institutions</span></div><div class="tr d"><i class="dot" style="background:#2FC19A"></i><span class="tk">02</span><span class="ti2"><b>Xi'an Shiyou University · Shanghai Jiao Tong University · The University of Osaka</b> · Xuzixu Cui<span class="tp">Fluorinated carbonate electrolyte for 4.8 V LMBs</span></span></div></div><div class="tc"><div class="tcn">South Korea · India <span>1 paper · 3 institutions</span></div><div class="tr d"><i class="dot" style="background:#CC79A7"></i><span class="tk">03</span><span class="ti2"><b>Indian Institute of Technology Indore · Yonsei University · MAX IV Laboratory</b> · Sunil Kumar<span class="tp">Asymmetric solid electrolyte for Li metal</span></span></div></div><div class="tc"><div class="tcn">India · UK <span>1 paper · 4 institutions</span></div><div class="tr d"><i class="dot" style="background:#FF7A3D"></i><span class="tk">04</span><span class="ti2"><b>Centre for Nano and Soft Matter Sciences · Academy of Scientific and Innovative Research · University of Southampton</b> <em>+1</em> · Angappane Subramanian<span class="tp">MoOx volatile memristor with tunable dynamics</span></span></div></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">30 / 34</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/2</div>
+  <h2>32 institutions · 8 countries</h2><div class="tcs"><div class="tc"><div class="tcn">South Korea <span>1 paper · 6 institutions</span></div><div class="tr d"><i class="dot" style="background:#CC79A7"></i><span class="tk">05</span><span class="ti2"><b>Convergence Research Center for Solutions to Electromagnetic Interference in Future Mobility Korea Institute of Science and Technology  Seoul Republic of Korea · Electronic and Hybrid Materials Research Center Korea Institute of Science and Technology  Seoul Republic of Korea · KU‐KIST Graduate School of Converging Science and Technology Korea University  Seoul Republic of Korea</b> <em>+3</em> · Seon Joon Kim<span class="tp">Covalent MXene sheet interconnection</span></span></div></div><div class="tc"><div class="tcn">Denmark <span>1 paper · 1 institution</span></div><div class="tr d"><i class="dot" style="background:#56B4E9"></i><span class="tk">09</span><span class="ti2"><b>Technical University of Denmark</b> · Leticia Hosta‐Rigau<span class="tp">Hierarchical ZIF‐8 Microparticles Integrating Ox</span></span></div></div><div class="tc"><div class="tcn">Hong Kong SAR China · Japan <span>1 paper · 3 institutions</span></div><div class="tr d"><i class="dot" style="background:#FF7A3D"></i><span class="tk">10</span><span class="ti2"><b>University of Hong Kong · National Institute for Materials Science · Kyung Hee University</b> · Dong‐Keun Ki<span class="tp">Ferroelectricity from hBN boundaries</span></span></div></div><div class="tc"><div class="tcn">Czechia <span>1 paper · 1 institution</span></div><div class="tr d"><i class="dot" style="background:#F0E442"></i><span class="tk">17</span><span class="ti2"><b>Brno University of Technology</b> · Petr Ptáček<span class="tp">Maximum packing fraction in ceramic suspensions</span></span></div></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">31 / 34</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>What interphase does the Zr‑doped LiCoO₂ + FEC system create?</h2><div class="qos"><div class="qo"><span>A</span>Ultrathin LiF‑rich CEI</div><div class="qo"><span>B</span>Thick Li₂CO₃ layer</div><div class="qo"><span>C</span>Metallic Zr coating</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">32 / 34</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>A · Ultrathin LiF‑rich CEI</h2><div class="qos"><div class="qo ok"><span>A</span>Ultrathin LiF‑rich CEI</div><div class="qo no"><span>B</span>Thick Li₂CO₃ layer</div><div class="qo no"><span>C</span>Metallic Zr coating</div></div>
+    <p class="qwhy">The study reports formation of an ultrathin LiF‑rich cathode‑electrolyte interphase (CEI) that immobilizes lattice oxygen. <span class="qref">Paper 01 is on slide 04 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">33 / 34</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 26 papers, with clickable links: <span class="u">chemisters.com/chemistry-of-materials/2026-12-07</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="on">Mr</i></div>
+    <div><b>Not quite chemistry of materials?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Mr · Chemistry of Materials</div><div class="num">34 / 34</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function fit(){
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>
