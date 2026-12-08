@@ -1,0 +1,6 @@
+{
+ "_notPosted": true,
+ "key": "electrochemistry|daily|2026-12-08",
+ "network": "facebook",
+ "why": "{\"hostname\":\"graph.facebook.com\",\"syscall\":\"getaddrinfo\",\"code\":\"ENOTFOUND\",\"errno\":-3008,\"message\":\"getaddrinfo ENOTFOUND graph.facebook.com\",\"name\":\"Error\",\"options\":{\"url\":\"https://graph.facebook.com/v23.0/911079622093911/feed\",\"method\":\"post\",\"headers\":{\"Accept\":\"application/json,text/*;q=0.99\",\"User-Agent\":\"axios/1.12.0\",\"Accept-Encoding\":\"gzip, compress, deflate, br\"}}}"
+}
