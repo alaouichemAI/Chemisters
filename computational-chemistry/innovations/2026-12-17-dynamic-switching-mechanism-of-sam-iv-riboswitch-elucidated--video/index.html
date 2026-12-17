@@ -1,0 +1,494 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dynamic Switching Mechanism of SAM‑IV… | Chemisters</title>
+<meta name="description" content="Ligand occupancy is associated with stabilization of a subset of SAM-IV conformations, while ligand removal permits broader conformational sampling.">
+<link rel="canonical" href="https://chemisters.com/computational-chemistry/innovations/2026-12-17-dynamic-switching-mechanism-of-sam-iv-riboswitch-elucidated--video/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Chemisters"><meta property="og:title" content="Dynamic Switching Mechanism of SAM‑IV Riboswitch Elucidated by Molecular Simulations"><meta property="og:description" content="Ligand occupancy is associated with stabilization of a subset of SAM-IV conformations, while ligand removal permits broader conformational sampling."><meta property="og:url" content="https://chemisters.com/computational-chemistry/innovations/2026-12-17-dynamic-switching-mechanism-of-sam-iv-riboswitch-elucidated--video/"><meta property="article:published_time" content="2026-12-17"><meta property="article:section" content="Computational Chemistry"><meta property="og:image" content="https://chemisters.com/computational-chemistry/innovations/2026-12-17-dynamic-switching-mechanism-of-sam-iv-riboswitch-elucidated--video/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Structural insight into dynamic switching mechanism o​f the SAM-IV riboswitch revealed by molecular simulations">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Dynamic Switching Mechanism of SAM‑IV Riboswitch Elucidated by…"><meta name="twitter:description" content="Ligand occupancy is associated with stabilization of a subset of SAM-IV conformations, while ligand removal permits broader conformational sampling."><meta name="twitter:image" content="https://chemisters.com/computational-chemistry/innovations/2026-12-17-dynamic-switching-mechanism-of-sam-iv-riboswitch-elucidated--video/share.jpg">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Structural insight into dynamic switching mechanism of the SAM-IV riboswitch revealed by molecular simulations","description":"Ligand occupancy is associated with stabilization of a subset of SAM-IV conformations, while ligand removal permits broader conformational sampling.","datePublished":"2026-12-17","dateModified":"2026-12-17","mainEntityOfPage":{"@type":"WebPage","@id":"https://chemisters.com/computational-chemistry/innovations/2026-12-17-dynamic-switching-mechanism-of-sam-iv-riboswitch-elucidated--video/"},"url":"https://chemisters.com/computational-chemistry/innovations/2026-12-17-dynamic-switching-mechanism-of-sam-iv-riboswitch-elucidated--video/","inLanguage":"en","author":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"publisher":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"articleSection":"Computational Chemistry","image":["https://chemisters.com/computational-chemistry/innovations/2026-12-17-dynamic-switching-mechanism-of-sam-iv-riboswitch-elucidated--video/share.jpg"],"about":{"@type":"Thing","name":"Dynamic Switching Mechanism of SAM‑IV Riboswitch Elucidated by Molecular Simulations"},"isBasedOn":["https://doi.org/10.1038/s41598-026-78252-4"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chemisters","item":"https://chemisters.com/"},{"@type":"ListItem","position":2,"name":"Computational Chemistry","item":"https://chemisters.com/computational-chemistry/"},{"@type":"ListItem","position":3,"name":"Computational Chemistry posts","item":"https://chemisters.com/computational-chemistry/posts/"},{"@type":"ListItem","position":4,"name":"Structural insight into dynamic switching mechanism of the SAM-IV riboswitch revealed by molecular simulations","item":"https://chemisters.com/computational-chemistry/innovations/2026-12-17-dynamic-switching-mechanism-of-sam-iv-riboswitch-elucidated--video/"}]},{"@context":"https://schema.org","@type":"Quiz","name":"What does ligand removal do to the SAM-IV riboswitch ensemble?","about":"Computational Chemistry","hasPart":[{"@type":"Question","name":"What does ligand removal do to the SAM-IV riboswitch ensemble?","eduQuestionType":"Multiple choice","suggestedAnswer":[{"@type":"Answer","text":"It narrows the ensemble","position":0},{"@type":"Answer","text":"It eliminates tertiary contacts","position":2}],"acceptedAnswer":{"@type":"Answer","text":"It broadens structural variability","position":1,"answerExplanation":{"@type":"Comment","text":"The source states that ligand removal was associated with broader structural variability and redistribution of tertiary contacts."}}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#4fb3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:40px}nav a{text-decoration:none}
+.hero{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+.tile{width:88px;height:88px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 45%,#0f1730),#0f1730);border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+h1{font:800 clamp(26px,4.6vw,40px)/1.15 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:8px 0 26px}
+.cover{display:block;width:100%;max-width:420px;border-radius:16px;margin:0 0 30px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--a);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--a)}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:8px}
+h3{font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:16px 0 6px}
+article p{margin-bottom:8px}
+.team{font-weight:600;color:#cdd6ee}
+ul,ol{margin:4px 0 8px 22px}li{margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.st{background:#141e3a;border-radius:12px;padding:10px 14px}.st b{display:block;font:800 22px Unbounded;color:var(--a)}.st span{font-size:14px;color:#cdd6ee}
+.chem{background:#fff;border-radius:16px;padding:14px;margin:12px 0;overflow-x:auto}.chem .row{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto}.chem .mol{display:flex;flex-direction:column;align-items:center}.chem .nm{font:600 16px Figtree;color:#1b2440;text-align:center;max-width:240px}.chem .rl{font-size:13px;color:#5b6580;text-align:center}.chem .op{font:600 30px Figtree;color:#1b2440}.chem .cond{font:600 13px Figtree;color:#39435c;text-align:center;max-width:180px}.chem .arw{display:flex;flex-direction:column;align-items:center}.chem svg{max-width:100%;height:auto}
+.cap{font-size:13px;color:#93a0bf;margin-top:-4px}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-weight:700}
+.src{font:500 13px 'JetBrains Mono';color:#93a0bf;word-break:break-all}
+.share{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;border:1px solid var(--a);border-radius:8px;padding:5px 10px;font-size:14px}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 14%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 20px Unbounded;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--a)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a href="/">← chemisters.com</a><span><a href="/computational-chemistry/posts/">All Computational Chemistry posts</a> · <a href="/computational-chemistry/">Computational Chemistry</a></span></nav>
+<div class="hero"><div class="tile">Cp</div><div><div class="eyebrow">Computational Chemistry · Innovation Brief · 17 December 2026</div><h1>Structural insight into dynamic switching mechanism of the SAM‑IV riboswitch revealed by molecular simulations</h1></div></div>
+<p class="lead">Ligand occupancy is associated with stabilization of a subset of SAM‑IV conformations, while ligand removal permits broader conformational sampling.</p>
+<img class="cover" src="cover.jpg" width="1080" height="1350" alt="First slide of the carousel: Structural insight into dynamic switching mechanism o​f the SAM-IV riboswitch revealed by molecular simulations">
+<article>
+  <div class="top"><span class="n">Computational Chemistry</span><span>Scientific Reports · 2026-11-21</span></div>
+  <h2>Dynamic Switching Mechanism of SAM‑IV Riboswitch Elucidated by Molecular Simulations</h2>
+  <p class="team">Team: Mallikarjunachari Uppuladinne, Narasimhulu Korrapati, Uddhavesh Sonavane · National Institute of Technology Warangal · Centre for Development of Advanced Computing</p>
+  <p><b>In short:</b> Ligand occupancy is associated with stabilization of a subset of SAM‑IV conformations, while ligand removal permits broader conformational sampling. <a href="#src1">[1]</a></p>
+  <div class="stats"><div class="st"><b>32 μs</b><span>aggregate sampling time</span></div><div class="st"><b>4 μs</b><span>independent molecular dynamics simulations</span></div></div>
+  <div class="chem" role="img" aria-label="Structure drawing: Structure: S-adenosylmethionine (from PubChem, drawn with RDKit)"><div class="row"><div class="mol"><?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='336px' height='313px' viewBox='0 0 336 313'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 71.7,203.5 L 84.9,199.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 84.9,199.8 L 98.1,196.1' style='fill:none;fill-rule:evenodd;stroke:#CCCC00;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 106.4,185.5 L 109.4,173.6' style='fill:none;fill-rule:evenodd;stroke:#CCCC00;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 109.4,173.6 L 112.5,161.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 112.5,161.7 L 88.3,138.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 88.3,138.2 L 96.6,105.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 96.6,105.5 L 72.5,82.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 73.2,79.1 L 60.4,82.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 60.4,82.7 L 47.7,86.3' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 74.6,84.0 L 61.8,87.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 61.8,87.6 L 49.0,91.2' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-5 atom-7' d='M 72.5,82.0 L 75.5,70.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-5 atom-7' d='M 75.5,70.2 L 78.5,58.5' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-4 atom-8' d='M 96.6,105.5 L 108.5,100.9 L 109.1,103.3 Z' style='fill:#000000;fill-rule:evenodd;fill-opacity:1;stroke:#000000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-7 atom-4 atom-8' d='M 121.6,101.1 L 120.3,96.2 L 108.5,100.9 L 109.1,103.3 Z' style='fill:#0000FF;fill-rule:evenodd;fill-opacity:1;stroke:#0000FF;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-8 atom-1 atom-9' d='M 110.3,200.3 L 119.3,209.1' style='fill:none;fill-rule:evenodd;stroke:#CCCC00;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-1 atom-9' d='M 119.3,209.1 L 130.3,219.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-10 atom-9' d='M 160.7,208.7 L 130.3,219.8 L 126.1,215.7 Z' style='fill:#000000;fill-rule:evenodd;fill-opacity:1;stroke:#000000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-10 atom-10 atom-11' d='M 160.7,208.7 L 187.2,229.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-11 atom-11 atom-12' d='M 187.2,229.6 L 215.2,210.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-12 atom-12 atom-13' d='M 215.2,210.9 L 206.1,178.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-13 atom-14' d='M 206.1,178.5 L 193.4,178.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-13 atom-14' d='M 193.4,178.0 L 180.7,177.4' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-13 atom-15' d='M 206.1,178.5 L 211.6,169.5 L 213.6,171.0 Z' style='fill:#000000;fill-rule:evenodd;fill-opacity:1;stroke:#000000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-14 atom-13 atom-15' d='M 221.0,163.6 L 217.1,160.4 L 211.6,169.5 L 213.6,171.0 Z' style='fill:#0000FF;fill-rule:evenodd;fill-opacity:1;stroke:#0000FF;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-15 atom-15 atom-16' d='M 234.0,152.3 L 247.3,152.8' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-15 atom-16' d='M 247.3,152.8 L 260.6,153.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-16 atom-16 atom-17' d='M 260.6,153.3 L 264.8,142.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-16 atom-16 atom-17' d='M 264.8,142.0 L 269.0,130.6' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-16 atom-16 atom-17' d='M 257.2,148.1 L 260.7,138.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-16 atom-16 atom-17' d='M 260.7,138.5 L 264.3,128.9' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-17 atom-17 atom-18' d='M 265.3,116.2 L 255.6,108.5' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-17 atom-17 atom-18' d='M 255.6,108.5 L 245.9,100.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-18 atom-18 atom-19' d='M 245.9,100.8 L 243.7,67.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-18 atom-18 atom-19' d='M 240.6,98.3 L 238.8,70.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 243.7,67.2 L 232.1,61.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 232.1,61.5 L 220.5,55.8' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-20 atom-21' d='M 206.4,57.0 L 195.9,64.0' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-20 atom-21' d='M 195.9,64.0 L 185.4,71.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-20 atom-21' d='M 209.2,61.2 L 199.9,67.4' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-20 atom-21' d='M 199.9,67.4 L 190.6,73.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-21 atom-21 atom-22' d='M 185.4,71.0 L 186.2,83.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-21 atom-21 atom-22' d='M 186.2,83.4 L 187.0,95.7' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-22 atom-23' d='M 194.6,108.1 L 206.2,113.8' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-22 atom-23' d='M 206.2,113.8 L 217.8,119.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-22 atom-23' d='M 196.9,103.6 L 207.2,108.7' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-22 atom-23' d='M 207.2,108.7 L 217.4,113.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-23 atom-19 atom-24' d='M 243.7,67.2 L 254.2,60.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-23 atom-19 atom-24' d='M 254.2,60.2 L 264.7,53.2' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-12 atom-25' d='M 219.1,211.9 L 218.8,212.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-12 atom-25' d='M 222.9,212.8 L 222.3,214.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-12 atom-25' d='M 226.8,213.8 L 225.9,216.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-12 atom-25' d='M 230.6,214.8 L 229.5,218.0' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-12 atom-25' d='M 234.5,215.8 L 233.0,219.7' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-12 atom-25' d='M 238.3,216.7 L 236.6,221.5' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-11 atom-26' d='M 187.5,233.6 L 186.6,233.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-11 atom-26' d='M 187.7,237.5 L 186.0,237.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-11 atom-26' d='M 188.0,241.4 L 185.5,241.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-11 atom-26' d='M 188.2,245.4 L 184.9,245.3' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-11 atom-26' d='M 188.5,249.3 L 184.3,249.2' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-11 atom-26' d='M 188.8,253.3 L 183.7,253.1' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-26 atom-14 atom-10' d='M 169.0,186.3 L 164.9,197.5' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-26 atom-14 atom-10' d='M 164.9,197.5 L 160.7,208.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-27 atom-23 atom-15' d='M 217.8,119.6 L 221.1,131.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-27 atom-23 atom-15' d='M 221.1,131.3 L 224.5,143.1' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-28 atom-23 atom-18' d='M 217.8,119.6 L 245.9,100.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 112.3,162.3 L 112.5,161.7 L 111.3,160.5' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 89.5,139.3 L 88.3,138.2 L 88.8,136.5' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 96.2,107.1 L 96.6,105.5 L 95.4,104.3' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 73.7,83.1 L 72.5,82.0 L 72.7,81.4' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 162.1,209.8 L 160.7,208.7 L 160.9,208.2' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 185.9,228.6 L 187.2,229.6 L 188.6,228.7' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 213.8,211.8 L 215.2,210.9 L 214.8,209.3' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 206.5,180.1 L 206.1,178.5 L 205.4,178.4' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 260.0,153.3 L 260.6,153.3 L 260.8,152.8' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 185.9,70.7 L 185.4,71.0 L 185.5,71.6' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-1' d='M 99.8 199.7
+Q 99.9 199.8, 100.7 200.1
+Q 101.4 200.4, 102.2 200.6
+Q 103.0 200.7, 103.8 200.7
+Q 105.3 200.7, 106.1 200.0
+Q 107.0 199.3, 107.0 198.1
+Q 107.0 197.2, 106.5 196.7
+Q 106.1 196.1, 105.5 195.9
+Q 104.8 195.6, 103.7 195.2
+Q 102.3 194.8, 101.5 194.4
+Q 100.7 194.0, 100.1 193.2
+Q 99.5 192.4, 99.5 191.0
+Q 99.5 189.0, 100.8 187.8
+Q 102.2 186.6, 104.8 186.6
+Q 106.6 186.6, 108.6 187.4
+L 108.1 189.1
+Q 106.3 188.4, 104.9 188.4
+Q 103.3 188.4, 102.5 189.0
+Q 101.7 189.6, 101.7 190.7
+Q 101.7 191.5, 102.1 192.0
+Q 102.6 192.5, 103.2 192.8
+Q 103.8 193.1, 104.9 193.4
+Q 106.3 193.9, 107.1 194.3
+Q 107.9 194.8, 108.5 195.7
+Q 109.2 196.5, 109.2 198.1
+Q 109.2 200.2, 107.7 201.4
+Q 106.3 202.5, 103.9 202.5
+Q 102.5 202.5, 101.4 202.2
+Q 100.4 201.9, 99.2 201.4
+L 99.8 199.7
+' fill='#CCCC00'/>
+<path class='atom-1' d='M 111.2 189.1
+L 113.9 189.1
+L 113.9 186.3
+L 115.2 186.3
+L 115.2 189.1
+L 118.0 189.1
+L 118.0 190.2
+L 115.2 190.2
+L 115.2 193.1
+L 113.9 193.1
+L 113.9 190.2
+L 111.2 190.2
+L 111.2 189.1
+' fill='#CCCC00'/>
+<path class='atom-6' d='M 32.9 91.1
+Q 32.9 87.4, 34.8 85.3
+Q 36.6 83.2, 40.1 83.2
+Q 43.5 83.2, 45.4 85.3
+Q 47.2 87.4, 47.2 91.1
+Q 47.2 94.9, 45.4 97.1
+Q 43.5 99.2, 40.1 99.2
+Q 36.6 99.2, 34.8 97.1
+Q 32.9 94.9, 32.9 91.1
+M 40.1 97.5
+Q 42.5 97.5, 43.7 95.9
+Q 45.0 94.3, 45.0 91.1
+Q 45.0 88.1, 43.7 86.5
+Q 42.5 85.0, 40.1 85.0
+Q 37.7 85.0, 36.4 86.5
+Q 35.1 88.1, 35.1 91.1
+Q 35.1 94.3, 36.4 95.9
+Q 37.7 97.5, 40.1 97.5
+' fill='#FF0000'/>
+<path class='atom-7' d='M 73.7 49.3
+Q 73.7 45.6, 75.5 43.5
+Q 77.4 41.4, 80.8 41.4
+Q 84.3 41.4, 86.1 43.5
+Q 88.0 45.6, 88.0 49.3
+Q 88.0 53.1, 86.1 55.3
+Q 84.2 57.4, 80.8 57.4
+Q 77.4 57.4, 75.5 55.3
+Q 73.7 53.2, 73.7 49.3
+M 80.8 55.7
+Q 83.2 55.7, 84.5 54.1
+Q 85.8 52.5, 85.8 49.3
+Q 85.8 46.3, 84.5 44.8
+Q 83.2 43.2, 80.8 43.2
+Q 78.5 43.2, 77.2 44.7
+Q 75.9 46.3, 75.9 49.3
+Q 75.9 52.5, 77.2 54.1
+Q 78.5 55.7, 80.8 55.7
+' fill='#FF0000'/>
+<path class='atom-7' d='M 90.2 44.0
+L 95.5 44.0
+L 95.5 45.1
+L 90.2 45.1
+L 90.2 44.0
+' fill='#FF0000'/>
+<path class='atom-8' d='M 125.6 88.6
+L 130.8 96.8
+Q 131.3 97.6, 132.1 99.1
+Q 132.9 100.6, 132.9 100.7
+L 132.9 88.6
+L 135.0 88.6
+L 135.0 104.1
+L 132.9 104.1
+L 127.4 95.1
+Q 126.7 94.1, 126.1 92.9
+Q 125.4 91.6, 125.2 91.3
+L 125.2 104.1
+L 123.2 104.1
+L 123.2 88.6
+L 125.6 88.6
+' fill='#0000FF'/>
+<path class='atom-8' d='M 138.0 88.6
+L 140.1 88.6
+L 140.1 95.2
+L 148.0 95.2
+L 148.0 88.6
+L 150.2 88.6
+L 150.2 104.1
+L 148.0 104.1
+L 148.0 97.0
+L 140.1 97.0
+L 140.1 104.1
+L 138.0 104.1
+L 138.0 88.6
+' fill='#0000FF'/>
+<path class='atom-8' d='M 153.2 103.6
+Q 153.6 102.6, 154.5 102.1
+Q 155.4 101.5, 156.6 101.5
+Q 158.2 101.5, 159.1 102.4
+Q 159.9 103.2, 159.9 104.7
+Q 159.9 106.2, 158.8 107.7
+Q 157.7 109.1, 155.4 110.8
+L 160.1 110.8
+L 160.1 111.9
+L 153.2 111.9
+L 153.2 111.0
+Q 155.1 109.6, 156.2 108.6
+Q 157.4 107.6, 157.9 106.6
+Q 158.5 105.7, 158.5 104.8
+Q 158.5 103.8, 158.0 103.3
+Q 157.5 102.7, 156.6 102.7
+Q 155.8 102.7, 155.3 103.0
+Q 154.7 103.4, 154.3 104.1
+L 153.2 103.6
+' fill='#0000FF'/>
+<path class='atom-14' d='M 165.3 177.2
+Q 165.3 173.4, 167.1 171.3
+Q 169.0 169.2, 172.4 169.2
+Q 175.9 169.2, 177.7 171.3
+Q 179.6 173.4, 179.6 177.2
+Q 179.6 180.9, 177.7 183.1
+Q 175.8 185.2, 172.4 185.2
+Q 169.0 185.2, 167.1 183.1
+Q 165.3 181.0, 165.3 177.2
+M 172.4 183.5
+Q 174.8 183.5, 176.1 181.9
+Q 177.4 180.3, 177.4 177.2
+Q 177.4 174.1, 176.1 172.6
+Q 174.8 171.0, 172.4 171.0
+Q 170.0 171.0, 168.7 172.5
+Q 167.5 174.1, 167.5 177.2
+Q 167.5 180.3, 168.7 181.9
+Q 170.0 183.5, 172.4 183.5
+' fill='#FF0000'/>
+<path class='atom-15' d='M 223.5 144.2
+L 228.6 152.5
+Q 229.1 153.3, 229.9 154.7
+Q 230.8 156.2, 230.8 156.3
+L 230.8 144.2
+L 232.9 144.2
+L 232.9 159.8
+L 230.7 159.8
+L 225.3 150.8
+Q 224.6 149.7, 223.9 148.5
+Q 223.3 147.3, 223.1 146.9
+L 223.1 159.8
+L 221.1 159.8
+L 221.1 144.2
+L 223.5 144.2
+' fill='#0000FF'/>
+<path class='atom-17' d='M 268.9 113.9
+L 274.0 122.2
+Q 274.5 123.0, 275.3 124.5
+Q 276.1 125.9, 276.1 126.0
+L 276.1 113.9
+L 278.2 113.9
+L 278.2 129.5
+L 276.1 129.5
+L 270.6 120.5
+Q 270.0 119.4, 269.3 118.2
+Q 268.6 117.0, 268.4 116.6
+L 268.4 129.5
+L 266.4 129.5
+L 266.4 113.9
+L 268.9 113.9
+' fill='#0000FF'/>
+<path class='atom-20' d='M 210.0 44.5
+L 215.1 52.8
+Q 215.6 53.6, 216.4 55.1
+Q 217.2 56.5, 217.3 56.6
+L 217.3 44.5
+L 219.4 44.5
+L 219.4 60.1
+L 217.2 60.1
+L 211.7 51.1
+Q 211.1 50.0, 210.4 48.8
+Q 209.8 47.6, 209.6 47.2
+L 209.6 60.1
+L 207.5 60.1
+L 207.5 44.5
+L 210.0 44.5
+' fill='#0000FF'/>
+<path class='atom-22' d='M 184.2 96.9
+L 189.3 105.1
+Q 189.8 105.9, 190.6 107.4
+Q 191.4 108.9, 191.4 109.0
+L 191.4 96.9
+L 193.5 96.9
+L 193.5 112.4
+L 191.4 112.4
+L 185.9 103.4
+Q 185.3 102.4, 184.6 101.1
+Q 183.9 99.9, 183.7 99.6
+L 183.7 112.4
+L 181.7 112.4
+L 181.7 96.9
+L 184.2 96.9
+' fill='#0000FF'/>
+<path class='atom-24' d='M 268.3 40.7
+L 273.4 49.0
+Q 273.9 49.8, 274.7 51.3
+Q 275.5 52.7, 275.5 52.8
+L 275.5 40.7
+L 277.6 40.7
+L 277.6 56.3
+L 275.5 56.3
+L 270.0 47.3
+Q 269.4 46.2, 268.7 45.0
+Q 268.0 43.8, 267.8 43.4
+L 267.8 56.3
+L 265.8 56.3
+L 265.8 40.7
+L 268.3 40.7
+' fill='#0000FF'/>
+<path class='atom-24' d='M 280.6 40.7
+L 282.7 40.7
+L 282.7 47.3
+L 290.7 47.3
+L 290.7 40.7
+L 292.8 40.7
+L 292.8 56.3
+L 290.7 56.3
+L 290.7 49.1
+L 282.7 49.1
+L 282.7 56.3
+L 280.6 56.3
+L 280.6 40.7
+' fill='#0000FF'/>
+<path class='atom-24' d='M 295.8 55.7
+Q 296.2 54.8, 297.1 54.2
+Q 298.0 53.7, 299.2 53.7
+Q 300.8 53.7, 301.7 54.5
+Q 302.5 55.4, 302.5 56.9
+Q 302.5 58.4, 301.4 59.8
+Q 300.3 61.2, 298.0 62.9
+L 302.7 62.9
+L 302.7 64.1
+L 295.8 64.1
+L 295.8 63.1
+Q 297.7 61.7, 298.8 60.7
+Q 300.0 59.7, 300.5 58.8
+Q 301.1 57.9, 301.1 56.9
+Q 301.1 56.0, 300.6 55.4
+Q 300.1 54.8, 299.2 54.8
+Q 298.4 54.8, 297.9 55.2
+Q 297.3 55.5, 296.9 56.3
+L 295.8 55.7
+' fill='#0000FF'/>
+<path class='atom-25' d='M 239.7 222.6
+Q 239.7 218.9, 241.5 216.8
+Q 243.4 214.7, 246.8 214.7
+Q 250.3 214.7, 252.1 216.8
+Q 254.0 218.9, 254.0 222.6
+Q 254.0 226.4, 252.1 228.6
+Q 250.2 230.7, 246.8 230.7
+Q 243.4 230.7, 241.5 228.6
+Q 239.7 226.4, 239.7 222.6
+M 246.8 228.9
+Q 249.2 228.9, 250.5 227.3
+Q 251.8 225.7, 251.8 222.6
+Q 251.8 219.6, 250.5 218.0
+Q 249.2 216.5, 246.8 216.5
+Q 244.5 216.5, 243.2 218.0
+Q 241.9 219.5, 241.9 222.6
+Q 241.9 225.8, 243.2 227.3
+Q 244.5 228.9, 246.8 228.9
+' fill='#FF0000'/>
+<path class='atom-25' d='M 256.4 214.9
+L 258.5 214.9
+L 258.5 221.5
+L 266.5 221.5
+L 266.5 214.9
+L 268.6 214.9
+L 268.6 230.5
+L 266.5 230.5
+L 266.5 223.3
+L 258.5 223.3
+L 258.5 230.5
+L 256.4 230.5
+L 256.4 214.9
+' fill='#FF0000'/>
+<path class='atom-26' d='M 178.7 263.3
+Q 178.7 259.6, 180.5 257.5
+Q 182.4 255.4, 185.8 255.4
+Q 189.3 255.4, 191.2 257.5
+Q 193.0 259.6, 193.0 263.3
+Q 193.0 267.1, 191.1 269.3
+Q 189.3 271.4, 185.8 271.4
+Q 182.4 271.4, 180.5 269.3
+Q 178.7 267.1, 178.7 263.3
+M 185.8 269.6
+Q 188.2 269.6, 189.5 268.1
+Q 190.8 266.4, 190.8 263.3
+Q 190.8 260.3, 189.5 258.7
+Q 188.2 257.2, 185.8 257.2
+Q 183.5 257.2, 182.2 258.7
+Q 180.9 260.2, 180.9 263.3
+Q 180.9 266.5, 182.2 268.1
+Q 183.5 269.6, 185.8 269.6
+' fill='#FF0000'/>
+<path class='atom-26' d='M 195.4 255.6
+L 197.5 255.6
+L 197.5 262.2
+L 205.5 262.2
+L 205.5 255.6
+L 207.6 255.6
+L 207.6 271.2
+L 205.5 271.2
+L 205.5 264.0
+L 197.5 264.0
+L 197.5 271.2
+L 195.4 271.2
+L 195.4 255.6
+' fill='#FF0000'/>
+</svg>
+<div class="nm">S-adenosylmethionine</div><div class="rl">ligand</div></div></div></div><p class="cap">Structure: S-adenosylmethionine (from PubChem, drawn with RDKit)</p>
+  <h3>Limited insight into SAM‑IV dynamics</h3><ul><li>The SAM‑IV riboswitch remains comparatively less explored at the level of ligand-dependent conformational dynamics. <a href="#src1">[1]</a></li><li>Ligand removal was associated with broader structural variability and redistribution of tertiary contacts. <a href="#src1">[1]</a></li></ul>
+  <h3>Dynamic switching mechanism of SAM‑IV riboswitch</h3><p>Four structural states of the SAM‑IV riboswitch were investigated using two independent 4 µs molecular dynamics simulations for each system, providing an aggregate sampling time of 32 µs. <a href="#src1">[1]</a></p><ul><li><b>SAM‑IV riboswitch</b>: A structured RNA element that binds S-adenosylmethionine to regulate bacterial gene expression.</li><li><b>molecular dynamics simulations</b>: Computer-based technique that models the physical movements of atoms and molecules over time.</li></ul>
+  <h3>Simulation workflow revealing riboswitch switching</h3><ol><li>Two independent 4 μs molecular dynamics simulations were used for each of the four riboswitch states. <a href="#src1">[1]</a></li><li>Structural stability, regional flexibility, hydrogen-bond persistence and clustering were integrated to compare the ensembles sampled in the presence and absence of SAM. <a href="#src1">[1]</a></li><li>Ensemble docking further showed that several conformations sampled by the apo and ligand-removed trajectories remained capable of accommodating SAM. <a href="#src1">[1]</a></li></ol><p><b>For experts:</b> MM-GBSA calculations indicated more favorable SAM stabilization in the experimentally resolved bound state than in the apo-derived docked state. <a href="#src1">[1]</a></p>
+  <h3>Key quantitative findings</h3><ul><li>The SAM-bound state generally displayed a comparatively restricted ensemble and lower local fluctuations. <a href="#src1">[1]</a></li></ul>
+  <h3>Why the insight matters</h3><ul><li>S-adenosylmethionine-responsive riboswitches regulate essential metabolic pathways in many bacteria. <a href="#src1">[1]</a></li><li>&quot;S-adenosylmethionine (SAM)-responsive riboswitches regulate essential metabolic pathways in many bacteria and represent attractive structured‑RNA targets for chemical modulation.&quot; <a href="#src1">[1]</a></li></ul>
+  <h3>Current limitations and next steps</h3><p>Stage: lab</p><ul><li>The proposed switching interpretation remains a simulation-derived mechanistic hypothesis that will require experimental and kinetic validation. <a href="#src1">[1]</a></li></ul>
+  <h3>Sources</h3><ol><li id="src1"><b>Scientific Reports</b>: Structural insight into dynamic switching mechanism of the SAM‑IV riboswitch revealed by molecular simulations<br><a href="https://doi.org/10.1038/s41598-026-78252-4" target="_blank" rel="noopener">https://doi.org/10.1038/s41598-026-78252-4</a></li></ol>
+  <div class="links"><a href="https://doi.org/10.1038/s41598-026-78252-4" target="_blank" rel="noopener">Read the paper →</a><span class="src">doi.org/10.1038/s41598-026-78252-4</span></div>
+  <div class="links"><a href="https://doi.org/10.1038/s41598-026-78252-4" target="_blank" rel="noopener">Free full text (legal open access) →</a><span class="src">https://doi.org/10.1038/s41598-026-78252-4</span></div>
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Finnovations%2F2026-12-17-dynamic-switching-mechanism-of-sam-iv-riboswitch-elucidated--video%2F" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article class="quiz"><div class="top"><span class="n">Quiz</span></div><h2>What does ligand removal do to the SAM‑IV riboswitch ensemble?</h2><ol type="A"><li>It narrows the ensemble</li><li>It broadens structural variability</li><li>It eliminates tertiary contacts</li></ol><details><summary>Show the answer</summary><p><b>B: It broadens structural variability</b>. The source states that ligand removal was associated with broader structural variability and redistribution of tertiary contacts.</p></details></article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Computational Chemistry · 17 December 2026</footer>
+</div></body></html>
