@@ -1,0 +1,606 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Supramolecular Chemistry · 20 new Q1 papers · Fri, 18 Dec 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#7de6f2;--a2:#89a5f0;--tile:#0e2a29;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110'><ellipse cx='55' cy='55' rx='40' ry='14' stroke='%237de6f2' stroke-opacity='0.10' fill='none' stroke-width='1.4'/><ellipse cx='55' cy='55' rx='14' ry='40' stroke='%237de6f2' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/110px 110px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Su</div><div class="eyebrow">Chemisters Daily<br>Fri, 18 Dec 2026</div></div>
+    <h1>20 new supramolecular chemistry papers today.</h1>
+    
+    <div class="stats"><div><b>20</b><span>new papers</span></div><div><b>2</b><span>driven by visible light</span></div><div><b>10</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#F0E442"><div class="t3n">01<span class="fr">FREE</span></div><div class="t3t">Reconfigurable auxetic LCE film</div><div class="t3j"><i class="dot" style="background:#F0E442"></i>Adv Funct Materials</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">02</div><div class="t3t">Chiral biaryl macrocycles with deep cavities</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Acc. Chem. Res.</div></div><div class="t3" style="--b:#CC79A7"><div class="t3n">03</div><div class="t3t">Three‑state adaptive crystals</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>Angew Chem Int Ed</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#E69F00"></i><span class="ix">04</span><span class="t">Selective PFAS capture with CB6 beads</span><span class="jt">Environ. Sci. Technol.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">05</span><span class="t">CO2‑derived supramolecular plastic</span><span class="jt">Science</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">06</span><span class="t">Double-locked chiral perovskite for CPL</span><span class="jt">J. Am. Chem. Soc.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">07</span><span class="t">BN sequence extension via double annulation</span><span class="fr">FREE</span><span class="jt">Chemistry A European J</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">08</span><span class="t">pH‑triggered peptide hydrogel forms polygons</span><span class="jt">J. Am. Chem. Soc.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">09</span><span class="t">Yb complex enhances O2 and NIR‑II</span><span class="fr">FREE</span><span class="jt">J. Am. Chem. Soc.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">10</span><span class="t">Chain length selects supramolecular aggregate</span><span class="fr">FREE</span><span class="jt">Angew Chem Int Ed</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">11</span><span class="t">Trans‑heteroleptic metallocapsules from Pt tubes</span><span class="fr">FREE</span><span class="jt">Angew Chem Int Ed</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">12</span><span class="t">Chiral macrocycles for selective guest binding</span><span class="jt">Org. Lett.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">13</span><span class="t">Pillar[4]arene quinone: mechano‑ and vapochromic</span><span class="jt">J. Org. Chem.</span></li></ol><div class="more">+ 7 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Host–guest chemistry <b>5</b></span><span><i class="dot" style="background:#56B4E9"></i>Molecular recognition <b>3</b></span><span><i class="dot" style="background:#2FC19A"></i>Self-assembly <b>4</b></span><span><i class="dot" style="background:#F0E442"></i>Supramolecular polymers <b>3</b></span><span><i class="dot" style="background:#CC79A7"></i>Crystal engineering <b>3</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>2</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe">Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">01 / 26</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#CC79A7"></i><span class="ix">14</span><span class="t">Fluorenylidene‑Acridane mechanochromism</span><span class="jt">J. Org. Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">15</span><span class="t">Bridge rigidity controls Pt foldamer folding</span><span class="jt">J. Phys. Chem. Lett.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">16</span><span class="t">Light‑and‑Zn²⁺ gated supramolecular catalysis</span><span class="jt">Chemistry A European J</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">17</span><span class="t">Ratiometric fluoride sensor via excimer &amp; ESIPT</span><span class="jt">J. Phys. Chem. A</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">18</span><span class="t">LiCl &amp; NaCl extraction by heteroditopic host</span><span class="fr">FREE</span><span class="jt">Chem. Sci.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">19</span><span class="t">H2@C60 NMR reporter for photo‑responsive hosts</span><span class="jt">Org. Lett.</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">20</span><span class="t">Backbone Engineering of the Feedback of…</span><span class="fr">FREE</span><span class="jt">Chemistry A European J</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">02 / 26</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">20 papers from Q1 journals today, one slide each. Stand-out: Reconfigurable auxetic LCE film.</p>
+  <div class="bar"><div style="flex:5;background:#E69F00"><span>5</span></div><div style="flex:3;background:#56B4E9"><span>3</span></div><div style="flex:4;background:#2FC19A"><span>4</span></div><div style="flex:3;background:#F0E442"><span>3</span></div><div style="flex:3;background:#CC79A7"><span>3</span></div><div style="flex:2;background:#8b97b5"><span>2</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Host–guest chemistry <b>5</b></span><span><i class="dot" style="background:#56B4E9"></i>Molecular recognition <b>3</b></span><span><i class="dot" style="background:#2FC19A"></i>Self-assembly <b>4</b></span><span><i class="dot" style="background:#F0E442"></i>Supramolecular polymers <b>3</b></span><span><i class="dot" style="background:#CC79A7"></i>Crystal engineering <b>3</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>2</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ff8a7a"><div class="awl">Breakthrough</div><div class="awt">Reconfigurable auxetic LCE film</div><div class="aws">slide 04 →</div></div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">CO2‑derived supramolecular plastic</div><div class="aws">slide 08 →</div></div><div class="aw" style="--c:#d9a8ff"><div class="awl">Mechanism</div><div class="awt">Chain length selects supramolecular aggregate</div><div class="aws">slide 13 →</div></div><div class="awn">No record today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">03 / 26</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ff8a7a">Breakthrough of the day</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Supramolecular polymers</span><span class="free">Free to read</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Programmable auxetic LCEs with negative Poisson's ratio</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Leeds · Southern University of Science and Technology · UK · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Dynamic H‑bond crosslinker</div><div style="--c:#F0E442">Negative Poisson’s ratio –0.48</div><div style="--c:#F0E442">Frustrated smectic phase</div></div>
+  <div class="for"><b>For</b> Polymer physicists &amp; materials scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>They introduced <strong>dynamic hydrogen‑bonded supramolecular crosslinkers</strong> that partially replace covalent crosslinkers, enabling thick isotropic films that can be <strong>mechanically programmed</strong> to show auxetic behavior.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Reconfigurable auxetic response allows tunable mechanical properties, offering a versatile platform for metamaterials where the <strong>negative Poisson's ratio can be switched and repeated</strong> after strain programming.</p></div></div>
+  <div class="facts"><span>Dynamic H‑bond crosslinker</span><span>Negative Poisson’s ratio –0.48</span><span>Frustrated smectic phase</span></div>
+  <div class="term"><b>Term to know</b><span><em>auxetic:</em> Auxetic materials expand laterally when stretched, exhibiting a negative Poisson's ratio.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Mechanically Reconfigurable Smectic Auxetic Liquid Crystal Elastomers</div>
+    <div class="au">Corresponding: Z. Wang, H. F. Gleeson · 5 authors · doi.org/10.1002/adfm.80259</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">04 / 26</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Molecular recognition</span><span class="jt big">Acc. Chem. Res. <b>Q1</b></span></div>
+  <h2>Biaryl corrals provide &gt;1 nm cavities and chiral optics</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nankai University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Tubular cavities &gt;1 nm</div><div style="--c:#56B4E9">Axial chirality built-in</div><div style="--c:#56B4E9">Chiroptical &amp; redox</div></div>
+  <div class="for"><b>For</b> Supramolecular &amp; materials chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Axially chiral biaryl units <strong>form tubular aromatic cavities</strong> exceeding 1.0 nm depth, while the conjugated backbone <strong>delivers chiroptical, redox and magnetic functions</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Integrating <strong>deep nanoconfinement</strong> with an <strong>electronically active π‑framework</strong> enables simultaneous high‑affinity recognition and chiral signal output, useful for supramolecular technologies.</p></div></div>
+  <div class="facts"><span>Tubular cavities &gt;1 nm</span><span>Axial chirality built-in</span><span>Chiroptical &amp; redox</span></div>
+  <div class="term"><b>Term to know</b><span><em>axial chirality:</em> Axial chirality: stereochemistry where rotation about a bond is restricted, giving non‑superimposable enantiomers.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Rx</i>Chemical Structure &amp; Reactivity</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Accounts of Chemical Research</div><div class="ti">Biaryl-Based Molecular Corrals: Integrating Chiral Electronic Functions with High-Affinity Molecular Recognition</div>
+    <div class="au">Corresponding: Kang Cai · 3 authors · doi.org/10.1021/acs.accounts.6c00698</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">05 / 26</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Crystal engineering</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>Single ArF–Ar chalcogenide yields three crystal phases</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>St Petersburg University · Russian Academy of Sciences <em>+2</em> · Russia</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Three crystal phases</div><div style="--c:#CC79A7">Solvent selects packing</div><div style="--c:#CC79A7">6.8‑fold pore volume rise</div></div>
+  <div class="for"><b>For</b> Crystal engineers &amp; materials scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A single angular chalcogenide tecton bearing an ArF–Ar unit <strong>directs the formation of nonporous adaptive crystals</strong> whose host lattice assembles by <strong>ArF–Ar stacking</strong>, allowing the crystal packing to be programmed by solvent, substituent, and chalcogen choice.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The ability to <strong>switch crystal packing on demand</strong> using solvent, substituent, and chalcogen provides a versatile platform for designing adaptive materials, and the CHCl₃‑induced transition yields a <strong>6.8‑fold pore‑volume increase</strong>, demonstrating functional responsiveness.</p></div></div>
+  <div class="facts"><span>Three crystal phases</span><span>Solvent selects packing</span><span>6.8‑fold pore volume rise</span></div>
+  <div class="term"><b>Term to know</b><span><em>QTAIM:</em> Quantum Theory of Atoms in Molecules, a method to analyze electron density and bonding in molecules and solids.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">From Serendipity to Design: Three‐State Nonporous Adaptive Molecular Crystals From a Single Ar F –Ar Chalcogenide Tecton</div>
+    <div class="au">Corresponding: Kristina A. Lotsman · 9 authors · doi.org/10.1002/anie-26-24663</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">06 / 26</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Host–guest chemistry</span><span class="jt big">Environ. Sci. Technol. <b>Q1</b></span></div>
+  <h2>CB6–PAA beads remove long-chain PFAS from soil</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Ulsan · South Korea</span></div>
+  <div class="tiles"><div style="--c:#E69F00">CB6–PAA beads bind PFAS</div><div style="--c:#E69F00">Adsorption 64.7 mg/g PFOA</div><div style="--c:#E69F00">99 % removal from soil</div></div>
+  <div class="for"><b>For</b> Environmental &amp; supramolecular chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Covalently immobilized cucurbit[6]uril cavities on poly(acrylic acid) beads <strong>selectively bind long-chain PFAS</strong> (PFOA, PFOS) while ignoring short-chain analogues, enabling <strong>indicator displacement colorimetric and fluorescence sensing</strong> and efficient removal.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Selective host–guest recognition provides <strong>molecular discrimination</strong> of PFAS, allowing <strong>high removal efficiencies (&gt;94%)</strong> in complex matrices such as soil, seawater, and tap water, surpassing nonspecific adsorbents.</p></div></div>
+  <div class="facts"><span>CB6–PAA beads bind PFAS</span><span>Adsorption 64.7 mg/g PFOA</span><span>99 % removal from soil</span></div>
+  <div class="term"><b>Term to know</b><span><em>cucurbit[6]uril:</em> Macrocyclic host molecule with a barrel‑shaped cavity that binds guests via hydrophobic and ion‑dipole interactions.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Environmental Science &amp;amp; Technology</div><div class="ti">Cucurbit[6]uril-Mediated Molecular Recognition Enables Selective Capture of Long-Chain PFAS in Soil and Aquatic Matrices</div>
+    <div class="au">Corresponding: Youngil Lee, Hyung‐il Lee · 6 authors · doi.org/10.1021/acs.est.6c12564</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">07 / 26</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Supramolecular polymers</span><span class="jt big">Science <b>Q1</b></span></div>
+  <h2>Supramolecular plastic made from captured CO2</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>RIKEN Center for Emergent Matter Science · The University of Tokyo · Japan</span></div>
+  <div class="tiles"><div style="--c:#F0E442">CO2 captured as carbamate</div><div style="--c:#F0E442">Fast ionic polymerization</div><div style="--c:#F0E442">Impact‑stiffening plastic</div></div>
+  <div class="for"><b>For</b> Supramolecular, green, and polymer chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A mixture of multitopic amines and guanidines <strong>captures pure CO₂</strong> and <strong>forms a salt‑bridged guanidinium carbamate supramolecular polymer</strong> within seconds at ambient temperature.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>It provides a fast, ambient‑temperature route to recyclable plastics from air‑derived CO₂, <strong>avoiding covalent polymerization</strong> and enabling tunable thermoplastics, one showing <strong>anomalous impact‑stiffening</strong>.</p></div></div>
+  <div class="facts"><span>CO2 captured as carbamate</span><span>Fast ionic polymerization</span><span>Impact‑stiffening plastic</span></div>
+  <div class="term"><b>Term to know</b><span><em>guanidinium carbamate:</em> An ionic adduct where a guanidinium cation pairs with a carbamate anion formed from CO₂ capture.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Gr</i>Green Chemistry</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Science</div><div class="ti">Supramolecular plastics from carbon dioxide</div>
+    <div class="au">Corresponding: Takuzo Aida · 7 authors · doi.org/10.1126/science.aeg3072</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">08 / 26</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Self-assembly</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>85.6% PLQY and -0.049 glum in metal-free perovskite</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nankai University · National Center for Nanoscience and Technology <em>+2</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Double‑locked network</div><div style="--c:#2FC19A">85.6% PLQY</div><div style="--c:#2FC19A">glum -0.049</div></div>
+  <div class="for"><b>For</b> Materials chemists &amp; photophysicists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The <strong>double‑locked supramolecular network</strong> aligns chiral cations with the [NH4I6]5– framework, creating a rigid 3D interpenetrating structure that <strong>suppresses nonradiative decay</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>High PLQY (85.6%) and large glum (-0.049) arise from <strong>organic–inorganic orbital hybridization at the CBM</strong>, enabling efficient self‑trapped exciton emission and robust chirality transfer.</p></div></div>
+  <div class="facts"><span>Double‑locked network</span><span>85.6% PLQY</span><span>glum -0.049</span></div>
+  <div class="term"><b>Term to know</b><span><em>self‑trapped exciton (STE):</em> A localized exciton that relaxes by distorting the lattice, producing broad, high‑yield emission.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Double-Locked Supramolecular Networking for Highly Efficient Circularly Polarized Luminescence in 3D Metal-Free Chiral Perovskite</div>
+    <div class="au">Corresponding: Guankui Long · 14 authors · doi.org/10.1021/jacs.6c24239</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">09 / 26</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Molecular recognition</span><span class="free">Free to read</span><span class="jt big">Chemistry A European J <b>Q1</b></span></div>
+  <h2>Double annulation creates branched BN 3 binding site</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hosei University · Kyoto University · Japan</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">BN sequence extended</div><div style="--c:#56B4E9">BN₃ binding site created</div><div style="--c:#56B4E9">sp²/sp³ switch observed</div></div>
+  <div class="for"><b>For</b> Synthetic and supramolecular chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A Sugasawa‑type double annulation <strong>extends the BN sequence</strong> from Bdan to a branched NBN pattern, embedding a <strong>BN₃ binding unit</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Precise BN‑sequence perturbation <strong>modulates sp²/sp³ interconversion</strong> of the boron center, altering LUMO energy and delocalization, which changes molecular binding behavior.</p></div></div>
+  <div class="facts"><span>BN sequence extended</span><span>BN₃ binding site created</span><span>sp²/sp³ switch observed</span></div>
+  <div class="term"><b>Term to know</b><span><em>heterophenalene:</em> A heterocyclic aromatic compound containing both boron and nitrogen atoms within a fused ring system.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemistry – A European Journal</div><div class="ti">BN‐Sequence Extension of Heterophenalene Analogs via Sugasawa‐Type Double Annulation: Precise Sequence Perturbation Controls Molecular Binding</div>
+    <div class="au">Corresponding: Naoki Komatsu, Kazuyuki Takai · 4 authors · doi.org/10.1002/chem.72013</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">10 / 26</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Self-assembly</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Pyruvate oxidation triggers polygonal peptide hydrogel</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>GITAM University · India</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Pyruvate oxidation</div><div style="--c:#2FC19A">pH‑triggered peptide gel</div><div style="--c:#2FC19A">Polygonal pattern</div></div>
+  <div class="for"><b>For</b> Supramolecular &amp; polymer scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The oxidative decarboxylation of pyruvate <strong>creates a pH signal</strong> that <strong>drives self‑assembly of pH‑sensitive peptides into hydrogels</strong>, showing self‑limiting feedback and moving fronts that form polygonal patterns.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Coupling a chemical reaction to supramolecular assembly provides a minimal system where <strong>reaction kinetics and material morphology mutually regulate each other</strong>, enabling study of emergent spatial patterns without enzymes.</p></div></div>
+  <div class="facts"><span>Pyruvate oxidation</span><span>pH‑triggered peptide gel</span><span>Polygonal pattern</span></div>
+  <div class="term"><b>Term to know</b><span><em>reaction‑coupled self‑assembly:</em> A process where a chemical reaction generates a signal that simultaneously drives the formation of supramolecular structures.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Reaction-Coupled Self-Assembly Drives Polygonal Pattern Formation in Peptide Hydrogels</div>
+    <div class="au">Corresponding: Shibaji Basak · 4 authors · doi.org/10.1021/jacs.6c20922</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">11 / 26</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Self-assembly</span><span class="free">Free to read</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Yb(Lx)3Phen‑R self‑assembles, boosting 1O2 and NIR‑II</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Lanzhou University · Peking University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Yb(Lx)3Phen‑R complex</div><div style="--c:#2FC19A">J‑aggregate nanoparticles</div><div style="--c:#2FC19A">Boosted 1O2 &amp; NIR‑II</div></div>
+  <div class="for"><b>For</b> Supramolecular &amp; photodynamic researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Lx drives singlet‑oxygen production</strong> and <strong>Phen‑R serves as secondary antenna</strong> in the Yb(Lx)3Phen‑R ternary complex, integrating both functions in one coordination sphere.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Integrating photosensitizer and emitter avoids competition</strong> for triplet excitons, and <strong>J‑aggregate nanoparticles lock the triplet state</strong>, extending its lifetime for efficient energy transfer to O2 and Yb3+.</p></div></div>
+  <div class="facts"><span>Yb(Lx)3Phen‑R complex</span><span>J‑aggregate nanoparticles</span><span>Boosted 1O2 &amp; NIR‑II</span></div>
+  <div class="term"><b>Term to know</b><span><em>J‑aggregate:</em> A supramolecular stack of chromophores that aligns head‑to‑tail, giving a narrow red‑shifted absorption band.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Killing Two Birds with One Stone: Supramolecular Assembly Synergistically Enhances 1O2 Generation and NIR-II Luminescence in Yb3+ Complexes</div>
+    <div class="au">Corresponding: Jun‐Long Zhang, Pingru Su, Yu Tang · 9 authors · doi.org/10.1021/jacs.6c11797</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">12 / 26</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="awb" style="--c:#d9a8ff">Mechanism of the day</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Supramolecular polymers</span><span class="free">Free to read</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>Alkyl chain length selects aggregate in Pt(II) polymers</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Münster · Universidad Complutense de Madrid · Germany · Spain</span></div>
+  <div class="tiles"><div style="--c:#F0E442">C2–C6 → Agg1 only</div><div style="--c:#F0E442">C8–C14 → Agg1 + Agg2</div><div style="--c:#F0E442">C16–C18 → Agg3 emerges</div></div>
+  <div class="for"><b>For</b> Supramolecular chemists &amp; polymer scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A series of π‑extended Pt(II) complexes with alkyl chains from C2 to C18 was prepared, revealing that <strong>increasing side‑chain length changes aggregate stability</strong> and <strong>induces new supramolecular pathways</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Side‑chain length tunes the balance between steric and non‑covalent forces, enabling control over hydrogen‑bond reorganization and packing, so <strong>different chain lengths give distinct aggregate morphologies</strong>.</p></div></div>
+  <div class="facts"><span>C2–C6 → Agg1 only</span><span>C8–C14 → Agg1 + Agg2</span><span>C16–C18 → Agg3 emerges</span></div>
+  <div class="term"><b>Term to know</b><span><em>H‑type aggregate:</em> An H‑type aggregate is a face‑to‑face stacking of chromophores leading to blue‑shifted absorption.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Side Chain Length‐Regulated Supramolecular Polymerization</div>
+    <div class="au">Corresponding: Gustavo Fernández · 7 authors · doi.org/10.1002/anie-26-23009</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">13 / 26</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Host–guest chemistry</span><span class="free">Free to read</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>Trans‑M2L2L'2 capsules formed in &gt;80 % yield</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Laboratory for Chemistry and Life Science, Institute of Integrated Research, Institute of Science Tokyo · Kitasato University · Japan</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Trans‑M₂L₂L'₂ capsules</div><div style="--c:#E69F00">&gt;80 % isolated yield</div><div style="--c:#E69F00">Dye uptake with chirality</div></div>
+  <div class="for"><b>For</b> Supramolecular and inorganic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A polyaromatic M₂L₂ tube built from capped Pt(II) hinges and bent bispyridine ligands is treated with nearly identical bispyridine ligands and Ag(I) salts, <strong>producing trans‑M₂L₂L'₂ capsules in &gt;80 % isolated yield</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The trans‑selective heteroleptic capsules combine polyaromatic and amino‑acid/peptide ligands, <strong>enabling dye uptake with emission enhancement and optical chirality induction in water</strong>, offering new host functions for supramolecular chemistry.</p></div></div>
+  <div class="facts"><span>Trans‑M₂L₂L'₂ capsules</span><span>&gt;80 % isolated yield</span><span>Dye uptake with chirality</span></div>
+  <div class="term"><b>Term to know</b><span><em>heteroleptic:</em> A coordination complex containing different types of ligands bound to the same metal center.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">trans ‐Heteroleptic Polyaromatic/Amino Acid or Peptide‐Hybridized Metallocapsules and Their Cavity Features</div>
+    <div class="au">Corresponding: Yuya Tanaka, Michito Yoshizawa · 7 authors · doi.org/10.1002/anie-26-24832</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">14 / 26</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Host–guest chemistry</span><span class="jt big">Org. Lett. <b>Q1</b></span></div>
+  <h2>Macrocycles bind ammonium guests with 7.94 ee</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>National University of Defense Technology · Tianjin Normal University · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">RR′ and SS′ macrocycles</div><div style="--c:#E69F00">35% and 32% yields</div><div style="--c:#E69F00">enantioselectivity 7.94</div></div>
+  <div class="for"><b>For</b> Organic and supramolecular chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A <strong>one‑pot cyclization of two distinct BINOL monomers</strong> produced heterogeneous chiral macrocycles RR′ and SS′ (35% and 32% yields) that bind chiral ammonium guests with <strong>enantioselectivity up to 7.94</strong>; methylated RR′‑OMe gave weaker selectivity, underscoring cavity geometry.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>These results show that <strong>heterogeneous macrocycles can achieve high enantioselective recognition</strong>, and that <strong>cavity geometry critically influences selectivity</strong>, providing design guidance for chiral host–guest systems.</p></div></div>
+  <div class="facts"><span>RR′ and SS′ macrocycles</span><span>35% and 32% yields</span><span>enantioselectivity 7.94</span></div>
+  <div class="term"><b>Term to know</b><span><em>BINOL:</em> 1,1′-bi-2-naphthol, a chiral diol often used as a building block in asymmetric synthesis.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Sy</i>Synthetic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Organic Letters</div><div class="ti">Synthesis of Heterogeneous Chiral Macrocycles for Enantioselective Recognition</div>
+    <div class="au">Corresponding: Chunju Li · 8 authors · doi.org/10.1021/acs.orglett.6c05022</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">15 / 26</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Crystal engineering</span><span class="jt big">J. Org. Chem. <b>Q1</b></span></div>
+  <h2>Mechano‑ and vapochromic pillar[4]arene quinone</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Northeastern University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Mechanochromic response</div><div style="--c:#CC79A7">Vapochromic to aldehydes</div><div style="--c:#CC79A7">Crystal‑structure CT shift</div></div>
+  <div class="for"><b>For</b> Supramolecular &amp; materials chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We created a <strong>dual‑responsive supramolecular material</strong>, dimethoxypillar[4]arene[1]quinone, that shows mechanochromic and vapochromic responses to aliphatic aldehydes; <strong>crystal‑structure rearrangements alter intermolecular charge‑transfer interactions</strong>, causing the color changes.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding how aldehyde vapors induce <strong>specific crystal‑structure changes</strong> that tune <strong>solid‑state charge‑transfer</strong> provides a strategy for designing stimuli‑responsive materials for sensing and capture of volatile organics.</p></div></div>
+  <div class="facts"><span>Mechanochromic response</span><span>Vapochromic to aldehydes</span><span>Crystal‑structure CT shift</span></div>
+  <div class="term"><b>Term to know</b><span><em>vapochromic:</em> Change of color of a solid material upon exposure to vapors of a chemical.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Organic Chemistry</div><div class="ti">Dual-Stimuli-Responsive Dimethoxypillar[4]arene[1]quinone: Mechanochromic and Aliphatic Aldehyde Vapor-Triggered Vapochromic Behaviors</div>
+    <div class="au">Corresponding: Jiong Zhou · 4 authors · doi.org/10.1021/acs.joc.6c02183</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">16 / 26</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Crystal engineering</span><span class="jt big">J. Org. Chem. <b>Q1</b></span></div>
+  <h2>Crown‑ether acridane shifts yellow‑green‑blue stress</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Tokyo Metropolitan Industrial Technology Research Institute · Nagoya University · Japan</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Yellow → green → blue shift</div><div style="--c:#CC79A7">Crown ether on acridane</div><div style="--c:#CC79A7">Folded vs twisted forms</div></div>
+  <div class="for"><b>For</b> Materials chemists &amp; spectroscopists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Introducing a crown ether into an acridane gave fluorenylidene‑acridane derivatives that <strong>change color from yellow to green to blue upon mechanical stimulus</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Color change arises from <strong>folded vs twisted conformations</strong> and altered packing; the crown ether <strong>increases dipole moment</strong>, enhancing intramolecular charge transfer in the twisted form for a darker blue.</p></div></div>
+  <div class="facts"><span>Yellow → green → blue shift</span><span>Crown ether on acridane</span><span>Folded vs twisted forms</span></div>
+  <div class="term"><b>Term to know</b><span><em>Mechanochromism:</em> A material property where mechanical action induces a visible change in color.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Organic Chemistry</div><div class="ti">Synthesis of Fluorenylidene−Acridane Derivatives Exhibiting Color-Gradation Mechanochromism</div>
+    <div class="au">Corresponding: Keisuke Ogumi, Yutaka Matsuo · 4 authors · doi.org/10.1021/acs.joc.6c02011</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">17 / 26</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Self-assembly</span><span class="jt big">J. Phys. Chem. Lett. <b>Q1</b></span></div>
+  <h2>Rigid bridge slows folding and blue‑shifts absorption</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Beijing Institute of Technology · Nantes Université <em>+1</em> · China · France</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Two folding pathways</div><div style="--c:#2FC19A">Slower folding kinetics</div><div style="--c:#2FC19A">Blue‑shifted absorption</div></div>
+  <div class="for"><b>For</b> Inorganic, kinetic &amp; supramolecular chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>MD simulations, Markov state models and quantum calculations <strong>show how bridge rigidity influences folding kinetics and photophysical properties</strong> of Pt-(mPE)5 and Pt-PE metallofoldamers.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>A rigid bridge creates multiple folding pathways, giving <strong>slower folding kinetics</strong> and <strong>blue‑shifted absorption</strong> due to altered terpyridine stacking, informing design of metallofoldamers with tunable spectra.</p></div></div>
+  <div class="facts"><span>Two folding pathways</span><span>Slower folding kinetics</span><span>Blue‑shifted absorption</span></div>
+  <div class="term"><b>Term to know</b><span><em>Markov state model:</em> A statistical model that partitions molecular dynamics trajectories into discrete states to analyze kinetic pathways and rates.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Ki</i>Chemical Kinetics</span><span class="ap"><i>St</i>Structural Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Physical Chemistry Letters</div><div class="ti">Rigidity Modulates Folding Kinetics and Structure–Property Relationships in Dinuclear Pt(II) Metallofoldamers</div>
+    <div class="au">Corresponding: Xiaoyan Zheng · 5 authors · doi.org/10.1021/acs.jpclett.6c03586</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">18 / 26</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Host–guest chemistry</span><span class="jt big">Chemistry A European J <b>Q1</b></span></div>
+  <h2>Light‑and‑Zn²⁺ create fluorescent supramolecular spheres</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Indian Institute of Technology Guwahati · India</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Light‑driven spheres</div><div style="--c:#E69F00">Zn²⁺ binds to spheres</div><div style="--c:#E69F00">Fluorescent catalytic readout</div></div>
+  <div class="for"><b>For</b> Supramolecular and systems chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A photoresponsive spiropyran amphiphile <strong>self‑assembles into suprasomes</strong>, which upon light exposure <strong>form transient spheres that bind Zn²⁺</strong>, converting to planar sheets and activating a fluorescence‑based catalytic signal.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Temporal control mimics cellular signaling, allowing <strong>simultaneous encoding of chemical and time information</strong>. The system demonstrates <strong>dual‑input logic</strong> for catalytic activation and data storage in confined environments.</p></div></div>
+  <div class="facts"><span>Light‑driven spheres</span><span>Zn²⁺ binds to spheres</span><span>Fluorescent catalytic readout</span></div>
+  <div class="term"><b>Term to know</b><span><em>Suprasome:</em> A suprasome is a supramolecular assembly formed by host‑guest interactions of amphiphilic molecules.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Cy</i>Chemical Systems</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemistry – A European Journal</div><div class="ti">Temporally Gated Catalysis via Transient Supramolecular Assembly for Optical Data Recording and Molecular Communication</div>
+    <div class="au">Corresponding: Debasis Manna · 2 authors · doi.org/10.1002/chem.72020</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">19 / 26</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Molecular recognition</span><span class="jt big">J. Phys. Chem. A <b>Q1</b></span></div>
+  <h2>Fluoride induces blue shift in paper‑strip sensor</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Tripura University · Centre National de la Recherche Scientifique · France · India</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Excimer &amp; ESIPT emissions</div><div style="--c:#56B4E9">Anion‑induced ICT in DMF</div><div style="--c:#56B4E9">Paper strip ratiometric sensor</div></div>
+  <div class="for"><b>For</b> Photochemists and sensor developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The pyrene‑based Schiff base <strong>forms excimer and ESIPT emissions</strong> in DCM, and <strong>shows anion‑induced intramolecular charge transfer</strong> in DMF, enabling ratiometric fluorescence sensing.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Coupling fast excimer formation with slower ICT creates a dual‑color response, allowing <strong>ratiometric detection of fluoride and acetate</strong> with visual color change on paper strips.</p></div></div>
+  <div class="facts"><span>Excimer &amp; ESIPT emissions</span><span>Anion‑induced ICT in DMF</span><span>Paper strip ratiometric sensor</span></div>
+  <div class="term"><b>Term to know</b><span><em>Excimer:</em> A dimeric excited‑state complex formed between two identical molecules, often with shifted emission.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Physical Chemistry A</div><div class="ti">Harnessing the Interplay between Excimer and ESIPT Emissions to Construct a Ratiometric Anion Sensor in a Model Schiff Base</div>
+    <div class="au">Corresponding: Gaël Zucchi · 3 authors · doi.org/10.1021/acs.jpca.6c06458</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">20 / 26</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="free">Free to read</span><span class="jt big">Chem. Sci. <b>Q1</b></span></div>
+  <h2>Heteroditopic calixarene‑pyrrole extracts LiCl and NaCl</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Gyeongsang National University · Hunan University <em>+1</em> · South Korea · China</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Calixarene‑pyrrole host</div><div style="--c:#8b97b5">LiCl ion‑pair binding</div><div style="--c:#8b97b5">NaCl extraction</div></div>
+  <div class="for"><b>For</b> Supramolecular chemists &amp; students</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>They designed a heteroditopic calix[4]arene–calix[4]pyrrole receptor that <strong>recognizes LiCl and NaCl ion pairs</strong> and <strong>extracts them under specific conditions</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Selective extraction of alkali metal chlorides is difficult because of ion hydration and lattice energies; this receptor offers a way to <strong>tune ion‑pair binding</strong> and <strong>operate in polar media</strong>.</p></div></div>
+  <div class="facts"><span>Calixarene‑pyrrole host</span><span>LiCl ion‑pair binding</span><span>NaCl extraction</span></div>
+  <div class="term"><b>Term to know</b><span><em>heteroditopic:</em> containing two different binding sites that can simultaneously interact with distinct partners.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Science</div><div class="ti">Condition-Dependent Ion-Pair Recognition and Extraction of LiCl and NaCl by a Heteroditopic Calix[4]arene–Calix[4]pyrrole Receptor</div>
+    <div class="au">Corresponding: Sung Kuk Kim · 8 authors · doi.org/10.1039/d6sc07518e</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">21 / 26</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Host–guest chemistry</span><span class="jt big">Org. Lett. <b>Q1</b></span></div>
+  <h2>H2@C60 reports photoinduced host‑guest reorganization</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Central South University · Yale University · China · USA</span></div>
+  <div class="tiles"><div style="--c:#E69F00">H2@C60 NMR reporter</div><div style="--c:#E69F00">Light‑responsive host</div><div style="--c:#E69F00">Tracks changes over time</div></div>
+  <div class="for"><b>For</b> Supramolecular &amp; photochemistry researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Endohedral H2@C60 <strong>provides an isolated 1H NMR signal</strong> that <strong>tracks irradiation‑induced changes</strong> in an ethynylene‑bridged bis(calix[4]arene)–azobenzene host.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Conventional NMR peaks overlap in host‑guest systems; using H2@C60 <strong>gives a spectroscopically isolated probe</strong>, enabling <strong>real‑time monitoring of photo‑driven reorganization</strong> without interference.</p></div></div>
+  <div class="facts"><span>H2@C60 NMR reporter</span><span>Light‑responsive host</span><span>Tracks changes over time</span></div>
+  <div class="term"><b>Term to know</b><span><em>endohedral:</em> Describing a molecule trapped inside the cavity of another, e.g., H2 inside a C60 fullerene.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Organic Letters</div><div class="ti">Monitoring Time-Dependent Photoinduced Host–Guest Reorganization Using an Endohedral H2@C60 NMR Reporter</div>
+    <div class="au">Corresponding: Manjuan Wang, Hai Xu · 5 authors · doi.org/10.1021/acs.orglett.6c04720</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">22 / 26</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i></div>
+  <div class="meta"><span class="k">20</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="free">Free to read</span><span class="jt big">Chemistry A European J <b>Q1</b></span></div>
+  <h2>Backbone Engineering of the Feedback of Reaction–Assembly in Peptides</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Brandeis University · University of Alabama at Birmingham · USA</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Chemistry A European J</div><div style="--c:#8b97b5">USA</div><div style="--c:#8b97b5">Free to read</div></div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p></p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p></p></div></div>
+  <div class="facts"><span>Chemistry A European J</span><span>USA</span><span>Free to read</span></div>
+  
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemistry – A European Journal</div><div class="ti">Backbone Engineering of the Feedback of Reaction–Assembly in Peptides</div>
+    <div class="au">Corresponding: Fengbin Wang, Bing Xu · 8 authors · doi.org/10.1002/chem.72014</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">23 / 26</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/2</div>
+  <h2>40 institutions · 10 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>5 papers · 9 inst.</span></span><span class="ic"><b>Lanzhou University</b><i style="color:#2FC19A">06</i><i style="color:#2FC19A">09</i></span><span class="ic"><b>Nankai University</b><i style="color:#56B4E9">02</i><i style="color:#2FC19A">06</i></span><span class="ic"><b>Baotou Research Institute of Rare Earths</b><i style="color:#2FC19A">09</i></span><span class="ic"><b>National Center for Nanoscience and Technology</b><i style="color:#2FC19A">06</i></span><span class="ic"><b>National University of Defense Technology</b><i style="color:#E69F00">12</i></span><span class="ic"><b>Northeastern University</b><i style="color:#CC79A7">13</i></span><span class="ic"><b>Peking University</b><i style="color:#2FC19A">09</i></span><span class="ic"><b>Tianjin Normal University</b><i style="color:#E69F00">12</i></span><span class="ic"><b>University of Chinese Academy of Sciences</b><i style="color:#2FC19A">06</i></span></div><div class="tcb"><span class="tcn">Japan <span>4 papers · 8 inst.</span></span><span class="ic"><b>Hosei University</b><i style="color:#56B4E9">07</i></span><span class="ic"><b>Kitasato University</b><i style="color:#E69F00">11</i></span><span class="ic"><b>Kyoto University</b><i style="color:#56B4E9">07</i></span><span class="ic"><b>Laboratory for Chemistry and Life Science, Institute of Integrated Research, Institute of Science Tokyo</b><i style="color:#E69F00">11</i></span><span class="ic"><b>Nagoya University</b><i style="color:#CC79A7">14</i></span><span class="ic"><b>RIKEN Center for Emergent Matter Science</b><i style="color:#F0E442">05</i></span><span class="ic"><b>The University of Tokyo</b><i style="color:#F0E442">05</i></span><span class="ic"><b>Tokyo Metropolitan Industrial Technology Research Institute</b><i style="color:#CC79A7">14</i></span></div><div class="tcb"><span class="tcn">India <span>2 papers · 2 inst.</span></span><span class="ic"><b>GITAM University</b><i style="color:#2FC19A">08</i></span><span class="ic"><b>Indian Institute of Technology Guwahati</b><i style="color:#E69F00">16</i></span></div><div class="tcb"><span class="tcn">UK · China <span>1 paper · 2 inst.</span></span><span class="ic"><b>Southern University of Science and Technology</b><i style="color:#F0E442">01</i></span><span class="ic"><b>University of Leeds</b><i style="color:#F0E442">01</i></span></div><div class="tcb"><span class="tcn">Russia <span>1 paper · 4 inst.</span></span><span class="ic"><b>Nikolaev Institute of Inorganic Chemistry</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>NS Kurnakova Institute of General and Inorganic Chemistry</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Russian Academy of Sciences</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>St Petersburg University</b><i style="color:#CC79A7">03</i></span></div><div class="tcb"><span class="tcn">South Korea <span>1 paper · 1 inst.</span></span><span class="ic"><b>University of Ulsan</b><i style="color:#E69F00">04</i></span></div><div class="tcb"><span class="tcn">Germany · Spain <span>1 paper · 2 inst.</span></span><span class="ic"><b>Universidad Complutense de Madrid</b><i style="color:#F0E442">10</i></span><span class="ic"><b>University of Münster</b><i style="color:#F0E442">10</i></span></div><div class="tcb"><span class="tcn">China · France <span>1 paper · 3 inst.</span></span><span class="ic"><b>Beijing Institute of Technology</b><i style="color:#2FC19A">15</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">24 / 26</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/2</div>
+  <h2>40 institutions · 10 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China · France <i>continued</i> <span>1 paper · 3 inst.</span></span><span class="ic"><b>Institut Universitaire de France</b><i style="color:#2FC19A">15</i></span><span class="ic"><b>Nantes Université</b><i style="color:#2FC19A">15</i></span></div><div class="tcb"><span class="tcn">France · India <span>1 paper · 2 inst.</span></span><span class="ic"><b>Centre National de la Recherche Scientifique</b><i style="color:#56B4E9">17</i></span><span class="ic"><b>Tripura University</b><i style="color:#56B4E9">17</i></span></div><div class="tcb"><span class="tcn">South Korea · China <span>1 paper · 3 inst.</span></span><span class="ic"><b>Gyeongsang National University</b><i style="color:#8b97b5">18</i></span><span class="ic"><b>Hunan University</b><i style="color:#8b97b5">18</i></span><span class="ic"><b>The University of Texas at Austin</b><i style="color:#8b97b5">18</i></span></div><div class="tcb"><span class="tcn">China · USA <span>1 paper · 2 inst.</span></span><span class="ic"><b>Central South University</b><i style="color:#E69F00">19</i></span><span class="ic"><b>Yale University</b><i style="color:#E69F00">19</i></span></div><div class="tcb"><span class="tcn">USA <span>1 paper · 2 inst.</span></span><span class="ic"><b>Brandeis University</b><i style="color:#8b97b5">20</i></span><span class="ic"><b>University of Alabama at Birmingham</b><i style="color:#8b97b5">20</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">25 / 26</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 20 papers, with clickable links: <span class="u">chemisters.com/supramolecular-chemistry/2026-12-18</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="on">Su</i></div>
+    <div><b>Not quite supramolecular chemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Su · Supramolecular Chemistry</div><div class="num">26 / 26</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function fit(){
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>

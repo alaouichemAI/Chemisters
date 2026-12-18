@@ -1,0 +1,1104 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Green Chemistry · 50 new Q1 papers · Fri, 18 Dec 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#f27d91;--a2:#f0b989;--tile:#2e1c12;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='120'><path d='M10 0c40 30 40 30 0 60s-40 30 0 60M50 0c-40 30-40 30 0 60s40 30 0 60' stroke='%23f27d91' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/60px 120px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Gr</div><div class="eyebrow">Chemisters Daily<br>Fri, 18 Dec 2026</div></div>
+    <h1>50 new green chemistry papers today.</h1>
+    
+    <div class="stats"><div><b>50</b><span>new papers</span></div><div><b>3</b><span>driven by visible light</span></div><div><b>18</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#56B4E9"><div class="t3n">01</div><div class="t3t">Barium hydride hydrogenates nitriles to amines</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>J. Am. Chem. Soc.</div></div><div class="t3" style="--b:#F0E442"><div class="t3n">02</div><div class="t3t">Phenols polymerize in microdroplets</div><div class="t3j"><i class="dot" style="background:#F0E442"></i>J. Am. Chem. Soc.</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">03</div><div class="t3t">Ball‑milling organoboron amide coupling</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Angew Chem Int Ed</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#CC79A7"></i><span class="ix">04</span><span class="t">Spider silk membranes for antibody capture</span><span class="fr">FREE</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">05</span><span class="t">Asymmetric plasma‑electrocatalytic N₂ fixation</span><span class="fr">FREE</span><span class="jt">Green Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">06</span><span class="t">Lignin nanoparticles reinforce bio-rubber</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">07</span><span class="t">rAP‑Kolbe coupling of biomass acids</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">08</span><span class="t">Biphasic absorbent boosts CO2 capture</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">09</span><span class="t">Humification of aquaculture sediment</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">10</span><span class="t">DMAc replaces DMF in perovskite cells</span><span class="fr">FREE</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">11</span><span class="t">CO2‑derived supramolecular plastic</span><span class="jt">Science</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">12</span><span class="t">Hidden motifs lower PMMA depolymerization T</span><span class="jt">ACS Macro Lett.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">13</span><span class="t">Hair waste to robust adsorbent</span><span class="jt">ACS Sustain. Chem. Eng.</span></li></ol><div class="more">+ 37 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Safer solvents <b>10</b></span><span><i class="dot" style="background:#56B4E9"></i>Catalysis <b>7</b></span><span><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks <b>15</b></span><span><i class="dot" style="background:#F0E442"></i>Energy efficiency <b>10</b></span><span><i class="dot" style="background:#CC79A7"></i>Design for degradation <b>2</b></span><span><i class="dot" style="background:#FF7A3D"></i>Green metrics <b>2</b></span><span><i class="dot" style="background:#3D9BE0"></i>Safer chemicals <b>2</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>2</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe">Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">01 / 59</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#E69F00"></i><span class="ix">14</span><span class="t">Redox control of metals in NMC leachates</span><span class="jt">Journal of Power Sources</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">15</span><span class="t">Ellagic acid resin makes H2O2 photochemically</span><span class="jt">Applied Catalysis B: Environment and Energy</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">16</span><span class="t">Air → ammonia, nitrate, H2O2 via electrolysis</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">17</span><span class="t">Bio‑based epoxy with sequential curing</span><span class="fr">FREE</span><span class="jt">J. Mater. Chem. A</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">18</span><span class="t">Oxygen-initiated RAFT in ionic liquids</span><span class="jt">Macromolecules</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">19</span><span class="t">CO2‑responsive PE via amine grafting</span><span class="jt">Macromolecules</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">20</span><span class="t">Green solvothermal delamination of PV modules</span><span class="jt">Green Chem.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">21</span><span class="t">B-F doped Co catalyst for ORR</span><span class="jt">Green Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">22</span><span class="t">Formate electrosynthesis via Si-modified…</span><span class="fr">FREE</span><span class="jt">Green Chem.</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">23</span><span class="t">Azaarene–coumarins via mechanoredox milling</span><span class="fr">FREE</span><span class="jt">Green Chem.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">24</span><span class="t">Benchmarking compute environmental impact</span><span class="fr">FREE</span><span class="jt">Green Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">25</span><span class="t">Solar dehydrogenation of ethanol</span><span class="fr">FREE</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">26</span><span class="t">Magnetic aggregates steer cement flow</span><span class="fr">FREE</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">27</span><span class="t">Anodic electrolysis recovers Cd and Te</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">28</span><span class="t">Acetone/formic acid pretreatment of corn stover</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">29</span><span class="t">ML predicts CO2 uptake of Mg sorbents</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">30</span><span class="t">Channel orientation boosts graphitization</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">31</span><span class="t">Air-stable donors convert SO2 to sulfates</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">32</span><span class="t">Biomass refinery GHG attribution framework</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">33</span><span class="t">Amine pretreatment aids lignin-first biorefinery</span><span class="jt">ChemSusChem</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">02 / 59</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#2FC19A"></i><span class="ix">34</span><span class="t">Sulfur-rich carbon nanomesh for K-ion anodes</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">35</span><span class="t">Mechanochemical nitro → aniline reduction</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">36</span><span class="t">Ammonia marine engine NOx cut via SNCR</span><span class="jt">Environ. Sci. Technol.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">37</span><span class="t">Humic‑mediated removal of antibiotics &amp; Cr(VI)</span><span class="jt">Water Research</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">38</span><span class="t">Ethenesulfonyl fluoride as radical copolymer…</span><span class="jt">Polym. Chem.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">39</span><span class="t">Defect‑engineered NiCo hexacyanoferrate for…</span><span class="jt">Journal of Power Sources</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">40</span><span class="t">Fluorinated poly(propylene imine) antibacterial</span><span class="jt">Polym. Chem.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">41</span><span class="t">Zn–La modified Cu/Al2O3 makes acetonitrile</span><span class="fr">FREE</span><span class="jt">Green Chem.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">42</span><span class="t">Simple membrane process for macrocyclic musks</span><span class="jt">Green Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">43</span><span class="t">Enzymatic synthesis of ketone oligomers</span><span class="fr">FREE</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">44</span><span class="t">DES-driven ether bond cleavage in lignin</span><span class="fr">FREE</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">45</span><span class="t">Bioretention drives denitrification cuts methane</span><span class="jt">Water Research</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">46</span><span class="t">Biosurfactant NADES extracts Lycium polyphenols</span><span class="jt">Food Chemistry</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">47</span><span class="t">HMF oxidation via thermal, electro, photo</span><span class="jt">Catal. Sci. Technol.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">48</span><span class="t">Solar interfacial desalination overview</span><span class="fr">FREE</span><span class="jt">Chem. Sci.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">49</span><span class="t">Bio-solvents for imprinted SPME fibers</span><span class="jt">Analytica Chimica Acta</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">50</span><span class="t">Heparin production routes compared by LCA</span><span class="jt">Green Chem.</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">03 / 59</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">50 papers from Q1 journals today, one slide each. Stand-out: Barium hydride hydrogenates nitriles to amines.</p>
+  <div class="bar"><div style="flex:10;background:#E69F00"><span>10</span></div><div style="flex:7;background:#56B4E9"><span>7</span></div><div style="flex:15;background:#2FC19A"><span>15</span></div><div style="flex:10;background:#F0E442"><span>10</span></div><div style="flex:2;background:#CC79A7"><span>2</span></div><div style="flex:2;background:#FF7A3D"><span>2</span></div><div style="flex:2;background:#3D9BE0"><span>2</span></div><div style="flex:2;background:#8b97b5"><span>2</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Safer solvents <b>10</b></span><span><i class="dot" style="background:#56B4E9"></i>Catalysis <b>7</b></span><span><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks <b>15</b></span><span><i class="dot" style="background:#F0E442"></i>Energy efficiency <b>10</b></span><span><i class="dot" style="background:#CC79A7"></i>Design for degradation <b>2</b></span><span><i class="dot" style="background:#FF7A3D"></i>Green metrics <b>2</b></span><span><i class="dot" style="background:#3D9BE0"></i>Safer chemicals <b>2</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>2</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ff8a7a"><div class="awl">Breakthrough</div><div class="awt">Spider silk membranes for antibody capture</div><div class="aws">slide 08 →</div></div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Barium hydride hydrogenates nitriles to amines</div><div class="aws">slide 05 →</div></div><div class="aw" style="--c:#d9a8ff"><div class="awl">Mechanism</div><div class="awt">Hidden motifs lower PMMA depolymerization T</div><div class="aws">slide 16 →</div></div><div class="awn">No record today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">04 / 59</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:1;background:#56B4E9"></i><i style="flex:49;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Barium hydride gives &gt;95% primary amines from nitriles</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chinese Academy of Sciences · University of Chinese Academy of Sciences <em>+2</em> · China · Japan</span></div>
+  <div class="scheme vis" data-check="{&quot;keeps&quot;:&quot;*C&quot;,&quot;hl&quot;:&quot;[#7]-[H]&quot;,&quot;color&quot;:&quot;#56B4E9&quot;}"><div class="row"><div class="mol" data-m="{&quot;smi&quot;:&quot;*C#N&quot;}"></div><div class="op">+</div><div class="reagent">H2</div>
+      <div class="arrow"><div class="cond">hydrogenation</div><svg viewBox="0 0 160 24" width="150" height="24"><line x1="2" y1="12" x2="146" y2="12" stroke="#1b2440" stroke-width="3"/><path d="M146 4 L158 12 L146 20Z" fill="#1b2440"/></svg></div>
+      <div class="prod"><div class="mol" data-m="{&quot;smi&quot;:&quot;*CN&quot;}"></div></div></div><div class="change"><i style="background:#56B4E9"></i>C≡N → CH2NH2</div></div><template class="fb"><div class="tiles"><div style="--c:#56B4E9">Barium hydride catalyst</div><div style="--c:#56B4E9">No external additives</div><div style="--c:#56B4E9">&gt;95% primary amine yield</div></div></template>
+  <div class="for"><b>For</b> Catalysis researchers &amp; synthetic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>An s‑block barium hydride <strong>catalyzes selective hydrogenation of nitriles</strong> without external additives, forming <strong>primary amines with yields &gt;95 %</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The ionic barium hydride surface interacts mainly via electrostatic forces and modest H2 activation, which <strong>regulates adsorption hierarchy</strong> and <strong>suppresses side reactions</strong>, enabling high selectivity for primary amines.</p></div></div>
+  <div class="facts"><span>Barium hydride catalyst</span><span>No external additives</span><span>&gt;95% primary amine yield</span></div>
+  <div class="term"><b>Term to know</b><span><em>Mechanochemical treatment:</em> Using mechanical force (e.g., grinding) to induce chemical reactions without solvents.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Metal Hydrides Catalyze Nitrile Hydrogenation to Primary Amines Without External Additives</div>
+    <div class="au">Corresponding: Qianru Wang, Ping Chen · 11 authors · doi.org/10.1021/jacs.6c17302</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">05 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:2;background:#F0E442"></i><i style="flex:48;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Catalyst‑free polymerization of phenols in microdroplets</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Tsinghua University · Ocean University of China <em>+4</em> · China · Italy</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Catalyst‑free polymer</div><div style="--c:#F0E442">Works for diverse phenols</div><div style="--c:#F0E442">J. Am. Chem. Soc.</div></div>
+  <div class="for"><b>For</b> Environmental chemists &amp; water treatment…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>They showed that irradiated microdroplets <strong>convert phenolic pollutants into polymers without catalyst or oxidant</strong>, achieving <strong>decontamination rates one to two orders of magnitude faster than bulk water</strong> via photo‑induced radical coupling.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Microdroplet air–water interfaces act as <strong>reactive hotspots</strong> that spontaneously <strong>eliminate phenolic micropollutants</strong> through interfacial polymerization, offering a sustainable, catalyst‑free water purification route.</p></div></div>
+  <div class="facts"><span>Catalyst‑free polymer</span><span>Works for diverse phenols</span><span>J. Am. Chem. Soc.</span></div>
+  <div class="term"><b>Term to know</b><span><em>interfacial electric field:</em> Electric field at the air–water interface influencing molecular orientation and orbital energies.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Microdroplets Drive Micropollutant Self-Purification via Catalyst-Free Interfacial Polymerization</div>
+    <div class="au">Corresponding: Longgang Chu, Cheng Gu · 9 authors · doi.org/10.1021/jacs.6c21633</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">06 / 59</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:3;background:#56B4E9"></i><i style="flex:47;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>Ball‐Milling‐Accelerated Catalytic Amide Coupling Betwe</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hokkaido University · Institute for Chemical Reaction Design and Discovery · Japan</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Ball‑milling speeds amide</div><div style="--c:#56B4E9">No stoichiometric reagents</div><div style="--c:#56B4E9">Angew Chem Int Ed</div></div>
+  <div class="for"><b>For</b> Synthetic and green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Organoboron catalysis <strong>accelerates amide coupling</strong> under ball‑milling, enabling <strong>formation of diverse amides within an hour at room temperature</strong> without stoichiometric reagents or metal catalysts.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Mechanochemical activation <strong>removes the need for heating or bases</strong>, simplifying amidation and improving sustainability. The <strong>metal‑free organoboron system</strong> broadens scope for green synthesis of pharmaceuticals.</p></div></div>
+  <div class="facts"><span>Ball‑milling speeds amide</span><span>No stoichiometric reagents</span><span>Angew Chem Int Ed</span></div>
+  <div class="term"><b>Term to know</b><span><em>Organoboron catalysis:</em> Use of boron‑containing compounds as catalysts to promote bond formation without metal involvement.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Sy</i>Synthetic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Ball‐Milling‐Accelerated Catalytic Amide Coupling Between Carboxylic Acids and Amines</div>
+    <div class="au">Corresponding: Koji Kubota, Hajime Ito · 3 authors · doi.org/10.1002/anie.8546960</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">07 / 59</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:4;background:#CC79A7"></i><i style="flex:46;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="awb" style="--c:#ff8a7a">Breakthrough of the day</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Design for degradation</span><span class="free">Free to read</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Spider silk membranes bind and release antibodies</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Unidade em Ciências Biomoleculares Aplicadas · Universidade Nova de Lisboa <em>+4</em> · Portugal · Austria</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Spider silk membrane</div><div style="--c:#CC79A7">Protein A click chemistry</div><div style="--c:#CC79A7">Alkaline dissolution</div></div>
+  <div class="for"><b>For</b> Bioprocess engineers &amp; polymer chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Engineered recombinant spider silk into nonwoven membranes <strong>functionalized via copper‑free click chemistry</strong> and <strong>via a Protein A fusion</strong> to capture antibodies.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Provides a scalable, biodegradable membrane that <strong>captures antibodies efficiently</strong> while allowing <strong>simple alkaline dissolution</strong>, offering a circular alternative to conventional chromatography.</p></div></div>
+  <div class="facts"><span>Spider silk membrane</span><span>Protein A click chemistry</span><span>Alkaline dissolution</span></div>
+  <div class="term"><b>Term to know</b><span><em>non-canonical amino acid:</em> an amino acid not among the 20 standard residues, introduced genetically to provide new reactive handles.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Ev</i>Environmental Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Engineered Spider Silk Nonwoven Membranes for Sustainable Bioseparations</div>
+    <div class="au">Corresponding: Ana Cecília A. Roque · 15 authors · doi.org/10.1002/adfm.80366</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">08 / 59</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:5;background:#56B4E9"></i><i style="flex:45;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="free">Free to read</span><span class="jt big">Green Chem. <b>Q1</b></span></div>
+  <h2>Plasma‑electrocatalyst fixes N₂ into tunable products</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Green Chemistry</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Plasma‑electrocatalytic N₂</div><div style="--c:#56B4E9">Asymmetric N‑products</div><div style="--c:#56B4E9">Tunable selectivity</div></div>
+  <div class="for"><b>For</b> Catalysis &amp; sustainability chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>An asymmetric plasma‑driven electrocatalyst <strong>converts N₂ directly into nitrogen‑containing products</strong>, and the system <strong>allows product selectivity to be tuned</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Electrified, modular nitrogen fixation offers <strong>decentralized production</strong> that reduces reliance on fossil‑based processes and improves supply‑chain resilience for remote or on‑demand applications.</p></div></div>
+  <div class="facts"><span>Plasma‑electrocatalytic N₂</span><span>Asymmetric N‑products</span><span>Tunable selectivity</span></div>
+  <div class="term"><b>Term to know</b><span><em>plasma electrocatalysis:</em> Use of nonthermal plasma to activate a catalyst for electrochemical reactions, enabling reactions at lower temperatures.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Green Chemistry</div><div class="ti">Integrated asymmetric plasma-electrocatalyst nitrogen fixation with tunable nitrogen products</div>
+    <div class="au">Corresponding: R. Mohan Sankaran · 4 authors · doi.org/10.1039/d6gc04145k</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">09 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:6;background:#2FC19A"></i><i style="flex:44;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>30 phr LNPs give 8.44× tensile strength boost</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>South China University of Technology · Beijing Technology and Business University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">30 phr LNPs used</div><div style="--c:#2FC19A">8.44× tensile strength</div><div style="--c:#2FC19A">298× lower crack growth</div></div>
+  <div class="for"><b>For</b> Polymer chemists &amp; green scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Self‑assembled lignin nanoparticles</strong> were mixed with itaconate rubber latex via electrostatic repulsion and cation‑mediated coprecipitation to form <strong>uniformly dispersed nanocomposites</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Efficient stress transfer</strong> from uniformly dispersed LNPs <strong>dramatically increases tensile strength</strong> and fatigue resistance, enabling renewable filler use in high‑performance elastomers.</p></div></div>
+  <div class="facts"><span>30 phr LNPs used</span><span>8.44× tensile strength</span><span>298× lower crack growth</span></div>
+  <div class="term"><b>Term to know</b><span><em>Cohesive-energy density:</em> Measure of a material’s internal energy per volume that resists deformation, indicating its ability to transfer stress.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Cc</i>Sustainable Materials &amp; Circular Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Self-Assembled Lignin Nanoparticles for Tough, Fatigue-Resistant Bio-Based Elastomers: Nanodispersion and Reinforcement Mechanism</div>
+    <div class="au">Corresponding: Zhiyu Zhang, Baochun Guo · 7 authors · doi.org/10.1021/acssuschemeng.6c11847</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">10 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:7;background:#2FC19A"></i><i style="flex:43;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Octane‑2,7‑dione (83 %) &amp; dimethyl sebacate (82 %)</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Delaware · USA</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">rAP‑Kolbe coupling</div><div style="--c:#2FC19A">83 % octane‑2,7‑dione</div><div style="--c:#2FC19A">82 % dimethyl sebacate</div></div>
+  <div class="for"><b>For</b> Electrochemists &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We optimized <strong>rapid alternating polarity (rAP) Kolbe coupling</strong> on reticulated vitreous carbon electrodes, converting levulinic acid to octane‑2,7‑dione (83 % yield) and monomethyl adipate to dimethyl sebacate (82 % yield).</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach gives <strong>high, comparable yields</strong> for distinct biomass‑derived substrates, surpassing platinum‑based direct‑current systems, and defines an <strong>operating window</strong> that avoids electrode degradation, supporting scalable renewable chemical production.</p></div></div>
+  <div class="facts"><span>rAP‑Kolbe coupling</span><span>83 % octane‑2,7‑dione</span><span>82 % dimethyl sebacate</span></div>
+  <div class="term"><b>Term to know</b><span><em>Kolbe coupling:</em> Electrochemical decarboxylative dimerization of carboxylates forming C–C bonds.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Rapid Alternating Polarity Kolbe Coupling for Renewable Chemical Production</div>
+    <div class="au">Corresponding: Raúl F. Lobo · 5 authors · doi.org/10.1021/acssuschemeng.6c08132</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">11 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:8;background:#F0E442"></i><i style="flex:42;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Biphasic DETA/PnB/H2O absorbent 4.4 mol kg⁻¹ CO2</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanjing Forestry University · Jiangsu Police Officer College · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">4.4 mol kg⁻¹ CO₂ loading</div><div style="--c:#F0E442">52 % mass‑transfer boost</div><div style="--c:#F0E442">1.54 GJ t⁻¹ regen duty</div></div>
+  <div class="for"><b>For</b> CO2 capture researchers &amp; engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A persistently biphasic DETA‑PnB‑H₂O absorbent <strong>decouples CO₂ diffusion from chemical fixation</strong>, keeping macroscopic phase stability before and after capture.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Separating fast physical diffusion in low‑viscosity upper phase from chemical conversion in polar lower phase <strong>enhances mass‑transfer by 52 % and cuts regeneration energy to 1.54 GJ t⁻¹ CO₂</strong>.</p></div></div>
+  <div class="facts"><span>4.4 mol kg⁻¹ CO₂ loading</span><span>52 % mass‑transfer boost</span><span>1.54 GJ t⁻¹ regen duty</span></div>
+  <div class="term"><b>Term to know</b><span><em>biphasic absorbent:</em> An absorbent consisting of two immiscible liquid phases that remain separate during gas capture.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Synergy of Physical Dissolution and Chemical Fixation in Stable Biphasic Absorbents for Efficient CO2 Capture</div>
+    <div class="au">Corresponding: Meisi Chen · 7 authors · doi.org/10.1021/acssuschemeng.6c13213</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">12 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:9;background:#2FC19A"></i><i style="flex:41;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Humified sediment gives 48.8 mg/g fulvic-like acid</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Donghua University · Shanghai Institute of Pollution Control and Ecological Security <em>+3</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">48.8 mg/g fulvic acid</div><div style="--c:#2FC19A">Honeycomb slow‑release</div><div style="--c:#2FC19A">85.7% urea release (45 d)</div></div>
+  <div class="for"><b>For</b> Agronomists and sustainability chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Using endogenous Fe²⁺, a Fenton‑like humification with 4 wt % urea‑hydrogen‑peroxide for 45 min <strong>converted fresh‑water aquaculture sediment into a fulvic‑like acid‑rich product (HFAS)</strong>, <strong>raising FLA to 48.8 mg g⁻¹</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The honeycomb slow‑release fertilizer <strong>delivers urea and fulvic‑like acid over 45 days</strong>, enhancing soil microbes and markedly boosting water‑spinach and lettuce yields, demonstrating a sustainable route for high‑value use of aquaculture sediment.</p></div></div>
+  <div class="facts"><span>48.8 mg/g fulvic acid</span><span>Honeycomb slow‑release</span><span>85.7% urea release (45 d)</span></div>
+  <div class="term"><b>Term to know</b><span><em>Fenton-like humification:</em> A process similar to the Fenton reaction where hydroxyl radicals oxidize organic matter, here applied to convert sediments into humic substances.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Ap</i>Applied Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Rapid Humification of Freshwater Aquaculture Sediments for Fabricating Fulvic-like Acid Honeycomb Fertilizer</div>
+    <div class="au">Corresponding: Dongqing Cai · 12 authors · doi.org/10.1021/acssuschemeng.6c11509</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">13 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:10;background:#E69F00"></i><i style="flex:40;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="free">Free to read</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>Higher fill factor and stability with DMAc</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hebrew University of Jerusalem · Chinese Academy of Sciences <em>+1</em> · China · Israel</span></div>
+  <div class="tiles"><div style="--c:#E69F00">DMAc replaces DMF</div><div style="--c:#E69F00">Higher fill factor (81%)</div><div style="--c:#E69F00">70‑day stability</div></div>
+  <div class="for"><b>For</b> Perovskite researchers &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Replaced DMF with DMAc <strong>one‑to‑one</strong> in the 4:1 amide:DMSO precursor, <strong>preserving the black α‑phase</strong>, bandgap and grain morphology while improving device performance.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Weaker solvent coordination</strong> reduces defect formation, leading to longer carrier lifetimes, <strong>higher fill factor</strong> and better stability, supporting safer, sustainable perovskite manufacturing.</p></div></div>
+  <div class="facts"><span>DMAc replaces DMF</span><span>Higher fill factor (81%)</span><span>70‑day stability</span></div>
+  <div class="term"><b>Term to know</b><span><em>fill factor:</em> Fill factor is the ratio of maximum power to the product of open‑circuit voltage and short‑circuit current.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Toward Safer Processing: N , N ‐Dimethylacetamide as a Sustainable Alternative to N , N ‐Dimethylformamide in Perovskite Solar Cells</div>
+    <div class="au">Corresponding: Lioz Etgar · 6 authors · doi.org/10.1002/cssc.71311</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">14 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:11;background:#2FC19A"></i><i style="flex:39;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">Science <b>Q1</b></span></div>
+  <h2>Supramolecular plastic made from captured CO2</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>RIKEN Center for Emergent Matter Science · The University of Tokyo · Japan</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">CO2 captured as carbamate</div><div style="--c:#2FC19A">Fast ionic polymerization</div><div style="--c:#2FC19A">Impact‑stiffening plastic</div></div>
+  <div class="for"><b>For</b> Supramolecular, green, and polymer chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A mixture of multitopic amines and guanidines <strong>captures pure CO₂</strong> and <strong>forms a salt‑bridged guanidinium carbamate supramolecular polymer</strong> within seconds at ambient temperature.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>It provides a fast, ambient‑temperature route to recyclable plastics from air‑derived CO₂, <strong>avoiding covalent polymerization</strong> and enabling tunable thermoplastics, one showing <strong>anomalous impact‑stiffening</strong>.</p></div></div>
+  <div class="facts"><span>CO2 captured as carbamate</span><span>Fast ionic polymerization</span><span>Impact‑stiffening plastic</span></div>
+  <div class="term"><b>Term to know</b><span><em>guanidinium carbamate:</em> An ionic adduct where a guanidinium cation pairs with a carbamate anion formed from CO₂ capture.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Su</i>Supramolecular Chemistry</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Science</div><div class="ti">Supramolecular plastics from carbon dioxide</div>
+    <div class="au">Corresponding: Takuzo Aida · 7 authors · doi.org/10.1126/science.aeg3072</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">15 / 59</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:12;background:#CC79A7"></i><i style="flex:38;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="awb" style="--c:#d9a8ff">Mechanism of the day</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Design for degradation</span><span class="jt big">ACS Macro Lett. <b>Q1</b></span></div>
+  <h2>CCTP PMMA depolymerizes 23 °C lower than RAFT analog</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Kyoto Institute of Technology · Murata (Japan) · Japan</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">23 °C lower Tmax</div><div style="--c:#CC79A7">ω‑vinylidene enables low‑T</div><div style="--c:#CC79A7">Benzyl‑thiol caps suppress</div></div>
+  <div class="for"><b>For</b> Polymer chemists &amp; recycling researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>CCTP‑derived PMMA‑VD <strong>depolymerizes 23 °C lower</strong> than RAFT analog, and <strong>ω‑vinylidene termini enable low‑temperature mass loss</strong>, which is suppressed by benzyl‑thiol capping.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>hidden branching motifs</strong> act as internal triggers that lower the energy barrier for <strong>chain‑end‑gated unzipping</strong>, offering a design handle for more energy‑efficient polymer recycling.</p></div></div>
+  <div class="facts"><span>23 °C lower Tmax</span><span>ω‑vinylidene enables low‑T</span><span>Benzyl‑thiol caps suppress</span></div>
+  <div class="term"><b>Term to know</b><span><em>catalytic chain transfer…:</em> A polymerization method where a chain transfer agent reversibly caps growing chains, yielding polymers with vinyl end groups.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Rx</i>Chemical Structure &amp; Reactivity</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Macro Letters</div><div class="ti">Not Just the Chain End: Hidden Branching Motifs Promote Low-Temperature Depolymerization of CCTP-Derived PMMA</div>
+    <div class="au">Corresponding: Jin Motoyanagi, Masahiko Minoda · 3 authors · doi.org/10.1021/acsmacrolett.6c00591</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">16 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:13;background:#2FC19A"></i><i style="flex:37;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Robotic bleaching &amp; TA make adsorbent 33.6 mg g⁻¹ Pb²⁺</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Ajou University · Kyungpook National University <em>+2</em> · South Korea</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Bleached hair sulfonated</div><div style="--c:#2FC19A">TA coating 9.7× tenacity</div><div style="--c:#2FC19A">Pb2+ uptake 33.6 mg/g</div></div>
+  <div class="for"><b>For</b> Materials &amp; environmental chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Bleaching creates <strong>hydrophilic sulfonate groups</strong>, and tannic acid coating <strong>binds fibers, raising tenacity 9.7‑fold</strong>, yielding a stable lead‑adsorbing material.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Transforming abundant hair waste into a <strong>mechanically robust</strong>, recyclable adsorbent supports the <strong>circular economy</strong> and offers an inexpensive, low‑impact option for heavy‑metal water remediation.</p></div></div>
+  <div class="facts"><span>Bleached hair sulfonated</span><span>TA coating 9.7× tenacity</span><span>Pb2+ uptake 33.6 mg/g</span></div>
+  <div class="term"><b>Term to know</b><span><em>Young’s modulus:</em> Young’s modulus: measure of material stiffness, stress divided by strain.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ao</i>Autonomous Chemistry</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Ap</i>Applied Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Robotic Upcycling of Hair Waste into Hydrodynamically Stable Biosorbents</div>
+    <div class="au">Corresponding: Kyueui Lee, Junpyo Kwon · 11 authors · doi.org/10.1021/acssuschemeng.6c10359</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">17 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:14;background:#E69F00"></i><i style="flex:36;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>Electrochemical redox program tunes metal speciation in NMC leachates</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shanxi University · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Current-programmed control</div><div style="--c:#E69F00">Metal redox tuned</div><div style="--c:#E69F00">NADES solvent used</div></div>
+  <div class="for"><b>For</b> Battery recycling researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Applied a <strong>current‑programmed electrochemical method</strong> to control the oxidation state of metals extracted from NMC cathodes, using <strong>natural deep eutectic solvents</strong> as the medium.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Provides a <strong>tunable, potentially greener approach</strong> to recover and reprocess valuable metals from battery waste, reducing reliance on harsh acids and enabling <strong>selective redox adjustments</strong>.</p></div></div>
+  <div class="facts"><span>Current-programmed control</span><span>Metal redox tuned</span><span>NADES solvent used</span></div>
+  <div class="term"><b>Term to know</b><span><em>Natural deep eutectic solvent:</em> A liquid mixture of hydrogen‑bond donors and acceptors that forms a eutectic with a melting point lower than either component.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">Current-programmed electrochemical redox control of metals in NMC cathode leachates using natural deep eutectic solvents</div>
+    <div class="au">Corresponding: Lizhen Gao · 7 authors · doi.org/10.1016/j.jpowsour.2026.242258</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">18 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:15;background:#F0E442"></i><i style="flex:35;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">Applied Catalysis B: Environment and Energy <b>Q1</b></span></div>
+  <h2>Photocatalytic H2O2 synthesis using ellagic‑acid resin</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Tongji University · Shanghai Institute of Pollution Control and Ecological Security · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Ellagic acid resin</div><div style="--c:#F0E442">Dual donor‑acceptor design</div><div style="--c:#F0E442">H2O2 made photochemically</div></div>
+  <div class="for"><b>For</b> Photocatalysis and polymer researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A resorcinol–formaldehyde resin was integrated with ellagic acid, creating a <strong>dual donor–acceptor architecture</strong> that <strong>photocatalyzes H2O2 synthesis</strong> under light.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Combining donor and acceptor units in a polymer matrix <strong>enhances charge separation</strong>, enabling <strong>light‑driven production of H2O2</strong>, a valuable oxidant for green processes.</p></div></div>
+  <div class="facts"><span>Ellagic acid resin</span><span>Dual donor‑acceptor design</span><span>H2O2 made photochemically</span></div>
+  <div class="term"><b>Term to know</b><span><em>donor–acceptor architecture:</em> A molecular arrangement where electron‑donating and electron‑accepting groups are combined to facilitate charge transfer.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Applied Catalysis B: Environment and Energy</div><div class="ti">Dual donor–acceptor architecture in ellagic acid-integrated resorcinol–formaldehyde resin for photocatalytic H2O2 synthesis</div>
+    <div class="au">Corresponding: Wei Teng, Wenhai Chu · 5 authors · doi.org/10.1016/j.apcatb.2026.127937</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">19 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:16;background:#2FC19A"></i><i style="flex:34;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Electrochemical air conversion to ammonia, nitrate, H2O2</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanjing University of Science and Technology · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Catalyst designs surveyed</div><div style="--c:#2FC19A">Driven by renewable power</div><div style="--c:#2FC19A">Adv Funct Materials</div></div>
+  <div class="for"><b>For</b> Electrochemical air conversion researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The review <strong>systematically surveys recent advances</strong> in electrochemical air conversion to ammonia, nitrate, and hydrogen peroxide, covering catalyst designs and methodological innovations.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Electrochemical routes provide a <strong>carbon‑neutral, decentralized alternative</strong> to Haber‑Bosch, Ostwald, and anthraquinone processes, aligning with renewable electricity and reducing energy intensity.</p></div></div>
+  <div class="facts"><span>Catalyst designs surveyed</span><span>Driven by renewable power</span><span>Adv Funct Materials</span></div>
+  <div class="term"><b>Term to know</b><span><em>Nitrogen reduction reaction (NRR):</em> Electrochemical process that reduces N₂ to ammonia at the cathode.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Id</i>Industrial Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Air E‐Refinery: From Catalyst Design to Sustainable Chemical Manufacturing</div>
+    <div class="au">Corresponding: Sheng Chen · 5 authors · doi.org/10.1002/adfm.80282</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">20 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:17;background:#2FC19A"></i><i style="flex:33;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="free">Free to read</span><span class="jt big">J. Mater. Chem. A <b>Q1</b></span></div>
+  <h2>Bio‑based epoxy enables removable‑to‑permanent bond</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Ikerbasque · University of the Basque Country · Spain</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Two‑component formulation</div><div style="--c:#2FC19A">Bio‑based epoxy resin</div><div style="--c:#2FC19A">Thermoplastic‑to‑thermoset</div></div>
+  <div class="for"><b>For</b> Polymer chemists and green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A two‑component system <strong>cures first as a thermoplastic adhesive</strong> and, after a second cure, <strong>forms a crosslinked thermoset</strong>, giving a removable‑to‑permanent bond.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Typical adhesives are limited to either reworkable or permanent performance; this <strong>sequential curing strategy provides on‑demand switchability</strong>, allowing the same material to be <strong>removed for repair then locked permanently</strong>.</p></div></div>
+  <div class="facts"><span>Two‑component formulation</span><span>Bio‑based epoxy resin</span><span>Thermoplastic‑to‑thermoset</span></div>
+  <div class="term"><b>Term to know</b><span><em>Thermoplastic-to-thermoset curing:</em> A process where a material is first cured as a reversible thermoplastic and later further cured to become a permanent crosslinked thermoset.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Materials Chemistry A</div><div class="ti">A Biobased Epoxy Resin with Sequential Thermoplastic-to-Thermoset Curing Enables Removable-to-Permanent Adhesive Bonding</div>
+    <div class="au">Corresponding: Ibon Odriozola, David Mecerreyes · 10 authors · doi.org/10.1039/d6ta08779e</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">21 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:18;background:#E69F00"></i><i style="flex:32;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">Macromolecules <b>Q1</b></span></div>
+  <h2>Open-air RAFT of MMA in [BMIM][PF6] gives controlled MW</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Indian Institute of Technology Kharagpur · The University of Melbourne · Australia · India</span></div>
+  <div class="scheme vis" data-check="{&quot;keeps&quot;:&quot;C(=O)O&quot;,&quot;hl&quot;:&quot;C(=O)O&quot;,&quot;color&quot;:&quot;#E69F00&quot;}"><div class="row"><div class="mol" data-m="{&quot;smi&quot;:&quot;C=C(C)C(=O)O&quot;}"></div><div class="op">+</div><div class="reagent">oxygen, light, IL</div>
+      <div class="arrow"><div class="cond">photo‑iniferter RAFT</div><svg viewBox="0 0 160 24" width="150" height="24"><line x1="2" y1="12" x2="146" y2="12" stroke="#1b2440" stroke-width="3"/><path d="M146 4 L158 12 L146 20Z" fill="#1b2440"/></svg></div>
+      <div class="prod"><div class="mol" data-m="{&quot;smi&quot;:&quot;[*]C(C)(C)C(=O)O&quot;,&quot;labels&quot;:[&quot;R&quot;]}"></div></div></div><div class="change"><i style="background:#E69F00"></i>Monomer to polymer chain</div></div><template class="fb"><div class="tiles"><div style="--c:#E69F00">Open‑air PI‑RAFT of MMA</div><div style="--c:#E69F00">IL speeds polymerization</div><div style="--c:#E69F00">Controlled MW, low Đ</div></div></template>
+  <div class="for"><b>For</b> Polymer chemists and photochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Using [BMIM][PF6] as a cosolvent, the authors performed PI‑RAFT polymerization of MMA under open‑air conditions, <strong>letting oxygen act as the initiator</strong> and <strong>avoiding any degassing step</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Eliminating degassing <strong>simplifies scale-up and reduces operational complexity</strong>, while the ionic liquid <strong>speeds polymerization and maintains narrow dispersity and high chain‑end fidelity</strong>, allowing straightforward synthesis of diblock copolymers in one pot.</p></div></div>
+  <div class="facts"><span>Open‑air PI‑RAFT of MMA</span><span>IL speeds polymerization</span><span>Controlled MW, low Đ</span></div>
+  <div class="term"><b>Term to know</b><span><em>iniferter:</em> A compound that acts as initiator, transfer agent and terminator in radical polymerizations, enabling controlled growth under light.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Macromolecules</div><div class="ti">Oxygen-Initiated Photo-iniferter RAFT Polymerization in Ionic Liquids under Open-to-Air Environment</div>
+    <div class="au">Corresponding: Nikhil K. Singha, Muthupandian Ashokkumar, Greg GuangHua Qiao · 5 authors · doi.org/10.1021/acs.macromol.6c02239</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">22 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:19;background:#2FC19A"></i><i style="flex:31;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">Macromolecules <b>Q1</b></span></div>
+  <h2>PE‑PEI stiffens 11× after CO2, reprocesses at 100 °C</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Gifu University · Nagoya City University · Japan</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">PE grafted with PEI</div><div style="--c:#2FC19A">Modulus ↑ 11‑fold on CO2</div><div style="--c:#2FC19A">Reprocessable at 100 °C</div></div>
+  <div class="for"><b>For</b> Polymer scientists &amp; engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Grafting PE with polyethyleneimine creates <strong>nanodomains that vitrify on CO2</strong>, raising <strong>Young’s modulus 11‑fold</strong> and tensile strength 3‑fold, while retaining thermoplastic meltability at 100 °C.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>CO2‑induced vitrification provides <strong>persistent mechanical reinforcement</strong> yet allows <strong>reprocessing</strong>, offering a simple route to add CO2 responsiveness to commercial PE via blending.</p></div></div>
+  <div class="facts"><span>PE grafted with PEI</span><span>Modulus ↑ 11‑fold on CO2</span><span>Reprocessable at 100 °C</span></div>
+  <div class="term"><b>Term to know</b><span><em>Microphase separation:</em> Microphase separation: formation of distinct nanoscale domains of different polymer components within a single material.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Id</i>Industrial Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Macromolecules</div><div class="ti">Carbon Dioxide Curable yet Thermoplastic Polyethylene via Grafting of Amine-Containing Moieties</div>
+    <div class="au">Corresponding: Yohei Miwa · 7 authors · doi.org/10.1021/acs.macromol.6c02493</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">23 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:20;background:#E69F00"></i><i style="flex:30;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">20</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">Green Chem. <b>Q1</b></span></div>
+  <h2>Selective delamination of end‑of‑life Si PV modules</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Green Chemistry</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Complete delamination</div><div style="--c:#E69F00">Layer‑selective separation</div><div style="--c:#E69F00">Green solvothermal method</div></div>
+  <div class="for"><b>For</b> PV recycling researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The authors achieve <strong>complete and layer‑selective delamination</strong> of crystalline‑silicon PV modules using a <strong>green solvothermal strategy</strong> that separates encapsulant, glass and cell layers without harsh chemicals.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>By providing a <strong>layer‑selective, solvent‑based route</strong>, the method enables <strong>high‑value recycling of PV components</strong>, lowering waste and avoiding energy‑intensive mechanical shredding.</p></div></div>
+  <div class="facts"><span>Complete delamination</span><span>Layer‑selective separation</span><span>Green solvothermal method</span></div>
+  <div class="term"><b>Term to know</b><span><em>solvothermal delamination:</em> A process that uses heated solvent under pressure to separate layered materials without mechanical force.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Cc</i>Sustainable Materials &amp; Circular Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Green Chemistry</div><div class="ti">Complete and Layer-selective Delamination of End-of-Life Crystalline Silicon Photovoltaic Modules via Green Solvothermal delamination strategy</div>
+    <div class="au">Corresponding: Liangyou Lin · 12 authors · doi.org/10.1039/d6gc04754h</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">24 / 59</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:21;background:#56B4E9"></i><i style="flex:29;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">21</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">Green Chem. <b>Q1</b></span></div>
+  <h2>B‑F doped Co catalyst enables noble‑metal‑free ORR</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Green Chemistry</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">B and F added together</div><div style="--c:#56B4E9">Single precursor used</div><div style="--c:#56B4E9">Noble‑metal‑free ORR</div></div>
+  <div class="for"><b>For</b> Electrocatalysis researchers &amp; fuel cell…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We introduced <strong>boron and fluorine simultaneously</strong> from a <strong>single precursor</strong> into cobalt electrocatalysts, creating B‑F doped active sites for oxygen reduction.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Balancing adsorption energies of ORR intermediates requires precise electronic tuning; <strong>B‑F co‑doping adjusts the cobalt surface</strong> to improve activity without noble metals.</p></div></div>
+  <div class="facts"><span>B and F added together</span><span>Single precursor used</span><span>Noble‑metal‑free ORR</span></div>
+  <div class="term"><b>Term to know</b><span><em>Co-doping:</em> Simultaneous introduction of two different heteroatoms into a material to modify its properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Green Chemistry</div><div class="ti">Single-Precursor Boron-Fluorine Doping of Cobalt Electrocatalysts for Noble-Metal-Free Oxygen Reduction</div>
+    <div class="au">Corresponding: Xiulin Yang · 6 authors · doi.org/10.1039/d6gc05941d</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">25 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:22;background:#2FC19A"></i><i style="flex:28;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">22</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="free">Free to read</span><span class="jt big">Green Chem. <b>Q1</b></span></div>
+  <h2>OH−/methanol decoupling boosts formate electrosynthesis</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Green Chemistry</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Si-modified interface</div><div style="--c:#2FC19A">OH− oxidation decoupled</div><div style="--c:#2FC19A">Enhanced formate production</div></div>
+  <div class="for"><b>For</b> Electrochemists and green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Interfacial silicon modification <strong>spatially separates OH− oxidation</strong> from methanol activation, reducing competition and <strong>enhancing formate electrosynthesis</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Decoupling the dual role of OH−</strong> alleviates catalyst oxidation and improves proton acceptance, leading to <strong>higher selectivity for formate</strong> and more efficient use of renewable methanol.</p></div></div>
+  <div class="facts"><span>Si-modified interface</span><span>OH− oxidation decoupled</span><span>Enhanced formate production</span></div>
+  <div class="term"><b>Term to know</b><span><em>MOR:</em> Methanol oxidation reaction, an electrochemical process converting methanol to oxidation products.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Green Chemistry</div><div class="ti">Boosting Formate Electrosynthesis via Spatially Decoupling OH− and Methanol Activation through Interfacial Silicon Modification</div>
+    <div class="au">Corresponding: Feng Yu · 9 authors · doi.org/10.1039/d6gc05286j</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">26 / 59</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:23;background:#FF7A3D"></i><i style="flex:27;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">23</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Green metrics</span><span class="free">Free to read</span><span class="jt big">Green Chem. <b>Q1</b></span></div>
+  <h2>Azaarene acids + boronic acids → fused aza‑coumarins</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shiv Nadar University · School of Engineering and Architecture of Fribourg <em>+1</em> · India · Switzerland</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Azaarene + boronic acids</div><div style="--c:#FF7A3D">Fused aza‑coumarins</div><div style="--c:#FF7A3D">BaTiO3 recyclable</div></div>
+  <div class="for"><b>For</b> Green chemists and synthetic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Recyclable BaTiO3 mechanoredox milling <strong>generates radicals that add aryl groups</strong> and <strong>oxidatively lactonizes</strong> to give fused aza‑coumarins.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>It combines radical arylation and oxidative lactonization in a <strong>single mechanochemical step</strong>, eliminating solvents and transition metals, thus improving <strong>green metrics</strong>.</p></div></div>
+  <div class="facts"><span>Azaarene + boronic acids</span><span>Fused aza‑coumarins</span><span>BaTiO3 recyclable</span></div>
+  <div class="term"><b>Term to know</b><span><em>Mechanoredox:</em> Redox chemistry driven by mechanical energy, often using piezoelectric materials to generate reactive species.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Sy</i>Synthetic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Green Chemistry</div><div class="ti">Mechanoredox synthesis of fused azaarene–coumarins through tandem radical arylation and oxidative lactonization</div>
+    <div class="au">Corresponding: Subhabrata Sen · 7 authors · doi.org/10.1039/d6gc06128a</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">27 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:24;background:#F0E442"></i><i style="flex:26;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">24</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="free">Free to read</span><span class="jt big">Green Chem. <b>Q1</b></span></div>
+  <h2>Computational chemistry's carbon footprint quantified</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Green Chemistry</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Energy use measured</div><div style="--c:#F0E442">CO₂ emissions reported</div><div style="--c:#F0E442">Method‑hardware comparison</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; sustainability…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The authors <strong>measure energy consumption and CO₂ emissions</strong> of typical computational chemistry workflows and <strong>compare them across methods and hardware</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding the compute footprint helps <strong>guide greener algorithm choices</strong> and <strong>inform sustainable research practices</strong>.</p></div></div>
+  <div class="facts"><span>Energy use measured</span><span>CO₂ emissions reported</span><span>Method‑hardware comparison</span></div>
+  <div class="term"><b>Term to know</b><span><em>Life cycle assessment:</em> Evaluation of environmental impacts of a product or process from raw material extraction to disposal.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cp</i>Computational Chemistry</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Green Chemistry</div><div class="ti">Benchmarking resource use and environmental impacts in computational chemistry</div>
+    <div class="au">Corresponding: Gonzalo Guillén‐Gosálbez · 14 authors · doi.org/10.1039/d6gc06026a</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">28 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:25;background:#2FC19A"></i><i style="flex:25;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">25</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="free">Free to read</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Ethanol → H2 + acetaldehyde, 55% lower carbon footprint</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>ETH Zurich · Leitat Technological Center <em>+4</em> · Japan · Switzerland</span></div>
+  <div class="scheme vis" data-check="{&quot;keeps&quot;:&quot;CC&quot;,&quot;hl&quot;:&quot;[#1]-[#1]&quot;,&quot;color&quot;:&quot;#2FC19A&quot;}"><div class="row"><div class="mol" data-m="{&quot;smi&quot;:&quot;CCO&quot;}"></div>
+      <div class="arrow"><div class="cond">photocatalytic dehydrogenation</div><svg viewBox="0 0 160 24" width="150" height="24"><line x1="2" y1="12" x2="146" y2="12" stroke="#1b2440" stroke-width="3"/><path d="M146 4 L158 12 L146 20Z" fill="#1b2440"/></svg></div>
+      <div class="prod"><div class="mol" data-m="{&quot;smi&quot;:&quot;CC=O&quot;}"></div></div></div><div class="change"><i style="background:#2FC19A"></i>Ethanol → acetaldehyde + H2</div></div><template class="fb"><div class="tiles"><div style="--c:#2FC19A">Ethanol → H2 + acetaldehyde</div><div style="--c:#2FC19A">55% footprint cut (Pt)</div><div style="--c:#2FC19A">Scale‑up to 100 m² area</div></div></template>
+  <div class="for"><b>For</b> Photocatalysis and renewable energy…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The study demonstrates <strong>solar-driven dehydrogenation of bio‑ethanol</strong> to hydrogen and acetaldehyde, achieving <strong>up to 55% carbon‑footprint reduction</strong> with a crystalline graphitic carbon nitride photocatalyst under optimistic scale‑up.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Co‑producing hydrogen and acetaldehyde <strong>maximizes biomass valorization</strong>, offering renewable feedstocks and clean energy; the life‑cycle assessment reveals <strong>substantial climate benefits</strong>, informing scale‑up targets for solar photocatalysis.</p></div></div>
+  <div class="facts"><span>Ethanol → H2 + acetaldehyde</span><span>55% footprint cut (Pt)</span><span>Scale‑up to 100 m² area</span></div>
+  <div class="term"><b>Term to know</b><span><em>graphitic carbon nitride:</em> A metal‑free semiconductor photocatalyst composed of layered carbon nitride sheets, active under visible light.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Shining Light on Photocatalysis: Scale-Up and Prospective Life Cycle Assessment of Bio-Based Solar-Driven Acetaldehyde and Hydrogen Production</div>
+    <div class="au">Corresponding: André Bardow, Eleonora Bargiacchi · 13 authors · doi.org/10.1021/acssuschemeng.6c09065</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">29 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:26;background:#2FC19A"></i><i style="flex:24;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">26</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="free">Free to read</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Aggregates raise strength 6% and lower resistivity 9%</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>City University of Hong Kong · Hong Kong Polytechnic University · Hong Kong SAR China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">MCSFA boost strength 6%</div><div style="--c:#2FC19A">Resistivity ↓ 9% with GNP</div><div style="--c:#2FC19A">Magnetic flow anisotropy</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; civil engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Converted waste-derived RFAs into <strong>magnetic core‑shell fine aggregates (MCSFA)</strong> and incorporated them into cementitious grouts, then examined flow, strength and resistivity under 20–150 mT fields.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Magnetic functionalization creates <strong>anisotropic flow</strong> and <strong>directional strength</strong>, enabling magnetic regulation of fresh-state grout and providing a conductive pathway for self‑sensing, advancing high‑value use of construction waste.</p></div></div>
+  <div class="facts"><span>MCSFA boost strength 6%</span><span>Resistivity ↓ 9% with GNP</span><span>Magnetic flow anisotropy</span></div>
+  <div class="term"><b>Term to know</b><span><em>core‑shell fine aggregate:</em> Core‑shell fine aggregate: a particle with a magnetic core surrounded by a protective shell, used to modify cementitious mixtures.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span><span class="ap"><i>Cc</i>Sustainable Materials &amp; Circular Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Magnetically Functionalized Recycled Fine Aggregates for Field-Responsive Cementitious Grouts: Flowability, Mechanical, and Electrical Properties</div>
+    <div class="au">Corresponding: Jielin Tao, Dengwu Jiao · 6 authors · doi.org/10.1021/acssuschemeng.6c08981</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">30 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:27;background:#E69F00"></i><i style="flex:23;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">27</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Direct anodic electrolysis separates Cd and Te from CdTe</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Anhui University of Technology · Ltd. <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Cd²⁺ dissolved, Te solid</div><div style="--c:#E69F00">84% current efficiency</div><div style="--c:#E69F00">98.94% Cd purity</div></div>
+  <div class="for"><b>For</b> Recycling chemists &amp; electrochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We performed <strong>direct anodic electrolysis of solid CdTe</strong> in a choline chloride‑ethylene glycol deep eutectic solvent, achieving <strong>84 % current efficiency</strong> for Cd²⁺ dissolution while elemental Te formed at the anode.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The method provides a <strong>green, strong‑acid‑free route</strong> for recycling scarce tellurium and toxic cadmium, supporting <strong>resource security</strong> and reducing hazardous waste compared to conventional hydrometallurgy or pyrometallurgy.</p></div></div>
+  <div class="facts"><span>Cd²⁺ dissolved, Te solid</span><span>84% current efficiency</span><span>98.94% Cd purity</span></div>
+  <div class="term"><b>Term to know</b><span><em>Deep eutectic solvent:</em> A liquid mixture of hydrogen‑bond donors and acceptors that remains liquid below the melting points of its components.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Direct Anodic Electrolysis of Solid Cadmium Telluride in Deep Eutectic Solvent: Controlled-Potential Separation and Recovery of Cadmium and Tellurium</div>
+    <div class="au">Corresponding: Shiwei He, Zhongsheng Hua · 8 authors · doi.org/10.1021/acssuschemeng.6c09829</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">31 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:28;background:#E69F00"></i><i style="flex:22;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">28</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Acetone‑formic: 96.6% cellulose, 93% glucose</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Changsha University of Science and Technology · Southeast University · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">96.6% cellulose retained</div><div style="--c:#E69F00">90.3% lignin removed</div><div style="--c:#E69F00">93% glucose yield</div></div>
+  <div class="for"><b>For</b> Biomass researchers &amp; process engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A multicomponent solvent of 60 wt % formic acid and 40 v/v % acetone <strong>enhances pretreatment</strong>, achieving <strong>96.6 % cellulose retention</strong> while removing most hemicellulose and lignin.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Preserving β‑O‑4 linkages</strong> keeps lignin intact, enabling downstream valorization, and the high cellulose retention leads to superior enzymatic saccharification with <strong>93 % glucose yield</strong>.</p></div></div>
+  <div class="facts"><span>96.6% cellulose retained</span><span>90.3% lignin removed</span><span>93% glucose yield</span></div>
+  <div class="term"><b>Term to know</b><span><em>β‑O‑4 linkage:</em> A common ether bond linking phenylpropane units in lignin, important for its reactivity.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Id</i>Industrial Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Acetone-Assisted Formic Acid Fractionation of Lignocellulosic Biomass for Enhanced Enzymatic Saccharification and Lignin Preservation</div>
+    <div class="au">Corresponding: Longlong Ma · 9 authors · doi.org/10.1021/acssuschemeng.6c11718</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">32 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:29;background:#F0E442"></i><i style="flex:21;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">29</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Multi-fid NN predicts Mg sorbent CO2 uptake R2 0.81</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shanxi University · Tsinghua University <em>+2</em> · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">MFNN R² 0.812</div><div style="--c:#F0E442">RMSE 110 mg/g</div><div style="--c:#F0E442">SHAP highlights promoters</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; ML chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built a <strong>multi‑fidelity neural network</strong> that learns general feature‑capacity trends from literature data and applies a <strong>high‑fidelity correction</strong> using limited experimental measurements.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Higher accuracy <strong>(R² 0.812)</strong> than standard models and <strong>SHAP analysis pinpoints promoter traits</strong> allow rational optimization of Mg sorbents.</p></div></div>
+  <div class="facts"><span>MFNN R² 0.812</span><span>RMSE 110 mg/g</span><span>SHAP highlights promoters</span></div>
+  <div class="term"><b>Term to know</b><span><em>Shapley Additive Explanations (SHAP):</em> A method that assigns each feature a contribution value toward a model’s prediction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ci</i>Chemoinformatics</span><span class="ap"><i>Ai</i>The Artificial Intelligence</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Multi-fidelity Learning Strategy Enables Accurate Performance Prediction and Rational Design of Mg-Based CO2 Sorbents</div>
+    <div class="au">Corresponding: Xiaohu Yang, Shuzhuang Sun, Hui Zhou · 10 authors · doi.org/10.1021/acssuschemeng.6c10742</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">33 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:30;background:#2FC19A"></i><i style="flex:20;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">30</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Transverse channels raise 15% more graphitization</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Zhejiang A &amp; F University · Nanchang University <em>+2</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">15% more graphitization</div><div style="--c:#2FC19A">Lower oxygen at cathode</div><div style="--c:#2FC19A">200 mAh g⁻¹ stable cycling</div></div>
+  <div class="for"><b>For</b> Carbon electrolysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Pine wood was cut and carbonized to form <strong>oriented channels</strong>, then molten‑salt electrolysis was performed; the transverse‑channel sample (PWG‑90) achieved <strong>15% more graphitization</strong> at 2.15 V.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Shortened ion transport pathways</strong> facilitate oxygen removal, lowering local O‑accumulation and promoting graphitic domain growth, which yields <strong>stable cycling performance</strong> of 200 mAh g⁻¹ after 400 cycles.</p></div></div>
+  <div class="facts"><span>15% more graphitization</span><span>Lower oxygen at cathode</span><span>200 mAh g⁻¹ stable cycling</span></div>
+  <div class="term"><b>Term to know</b><span><em>Molten salt electrolysis:</em> Electrochemical reduction performed in a high‑temperature molten salt medium, enabling ion transport and reactions.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Ion-Channel Engineering for Regulating Oxygen-Ion Migration in Molten Salt Electrolysis toward Facilitated Graphitization Process of Biomass-Derived Carbon</div>
+    <div class="au">Corresponding: Fan Wang, Zhenyu Yang, Hao Chen · 11 authors · doi.org/10.1021/acssuschemeng.6c11460</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">34 / 59</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:31;background:#3D9BE0"></i><i style="flex:19;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">31</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Safer chemicals</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>2-(Benzylideneamino)anilines convert SO2 to sulfates</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Indian Institute of Technology Kanpur · Howard University · India · USA</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Air‑stable aniline donors</div><div style="--c:#3D9BE0">SO₂ conversion in air</div><div style="--c:#3D9BE0">Benzimidazolium sulfates</div></div>
+  <div class="for"><b>For</b> Synthetic organic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Bench‑stable 2-(benzylideneamino)anilines were synthesized and handled in air, <strong>reacting with SO₂ under ambient conditions</strong> to afford <strong>benzimidazolium sulfates</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Provides <strong>bench‑stable organic hydride donors</strong> that enable <strong>SO₂ conversion under ambient conditions</strong>, avoiding the instability of traditional hydride donors.</p></div></div>
+  <div class="facts"><span>Air‑stable aniline donors</span><span>SO₂ conversion in air</span><span>Benzimidazolium sulfates</span></div>
+  <div class="term"><b>Term to know</b><span><em>Hydride donor:</em> a molecule that transfers a hydride ion (H⁻) to another species in a redox reaction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Id</i>Industrial Chemistry</span><span class="ap"><i>Rx</i>Chemical Structure &amp; Reactivity</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Air-Stable 2-(Benzylideneamino)anilines for the Conversion of Sulfur Dioxide into Benzimidazolium Sulfates</div>
+    <div class="au">Corresponding: Raja Angamuthu · 8 authors · doi.org/10.1021/acssuschemeng.6c06301</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">35 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:32;background:#2FC19A"></i><i style="flex:18;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">32</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Multi-biomass integration cuts gasoline GHG by 13.8%</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>East China University of Science and Technology · Shanghai Marine Diesel Engine Research Institute · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">13.8% GHG cut for gasoline</div><div style="--c:#2FC19A">53.5% GHG cut for jet fuel</div><div style="--c:#2FC19A">Plant GHG +2.1% vs fossil</div></div>
+  <div class="for"><b>For</b> Refinery engineers &amp; analysts</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Developed <strong>source‑resolved GHG‑burden propagation framework</strong> that models refinery networks as a <strong>directed weighted graph</strong> with operators for injection, allocation, processing, mixing, splitting and blending, and solves recycle loops via a fixed‑point scheme.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Enables <strong>product‑level carbon‑footprint attribution</strong> in complex biomass‑integrated refineries, revealing how <strong>GHG burdens propagate</strong> and identifying where reductions translate into system‑wide benefits versus offsetting emissions.</p></div></div>
+  <div class="facts"><span>13.8% GHG cut for gasoline</span><span>53.5% GHG cut for jet fuel</span><span>Plant GHG +2.1% vs fossil</span></div>
+  <div class="term"><b>Term to know</b><span><em>fixed‑point scheme:</em> An iterative computational method that finds a solution where the output equals the input, used to close recycle loops.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Id</i>Industrial Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Multisource Greenhouse-Gas Burden Propagation for Product-Level Carbon-Footprint Attribution in Biomass-Integrated Refineries</div>
+    <div class="au">Corresponding: Wenze Guo · 6 authors · doi.org/10.1021/acssuschemeng.6c09945</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">36 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:33;background:#E69F00"></i><i style="flex:17;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">33</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>Amine pretreatment yields high glucan &amp; xylan recovery</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Calgary · Canada</span></div>
+  <div class="tiles"><div style="--c:#E69F00">High glucan &amp; xylan yield</div><div style="--c:#E69F00">Lignin reactivity retained</div><div style="--c:#E69F00">Recyclable amine solvents</div></div>
+  <div class="for"><b>For</b> Biorefinery researchers &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>ABPs, e.g., ethylenediamine, <strong>simultaneously recover high glucan and xylan</strong> and <strong>preserve lignin reactivity</strong>, using nucleophilic, alkali conditions and recyclable solvents.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>These results advance <strong>lignin‑first biorefineries</strong>, offering <strong>high carbohydrate yields</strong> and active lignin, which improve economic and environmental sustainability and <strong>reduce reliance on acid pretreatments</strong>.</p></div></div>
+  <div class="facts"><span>High glucan &amp; xylan yield</span><span>Lignin reactivity retained</span><span>Recyclable amine solvents</span></div>
+  <div class="term"><b>Term to know</b><span><em>lignin-first philosophy:</em> A biorefinery approach that prioritizes lignin extraction and utilization before carbohydrate processing.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Id</i>Industrial Chemistry</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span><span class="ap"><i>Ev</i>Environmental Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Lignin‐First Pretreatment Revisited: A Critical Review of Amine‐Based Strategies for Industrial and Environmental Sustainability</div>
+    <div class="au">Corresponding: Na Zhong · 4 authors · doi.org/10.1002/cssc.71324</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">37 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:34;background:#2FC19A"></i><i style="flex:16;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">34</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>Bagasse-derived carbon nanomesh gives 260 mAh g⁻¹ after 4000 cycles</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hefei University · Changsha University of Science and Technology <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">9.902 at% S in carbon</div><div style="--c:#2FC19A">173 mAh g⁻¹ at 10 A g⁻¹</div><div style="--c:#2FC19A">260 mAh g⁻¹ after 4000 c</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; carbon material…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Bagasse cellulose was carbonized with <strong>SnS₂ as a removable spacer</strong>; heat treatment converted SnS₂ to SnS, removed it, and subsequent sulfurization produced a <strong>sulfur‑rich carbon nanomesh</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The porous mesh provides <strong>shortened ion‑transport paths</strong>, and sulfur incorporation creates disorder and electronic states that give <strong>enhanced K⁺ storage performance</strong>, yielding high capacity at fast rates and long‑term stability.</p></div></div>
+  <div class="facts"><span>9.902 at% S in carbon</span><span>173 mAh g⁻¹ at 10 A g⁻¹</span><span>260 mAh g⁻¹ after 4000 c</span></div>
+  <div class="term"><b>Term to know</b><span><em>sacrificial spacer:</em> A material added during synthesis that is later removed, creating porosity or structural changes in the final product.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Self‐Splitting Carbonization of Bagasse Into a Sulfur‐Rich Carbon Nanomesh for Potassium‐Ion Battery Anodes</div>
+    <div class="au">Corresponding: Xiaobo Zhu · 10 authors · doi.org/10.1002/cssc.71291</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">38 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:35;background:#F0E442"></i><i style="flex:15;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">35</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>Metal‑free mechanochemical nitroarene → aniline, 93% yield</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>CNRS · Max-Planck-Institut für Kohlenforschung <em>+4</em> · Portugal · Germany</span></div>
+  <div class="scheme vis" data-check="{&quot;keeps&quot;:&quot;c1ccc(cc1)&quot;,&quot;hl&quot;:&quot;[#7]-c&quot;,&quot;color&quot;:&quot;#F0E442&quot;}"><div class="row"><div class="mol" data-m="{&quot;smi&quot;:&quot;c1ccc(cc1)[N+](=O)[O-]&quot;}"></div>
+      <div class="arrow"><div class="cond">reduction</div><svg viewBox="0 0 160 24" width="150" height="24"><line x1="2" y1="12" x2="146" y2="12" stroke="#1b2440" stroke-width="3"/><path d="M146 4 L158 12 L146 20Z" fill="#1b2440"/></svg></div>
+      <div class="prod"><div class="mol" data-m="{&quot;smi&quot;:&quot;c1ccc(cc1)N&quot;,&quot;labels&quot;:[]}"></div></div></div><div class="change"><i style="background:#F0E442"></i>Nitro → amine</div></div><template class="fb"><div class="tiles"><div style="--c:#F0E442">Nitro→aniline, metal‑free</div><div style="--c:#F0E442">RAM: 60 min full conversion</div><div style="--c:#F0E442">65‑fold PMI cut vs batch</div></div></template>
+  <div class="for"><b>For</b> Synthetic chemists &amp; process engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Sodium dithionite reduces nitroarenes to anilines under liquid‑assisted grinding with EtOH/H₂O, giving <strong>chemoselective nitro reduction</strong> and <strong>yields up to 93%</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Mechanochemistry avoids solvents and metals, offering <strong>faster conversion with resonant acoustic mixing (60 min)</strong> and <strong>dramatically lower process mass intensity (~65‑fold)</strong>, supporting greener API synthesis.</p></div></div>
+  <div class="facts"><span>Nitro→aniline, metal‑free</span><span>RAM: 60 min full conversion</span><span>65‑fold PMI cut vs batch</span></div>
+  <div class="term"><b>Term to know</b><span><em>Liquid‑assisted grinding:</em> Liquid‑assisted grinding (LAG) is mechanochemical milling where a small amount of liquid is added to improve mixing and reaction efficiency.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Id</i>Industrial Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Scalable Mechanochemical Metal‐Free Nitroarene Reductions With Sodium Dithionite: From Ball Milling to Resonant Acoustic Mixing for Active Pharmaceutical Ingredients Synthesis</div>
+    <div class="au">Corresponding: Evelina Colacino · 13 authors · doi.org/10.1002/cssc.71258</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">39 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:36;background:#F0E442"></i><i style="flex:14;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">36</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">Environ. Sci. Technol. <b>Q1</b></span></div>
+  <h2>In-cylinder SNCR cuts NOx ~60% with minor ITE loss</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>National University of Singapore · Singapore</span></div>
+  <div class="tiles"><div style="--c:#F0E442">~60% NOx reduction</div><div style="--c:#F0E442">Small ITE penalty</div><div style="--c:#F0E442">Effective 50‑100% loads</div></div>
+  <div class="for"><b>For</b> Marine engine designers &amp; researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>With optimal post‑injection fraction and timing, <strong>NOx emissions decrease by ~60%</strong>, while incurring only a <strong>small indicated thermal efficiency penalty</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach <strong>mitigates the ITE‑NOx trade‑off</strong> and <strong>enables compliance with IMO Tier III limits</strong> across loads and engine sizes.</p></div></div>
+  <div class="facts"><span>~60% NOx reduction</span><span>Small ITE penalty</span><span>Effective 50‑100% loads</span></div>
+  <div class="term"><b>Term to know</b><span><em>Selective Noncatalytic Reduction (SNCR):</em> NOx reduction by injecting ammonia at high temperature without a catalyst, forming N2 and H2O.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Environmental Science &amp;amp; Technology</div><div class="ti">Ammonia as a Marine Fuel: Trapping NO x Emissions inside the Engine through Selective Noncatalytic Reduction (SNCR)</div>
+    <div class="au">Corresponding: Xinyi Zhou · 6 authors · doi.org/10.1021/acs.est.6c10886</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">40 / 59</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:37;background:#56B4E9"></i><i style="flex:13;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">37</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">Water Research <b>Q1</b></span></div>
+  <h2>Humic iron‑copper bimetal removes antibiotics, Cr(VI)</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Henan Normal University · Shihezi University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Humic‑mediated removal</div><div style="--c:#56B4E9">Antibiotic/Cr(VI) cleanup</div><div style="--c:#56B4E9">Iron‑copper bimetal</div></div>
+  <div class="for"><b>For</b> Remediation scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Humic constituents <strong>mediate removal</strong> of antibiotics and Cr(VI) using an iron‑copper bimetal.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The process benefits from <strong>Cr(V)-driven quinone generation</strong>, an overlooked pathway that enhances pollutant degradation.</p></div></div>
+  <div class="facts"><span>Humic‑mediated removal</span><span>Antibiotic/Cr(VI) cleanup</span><span>Iron‑copper bimetal</span></div>
+  <div class="term"><b>Term to know</b><span><em>Cr(V):</em> Cr(V) is a pentavalent chromium species formed during redox reactions, often transient and highly reactive.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Water Research</div><div class="ti">Humic constituent-mediated removal of antibiotic and Cr(VI) combined pollution by iron-copper bimetal: Overlooked significance of Cr(V)-driven quinone generation</div>
+    <div class="au">Corresponding: Yangju Li, Haoran Dong · 7 authors · doi.org/10.1016/j.watres.2026.127564</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">41 / 59</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:38;background:#8b97b5"></i><i style="flex:12;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">38</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Polym. Chem. <b>Q1</b></span></div>
+  <h2>ESF radical copolymerizes with diverse vinyl monomers</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Polymer Chemistry</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">ESF copolymerizes olefins</div><div style="--c:#8b97b5">Copolymers polar monomers</div><div style="--c:#8b97b5">SuFExable monomer</div></div>
+  <div class="for"><b>For</b> Polymer chemists &amp; radical polymerization…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We <strong>investigated radical copolymerization of ESF</strong> with <strong>nonpolar and polar vinyl monomers</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>A <strong>SuFEx‑able monomer</strong> like ESF broadens polymer design, allowing <strong>functional polymers</strong> with fluorosulfonyl groups to be accessed via radical routes.</p></div></div>
+  <div class="facts"><span>ESF copolymerizes olefins</span><span>Copolymers polar monomers</span><span>SuFExable monomer</span></div>
+  <div class="term"><b>Term to know</b><span><em>SuFEx:</em> Sulfur(VI) fluoride exchange, a click reaction forming S–F bonds for modular synthesis.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Or</i>Organic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Polymer Chemistry</div><div class="ti">Ethenesulfonyl fluoride (ESF): a versatile SuFExable monomer for radical copolymerization</div>
+    <div class="au">Corresponding: Saihu Liao · 5 authors · doi.org/10.1039/d6py01016d</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">42 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:39;background:#F0E442"></i><i style="flex:11;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">39</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>Lattice‑defect NiCo hexacyanoferrate for Na‑ion SC</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Power Sources</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Lattice‑defect engineering</div><div style="--c:#F0E442">Morphology tuning</div><div style="--c:#F0E442">Na‑ion symmetric SC</div></div>
+  <div class="for"><b>For</b> Researchers in electrochemical energy…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Engineered lattice defects and morphology of nickel‑cobalt hexacyanoferrate <strong>to create a highly affordable and eco‑friendly Na‑ion symmetric supercapacitor</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Defect and morphology control <strong>enhances electrochemical performance while lowering material cost</strong>, offering a <strong>sustainable route to Na‑ion energy storage</strong>.</p></div></div>
+  <div class="facts"><span>Lattice‑defect engineering</span><span>Morphology tuning</span><span>Na‑ion symmetric SC</span></div>
+  <div class="term"><b>Term to know</b><span><em>hexacyanoferrate:</em> A coordination polymer consisting of metal ions linked by cyanide bridges, often forming Prussian blue analogues.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">Lattice-defect and morphology engineering of nickel-cobalt hexacyanoferrate enabling highly affordable and eco-friendly Na-ion symmetric supercapacitor</div>
+    <div class="au">Corresponding: Keyvan RAEISSI · 4 authors · doi.org/10.1016/j.jpowsour.2026.242287</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">43 / 59</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:40;background:#3D9BE0"></i><i style="flex:10;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">40</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Safer chemicals</span><span class="jt big">Polym. Chem. <b>Q1</b></span></div>
+  <h2>Fluorinated poly(propylene imine) kills bacteria</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Polymer Chemistry</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Fluorinated polymer series</div><div style="--c:#3D9BE0">Linear fluorinated polymer</div><div style="--c:#3D9BE0">Potent antibacterial</div></div>
+  <div class="for"><b>For</b> Polymer chemists &amp; microbiologists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We <strong>synthesized a series of fluorinated linear poly(propylene imine) polymers</strong> and evaluated their <strong>potent antibacterial activity</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Fluorination can <strong>enhance membrane interaction</strong> and <strong>reduce resistance</strong>, offering a new class of membrane‑active agents.</p></div></div>
+  <div class="facts"><span>Fluorinated polymer series</span><span>Linear fluorinated polymer</span><span>Potent antibacterial</span></div>
+  <div class="term"><b>Term to know</b><span><em>Poly(propylene imine):</em> A polymer built from propylene imine monomers, containing repeating secondary amine units.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Polymer Chemistry</div><div class="ti">Synthesis of Linear Fluorinated Poly(propylene imine) with Potent Antibacterial Activity</div>
+    <div class="au">Corresponding: Yupei Zhao · 8 authors · doi.org/10.1039/d6py00886k</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">44 / 59</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:41;background:#56B4E9"></i><i style="flex:9;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">41</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="free">Free to read</span><span class="jt big">Green Chem. <b>Q1</b></span></div>
+  <h2>Zn–La Cu/Al2O3 catalyzes ethanol to acetonitrile</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Dalian Institute of Chemical Physics · Chinese Academy of Sciences <em>+4</em> · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Zn–La modified Cu/Al2O3</div><div style="--c:#56B4E9">Ethanol → acetonitrile</div><div style="--c:#56B4E9">High catalytic performance</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; process chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Zn–La binary modification <strong>enhances Cu/Al2O3 activity</strong> for ethanol dehydroamination, delivering <strong>high‑performance acetonitrile synthesis</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Direct conversion of renewable ethanol to valuable acetonitrile reduces reliance on petrochemical routes; the Zn–La modified catalyst offers a <strong>heterogeneous, potentially greener alternative</strong>.</p></div></div>
+  <div class="facts"><span>Zn–La modified Cu/Al2O3</span><span>Ethanol → acetonitrile</span><span>High catalytic performance</span></div>
+  <div class="term"><b>Term to know</b><span><em>dehydroamination:</em> Removal of an amine group from a molecule accompanied by formation of a double bond, here converting ethanol to acetonitrile.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Id</i>Industrial Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Green Chemistry</div><div class="ti">Construction of Zn–La binary modified Cu/ meso -Al 2 O 3 catalysts for high-performance acetonitrile synthesis via ethanol dehydroamination</div>
+    <div class="au">Corresponding: Pengfei Wu, Zhen Guo, Mingyuan Zheng · 7 authors · doi.org/10.1039/d6gc05421h</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">45 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:42;background:#F0E442"></i><i style="flex:8;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">42</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">Green Chem. <b>Q1</b></span></div>
+  <h2>Membrane-assisted synthesis of macrocyclic musks</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Green Chemistry</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Membrane‑assisted synthesis</div><div style="--c:#F0E442">Macrocyclic musks produced</div><div style="--c:#F0E442">Simple sustainable method</div></div>
+  <div class="for"><b>For</b> Fine chemical &amp; fragrance chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Developed a <strong>membrane‑assisted process</strong> that enables <strong>direct preparation of macrocyclic musks</strong> in a simple and sustainable manner.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Macrocyclic musks are high‑value fragrance ingredients, but traditional syntheses are complex; this method offers a <strong>simpler, greener route</strong> that can improve <strong>industrial scalability</strong>.</p></div></div>
+  <div class="facts"><span>Membrane‑assisted synthesis</span><span>Macrocyclic musks produced</span><span>Simple sustainable method</span></div>
+  <div class="term"><b>Term to know</b><span><em>Membrane‑assisted process:</em> A continuous technique where a selective membrane facilitates reaction or separation, reducing solvent use and energy demand.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Ap</i>Applied Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Green Chemistry</div><div class="ti">A simple and sustainable membrane-assisted process for the preparation of macrocyclic musks</div>
+    <div class="au">Corresponding: Dominic Ormerod · 7 authors · doi.org/10.1039/d6gc04777g</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">46 / 59</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:43;background:#2FC19A"></i><i style="flex:7;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">43</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="free">Free to read</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Lipase-catalyzed synthesis of ketone pre‑polyesters</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Politehnica University of Timisoara · University of Genoa <em>+4</em> · France · Italy</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Enzymatic polymerization</div><div style="--c:#2FC19A">&gt;90 % diol conversion</div><div style="--c:#2FC19A">Solvent‑free crosslinking</div></div>
+  <div class="for"><b>For</b> Polymer chemists and green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Lipase B from Candida antarctica <strong>polymerized dimethyl 2‑oxoglutarate and dimethyl 1,3‑acetonedicarboxylate without solvent</strong>, giving ketone‑containing pre‑polyesters with &gt;90 % diol conversion; Priamine 1071 <strong>crosslinked them solvent‑free</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Enzymatic, solvent‑free route <strong>produces renewable oligomers</strong> and enables <strong>direct crosslinking</strong> to form amorphous, thermally stable networks, offering sustainable alternatives to petrochemical polymers.</p></div></div>
+  <div class="facts"><span>Enzymatic polymerization</span><span>&gt;90 % diol conversion</span><span>Solvent‑free crosslinking</span></div>
+  <div class="term"><b>Term to know</b><span><em>semicrystalline:</em> Material containing both ordered (crystalline) and disordered (amorphous) regions, giving mixed thermal properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">On the Enzymatic Synthesis of Ketone-Containing Oligomers and Their Processing into Sustainable Crosslinked Materials</div>
+    <div class="au">Corresponding: Nathanaël Guigo, Alessandro Pellis · 8 authors · doi.org/10.1021/acssuschemeng.6c11477</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">47 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:44;background:#E69F00"></i><i style="flex:6;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">44</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="free">Free to read</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>Rule‑based model predicts β‑O‑4 and α‑O‑4 cleavage by DES</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Pacific Northwest National Laboratory · Washington State University Tri-Cities <em>+1</em> · USA</span></div>
+  <div class="tiles"><div style="--c:#E69F00">β‑O‑4 ether cleavage</div><div style="--c:#E69F00">α‑O‑4 ether cleavage</div><div style="--c:#E69F00">Dataset for ML studies</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A rule‑based computational model <strong>identifies β‑O‑4 and α‑O‑4 ether bonds</strong> in lignin and <strong>simulates their cleavage</strong> using RDKit.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding DES‑induced bond breakage <strong>enables design of greener lignin valorization routes</strong> and provides data for machine‑learning models of biomass processing.</p></div></div>
+  <div class="facts"><span>β‑O‑4 ether cleavage</span><span>α‑O‑4 ether cleavage</span><span>Dataset for ML studies</span></div>
+  <div class="term"><b>Term to know</b><span><em>Deep eutectic solvent (DES):</em> A liquid mixture of a hydrogen‑bond donor and acceptor that melts below the components’ individual melting points.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cp</i>Computational Chemistry</span><span class="ap"><i>Ci</i>Chemoinformatics</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Computational Insights Into Lignin Structural Modifications With Deep Eutectic Solvents: Dataset Development</div>
+    <div class="au">Corresponding: Sudha Cheranma Devi Eswaran, Xiao Zhang · 3 authors · doi.org/10.1002/cssc.71309</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">48 / 59</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:45;background:#8b97b5"></i><i style="flex:5;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">45</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Water Research <b>Q1</b></span></div>
+  <h2>Bioretention enables denitrification via Fe/S buffering</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>State Key Joint Laboratory of Environment Simulation and Pollution Control · Beijing University of Civil Engineering and Architecture <em>+4</em> · China · Australia</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Organic electron shuttling</div><div style="--c:#8b97b5">Fe/S buffering</div><div style="--c:#8b97b5">Denitrification &amp; methane</div></div>
+  <div class="for"><b>For</b> Environmental chemists &amp; water engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The study integrates <strong>organic electron shuttling</strong> with <strong>Fe/S buffering</strong> in a bioretention system to achieve denitrification and suppress methane during dry‑wet cycles.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Combining electron shuttling and Fe/S buffering provides a <strong>dual strategy</strong> to remove nitrate and limit <strong>greenhouse‑gas emissions</strong>, addressing water quality and climate concerns in fluctuating moisture conditions.</p></div></div>
+  <div class="facts"><span>Organic electron shuttling</span><span>Fe/S buffering</span><span>Denitrification &amp; methane</span></div>
+  <div class="term"><b>Term to know</b><span><em>electron shuttling:</em> Transfer of electrons between redox species mediated by a soluble organic molecule.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Water Research</div><div class="ti">Bioretention couples organic electron shuttling and Fe/S buffering for denitrification and methane suppression under dry-wet cycles</div>
+    <div class="au">Corresponding: Hai-Yan Li · 10 authors · doi.org/10.1016/j.watres.2026.127561</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">49 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:46;background:#E69F00"></i><i style="flex:4;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">46</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">Food Chemistry <b>Q1</b></span></div>
+  <h2>Biosurfactant NADES boosts Lycium polyphenol extraction</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>North Minzu University · Ningxia University <em>+1</em> · China · Saudi Arabia</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Biosurfactant NADES</div><div style="--c:#E69F00">Lycium polyphenols</div><div style="--c:#E69F00">Flavonoid stabilization</div></div>
+  <div class="for"><b>For</b> Food chemists &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Used a biosurfactant‑assisted natural deep eutectic solvent to enhance extraction of Lycium barbarum polyphenols, achieving <strong>network remodeling</strong> and <strong>key flavonoid stabilization</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach improves polyphenol yield while preserving flavonoid structure, offering a <strong>greener solvent system</strong> and <strong>enhanced stability</strong> for food‑grade antioxidants.</p></div></div>
+  <div class="facts"><span>Biosurfactant NADES</span><span>Lycium polyphenols</span><span>Flavonoid stabilization</span></div>
+  <div class="term"><b>Term to know</b><span><em>Natural deep eutectic solvent (NADES):</em> A liquid mixture of natural compounds with a melting point lower than its individual components.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Fd</i>Food Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Food Chemistry</div><div class="ti">Biosurfactant-assisted natural deep eutectic solvent enhanced extraction of Lycium barbarum polyphenols: Network remodeling and key flavonoids stabilization</div>
+    <div class="au">Corresponding: Zhao‐Jun Wei · 7 authors · doi.org/10.1016/j.foodchem.2026.152737</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">50 / 59</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:47;background:#56B4E9"></i><i style="flex:3;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">47</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">Catal. Sci. Technol. <b>Q1</b></span></div>
+  <h2>Comparative study of HMF oxidation methods</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Catalysis Science &amp;amp; Technology</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">HMF oxidation pathways</div><div style="--c:#56B4E9">Thermal vs electro vs photo</div><div style="--c:#56B4E9">Energy efficiency compared</div></div>
+  <div class="for"><b>For</b> Green &amp; catalytic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The study <strong>compares thermal, electro‑ and photocatalytic oxidation</strong> of 5‑hydroxymethylfurfural, evaluating <strong>energy efficiency and sustainability</strong> of each approach.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Efficient oxidation of HMF enables production of renewable chemicals and biofuels, reducing reliance on fossil resources and improving <strong>energy utilization</strong> in biomass conversion.</p></div></div>
+  <div class="facts"><span>HMF oxidation pathways</span><span>Thermal vs electro vs photo</span><span>Energy efficiency compared</span></div>
+  <div class="term"><b>Term to know</b><span><em>Photocatalysis:</em> Acceleration of a chemical reaction by a light‑activated catalyst, often using semiconductor materials.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Catalysis Science &amp;amp; Technology</div><div class="ti">Energy-Efficient and Sustainable Catalytic Strategies for HMF Oxidation: A Comparative Study of Thermal, Electro-, and Photocatalysis</div>
+    <div class="au">Corresponding: Yuanlin Chen · 7 authors · doi.org/10.1039/d6cy00945j</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">51 / 59</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:48;background:#F0E442"></i><i style="flex:2;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">48</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="free">Free to read</span><span class="jt big">Chem. Sci. <b>Q1</b></span></div>
+  <h2>Solar interfacial desalination vaporizes water</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chemical Science</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Sunlight drives vapor</div><div style="--c:#F0E442">Interface absorbs light</div><div style="--c:#F0E442">Low‑carbon water production</div></div>
+  <div class="for"><b>For</b> Environmental and energy researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Localized sunlight absorption</strong> at the air‑water interface <strong>generates vapor</strong> for desalination.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Provides a <strong>high‑efficiency</strong>, <strong>low‑carbon</strong> approach to produce fresh water, addressing water scarcity and energy sustainability.</p></div></div>
+  <div class="facts"><span>Sunlight drives vapor</span><span>Interface absorbs light</span><span>Low‑carbon water production</span></div>
+  <div class="term"><b>Term to know</b><span><em>interfacial evaporation:</em> Evaporation occurring at the boundary between two phases, here air and water, enhanced by localized heating.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Science</div><div class="ti">Developments in Solar Desalination: From Interfacial Evaporation Fundamentals to Scalable Systems</div>
+    <div class="au">Corresponding: Hua Bao · 3 authors · doi.org/10.1039/d6sc06065j</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">52 / 59</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:49;background:#E69F00"></i><i style="flex:1;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">49</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">Analytica Chimica Acta <b>Q1</b></span></div>
+  <h2>Bio-solvents as porogens for MIP fibers, triazine SPME</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Consejo Superior de Investigaciones Científicas · Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria · Spain</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Bio‑solvents evaluated</div><div style="--c:#E69F00">MIP fibers synthesized</div><div style="--c:#E69F00">Triazine SPME from soil</div></div>
+  <div class="for"><b>For</b> Analytical &amp; environmental chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Evaluated <strong>bio‑based solvents</strong> as eco‑friendly porogens during synthesis of <strong>molecularly imprinted fibers</strong> for solid‑phase microextraction of triazines from soil.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Using <strong>renewable solvents</strong> reduces environmental impact and provides compatible porogens for imprinting, improving <strong>selectivity for triazine pollutants</strong> in soil analyses.</p></div></div>
+  <div class="facts"><span>Bio‑solvents evaluated</span><span>MIP fibers synthesized</span><span>Triazine SPME from soil</span></div>
+  <div class="term"><b>Term to know</b><span><em>porogen:</em> A porogen is a substance added during polymer formation that creates pores, later removed to leave a porous structure.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>An</i>Analytical Chemistry</span><span class="ap"><i>Ev</i>Environmental Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytica Chimica Acta</div><div class="ti">Evaluation of bio-based solvents as eco-friendly porogens in the synthesis of molecularly imprinted fibers for the solid-phase microextraction of triazines in soil samples</div>
+    <div class="au">Corresponding: Antonio Martín‐Esteban · 4 authors · doi.org/10.1016/j.aca.2026.346690</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">53 / 59</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:50;background:#FF7A3D"></i><i style="flex:0;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">50</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Green metrics</span><span class="jt big">Green Chem. <b>Q1</b></span></div>
+  <h2>LCA compares heparin from pig mucosa with alternatives</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Green Chemistry</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Conventional extraction</div><div style="--c:#FF7A3D">Alternative routes</div><div style="--c:#FF7A3D">Cradle-to-gate LCA</div></div>
+  <div class="for"><b>For</b> Industrial chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A cradle‑to‑gate life‑cycle assessment <strong>compares conventional porcine‑derived heparin</strong> with <strong>alternative production routes</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding <strong>environmental impacts</strong> guides <strong>more sustainable anticoagulant manufacturing</strong>, helping reduce resource use and waste in the pharmaceutical industry.</p></div></div>
+  <div class="facts"><span>Conventional extraction</span><span>Alternative routes</span><span>Cradle-to-gate LCA</span></div>
+  <div class="term"><b>Term to know</b><span><em>cradle-to-gate LCA:</em> An LCA that considers environmental impacts from raw material extraction up to the factory gate, excluding use phase.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>Id</i>Industrial Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Green Chemistry</div><div class="ti">Comparative environmental life cycle assessment of alternative heparin production routes</div>
+    <div class="au">Corresponding: Roberto Rosa · 7 authors · doi.org/10.1039/d6gc06535j</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">54 / 59</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/4</div>
+  <h2>107 institutions · 18 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>14 papers · 37 inst.</span></span><span class="ic"><b>Changsha University of Science and Technology</b><i style="color:#E69F00">28</i><i style="color:#2FC19A">34</i></span><span class="ic"><b>Ltd.</b><i style="color:#E69F00">27</i><i style="color:#2FC19A">30</i></span><span class="ic"><b>Shanghai Institute of Pollution Control and Ecological Security</b><i style="color:#2FC19A">09</i><i style="color:#F0E442">15</i></span><span class="ic"><b>Shanxi University</b><i style="color:#E69F00">14</i><i style="color:#F0E442">29</i></span><span class="ic"><b>Anhui University of Technology</b><i style="color:#E69F00">27</i></span><span class="ic"><b>Beijing Technology and Business University</b><i style="color:#2FC19A">06</i></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#56B4E9">41</i></span><span class="ic"><b>Dalian Institute of Chemical Physics</b><i style="color:#56B4E9">41</i></span><span class="ic"><b>Dalian Jiaotong University</b><i style="color:#56B4E9">41</i></span><span class="ic"><b>Donghua University</b><i style="color:#2FC19A">09</i></span><span class="ic"><b>East China University of Science and Technology</b><i style="color:#2FC19A">32</i></span><span class="ic"><b>Hefei University</b><i style="color:#2FC19A">34</i></span><span class="ic"><b>Henan Normal University</b><i style="color:#56B4E9">37</i></span><span class="ic"><b>Hunan University</b><i style="color:#56B4E9">37</i></span><span class="ic"><b>Institute of Physics</b><i style="color:#2FC19A">09</i></span><span class="ic"><b>Jiangsu Police Officer College</b><i style="color:#F0E442">08</i></span><span class="ic"><b>Jinchuan (China)</b><i style="color:#E69F00">27</i></span><span class="ic"><b>LTD</b><i style="color:#2FC19A">09</i></span><span class="ic"><b>Ministry of Agriculture and Rural Affairs</b><i style="color:#56B4E9">41</i></span><span class="ic"><b>Nanchang University</b><i style="color:#2FC19A">30</i></span><span class="ic"><b>Nanjing Forestry University</b><i style="color:#F0E442">08</i></span><span class="ic"><b>Nanjing University of Science and Technology</b><i style="color:#2FC19A">16</i></span><span class="ic"><b>NETC Innovation Center (Hefei) Co. Ltd.  Hefei Anhui P. R. China</b><i style="color:#2FC19A">34</i></span><span class="ic"><b>Shanghai Agricultural Development Promotion Center</b><i style="color:#2FC19A">09</i></span><span class="ic"><b>Shanghai Marine Diesel Engine Research Institute</b><i style="color:#2FC19A">32</i></span><span class="ic"><b>Shihezi University</b><i style="color:#56B4E9">37</i></span><span class="ic"><b>South China Agricultural University</b><i style="color:#56B4E9">41</i></span><span class="ic"><b>South China University of Technology</b><i style="color:#2FC19A">06</i></span><span class="ic"><b>Southeast University</b><i style="color:#E69F00">28</i></span><span class="ic"><b>State Key Laboratory of Catalysis</b><i style="color:#56B4E9">41</i></span><span class="ic"><b>Tongji University</b><i style="color:#F0E442">15</i></span><span class="ic"><b>Tsinghua University</b><i style="color:#F0E442">29</i></span><span class="ic"><b>Wuhan 2nd Ship Design and Research Institute</b><i style="color:#F0E442">29</i></span><span class="ic"><b>Xi'an Jiaotong University</b><i style="color:#2FC19A">06</i></span><span class="ic"><b>Zhejiang A &amp; F University</b><i style="color:#2FC19A">30</i></span><span class="ic"><b>Zhejiang University of Science and Technology</b><i style="color:#2FC19A">30</i></span><span class="ic"><b>Zhengzhou University</b><i style="color:#F0E442">29</i></span></div><div class="tcb"><span class="tcn">Japan <span>4 papers · 8 inst.</span></span><span class="ic"><b>Gifu University</b><i style="color:#2FC19A">19</i></span><span class="ic"><b>Hokkaido University</b><i style="color:#56B4E9">03</i></span><span class="ic"><b>Institute for Chemical Reaction Design and Discovery</b><i style="color:#56B4E9">03</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">55 / 59</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/4</div>
+  <h2>107 institutions · 18 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Japan <i>continued</i> <span>4 papers · 8 inst.</span></span><span class="ic"><b>Kyoto Institute of Technology</b><i style="color:#CC79A7">12</i></span><span class="ic"><b>Murata (Japan)</b><i style="color:#CC79A7">12</i></span><span class="ic"><b>Nagoya City University</b><i style="color:#2FC19A">19</i></span><span class="ic"><b>RIKEN Center for Emergent Matter Science</b><i style="color:#2FC19A">11</i></span><span class="ic"><b>The University of Tokyo</b><i style="color:#2FC19A">11</i></span></div><div class="tcb"><span class="tcn">USA <span>2 papers · 4 inst.</span></span><span class="ic"><b>Pacific Northwest National Laboratory</b><i style="color:#E69F00">44</i></span><span class="ic"><b>University of Delaware</b><i style="color:#2FC19A">07</i></span><span class="ic"><b>Washington State University</b><i style="color:#E69F00">44</i></span><span class="ic"><b>Washington State University Tri-Cities</b><i style="color:#E69F00">44</i></span></div><div class="tcb"><span class="tcn">Spain <span>2 papers · 4 inst.</span></span><span class="ic"><b>Consejo Superior de Investigaciones Científicas</b><i style="color:#E69F00">49</i></span><span class="ic"><b>Ikerbasque</b><i style="color:#2FC19A">17</i></span><span class="ic"><b>Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria</b><i style="color:#E69F00">49</i></span><span class="ic"><b>University of the Basque Country</b><i style="color:#2FC19A">17</i></span></div><div class="tcb"><span class="tcn">China · Japan <span>1 paper · 4 inst.</span></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#56B4E9">01</i></span><span class="ic"><b>Japan Synchrotron Radiation Research Institute</b><i style="color:#56B4E9">01</i></span><span class="ic"><b>Nanjing University</b><i style="color:#56B4E9">01</i></span><span class="ic"><b>University of Chinese Academy of Sciences</b><i style="color:#56B4E9">01</i></span></div><div class="tcb"><span class="tcn">China · Italy <span>1 paper · 6 inst.</span></span><span class="ic"><b>China University of Petroleum, East China</b><i style="color:#F0E442">02</i></span><span class="ic"><b>Jiangsu Provincial Academy of Traditional Chinese Medicine</b><i style="color:#F0E442">02</i></span><span class="ic"><b>Nanjing University</b><i style="color:#F0E442">02</i></span><span class="ic"><b>Nanjing University of Chinese Medicine</b><i style="color:#F0E442">02</i></span><span class="ic"><b>Ocean University of China</b><i style="color:#F0E442">02</i></span><span class="ic"><b>Tsinghua University</b><i style="color:#F0E442">02</i></span></div><div class="tcb"><span class="tcn">Portugal · Austria <span>1 paper · 6 inst.</span></span><span class="ic"><b>BOKU University</b><i style="color:#CC79A7">04</i></span><span class="ic"><b>Instituto de Biologia Experimental e Tecnológica</b><i style="color:#CC79A7">04</i></span><span class="ic"><b>Instituto de Tecnologia Química e Biológica António Xavier</b><i style="color:#CC79A7">04</i></span><span class="ic"><b>Unidade em Ciências Biomoleculares Aplicadas</b><i style="color:#CC79A7">04</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">56 / 59</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 3/4</div>
+  <h2>107 institutions · 18 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Portugal · Austria <i>continued</i> <span>1 paper · 6 inst.</span></span><span class="ic"><b>Universidade Nova de Lisboa</b><i style="color:#CC79A7">04</i></span><span class="ic"><b>University of Bayreuth</b><i style="color:#CC79A7">04</i></span></div><div class="tcb"><span class="tcn">China · Israel <span>1 paper · 3 inst.</span></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#E69F00">10</i></span><span class="ic"><b>Hebrew University of Jerusalem</b><i style="color:#E69F00">10</i></span><span class="ic"><b>Institute of Physics</b><i style="color:#E69F00">10</i></span></div><div class="tcb"><span class="tcn">South Korea <span>1 paper · 4 inst.</span></span><span class="ic"><b>Ajou University</b><i style="color:#2FC19A">13</i></span><span class="ic"><b>Korea Institute of Science and Technology</b><i style="color:#2FC19A">13</i></span><span class="ic"><b>Kyungpook National University</b><i style="color:#2FC19A">13</i></span><span class="ic"><b>Pohang University of Science and Technology</b><i style="color:#2FC19A">13</i></span></div><div class="tcb"><span class="tcn">Australia · India <span>1 paper · 2 inst.</span></span><span class="ic"><b>Indian Institute of Technology Kharagpur</b><i style="color:#E69F00">18</i></span><span class="ic"><b>The University of Melbourne</b><i style="color:#E69F00">18</i></span></div><div class="tcb"><span class="tcn">India · Switzerland <span>1 paper · 3 inst.</span></span><span class="ic"><b>HES-SO Fribourg</b><i style="color:#FF7A3D">23</i></span><span class="ic"><b>School of Engineering and Architecture of Fribourg</b><i style="color:#FF7A3D">23</i></span><span class="ic"><b>Shiv Nadar University</b><i style="color:#FF7A3D">23</i></span></div><div class="tcb"><span class="tcn">Japan · Switzerland <span>1 paper · 6 inst.</span></span><span class="ic"><b>ETH Zurich</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>Leitat Technological Center</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>National Institute of Chemistry</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>Pangaia Grado Zero Srl</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>Shinshu University</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>University College London</b><i style="color:#2FC19A">25</i></span></div><div class="tcb"><span class="tcn">Hong Kong SAR China <span>1 paper · 2 inst.</span></span><span class="ic"><b>City University of Hong Kong</b><i style="color:#2FC19A">26</i></span><span class="ic"><b>Hong Kong Polytechnic University</b><i style="color:#2FC19A">26</i></span></div><div class="tcb"><span class="tcn">India · USA <span>1 paper · 2 inst.</span></span><span class="ic"><b>Howard University</b><i style="color:#3D9BE0">31</i></span><span class="ic"><b>Indian Institute of Technology Kanpur</b><i style="color:#3D9BE0">31</i></span></div><div class="tcb"><span class="tcn">Canada <span>1 paper · 1 inst.</span></span><span class="ic"><b>University of Calgary</b><i style="color:#E69F00">33</i></span></div><div class="tcb"><span class="tcn">Portugal · Germany <span>1 paper · 6 inst.</span></span><span class="ic"><b>CNRS</b><i style="color:#F0E442">35</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">57 / 59</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 4/4</div>
+  <h2>107 institutions · 18 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Portugal · Germany <i>continued</i> <span>1 paper · 6 inst.</span></span><span class="ic"><b>IST-ID - Associação do Instituto Superior Técnico para a Investigação e Desenvolvimento</b><i style="color:#F0E442">35</i></span><span class="ic"><b>Max-Planck-Institut für Kohlenforschung</b><i style="color:#F0E442">35</i></span><span class="ic"><b>SIGMA‐ALDRICH Production GmbH  Buchs Switzerland</b><i style="color:#F0E442">35</i></span><span class="ic"><b>Tallinn University of Technology</b><i style="color:#F0E442">35</i></span><span class="ic"><b>University of Lisbon</b><i style="color:#F0E442">35</i></span></div><div class="tcb"><span class="tcn">Singapore <span>1 paper · 1 inst.</span></span><span class="ic"><b>National University of Singapore</b><i style="color:#F0E442">36</i></span></div><div class="tcb"><span class="tcn">France · Italy <span>1 paper · 6 inst.</span></span><span class="ic"><b>Centre de Mise en Forme des Matériaux</b><i style="color:#2FC19A">43</i></span><span class="ic"><b>Centre National de la Recherche Scientifique</b><i style="color:#2FC19A">43</i></span><span class="ic"><b>Institut de Biologie Valrose</b><i style="color:#2FC19A">43</i></span><span class="ic"><b>Politehnica University of Timisoara</b><i style="color:#2FC19A">43</i></span><span class="ic"><b>Université Paris Sciences et Lettres</b><i style="color:#2FC19A">43</i></span><span class="ic"><b>University of Genoa</b><i style="color:#2FC19A">43</i></span></div><div class="tcb"><span class="tcn">China · Australia <span>1 paper · 6 inst.</span></span><span class="ic"><b>Beijing University of Civil Engineering and Architecture</b><i style="color:#8b97b5">45</i></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#8b97b5">45</i></span><span class="ic"><b>Research Center for Eco-Environmental Sciences</b><i style="color:#8b97b5">45</i></span><span class="ic"><b>State Key Joint Laboratory of Environment Simulation and Pollution Control</b><i style="color:#8b97b5">45</i></span><span class="ic"><b>Tsinghua University</b><i style="color:#8b97b5">45</i></span><span class="ic"><b>UNSW Sydney</b><i style="color:#8b97b5">45</i></span></div><div class="tcb"><span class="tcn">China · Saudi Arabia <span>1 paper · 3 inst.</span></span><span class="ic"><b>King Saud University</b><i style="color:#E69F00">46</i></span><span class="ic"><b>Ningxia University</b><i style="color:#E69F00">46</i></span><span class="ic"><b>North Minzu University</b><i style="color:#E69F00">46</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">58 / 59</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 50 papers, with clickable links: <span class="u">chemisters.com/green-chemistry/2026-12-18</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="on">Gr</i></div>
+    <div><b>Not quite green chemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">59 / 59</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function fit(){
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>
