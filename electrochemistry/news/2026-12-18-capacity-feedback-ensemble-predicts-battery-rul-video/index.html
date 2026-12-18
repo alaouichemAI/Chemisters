@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expert weights are derived from observable… | Chemisters</title>
+<meta name="description" content="The ensemble predicts the 80% lifetime threshold with only early capacity points, cutting prediction latency.">
+<link rel="canonical" href="https://chemisters.com/electrochemistry/news/2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Chemisters"><meta property="og:title" content="Expert weights are derived from observable degradation error, allowing the model to…"><meta property="og:description" content="The ensemble predicts the 80% lifetime threshold with only early capacity points, cutting prediction latency."><meta property="og:url" content="https://chemisters.com/electrochemistry/news/2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video/"><meta property="article:published_time" content="2026-12-18"><meta property="article:section" content="Electrochemistry"><meta property="og:image" content="https://chemisters.com/electrochemistry/news/2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The ensemble predicts the 80% lifetime threshold with only early capacity points, cutting prediction latency.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Expert weights are derived from observable degradation error,…"><meta name="twitter:description" content="The ensemble predicts the 80% lifetime threshold with only early capacity points, cutting prediction latency."><meta name="twitter:image" content="https://chemisters.com/electrochemistry/news/2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video/share.jpg">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"NewsArticle","headline":"Capacity-Feedback Ensemble Predicts Battery RUL","description":"The ensemble predicts the 80% lifetime threshold with only early capacity points, cutting prediction latency.","datePublished":"2026-12-18","dateModified":"2026-12-18","mainEntityOfPage":{"@type":"WebPage","@id":"https://chemisters.com/electrochemistry/news/2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video/"},"url":"https://chemisters.com/electrochemistry/news/2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video/","inLanguage":"en","author":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"publisher":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"articleSection":"Electrochemistry","image":["https://chemisters.com/electrochemistry/news/2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video/share.jpg"],"about":{"@type":"Thing","name":"Batteries"},"isBasedOn":["https://doi.org/10.3390/batteries12120557","https://www.nature.com/articles/s41560-026-02169-5","https://doi.org/10.1021/acsaem.6c02942","https://doi.org/10.1021/acsenergylett.6c02764"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chemisters","item":"https://chemisters.com/"},{"@type":"ListItem","position":2,"name":"Electrochemistry","item":"https://chemisters.com/electrochemistry/"},{"@type":"ListItem","position":3,"name":"Electrochemistry posts","item":"https://chemisters.com/electrochemistry/posts/"},{"@type":"ListItem","position":4,"name":"Capacity-Feedback Ensemble Predicts Battery RUL","item":"https://chemisters.com/electrochemistry/news/2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video/"}]},{"@context":"https://schema.org","@type":"Quiz","name":"Which dataset was used as a holdout to evaluate the frozen method?","about":"Electrochemistry","hasPart":[{"@type":"Question","name":"Which dataset was used as a holdout to evaluate the frozen method?","eduQuestionType":"Multiple choice","suggestedAnswer":[{"@type":"Answer","text":"NASA","position":0},{"@type":"Answer","text":"CALCE","position":1}],"acceptedAnswer":{"@type":"Answer","text":"Oxford","position":2,"answerExplanation":{"@type":"Comment","text":"The article states a prespecified Oxford holdout evaluates the frozen method."}}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#4fb3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:40px}nav a{text-decoration:none}
+.hero{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+.tile{width:88px;height:88px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 45%,#0f1730),#0f1730);border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+h1{font:800 clamp(26px,4.6vw,40px)/1.15 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:8px 0 26px}
+.cover{display:block;width:100%;max-width:420px;border-radius:16px;margin:0 0 30px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--a);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--a)}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:8px}
+h3{font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:16px 0 6px}
+article p{margin-bottom:8px}
+.team{font-weight:600;color:#cdd6ee}
+ul,ol{margin:4px 0 8px 22px}li{margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.st{background:#141e3a;border-radius:12px;padding:10px 14px}.st b{display:block;font:800 22px Unbounded;color:var(--a)}.st span{font-size:14px;color:#cdd6ee}
+.chem{background:#fff;border-radius:16px;padding:14px;margin:12px 0;overflow-x:auto}.chem .row{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto}.chem .mol{display:flex;flex-direction:column;align-items:center}.chem .nm{font:600 16px Figtree;color:#1b2440;text-align:center;max-width:240px}.chem .rl{font-size:13px;color:#5b6580;text-align:center}.chem .op{font:600 30px Figtree;color:#1b2440}.chem .cond{font:600 13px Figtree;color:#39435c;text-align:center;max-width:180px}.chem .arw{display:flex;flex-direction:column;align-items:center}.chem svg{max-width:100%;height:auto}
+.cap{font-size:13px;color:#93a0bf;margin-top:-4px}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-weight:700}
+.src{font:500 13px 'JetBrains Mono';color:#93a0bf;word-break:break-all}
+.share{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;border:1px solid var(--a);border-radius:8px;padding:5px 10px;font-size:14px}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 14%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 20px Unbounded;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--a)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a href="/">← chemisters.com</a><span><a href="/electrochemistry/posts/">All Electrochemistry posts</a> · <a href="/electrochemistry/">Electrochemistry</a></span></nav>
+<div class="hero"><div class="tile">Ec</div><div><div class="eyebrow">Electrochemistry · Batteries · 18 December 2026</div><h1>The ensemble predicts the 80% lifetime threshold with only early capacity points, cutting prediction latency.</h1></div></div>
+<p class="lead">4 stories in Batteries today, each with its source link.</p>
+<img class="cover" src="cover.jpg" width="1080" height="1350" alt="First slide of the carousel: The ensemble predicts the 80% lifetime threshold with only early capacity points, cutting prediction latency.">
+<article id="s1">
+  <div class="top"><span class="n">01</span><span>Batteries · December 15, 2026</span></div>
+  <h2>Capacity-Feedback Ensemble Predicts Battery RUL</h2>
+  <p class="team">Team: Nanning University · Nanning Vocational and Technical University</p>
+  <p>A capacity-feedback ensemble using three weighted experts predicts the 80% RUL crossing from sparse early measurements, validated on NASA, CALCE, HUST and Oxford datasets.</p>
+  <div class="stats"><div class="st"><b>80%</b><span>capacity crossing point used for RUL estimate</span></div></div>
+  
+  <h3>Why it matters</h3><p>Practitioners can obtain reliable lifetime estimates after only a few early cycles, reducing test time and data collection effort. The method's low computational cost fits into existing battery management pipelines, enabling faster design iterations.</p>
+  <h3>Key points</h3><ol><li>The framework builds a joint temporal-statistical representation for sparse capacity data, preserving early degradation rates.</li><li>Expert weights are derived from observable degradation error, allowing the model to adapt to each cell's behavior.</li><li>A shared positive lifetime scale aligns fused RUL with the capacity curve so the 80% crossing marks predicted end‑of-life.</li><li>Testing on NASA, CALCE, HUST and an Oxford holdout shows consistent error reduction with modest computational cost.</li></ol>
+  <h3>Terms</h3><ul><li><b>GRU</b>: Gated Recurrent Unit, a recurrent neural network cell that captures sequence dependencies with fewer parameters than LSTM.</li><li><b>threshold-consistent decoding</b>: A decoding method that ensures the predicted capacity curve reaches the predefined lifetime threshold at the same point as the RUL estimate.</li></ul>
+  <p class="cap">"Early Remaining Useful Life Prediction of Lithium‑Ion Batteries Using Capacity-Feedback Ensemble Learning and Threshold-Consistent Decoding" by Zhiwei Zheng, Shikai Huang, Rukui Deng et al.</p>
+  <div class="links"><a href="https://doi.org/10.3390/batteries12120557" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.3390/batteries12120557</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Felectrochemistry%2Fnews%2F2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video%2F%23s1" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article id="s2">
+  <div class="top"><span class="n">02</span><span>Nature Energy · December 14, 2026</span></div>
+  <h2>Trimodal Packing Achieves 92wt% Cathodes</h2>
+  
+  <p>A trimodal particle-size packing design enables a solid-state cathode with 92 wt% active material while preserving continuous ion pathways, solving the loading-transport trade‑off.</p>
+  <div class="stats"><div class="st"><b>92 wt%</b><span>active material fraction</span></div></div>
+  
+  <h3>Why it matters</h3><p>For solid-state battery developers, reaching 92 wt% active material without losing ion conductivity raises achievable energy density. The trimodal packing method provides a reproducible, simulation-driven route to design high-loading electrodes, reducing the need for excessive external pressure.</p>
+  <h3>Key points</h3><ol><li>Digital-twin analysis pinpointed inefficient particle packing as the primary cause of ion-transport bottlenecks.</li><li>A trimodal packing architecture mixes three particle-size groups to fill voids and create continuous ion pathways.</li><li>The engineered cathode achieves 92 wt% active material while maintaining low impedance comparable to lower-loading electrodes.</li><li>Microstructural models show the three-size distribution eliminates dead-space and aligns conductive networks, preserving mechanical integrity.</li></ol>
+  <h3>Terms</h3><ul><li><b>digital-twin analysis</b>: A computational replica of the electrode that reproduces its microstructure and predicts transport behavior.</li><li><b>trimodal packing architecture</b>: An arrangement that combines three distinct particle-size populations to fill voids and form continuous conductive networks.</li></ul>
+  <p class="cap">"Trimodal particle packing preserves ion transport in high-loading solid-state cathodes" by Nature Energy</p>
+  <div class="links"><a href="https://www.nature.com/articles/s41560-026-02169-5" target="_blank" rel="noopener">Read the original article →</a><span class="src">https://www.nature.com/articles/s41560-026-02169-5</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Felectrochemistry%2Fnews%2F2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video%2F%23s2" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article id="s3">
+  <div class="top"><span class="n">03</span><span>ACS Applied Energy Materials · December 17, 2026</span></div>
+  <h2>PSAP Hydrogel Enables 2150-h Zn Cycling</h2>
+  <p class="team">Team: Liaoning Petrochemical Vocational and Technical College · Bohai University</p>
+  <p>The PSAP dual-network hydrogel electrolyte reaches 27 mS cm<sup>−1</sup> ionic conductivity, stretches to 572.7% elongation, and enables a Zn||MnO<sub>2</sub> cell to retain 71% capacity after 5800 cycles at 1 A g<sup>−1</sup>.</p>
+  <div class="stats"><div class="st"><b>572.7%</b><span>elongation at break</span></div><div class="st"><b>27 mS cm<sup>−1</sup></b><span>ionic conductivity</span></div><div class="st"><b>71%</b><span>capacity retention after 5800 cycles</span></div></div>
+  <div class="chem" role="img" aria-label="Structure drawing: Structure: 3-allyloxy-1,2-propanediol (from PubChem, drawn with RDKit)"><div class="row"><div class="mol"><?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='296px' height='131px' viewBox='0 0 296 131'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 31.5,82.9 L 62.6,67.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 33.7,87.6 L 62.2,73.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 62.6,67.9 L 91.2,87.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 91.2,87.3 L 102.6,81.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 102.6,81.8 L 114.1,76.3' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 130.6,77.9 L 140.8,84.8' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 140.8,84.8 L 150.9,91.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 150.9,91.7 L 182.1,76.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 182.1,76.7 L 210.7,96.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 210.7,96.1 L 222.1,90.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 222.1,90.6 L 233.5,85.1' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-5 atom-8' d='M 182.1,76.7 L 183.0,64.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-5 atom-8' d='M 183.0,64.1 L 183.9,51.5' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 61.1,68.6 L 62.6,67.9 L 64.0,68.8' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 89.8,86.3 L 91.2,87.3 L 91.8,87.0' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 150.4,91.4 L 150.9,91.7 L 152.5,91.0' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 209.2,95.2 L 210.7,96.1 L 211.2,95.8' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-3' d='M 115.2 72.3
+Q 115.2 68.6, 117.0 66.5
+Q 118.9 64.4, 122.3 64.4
+Q 125.8 64.4, 127.6 66.5
+Q 129.5 68.6, 129.5 72.3
+Q 129.5 76.1, 127.6 78.3
+Q 125.8 80.4, 122.3 80.4
+Q 118.9 80.4, 117.0 78.3
+Q 115.2 76.1, 115.2 72.3
+M 122.3 78.6
+Q 124.7 78.6, 126.0 77.0
+Q 127.3 75.4, 127.3 72.3
+Q 127.3 69.3, 126.0 67.7
+Q 124.7 66.2, 122.3 66.2
+Q 120.0 66.2, 118.7 67.7
+Q 117.4 69.2, 117.4 72.3
+Q 117.4 75.5, 118.7 77.0
+Q 120.0 78.6, 122.3 78.6
+' fill='#FF0000'/>
+<path class='atom-7' d='M 234.6 81.1
+Q 234.6 77.4, 236.5 75.3
+Q 238.3 73.2, 241.8 73.2
+Q 245.3 73.2, 247.1 75.3
+Q 248.9 77.4, 248.9 81.1
+Q 248.9 84.9, 247.1 87.1
+Q 245.2 89.2, 241.8 89.2
+Q 238.4 89.2, 236.5 87.1
+Q 234.6 84.9, 234.6 81.1
+M 241.8 87.4
+Q 244.2 87.4, 245.5 85.9
+Q 246.7 84.3, 246.7 81.1
+Q 246.7 78.1, 245.5 76.5
+Q 244.2 75.0, 241.8 75.0
+Q 239.4 75.0, 238.1 76.5
+Q 236.8 78.0, 236.8 81.1
+Q 236.8 84.3, 238.1 85.9
+Q 239.4 87.4, 241.8 87.4
+' fill='#FF0000'/>
+<path class='atom-7' d='M 251.4 73.4
+L 253.5 73.4
+L 253.5 80.0
+L 261.4 80.0
+L 261.4 73.4
+L 263.6 73.4
+L 263.6 89.0
+L 261.4 89.0
+L 261.4 81.8
+L 253.5 81.8
+L 253.5 89.0
+L 251.4 89.0
+L 251.4 73.4
+' fill='#FF0000'/>
+<path class='atom-8' d='M 177.5 42.2
+Q 177.5 38.5, 179.3 36.4
+Q 181.2 34.3, 184.6 34.3
+Q 188.1 34.3, 189.9 36.4
+Q 191.8 38.5, 191.8 42.2
+Q 191.8 46.0, 189.9 48.2
+Q 188.0 50.3, 184.6 50.3
+Q 181.2 50.3, 179.3 48.2
+Q 177.5 46.0, 177.5 42.2
+M 184.6 48.6
+Q 187.0 48.6, 188.3 47.0
+Q 189.6 45.4, 189.6 42.2
+Q 189.6 39.2, 188.3 37.6
+Q 187.0 36.1, 184.6 36.1
+Q 182.2 36.1, 180.9 37.6
+Q 179.7 39.2, 179.7 42.2
+Q 179.7 45.4, 180.9 47.0
+Q 182.2 48.6, 184.6 48.6
+' fill='#FF0000'/>
+<path class='atom-8' d='M 194.2 34.5
+L 196.3 34.5
+L 196.3 41.1
+L 204.3 41.1
+L 204.3 34.5
+L 206.4 34.5
+L 206.4 50.1
+L 204.3 50.1
+L 204.3 42.9
+L 196.3 42.9
+L 196.3 50.1
+L 194.2 50.1
+L 194.2 34.5
+' fill='#FF0000'/>
+</svg>
+<div class="nm">3-allyloxy-1,2-propanediol</div><div class="rl">grafting agent</div></div></div></div><p class="cap">Structure: 3-allyloxy-1,2-propanediol (from PubChem, drawn with RDKit)</p>
+  <h3>Why it matters</h3><p>For researchers, the PSAP gel shows that extreme stretchability can coexist with high ionic conductivity, simplifying cell assembly and reducing leakage risk. Battery engineers can adopt similar dual-network designs to suppress zinc dendrites and achieve long-term cycling without sacrificing power density.</p>
+  <h3>Key points</h3><ol><li>The PSAP gel combines polyacrylamide and sodium alginate into a dual-network structure.</li><li>Grafted 3-allyloxy‑1,2-propanediol adds ether oxygen sites that streamline Zn2+ migration and de-solvation.</li><li>Mechanical testing shows 572.7% elongation at break and a breaking strength of 293 kPa.</li><li>A Zn||MnO<sub>2</sub> full cell retains 71% capacity after 5800 cycles at 1 A g<sup>−1</sup>, demonstrating long-term stability.</li></ol>
+  <h3>Terms</h3><ul><li><b>dual-network hydrogel</b>: A hydrogel formed by two interpenetrating polymer networks that retain water while providing mechanical strength and ion pathways.</li><li><b>3-allyloxy‑1,2-propanediol</b>: A small molecule grafted onto polymer chains that supplies ether oxygen and hydroxyl groups to improve zinc‑ion coordination and transport.</li></ul>
+  <p class="cap">"Allyl-Grafted Polyacrylamide/Sodium Alginate Dual-Network Hydrogel Electrolyte for High-Performance Zn‑MnO<sub>2</sub> Batteries" by Hongxiang Ji, Zonglin Li, Xinyuan Zhang et al. · summary based on the abstract</p>
+  <div class="links"><a href="https://doi.org/10.1021/acsaem.6c02942" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.1021/acsaem.6c02942</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Felectrochemistry%2Fnews%2F2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video%2F%23s3" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article id="s4">
+  <div class="top"><span class="n">04</span><span>ACS Energy Letters · December 16, 2026</span></div>
+  <h2>Thermal Gradients Stabilize Solid-State Batteries</h2>
+  <p class="team">Team: Purdue University West Lafayette</p>
+  <p>Dynamic power profiles in eVTOL missions create internal thermal gradients that homogenize interfacial reaction flux, improve lithium-stripping reversibility, and lower total heat release, reducing the need for high stack pressure.</p>
+  
+  
+  <h3>Why it matters</h3><p>For battery engineers, the finding means that operating protocols can be tuned to generate beneficial thermal gradients, easing interfacial instability without excessive external pressure. This reduces mechanical stress and material degradation, extending cycle life for aviation-grade solid-state cells.</p>
+  <h3>Key points</h3><ol><li>Dynamic eVTOL power cycles produce internal thermal gradients that smooth reaction flux at the solid-state interface.</li><li>Transient heating during high-power phases improves lithium-stripping reversibility by promoting interfacial recovery.</li><li>At low stack pressures the gradients accelerate self-diffusion and creep, stabilizing lithium replenishment while lowering cumulative heat.</li></ol>
+  <h3>Terms</h3><ul><li><b>thermal gradients (TGs)</b>: Spatial temperature differences inside a battery that arise during operation and affect material behavior.</li><li><b>interfacial stabilization</b>: Processes that maintain a uniform, low-resistance contact between solid electrolyte and electrode during cycling.</li><li><b>self-diffusion</b>: Atomic movement within a solid material driven by concentration gradients, occurring without external forces.</li></ul>
+  <p class="cap">"Internal Thermal Gradients in Solid-State Batteries for Electric Vertical Take‑Off and Landing Aircraft" by Kausthubharam, Bairav S. Vishnugopi, Partha P. Mukherjee · summary based on the abstract</p>
+  <div class="links"><a href="https://doi.org/10.1021/acsenergylett.6c02764" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.1021/acsenergylett.6c02764</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Felectrochemistry%2Fnews%2F2026-12-18-capacity-feedback-ensemble-predicts-battery-rul-video%2F%23s4" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article class="quiz"><div class="top"><span class="n">Quiz</span></div><h2>Which dataset was used as a holdout to evaluate the frozen method?</h2><ol type="A"><li>NASA</li><li>CALCE</li><li>Oxford</li></ol><details><summary>Show the answer</summary><p><b>C: Oxford</b>. The article states a prespecified Oxford holdout evaluates the frozen method.</p></details></article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Electrochemistry · 18 December 2026</footer>
+</div></body></html>
