@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cayley-transformed moments keep higher-order… | Chemisters</title>
+<meta name="description" content="Full-frequency G0W0 Green's function from a single-shot diagonalization of a compact Hamiltonian delivers real poles and non-negative spectral weights.">
+<link rel="canonical" href="https://chemisters.com/computational-chemistry/news/2026-12-18-cayley-moments-enable-fast-full-frequency-p/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Chemisters"><meta property="og:title" content="Cayley-transformed moments keep higher-order terms bounded, ensuring numerical stability…"><meta property="og:description" content="Full-frequency G0W0 Green's function from a single-shot diagonalization of a compact Hamiltonian delivers real poles and non-negative spectral weights."><meta property="og:url" content="https://chemisters.com/computational-chemistry/news/2026-12-18-cayley-moments-enable-fast-full-frequency-p/"><meta property="article:published_time" content="2026-12-18"><meta property="article:section" content="Computational Chemistry"><meta property="og:image" content="https://chemisters.com/computational-chemistry/news/2026-12-18-cayley-moments-enable-fast-full-frequency-p/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Full-frequency G0W0 Green’s function from a single-shot diagonalization of a compact Hamiltonian delivers real poles…">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Cayley-transformed moments keep higher-order terms bounded, ensuring…"><meta name="twitter:description" content="Full-frequency G0W0 Green's function from a single-shot diagonalization of a compact Hamiltonian delivers real poles and non-negative spectral weights."><meta name="twitter:image" content="https://chemisters.com/computational-chemistry/news/2026-12-18-cayley-moments-enable-fast-full-frequency-p/share.jpg">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"NewsArticle","headline":"Cayley Moments Enable Fast Full-Frequency GW","description":"Full-frequency G0W0 Green's function from a single-shot diagonalization of a compact Hamiltonian delivers real poles and non-negative spectral weights.","datePublished":"2026-12-18","dateModified":"2026-12-18","mainEntityOfPage":{"@type":"WebPage","@id":"https://chemisters.com/computational-chemistry/news/2026-12-18-cayley-moments-enable-fast-full-frequency-p/"},"url":"https://chemisters.com/computational-chemistry/news/2026-12-18-cayley-moments-enable-fast-full-frequency-p/","inLanguage":"en","author":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"publisher":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"articleSection":"Computational Chemistry","image":["https://chemisters.com/computational-chemistry/news/2026-12-18-cayley-moments-enable-fast-full-frequency-p/share.jpg"],"about":{"@type":"Thing","name":"Computational Chemistry"},"isBasedOn":["https://arxiv.org/abs/2609.29271","https://arxiv.org/abs/2605.10331"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chemisters","item":"https://chemisters.com/"},{"@type":"ListItem","position":2,"name":"Computational Chemistry","item":"https://chemisters.com/computational-chemistry/"},{"@type":"ListItem","position":3,"name":"Computational Chemistry posts","item":"https://chemisters.com/computational-chemistry/posts/"},{"@type":"ListItem","position":4,"name":"Cayley Moments Enable Fast Full-Frequency GW","item":"https://chemisters.com/computational-chemistry/news/2026-12-18-cayley-moments-enable-fast-full-frequency-p/"}]},{"@context":"https://schema.org","@type":"Quiz","name":"Which benchmark set demonstrated the faster convergence of the Cayley‑moment GW approach?","about":"Computational Chemistry","hasPart":[{"@type":"Question","name":"Which benchmark set demonstrated the faster convergence of the Cayley‑moment GW approach?","eduQuestionType":"Multiple choice","suggestedAnswer":[{"@type":"Answer","text":"QM9","position":1},{"@type":"Answer","text":"MD17","position":2}],"acceptedAnswer":{"@type":"Answer","text":"GW100","position":0,"answerExplanation":{"@type":"Comment","text":"The article reports comparisons across the GW100 test set and the larger Chlorophyll A molecule showing substantially faster and more reliable convergence with moment order than the earlier monomial‑moment approach."}}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#4fb3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:40px}nav a{text-decoration:none}
+.hero{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+.tile{width:88px;height:88px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 45%,#0f1730),#0f1730);border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+h1{font:800 clamp(26px,4.6vw,40px)/1.15 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:8px 0 26px}
+.cover{display:block;width:100%;max-width:420px;border-radius:16px;margin:0 0 30px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--a);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--a)}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:8px}
+h3{font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:16px 0 6px}
+article p{margin-bottom:8px}
+.team{font-weight:600;color:#cdd6ee}
+ul,ol{margin:4px 0 8px 22px}li{margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.st{background:#141e3a;border-radius:12px;padding:10px 14px}.st b{display:block;font:800 22px Unbounded;color:var(--a)}.st span{font-size:14px;color:#cdd6ee}
+.chem{background:#fff;border-radius:16px;padding:14px;margin:12px 0;overflow-x:auto}.chem .row{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto}.chem .mol{display:flex;flex-direction:column;align-items:center}.chem .nm{font:600 16px Figtree;color:#1b2440;text-align:center;max-width:240px}.chem .rl{font-size:13px;color:#5b6580;text-align:center}.chem .op{font:600 30px Figtree;color:#1b2440}.chem .cond{font:600 13px Figtree;color:#39435c;text-align:center;max-width:180px}.chem .arw{display:flex;flex-direction:column;align-items:center}.chem svg{max-width:100%;height:auto}
+.cap{font-size:13px;color:#93a0bf;margin-top:-4px}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-weight:700}
+.src{font:500 13px 'JetBrains Mono';color:#93a0bf;word-break:break-all}
+.share{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;border:1px solid var(--a);border-radius:8px;padding:5px 10px;font-size:14px}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 14%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 20px Unbounded;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--a)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a href="/">← chemisters.com</a><span><a href="/computational-chemistry/posts/">All Computational Chemistry posts</a> · <a href="/computational-chemistry/">Computational Chemistry</a></span></nav>
+<div class="hero"><div class="tile">Cp</div><div><div class="eyebrow">Computational Chemistry · 18 December 2026</div><h1>Full-frequency G0W0 Green's function from a single-shot diagonalization of a compact Hamiltonian delivers real poles and non-negative spectral weights.</h1></div></div>
+<p class="lead">2 stories in Computational Chemistry today, each with its source link.</p>
+<img class="cover" src="cover.jpg" width="1080" height="1350" alt="First slide of the carousel: Full-frequency G0W0 Green’s function from a single-shot diagonalization of a compact Hamiltonian delivers real poles and non‑negative spectral weights.">
+<article id="s1">
+  <div class="top"><span class="n">01</span><span>arXiv Physics - Chemical Physics · December 18, 2026</span></div>
+  <h2>Cayley Moments Enable Fast Full-Frequency GW</h2>
+  
+  <p>Cayley-transformed moments produce a compact Hermitian Hamiltonian; a single diagonalization gives a full-frequency G0W0 Green's function with real poles and non-negative weights, converging faster than previous moment methods on GW100 and Chlorophyll A.</p>
+  <div class="stats"><div class="st"><b>O[N<sub>4</sub>]</b><span>computational scaling</span></div><div class="st"><b>GW100</b><span>benchmark test set</span></div></div>
+  
+  <h3>Why it matters</h3><p>Researchers can obtain the full GW spectrum without building frequency grids or using plasmon-pole models, cutting setup time. Faster and more reliable convergence means quasiparticle energies for large systems such as Chlorophyll A become routine, expanding the practical reach of GW calculations.</p>
+  <h3>Key points</h3><ol><li>Cayley-transformed moments keep higher-order terms bounded, ensuring numerical stability across the frequency range.</li><li>The O[N<sub>4</sub>] contour integration evaluates moments efficiently, scaling with the fourth power of system size.</li><li>A Hermitian upfolded Hamiltonian grows linearly with system size, enabling a single-shot diagonalization to produce G0W0 Green's function.</li></ol>
+  <h3>Terms</h3><ul><li><b>Cayley-transformed moments</b>: Moments obtained after applying a Cayley transformation that maps real frequencies onto the unit circle, keeping them bounded.</li><li><b>Hermitian upfolded Hamiltonian</b>: A constructed Hermitian matrix that expands the GW self-energy into a larger space, with dimensionality scaling linearly with system size.</li></ul>
+  <p class="cap">"Full-frequency GW from Cayley-transformed self-energy moments" by Marcus K. Allen, George H. Booth</p>
+  <div class="links"><a href="https://arxiv.org/abs/2609.29271" target="_blank" rel="noopener">Read the original article →</a><span class="src">https://arxiv.org/abs/2609.29271</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-18-cayley-moments-enable-fast-full-frequency-p%2F%23s1" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article id="s2">
+  <div class="top"><span class="n">02</span><span>arXiv Physics - Chemical Physics · December 18, 2026</span></div>
+  <h2>Constraint-Aware Cloning Improves PBE Transferability</h2>
+  
+  <p>Functional cloning trains a neural XC functional to reproduce PBE; constraint-aware GGA models show lower errors and transfer from molecules to solids, reproducing lattice constants and bulk moduli.</p>
+  <div class="stats"><div class="st"><b>2026</b><span>Publication year</span></div><div class="st"><b>023027</b><span>Article identifier</span></div></div>
+  
+  <h3>Why it matters</h3><p>For computational chemists, constraint-aware cloning gives neural XC models that reliably match PBE accuracy in both molecular and solid-state calculations. This reduces the risk of self-consistent failures and eliminates the need for separate solid-state training data, speeding adoption of machine-learned functionals.</p>
+  <h3>Key points</h3><ol><li>Functional cloning trains a neural XC functional to exactly reproduce the PBE functional before self-consistent testing.</li><li>Physically constrained GGA models clone PBE with lower error than unconstrained counterparts for molecular energies.</li><li>Clones built only on molecular densities also reproduce PBE lattice constants and bulk moduli of diverse solids.</li><li>Randomly initialized constraint-aware networks already give a solid-state baseline, showing embedded GGA physics before training.</li></ol>
+  <h3>Terms</h3><ul><li><b>functional cloning</b>: A test where a neural XC functional is trained to match a known analytic functional, then evaluated in self-consistent DFT calculations.</li><li><b>XC functional</b>: The part of density functional theory that approximates electron exchange and correlation effects, determining energies and potentials.</li></ul>
+  <p class="cap">"Constraint-aware functional cloning for stable and transferable machine-learned density functional theory" by Sara Navarro-Rodr\'iguez, Alec Wills, Kimberly J. Daas, Mar\'ia Camarasa-G\'omez, Marivi Fern\'andez-Serra</p>
+  <div class="links"><a href="https://arxiv.org/abs/2605.10331" target="_blank" rel="noopener">Read the original article →</a><span class="src">https://arxiv.org/abs/2605.10331</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-18-cayley-moments-enable-fast-full-frequency-p%2F%23s2" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article class="quiz"><div class="top"><span class="n">Quiz</span></div><h2>Which benchmark set demonstrated the faster convergence of the Cayley-moment GW approach?</h2><ol type="A"><li>GW100</li><li>QM9</li><li>MD17</li></ol><details><summary>Show the answer</summary><p><b>A: GW100</b>. The article reports comparisons across the GW100 test set and the larger Chlorophyll A molecule showing substantially faster and more reliable convergence with moment order than the earlier monomial-moment approach.</p></details></article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Computational Chemistry · 18 December 2026</footer>
+</div></body></html>
