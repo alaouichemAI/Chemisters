@@ -1,0 +1,619 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GNINA 1.0 blind docking recovered the known… | Chemisters</title>
+<meta name="description" content="L2 binds the CNB-B domain with ΔGbind = -13.64 kcal/mol, while L1 at CNB-A shows near-zero binding (ΔGbind = 0.24 kcal/mol).">
+<link rel="canonical" href="https://chemisters.com/computational-chemistry/news/2026-12-20-allosteric-site-energies-in-t-cruzi-video/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Chemisters"><meta property="og:title" content="GNINA 1.0 blind docking recovered the known allosteric pockets on the T. cruzi PKA…"><meta property="og:description" content="L2 binds the CNB-B domain with ΔGbind = -13.64 kcal/mol, while L1 at CNB-A shows near-zero binding (ΔGbind = 0.24 kcal/mol)."><meta property="og:url" content="https://chemisters.com/computational-chemistry/news/2026-12-20-allosteric-site-energies-in-t-cruzi-video/"><meta property="article:published_time" content="2026-12-20"><meta property="article:section" content="Computational Chemistry"><meta property="og:image" content="https://chemisters.com/computational-chemistry/news/2026-12-20-allosteric-site-energies-in-t-cruzi-video/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="L2 binds the CNB‑B domain with ΔGbind = −13.64 kcal/mol, while L1 at CNB‑A shows near‑zero binding (ΔGbind = 0.24…">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="GNINA 1.0 blind docking recovered the known allosteric pockets on…"><meta name="twitter:description" content="L2 binds the CNB-B domain with ΔGbind = -13.64 kcal/mol, while L1 at CNB-A shows near-zero binding (ΔGbind = 0.24 kcal/mol)."><meta name="twitter:image" content="https://chemisters.com/computational-chemistry/news/2026-12-20-allosteric-site-energies-in-t-cruzi-video/share.jpg">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"NewsArticle","headline":"Allosteric Site Energies in T. cruzi PKA","description":"L2 binds the CNB-B domain with ΔGbind = -13.64 kcal/mol, while L1 at CNB-A shows near-zero binding (ΔGbind = 0.24 kcal/mol).","datePublished":"2026-12-20","dateModified":"2026-12-20","mainEntityOfPage":{"@type":"WebPage","@id":"https://chemisters.com/computational-chemistry/news/2026-12-20-allosteric-site-energies-in-t-cruzi-video/"},"url":"https://chemisters.com/computational-chemistry/news/2026-12-20-allosteric-site-energies-in-t-cruzi-video/","inLanguage":"en","author":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"publisher":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"articleSection":"Computational Chemistry","image":["https://chemisters.com/computational-chemistry/news/2026-12-20-allosteric-site-energies-in-t-cruzi-video/share.jpg"],"about":{"@type":"Thing","name":"Molecular Dynamics"},"isBasedOn":["https://doi.org/10.33263/briac166.152","https://doi.org/10.1021/acs.jpcc.6c06419","https://doi.org/10.1039/d6cp03492f"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chemisters","item":"https://chemisters.com/"},{"@type":"ListItem","position":2,"name":"Computational Chemistry","item":"https://chemisters.com/computational-chemistry/"},{"@type":"ListItem","position":3,"name":"Computational Chemistry posts","item":"https://chemisters.com/computational-chemistry/posts/"},{"@type":"ListItem","position":4,"name":"Allosteric Site Energies in T. cruzi PKA","item":"https://chemisters.com/computational-chemistry/news/2026-12-20-allosteric-site-energies-in-t-cruzi-video/"}]},{"@context":"https://schema.org","@type":"Quiz","name":"Which ligand showed the most favorable binding energy in the study?","about":"Computational Chemistry","hasPart":[{"@type":"Question","name":"Which ligand showed the most favorable binding energy in the study?","eduQuestionType":"Multiple choice","suggestedAnswer":[{"@type":"Answer","text":"L1","position":0},{"@type":"Answer","text":"L1‑L2 interaction","position":2}],"acceptedAnswer":{"@type":"Answer","text":"L2","position":1,"answerExplanation":{"@type":"Comment","text":"The MM/GBSA analysis reported ΔGbind = −13.64 kcal/mol for L2 at the CNB‑B domain, while L1 had a near‑zero value of 0.24 kcal/mol, making L2 the most favorable binder."}}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#4fb3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:40px}nav a{text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font:800 17px Unbounded,sans-serif;color:#e9eefc}.brand img{width:40px;height:40px;border-radius:10px;display:block}nav{flex-wrap:wrap;gap:12px}
+.hero{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+.tile{width:88px;height:88px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 45%,#0f1730),#0f1730);border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+h1{font:800 clamp(24px,3.6vw,34px)/1.2 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:8px 0 26px}
+.cover{display:block;width:100%;height:auto;max-width:420px;border-radius:16px;margin:0 0 30px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--a);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--a)}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:8px}
+h3{font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:16px 0 6px}
+article p{margin-bottom:8px}
+.team{font-weight:600;color:#cdd6ee}
+ul,ol{margin:4px 0 8px 22px}li{margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.st{background:#141e3a;border-radius:12px;padding:10px 14px}.st b{display:block;font:800 22px Unbounded;color:var(--a)}.st span{font-size:14px;color:#cdd6ee}
+.chem{background:#fff;border-radius:16px;padding:14px;margin:12px 0;overflow-x:auto}.chem .row{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto}.chem .mol{display:flex;flex-direction:column;align-items:center}.chem .nm{font:600 16px Figtree;color:#1b2440;text-align:center;max-width:240px}.chem .rl{font-size:13px;color:#5b6580;text-align:center}.chem .op{font:600 30px Figtree;color:#1b2440}.chem .cond{font:600 13px Figtree;color:#39435c;text-align:center;max-width:180px}.chem .arw{display:flex;flex-direction:column;align-items:center}.chem svg{max-width:100%;height:auto}
+.cap{font-size:13px;color:#93a0bf;margin-top:-4px}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-weight:700}
+.src{font:500 13px 'JetBrains Mono';color:#93a0bf;word-break:break-all}
+.share{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;border:1px solid var(--a);border-radius:8px;padding:5px 10px;font-size:14px}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 14%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 20px Unbounded;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--a)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a class="brand" href="/"><img src="/images/Chemisters_logo.png" alt="" width="40" height="40"><span>Chemisters</span></a><span><a href="/computational-chemistry/posts/">All Computational Chemistry posts</a> · <a href="/computational-chemistry/">Computational Chemistry</a></span></nav>
+<div class="hero"><div class="tile">Cp</div><div><div class="eyebrow">Computational Chemistry · Molecular Dynamics · 20 December 2026</div><h1>L2 binds the CNB‑B domain with ΔGbind = −13.64 kcal/mol, while L1 at CNB‑A shows near-zero binding (ΔGbind = 0.24 kcal/mol).</h1></div></div>
+<p class="lead">3 stories in Molecular Dynamics today, each with its source link.</p>
+<img class="cover" src="cover.jpg" width="1080" height="1350" alt="First slide of the carousel: L2 binds the CNB‑B domain with ΔGbind = −13.64 kcal/mol, while L1 at CNB‑A shows near‑zero binding (ΔGbind = 0.24 kcal/mol).">
+<article id="s1">
+  <div class="top"><span class="n">01</span><span>Biointerface Research in Applied Chemistry · December 18, 2026</span></div>
+  <h2>Allosteric Site Energies in T. cruzi PKA</h2>
+  <p class="team">Team: Eastern Asia University</p>
+  <p>AI-assisted blind docking with GNINA 1.0 and DynamicBind 2.0 identified two allosteric pockets on T. cruzi PKA. MD/MM-GBSA showed L2 binds CNB‑B with ΔGbind = −13.64 kcal/mol, L1 at CNB‑A is neutral, and complex has 0.17 kcal/mol ligand-ligand interaction.</p>
+  <div class="stats"><div class="st"><b>−13.64kcal</b><span>L2 binding free energy at CNB‑B</span></div><div class="st"><b>0.24kcal</b><span>L1 binding free energy at CNB‑A</span></div><div class="st"><b>0.17kcal</b><span>Direct L1-L2 interaction energy</span></div></div>
+  <div class="chem" role="img" aria-label="Structure drawing: Structure: 7-cyano-7-deazainosine (from PubChem, drawn with RDKit)"><div class="row"><div class="mol"><?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='260px' height='313px' viewBox='0 0 260 313'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 105.1,184.4 L 78.7,176.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 103.4,179.6 L 82.7,173.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 78.7,176.5 L 78.0,148.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 78.0,148.9 L 104.0,139.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 82.2,151.8 L 102.6,144.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 104.0,139.8 L 109.1,146.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 109.1,146.4 L 114.1,153.0' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-5 atom-4' d='M 144.3,160.7 L 144.3,161.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-5 atom-4' d='M 140.4,160.3 L 140.4,162.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-5 atom-4' d='M 136.4,159.8 L 136.5,162.9' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-5 atom-4' d='M 132.4,159.4 L 132.5,163.5' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 148.3,161.1 L 165.0,183.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 165.0,183.0 L 191.0,173.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 191.0,173.9 L 190.4,146.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 190.4,146.4 L 181.2,143.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 181.2,143.6 L 172.0,140.9' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-8 atom-10' d='M 193.7,144.3 L 193.3,143.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-8 atom-10' d='M 197.0,142.2 L 196.2,141.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-8 atom-10' d='M 200.4,140.0 L 199.1,138.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-8 atom-10' d='M 203.7,137.9 L 202.0,135.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-8 atom-10' d='M 207.1,135.8 L 205.0,133.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-8 atom-10' d='M 210.4,133.7 L 207.9,130.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-10 atom-11' d='M 212.3,129.7 L 211.1,120.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-10 atom-11' d='M 211.1,120.5 L 209.9,111.4' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-11 atom-7 atom-12' d='M 191.0,173.9 L 198.4,177.8 L 197.3,179.5 Z' style='fill:#000000;fill-rule:evenodd;fill-opacity:1;stroke:#000000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-11 atom-7 atom-12' d='M 203.5,185.1 L 205.9,181.7 L 198.4,177.8 L 197.3,179.5 Z' style='fill:#FF0000;fill-rule:evenodd;fill-opacity:1;stroke:#FF0000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-12 atom-6 atom-13' d='M 165.0,183.0 L 163.5,191.7 L 161.5,191.1 Z' style='fill:#000000;fill-rule:evenodd;fill-opacity:1;stroke:#000000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-12 atom-6 atom-13' d='M 158.0,199.1 L 162.0,200.3 L 163.5,191.7 L 161.5,191.1 Z' style='fill:#FF0000;fill-rule:evenodd;fill-opacity:1;stroke:#FF0000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-13 atom-3 atom-14' d='M 104.0,139.8 L 105.8,130.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-3 atom-14' d='M 105.8,130.6 L 107.5,121.4' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-14 atom-15' d='M 102.3,106.9 L 95.3,100.8' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-14 atom-15' d='M 95.3,100.8 L 88.3,94.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-14 atom-15' d='M 99.6,110.0 L 93.5,104.7' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-14 atom-15' d='M 93.5,104.7 L 87.4,99.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-15 atom-16' d='M 88.3,94.8 L 78.7,98.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-15 atom-16' d='M 78.7,98.1 L 69.1,101.5' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-16 atom-16 atom-17' d='M 60.6,112.6 L 58.9,121.8' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-16 atom-16 atom-17' d='M 58.9,121.8 L 57.1,131.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-17 atom-17 atom-18' d='M 57.6,128.6 L 48.0,131.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-17 atom-17 atom-18' d='M 48.0,131.9 L 38.5,135.3' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-17 atom-17 atom-18' d='M 59.0,132.5 L 49.4,135.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-17 atom-17 atom-18' d='M 49.4,135.9 L 39.9,139.2' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-18 atom-1 atom-19' d='M 78.7,176.5 L 56.7,193.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 56.7,193.2 L 49.2,198.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 49.2,198.9 L 41.6,204.7' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 59.2,196.5 L 51.7,202.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 51.7,202.2 L 44.1,208.0' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 54.2,189.9 L 46.7,195.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 46.7,195.6 L 39.1,201.4' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-4 atom-0' d='M 114.7,170.4 L 109.9,177.4' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-4 atom-0' d='M 109.9,177.4 L 105.1,184.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-21 atom-17 atom-2' d='M 57.1,131.0 L 78.0,148.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-9 atom-5' d='M 157.7,147.5 L 153.0,154.3' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-9 atom-5' d='M 153.0,154.3 L 148.3,161.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 103.7,184.0 L 105.1,184.4 L 105.3,184.0' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 149.1,162.2 L 148.3,161.1 L 148.5,160.8' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 164.2,181.9 L 165.0,183.0 L 166.3,182.6' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 189.7,174.4 L 191.0,173.9 L 191.0,172.5' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 190.4,147.7 L 190.4,146.4 L 189.9,146.2' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 88.6,95.1 L 88.3,94.8 L 87.8,94.9' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 57.2,130.5 L 57.1,131.0 L 58.2,131.9' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 57.8,192.3 L 56.7,193.2 L 56.4,193.5' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-4' d='M 117.3 153.9
+L 122.4 162.2
+Q 122.9 163.0, 123.7 164.5
+Q 124.5 166.0, 124.6 166.0
+L 124.6 153.9
+L 126.6 153.9
+L 126.6 169.5
+L 124.5 169.5
+L 119.0 160.5
+Q 118.4 159.4, 117.7 158.2
+Q 117.1 157.0, 116.9 156.7
+L 116.9 169.5
+L 114.8 169.5
+L 114.8 153.9
+L 117.3 153.9
+' fill='#0000FF'/>
+<path class='atom-9' d='M 156.8 138.5
+Q 156.8 134.8, 158.7 132.7
+Q 160.5 130.6, 164.0 130.6
+Q 167.4 130.6, 169.3 132.7
+Q 171.1 134.8, 171.1 138.5
+Q 171.1 142.3, 169.3 144.4
+Q 167.4 146.6, 164.0 146.6
+Q 160.5 146.6, 158.7 144.4
+Q 156.8 142.3, 156.8 138.5
+M 164.0 144.8
+Q 166.4 144.8, 167.6 143.2
+Q 168.9 141.6, 168.9 138.5
+Q 168.9 135.4, 167.6 133.9
+Q 166.4 132.3, 164.0 132.3
+Q 161.6 132.3, 160.3 133.9
+Q 159.0 135.4, 159.0 138.5
+Q 159.0 141.6, 160.3 143.2
+Q 161.6 144.8, 164.0 144.8
+' fill='#FF0000'/>
+<path class='atom-11' d='M 201.6 102.4
+Q 201.6 98.6, 203.5 96.6
+Q 205.3 94.5, 208.8 94.5
+Q 212.2 94.5, 214.1 96.6
+Q 215.9 98.6, 215.9 102.4
+Q 215.9 106.2, 214.1 108.3
+Q 212.2 110.5, 208.8 110.5
+Q 205.4 110.5, 203.5 108.3
+Q 201.6 106.2, 201.6 102.4
+M 208.8 108.7
+Q 211.2 108.7, 212.4 107.1
+Q 213.7 105.5, 213.7 102.4
+Q 213.7 99.3, 212.4 97.8
+Q 211.2 96.2, 208.8 96.2
+Q 206.4 96.2, 205.1 97.8
+Q 203.8 99.3, 203.8 102.4
+Q 203.8 105.5, 205.1 107.1
+Q 206.4 108.7, 208.8 108.7
+' fill='#FF0000'/>
+<path class='atom-11' d='M 218.4 94.6
+L 220.5 94.6
+L 220.5 101.3
+L 228.4 101.3
+L 228.4 94.6
+L 230.5 94.6
+L 230.5 110.2
+L 228.4 110.2
+L 228.4 103.0
+L 220.5 103.0
+L 220.5 110.2
+L 218.4 110.2
+L 218.4 94.6
+' fill='#FF0000'/>
+<path class='atom-12' d='M 206.5 189.6
+Q 206.5 185.9, 208.3 183.8
+Q 210.2 181.7, 213.7 181.7
+Q 217.1 181.7, 219.0 183.8
+Q 220.8 185.9, 220.8 189.6
+Q 220.8 193.4, 218.9 195.6
+Q 217.1 197.7, 213.7 197.7
+Q 210.2 197.7, 208.3 195.6
+Q 206.5 193.5, 206.5 189.6
+M 213.7 196.0
+Q 216.0 196.0, 217.3 194.4
+Q 218.6 192.8, 218.6 189.6
+Q 218.6 186.6, 217.3 185.1
+Q 216.0 183.5, 213.7 183.5
+Q 211.3 183.5, 210.0 185.0
+Q 208.7 186.6, 208.7 189.6
+Q 208.7 192.8, 210.0 194.4
+Q 211.3 196.0, 213.7 196.0
+' fill='#FF0000'/>
+<path class='atom-12' d='M 223.2 181.9
+L 225.3 181.9
+L 225.3 188.5
+L 233.3 188.5
+L 233.3 181.9
+L 235.4 181.9
+L 235.4 197.5
+L 233.3 197.5
+L 233.3 190.3
+L 225.3 190.3
+L 225.3 197.5
+L 223.2 197.5
+L 223.2 181.9
+' fill='#FF0000'/>
+<path class='atom-13' d='M 149.9 209.5
+Q 149.9 205.7, 151.8 203.6
+Q 153.6 201.5, 157.1 201.5
+Q 160.5 201.5, 162.4 203.6
+Q 164.2 205.7, 164.2 209.5
+Q 164.2 213.2, 162.4 215.4
+Q 160.5 217.5, 157.1 217.5
+Q 153.6 217.5, 151.8 215.4
+Q 149.9 213.3, 149.9 209.5
+M 157.1 215.8
+Q 159.4 215.8, 160.7 214.2
+Q 162.0 212.6, 162.0 209.5
+Q 162.0 206.4, 160.7 204.9
+Q 159.4 203.3, 157.1 203.3
+Q 154.7 203.3, 153.4 204.8
+Q 152.1 206.4, 152.1 209.5
+Q 152.1 212.6, 153.4 214.2
+Q 154.7 215.8, 157.1 215.8
+' fill='#FF0000'/>
+<path class='atom-13' d='M 166.6 201.7
+L 168.8 201.7
+L 168.8 208.3
+L 176.7 208.3
+L 176.7 201.7
+L 178.8 201.7
+L 178.8 217.3
+L 176.7 217.3
+L 176.7 210.1
+L 168.8 210.1
+L 168.8 217.3
+L 166.6 217.3
+L 166.6 201.7
+' fill='#FF0000'/>
+<path class='atom-14' d='M 105.7 104.9
+L 110.8 113.2
+Q 111.3 114.0, 112.1 115.5
+Q 113.0 117.0, 113.0 117.0
+L 113.0 104.9
+L 115.1 104.9
+L 115.1 120.5
+L 112.9 120.5
+L 107.5 111.5
+Q 106.8 110.4, 106.1 109.2
+Q 105.5 108.0, 105.3 107.7
+L 105.3 120.5
+L 103.3 120.5
+L 103.3 104.9
+L 105.7 104.9
+' fill='#0000FF'/>
+<path class='atom-16' d='M 41.1 96.1
+L 43.2 96.1
+L 43.2 102.7
+L 51.2 102.7
+L 51.2 96.1
+L 53.3 96.1
+L 53.3 111.7
+L 51.2 111.7
+L 51.2 104.5
+L 43.2 104.5
+L 43.2 111.7
+L 41.1 111.7
+L 41.1 96.1
+' fill='#0000FF'/>
+<path class='atom-16' d='M 58.8 96.1
+L 63.9 104.3
+Q 64.4 105.2, 65.2 106.6
+Q 66.1 108.1, 66.1 108.2
+L 66.1 96.1
+L 68.2 96.1
+L 68.2 111.7
+L 66.0 111.7
+L 60.6 102.6
+Q 59.9 101.6, 59.2 100.4
+Q 58.6 99.2, 58.4 98.8
+L 58.4 111.7
+L 56.4 111.7
+L 56.4 96.1
+L 58.8 96.1
+' fill='#0000FF'/>
+<path class='atom-18' d='M 24.0 140.1
+Q 24.0 136.4, 25.8 134.3
+Q 27.7 132.2, 31.1 132.2
+Q 34.6 132.2, 36.4 134.3
+Q 38.3 136.4, 38.3 140.1
+Q 38.3 143.9, 36.4 146.0
+Q 34.5 148.2, 31.1 148.2
+Q 27.7 148.2, 25.8 146.0
+Q 24.0 143.9, 24.0 140.1
+M 31.1 146.4
+Q 33.5 146.4, 34.8 144.8
+Q 36.1 143.2, 36.1 140.1
+Q 36.1 137.0, 34.8 135.5
+Q 33.5 133.9, 31.1 133.9
+Q 28.8 133.9, 27.5 135.5
+Q 26.2 137.0, 26.2 140.1
+Q 26.2 143.3, 27.5 144.8
+Q 28.8 146.4, 31.1 146.4
+' fill='#FF0000'/>
+<path class='atom-20' d='M 31.4 202.1
+L 36.5 210.3
+Q 37.0 211.1, 37.8 212.6
+Q 38.6 214.1, 38.7 214.2
+L 38.7 202.1
+L 40.7 202.1
+L 40.7 217.7
+L 38.6 217.7
+L 33.1 208.6
+Q 32.5 207.6, 31.8 206.4
+Q 31.1 205.2, 30.9 204.8
+L 30.9 217.7
+L 28.9 217.7
+L 28.9 202.1
+L 31.4 202.1
+' fill='#0000FF'/>
+</svg>
+<div class="nm">7-cyano-7-deazainosine</div><div class="rl">allosteric ligand</div></div></div></div><p class="cap">Structure: 7-cyano-7-deazainosine (from PubChem, drawn with RDKit)</p>
+  <h3>Why it matters</h3><p>The −13.64 kcal/mol affinity of L2 at CNB‑B tells chemists to focus on this pocket for high-affinity allosteric modulators. The near-zero L1 binding and the weak 0.17 kcal/mol ligand-ligand interaction mean dual-ligand designs must depend on protein-mediated coupling, not direct contact.</p>
+  <h3>Key points</h3><ol><li>GNINA 1.0 blind docking recovered the known allosteric pockets on the T. cruzi PKA regulatory subunit.</li><li>DynamicBind 2.0 refined the L1 and L2 poses before molecular-dynamics confirmed their stability.</li><li>MM/GBSA calculations gave L2 a binding free energy of −13.64 kcal/mol, showing strong preference for CNB‑B.</li><li>The ternary 6FTF-L1-L2 complex showed a direct ligand-ligand interaction energy of only 0.17 kcal/mol.</li></ol>
+  <h3>Terms</h3><ul><li><b>MM/GBSA</b>: A method that adds molecular-mechanics energies to a Born solvation model and a surface-area term to estimate binding free energy.</li><li><b>blind docking</b>: A docking strategy that searches the entire protein surface without predefined sites, useful for discovering unknown allosteric pockets.</li></ul>
+  <p class="cap">"Mapping Allosteric Ligand-Binding Sites in the Trypanosoma cruzi PKA Regulatory Subunit Using GNINA, DynamicBind, and Molecular Dynamics Simulations" by Prasan Tangyuenyongwatana, Somruethai Sumkhemthong</p>
+  <div class="links"><a href="https://doi.org/10.33263/briac166.152" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.33263/briac166.152</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-20-allosteric-site-energies-in-t-cruzi-video%2F%23s1" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article id="s2">
+  <div class="top"><span class="n">02</span><span>The Journal of Physical Chemistry C · December 19, 2026</span></div>
+  <h2>Methane Desorption Shifts to Diffusion Control</h2>
+  <p class="team">Team: Southwest Petroleum University</p>
+  <p>Methane desorption on Type II‑D kerogen proceeds from a fast depletion of low-affinity pore-center molecules to a slower surface-diffusion regime, with the apparent activation barrier decreasing from 32.5 to ~21.6 kJ mol<sup>−1</sup>.</p>
+  <div class="stats"><div class="st"><b>10-130 MPa</b><span>pressure range studied</span></div><div class="st"><b>303-393 K</b><span>temperature range studied</span></div><div class="st"><b>32.5 kJ/mol</b><span>initial activation barrier</span></div></div>
+  
+  <h3>Why it matters</h3><p>The two-step pathway explains why methane release slows under reservoir conditions. Recognizing the lower barrier for surface diffusion helps engineers improve production models and design more accurate recovery strategies.</p>
+  <h3>Key points</h3><ol><li>Grand canonical Monte Carlo and MD simulations map methane adsorption on Type II‑D kerogen from 10-130 MPa and 303-393 K.</li><li>Adsorption follows a dual-site Langmuir model, revealing heterogeneous binding affinities on the disordered carbon surface.</li><li>A radial-distribution-function cutoff near 4.5 Å separates surface-associated from pore-center methane populations.</li><li>Desorption shows a rapid-depletion stage followed by a surface-diffusion stage, with the barrier dropping from 32.5 to ~21.6 kJ mol<sup>−1</sup>.</li></ol>
+  <h3>Terms</h3><ul><li><b>dual-site Langmuir model</b>: A model assuming two distinct adsorption site types, each following Langmuir behavior, to capture heterogeneous binding energies.</li><li><b>first RDF minimum</b>: The first minimum in the radial distribution function, used here to set a cutoff of about 4.5 Å that distinguishes surface-bound from pore-center methane.</li></ul>
+  <p class="cap">"Adsorption-Controlled to Diffusion-Controlled Desorption of Methane on Heterogeneous Kerogen Surfaces: A Molecular Dynamics Study" by Xiao Guo, Lu Gong, Yanru Yang et al. · summary based on the abstract</p>
+  <div class="links"><a href="https://doi.org/10.1021/acs.jpcc.6c06419" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.1021/acs.jpcc.6c06419</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-20-allosteric-site-energies-in-t-cruzi-video%2F%23s2" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article id="s3">
+  <div class="top"><span class="n">03</span><span>Physical Chemistry Chemical Physics · December 17, 2026</span></div>
+  <h2>Ensemble Reweighting Improves X-ray Diffraction Models</h2>
+  <p class="team">Team: Max-Planck-Institut für Kohlenforschung</p>
+  <p>A weighted ensemble of GFN2-xTB MD frames, refined against experimental structure factors, replaces traditional displacement parameters and integrates naturally with Hirshfeld Atom Refinement.</p>
+  <div class="stats"><div class="st"><b>100 K</b><span>temperature of demonstration dataset</span></div></div>
+  <div class="chem" role="img" aria-label="Structure drawing: Structure: oxalic acid dihydrate (from PubChem, drawn with RDKit)"><div class="row"><div class="mol"><?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='201px' height='188px' viewBox='0 0 201 188'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 66.3,105.7 L 56.6,122.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 56.6,122.4 L 47.0,139.1' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 72.4,109.2 L 62.8,125.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 62.8,125.9 L 53.1,142.6' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-0 atom-2' d='M 68.3,109.2 L 115.7,109.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 117.8,112.8 L 127.3,96.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 127.3,96.2 L 136.9,79.6' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 111.6,109.2 L 121.2,92.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 121.2,92.7 L 130.7,76.1' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-2 atom-4' d='M 115.7,109.2 L 124.8,125.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-2 atom-4' d='M 124.8,125.0 L 134.0,140.9' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-0 atom-5' d='M 68.3,109.2 L 59.2,93.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-0 atom-5' d='M 59.2,93.6 L 50.2,77.9' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 70.7,109.2 L 68.3,109.2 L 67.9,108.5' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 113.3,109.2 L 115.7,109.2 L 116.2,110.0' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-1' d='M 37.5 150.3
+Q 37.5 146.6, 39.3 144.5
+Q 41.1 142.4, 44.6 142.4
+Q 48.1 142.4, 49.9 144.5
+Q 51.8 146.6, 51.8 150.3
+Q 51.8 154.1, 49.9 156.3
+Q 48.0 158.4, 44.6 158.4
+Q 41.2 158.4, 39.3 156.3
+Q 37.5 154.1, 37.5 150.3
+M 44.6 156.7
+Q 47.0 156.7, 48.3 155.1
+Q 49.6 153.5, 49.6 150.3
+Q 49.6 147.3, 48.3 145.7
+Q 47.0 144.2, 44.6 144.2
+Q 42.2 144.2, 40.9 145.7
+Q 39.7 147.3, 39.7 150.3
+Q 39.7 153.5, 40.9 155.1
+Q 42.2 156.7, 44.6 156.7
+' fill='#FF0000'/>
+<path class='atom-3' d='M 132.3 68.2
+Q 132.3 64.5, 134.1 62.4
+Q 136.0 60.3, 139.4 60.3
+Q 142.9 60.3, 144.7 62.4
+Q 146.6 64.5, 146.6 68.2
+Q 146.6 72.0, 144.7 74.2
+Q 142.8 76.3, 139.4 76.3
+Q 136.0 76.3, 134.1 74.2
+Q 132.3 72.0, 132.3 68.2
+M 139.4 74.5
+Q 141.8 74.5, 143.1 73.0
+Q 144.4 71.4, 144.4 68.2
+Q 144.4 65.2, 143.1 63.6
+Q 141.8 62.1, 139.4 62.1
+Q 137.0 62.1, 135.7 63.6
+Q 134.5 65.2, 134.5 68.2
+Q 134.5 71.4, 135.7 73.0
+Q 137.0 74.5, 139.4 74.5
+' fill='#FF0000'/>
+<path class='atom-4' d='M 132.3 150.3
+Q 132.3 146.6, 134.1 144.5
+Q 136.0 142.4, 139.4 142.4
+Q 142.9 142.4, 144.7 144.5
+Q 146.6 146.6, 146.6 150.3
+Q 146.6 154.1, 144.7 156.3
+Q 142.8 158.4, 139.4 158.4
+Q 136.0 158.4, 134.1 156.3
+Q 132.3 154.1, 132.3 150.3
+M 139.4 156.7
+Q 141.8 156.7, 143.1 155.1
+Q 144.4 153.5, 144.4 150.3
+Q 144.4 147.3, 143.1 145.7
+Q 141.8 144.2, 139.4 144.2
+Q 137.0 144.2, 135.7 145.7
+Q 134.5 147.3, 134.5 150.3
+Q 134.5 153.5, 135.7 155.1
+Q 137.0 156.7, 139.4 156.7
+' fill='#FF0000'/>
+<path class='atom-4' d='M 149.0 142.6
+L 151.1 142.6
+L 151.1 149.2
+L 159.1 149.2
+L 159.1 142.6
+L 161.2 142.6
+L 161.2 158.2
+L 159.1 158.2
+L 159.1 151.0
+L 151.1 151.0
+L 151.1 158.2
+L 149.0 158.2
+L 149.0 142.6
+' fill='#FF0000'/>
+<path class='atom-5' d='M 22.1 60.5
+L 24.2 60.5
+L 24.2 67.1
+L 32.1 67.1
+L 32.1 60.5
+L 34.3 60.5
+L 34.3 76.1
+L 32.1 76.1
+L 32.1 68.9
+L 24.2 68.9
+L 24.2 76.1
+L 22.1 76.1
+L 22.1 60.5
+' fill='#FF0000'/>
+<path class='atom-5' d='M 37.5 68.2
+Q 37.5 64.5, 39.3 62.4
+Q 41.1 60.3, 44.6 60.3
+Q 48.1 60.3, 49.9 62.4
+Q 51.8 64.5, 51.8 68.2
+Q 51.8 72.0, 49.9 74.2
+Q 48.0 76.3, 44.6 76.3
+Q 41.2 76.3, 39.3 74.2
+Q 37.5 72.0, 37.5 68.2
+M 44.6 74.5
+Q 47.0 74.5, 48.3 73.0
+Q 49.6 71.4, 49.6 68.2
+Q 49.6 65.2, 48.3 63.6
+Q 47.0 62.1, 44.6 62.1
+Q 42.2 62.1, 40.9 63.6
+Q 39.7 65.2, 39.7 68.2
+Q 39.7 71.4, 40.9 73.0
+Q 42.2 74.5, 44.6 74.5
+' fill='#FF0000'/>
+<path class='atom-6' d='M 60.5 28.9
+L 62.7 28.9
+L 62.7 35.5
+L 70.6 35.5
+L 70.6 28.9
+L 72.7 28.9
+L 72.7 44.5
+L 70.6 44.5
+L 70.6 37.3
+L 62.7 37.3
+L 62.7 44.5
+L 60.5 44.5
+L 60.5 28.9
+' fill='#FF0000'/>
+<path class='atom-6' d='M 75.9 43.9
+Q 76.2 42.9, 77.1 42.4
+Q 78.0 41.8, 79.3 41.8
+Q 80.8 41.8, 81.7 42.7
+Q 82.6 43.5, 82.6 45.0
+Q 82.6 46.6, 81.4 48.0
+Q 80.3 49.4, 78.0 51.1
+L 82.8 51.1
+L 82.8 52.2
+L 75.8 52.2
+L 75.8 51.3
+Q 77.7 49.9, 78.9 48.9
+Q 80.0 47.9, 80.6 47.0
+Q 81.1 46.0, 81.1 45.1
+Q 81.1 44.1, 80.6 43.6
+Q 80.1 43.0, 79.3 43.0
+Q 78.5 43.0, 77.9 43.3
+Q 77.4 43.7, 77.0 44.4
+L 75.9 43.9
+' fill='#FF0000'/>
+<path class='atom-6' d='M 84.9 36.6
+Q 84.9 32.9, 86.7 30.8
+Q 88.6 28.7, 92.0 28.7
+Q 95.5 28.7, 97.3 30.8
+Q 99.2 32.9, 99.2 36.6
+Q 99.2 40.4, 97.3 42.6
+Q 95.4 44.7, 92.0 44.7
+Q 88.6 44.7, 86.7 42.6
+Q 84.9 40.4, 84.9 36.6
+M 92.0 42.9
+Q 94.4 42.9, 95.7 41.4
+Q 97.0 39.8, 97.0 36.6
+Q 97.0 33.6, 95.7 32.0
+Q 94.4 30.5, 92.0 30.5
+Q 89.6 30.5, 88.3 32.0
+Q 87.1 33.5, 87.1 36.6
+Q 87.1 39.8, 88.3 41.4
+Q 89.6 42.9, 92.0 42.9
+' fill='#FF0000'/>
+<path class='atom-7' d='M 139.5 101.5
+L 141.7 101.5
+L 141.7 108.2
+L 149.6 108.2
+L 149.6 101.5
+L 151.7 101.5
+L 151.7 117.1
+L 149.6 117.1
+L 149.6 109.9
+L 141.7 109.9
+L 141.7 117.1
+L 139.5 117.1
+L 139.5 101.5
+' fill='#FF0000'/>
+<path class='atom-7' d='M 154.9 116.6
+Q 155.2 115.6, 156.1 115.1
+Q 157.0 114.5, 158.3 114.5
+Q 159.8 114.5, 160.7 115.4
+Q 161.6 116.2, 161.6 117.7
+Q 161.6 119.2, 160.5 120.6
+Q 159.3 122.1, 157.0 123.7
+L 161.8 123.7
+L 161.8 124.9
+L 154.8 124.9
+L 154.8 123.9
+Q 156.8 122.6, 157.9 121.6
+Q 159.0 120.5, 159.6 119.6
+Q 160.1 118.7, 160.1 117.8
+Q 160.1 116.8, 159.6 116.2
+Q 159.2 115.7, 158.3 115.7
+Q 157.5 115.7, 156.9 116.0
+Q 156.4 116.3, 156.0 117.1
+L 154.9 116.6
+' fill='#FF0000'/>
+<path class='atom-7' d='M 163.9 109.3
+Q 163.9 105.5, 165.7 103.5
+Q 167.6 101.4, 171.0 101.4
+Q 174.5 101.4, 176.3 103.5
+Q 178.2 105.5, 178.2 109.3
+Q 178.2 113.1, 176.3 115.2
+Q 174.4 117.4, 171.0 117.4
+Q 167.6 117.4, 165.7 115.2
+Q 163.9 113.1, 163.9 109.3
+M 171.0 115.6
+Q 173.4 115.6, 174.7 114.0
+Q 176.0 112.4, 176.0 109.3
+Q 176.0 106.2, 174.7 104.7
+Q 173.4 103.1, 171.0 103.1
+Q 168.6 103.1, 167.3 104.7
+Q 166.1 106.2, 166.1 109.3
+Q 166.1 112.4, 167.3 114.0
+Q 168.6 115.6, 171.0 115.6
+' fill='#FF0000'/>
+</svg>
+<div class="nm">oxalic acid dihydrate</div><div class="rl">study compound</div></div></div></div><p class="cap">Structure: oxalic acid dihydrate (from PubChem, drawn with RDKit)</p>
+  <h3>Why it matters</h3><p>Practitioners can model atomic motion without fitting isotropic or anisotropic parameters, preserving the full configurational diversity from MD. This yields diffraction models that include correlated and anharmonic motions, improving accuracy for systems with disorder or libration.</p>
+  <h3>Key points</h3><ol><li>MD ensembles are generated with the semi-empirical GFN2-xTB method.</li><li>Static structure factors for each frame are computed at the B3LYP/def2-SVP level.</li><li>Frame weights are optimized to match experimental diffraction, without explicit entropy regularization.</li><li>The refined ensemble can be reinterpreted via Hirshfeld Atom Refinement, enabling direct comparison with conventional ADP models.</li></ol>
+  <h3>Terms</h3><ul><li><b>Hirshfeld Atom Refinement</b>: A crystallographic technique that refines atomic electron densities using Hirshfeld partitioning of the molecular electron density.</li><li><b>maximum-entropy framework</b>: A statistical approach that selects the most unbiased probability distribution consistent with known data, here used to weight MD frames.</li></ul>
+  <p class="cap">"Structure-factor-based reweighting of molecular dynamics ensembles for atomic displacement modelling in X-ray diffraction" by Michael Patzer · summary based on the abstract</p>
+  <div class="links"><a href="https://doi.org/10.1039/d6cp03492f" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.1039/d6cp03492f</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-20-allosteric-site-energies-in-t-cruzi-video%2F%23s3" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article class="quiz"><div class="top"><span class="n">Quiz</span></div><h2>Which ligand showed the most favorable binding energy in the study?</h2><ol type="A"><li>L1</li><li>L2</li><li>L1-L2 interaction</li></ol><details><summary>Show the answer</summary><p><b>B: L2</b>. The MM/GBSA analysis reported ΔGbind = −13.64 kcal/mol for L2 at the CNB‑B domain, while L1 had a near-zero value of 0.24 kcal/mol, making L2 the most favorable binder.</p></details></article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Computational Chemistry · 20 December 2026</footer>
+</div></body></html>
