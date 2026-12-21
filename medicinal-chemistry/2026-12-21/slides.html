@@ -1,0 +1,1026 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Medicinal Chemistry · 45 new Q1 papers · Mon, 21 Dec 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#f27dbc;--a2:#f09389;--tile:#2b1420;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='84' height='97'><path d='M42 2l38 22v44L42 90 4 68V24z M42 14l28 16v32L42 78 14 62V30z' stroke='%23f27dbc' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/84px 97px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Me</div><div class="eyebrow">Chemisters Daily<br>Mon, 21 Dec 2026</div></div>
+    <h1>Basic amines boost phenoxazine anti‑ferroptotic</h1>
+    
+    <div class="stats"><div><b>45</b><span>new papers</span></div><div><b>3</b><span>with no transition metal</span></div><div><b>22</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#E69F00"><div class="t3n">01</div><div class="t3t">Basic amines boost ferroptosis inhibitor potency</div><div class="t3j"><i class="dot" style="background:#E69F00"></i>J. Am. Chem. Soc.</div></div><div class="t3" style="--b:#CC79A7"><div class="t3n">02</div><div class="t3t">Radiation‑responsive coacervates release H₂S/NO</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>Angew Chem Int Ed</div></div><div class="t3" style="--b:#CC79A7"><div class="t3n">03</div><div class="t3t">Enzyme-triggered aggregation chemiluminescence</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>Anal. Chem.</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#F0E442"></i><span class="ix">04</span><span class="t">AI platform generates antimicrobial leads</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">05</span><span class="t">Se-DEL finds hALPL binders</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">06</span><span class="t">Engineered probiotic releases retinoic acid</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">07</span><span class="t">4'-FlU blocks Oropouche virus replication</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">08</span><span class="t">Transformer ADC predictor</span><span class="fr">FREE</span><span class="jt">J Cheminform</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">09</span><span class="t">Dual‑function peptide antibiotics via AI</span><span class="fr">FREE</span><span class="jt">Nat Chem Biol</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">10</span><span class="t">Ultrasound‑activated fluorescent PROTAC</span><span class="jt">J. Am. Chem. Soc.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">11</span><span class="t">Thiol‑resistant Au‑C≡C nanoprobe for sensing</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">12</span><span class="t">Self-assembled probe quantifies urinary albumin</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">13</span><span class="t">Smartphone AIE ratiometric assay for Cys C</span><span class="jt">Anal. Chem.</span></li></ol><div class="more">+ 32 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Structure–activity relationships <b>6</b></span><span><i class="dot" style="background:#56B4E9"></i>ADME &amp; pharmacokinetics <b>4</b></span><span><i class="dot" style="background:#2FC19A"></i>Target binding <b>12</b></span><span><i class="dot" style="background:#F0E442"></i>Lead optimization <b>2</b></span><span><i class="dot" style="background:#CC79A7"></i>Prodrugs <b>7</b></span><span><i class="dot" style="background:#FF7A3D"></i>Bioisosteres <b>1</b></span><span><i class="dot" style="background:#3D9BE0"></i>Computational design <b>3</b></span><span><i class="dot" style="background:#B9B9B9"></i>Safety &amp; toxicology <b>2</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>8</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe"><span class="qchip">Quiz inside</span>Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">01 / 57</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#56B4E9"></i><span class="ix">14</span><span class="t">Graph embeddings predict peptide permeability</span><span class="fr">FREE</span><span class="jt">J. Chem. Inf. Model.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">15</span><span class="t">Succinate bis‑triazolones inhibit GR</span><span class="fr">FREE</span><span class="jt">J. Chem. Inf. Model.</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">16</span><span class="t">Microneedle vaccine enhances cross-dressing</span><span class="jt">Nano Lett.</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">17</span><span class="t">Microneedle light responsive nanotheranostics</span><span class="fr">FREE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">18</span><span class="t">TPP‑gold nanoparticles boost mitochondria</span><span class="jt">Small</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">19</span><span class="t">Ultrasound‑triggered insulin microcapsules</span><span class="fr">FREE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">20</span><span class="t">Hyperforindiol A reduces seizures</span><span class="jt">J. Agric. Food Chem.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">21</span><span class="t">GIPR antagonist PF-07976016 for obesity</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">22</span><span class="t">Bisamide pyridines activate PKC</span><span class="fr">FREE</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">23</span><span class="t">Reversible FASN-TE inhibitor occupies tunnel</span><span class="fr">FREE</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">24</span><span class="t">Buforin analogs keep activity after tweaks</span><span class="fr">FREE</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">25</span><span class="t">Covalent CHK2 inhibitor (R)-12b</span><span class="fr">FREE</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">26</span><span class="t">Phthalazinone GSPT1 degrader oral…</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">27</span><span class="t">PAS analogs with nanomolar TB activity</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">28</span><span class="t">Gold‑phosphine bond controls drug behavior</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">29</span><span class="t">Sorbicillin activates NRF2, protects liver</span><span class="fr">FREE</span><span class="jt">Bioorganic Chemistry</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">30</span><span class="t">Antibiotic‑AIE surface for Gram detection</span><span class="jt">ACS Appl. Mater. Interfaces</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">31</span><span class="t">Glucose‑responsive nanozyme hydrogel for wounds</span><span class="jt">ACS Appl. Mater. Interfaces</span></li><li><i class="dot" style="background:#B9B9B9"></i><span class="ix">32</span><span class="t">Bilayer microneedles deliver two nanodrugs</span><span class="jt">ACS Appl. Mater. Interfaces</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">33</span><span class="t">Estrogen boosts macrophage efferocytosis</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">02 / 57</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#B9B9B9"></i><span class="ix">34</span><span class="t">Nanobodies block digoxin to curb metastasis</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">35</span><span class="t">PSMA‑targeted prodrug delivers BET inhibitor</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">36</span><span class="t">Indole chemotype selectively blocks Kv1.3</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">37</span><span class="t">Unified multimodal IC50 &amp; synergy prediction</span><span class="fr">FREE</span><span class="jt">J Cheminform</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">38</span><span class="t">Microscale library yields TLX dual agonist</span><span class="fr">FREE</span><span class="jt">Angew Chem Int Ed</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">39</span><span class="t">Copper enables imaging-therapy link</span><span class="fr">FREE</span><span class="jt">Coordination Chemistry Reviews</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">40</span><span class="t">AI learns limits of transformation rules</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">41</span><span class="t">Ferrocene nanoplatform for tumor PDT</span><span class="jt">Bioorganic Chemistry</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">42</span><span class="t">Isatin scaffolds as anticancer kinase inhibitors</span><span class="jt">Bioorganic Chemistry</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">43</span><span class="t">Stimulus-responsive gastric delivery</span><span class="jt">Chemical Engineering Journal</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">44</span><span class="t">EIF4A1 translation regulates APOE2 synapse</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">45</span><span class="t">Printing inside living organisms</span><span class="jt">Nat. Mater.</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">03 / 57</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Today's selection highlights chemical strategies that localize activity: basic amines direct phenoxazine RTAs to lysosomes, γ‑radiation triggers H₂S/NO co‑release from polymer coacervates, and cathepsin‑B cleavage activates a zero‑background chemiluminescent probe for tumor imaging and therapy.</p>
+  <div class="bar"><div style="flex:6;background:#E69F00"><span>6</span></div><div style="flex:4;background:#56B4E9"><span>4</span></div><div style="flex:12;background:#2FC19A"><span>12</span></div><div style="flex:2;background:#F0E442"><span>2</span></div><div style="flex:7;background:#CC79A7"><span>7</span></div><div style="flex:1;background:#FF7A3D"><span>1</span></div><div style="flex:3;background:#3D9BE0"><span>3</span></div><div style="flex:2;background:#B9B9B9"><span>2</span></div><div style="flex:8;background:#8b97b5"><span>8</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Structure–activity relationships <b>6</b></span><span><i class="dot" style="background:#56B4E9"></i>ADME &amp; pharmacokinetics <b>4</b></span><span><i class="dot" style="background:#2FC19A"></i>Target binding <b>12</b></span><span><i class="dot" style="background:#F0E442"></i>Lead optimization <b>2</b></span><span><i class="dot" style="background:#CC79A7"></i>Prodrugs <b>7</b></span><span><i class="dot" style="background:#FF7A3D"></i>Bioisosteres <b>1</b></span><span><i class="dot" style="background:#3D9BE0"></i>Computational design <b>3</b></span><span><i class="dot" style="background:#B9B9B9"></i>Safety &amp; toxicology <b>2</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>8</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ff8a7a"><div class="awl">Breakthrough</div><div class="awt">Se-DEL finds hALPL binders</div><div class="aws">slide 09 →</div></div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Basic amines boost ferroptosis inhibitor potency</div><div class="aws">slide 05 →</div></div><div class="aw" style="--c:#d9a8ff"><div class="awl">Mechanism</div><div class="awt">4'-FlU blocks Oropouche virus replication</div><div class="aws">slide 11 →</div></div><div class="awn">No record today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">04 / 57</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:1;background:#E69F00"></i><i style="flex:44;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Structure–activity relationships</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Phenoxazine‑piperazine protects kidneys from ferroptosis</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Ottawa · Helmholtz Munich <em>+4</em> · Germany · Canada</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Amine addition ↑ potency</div><div style="--c:#E69F00">Broad activity across RTAs</div><div style="--c:#E69F00">Lysosomal localization key</div></div>
+  <div class="for"><b>For</b> Medicinal chemists &amp; chemical biologists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We installed basic amines on phenoxazine and other RTA scaffolds, <strong>significantly increasing antiferroptotic potency</strong>; a piperazine‑substituted phenoxazine <strong>prevented renal failure in a GPX4‑deficient mouse model</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Basic amines direct RTAs to lysosomal membranes, <strong>localizing them near bis‑allylic phospholipid sites</strong> where lipid peroxidation occurs, thus enhancing radical trapping efficiency.</p></div></div>
+  <div class="facts"><span>Amine addition ↑ potency</span><span>Broad activity across RTAs</span><span>Lysosomal localization key</span></div>
+  <div class="term"><b>Term to know</b><span><em>radical-trapping antioxidant (RTA):</em> A molecule that quenches free radicals, preventing chain oxidation of lipids.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Basic Amines Confer Exceptional Potency to Ferroptosis Inhibitors</div>
+    <div class="au">Corresponding: Derek A. Pratt · 17 authors · doi.org/10.1021/jacs.6c14133</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">05 / 57</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:2;background:#CC79A7"></i><i style="flex:43;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Prodrugs</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>γ‑radiation initiates cascade that releases H₂S and NO</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Beijing Normal University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">γ‑radiation releases H₂S</div><div style="--c:#CC79A7">Feedback amplifies release</div><div style="--c:#CC79A7">Coacervate delivers H₂S/NO</div></div>
+  <div class="for"><b>For</b> Chemical biologists &amp; medicinal chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Created coacervates with a poly(thiocarbamate) membrane that, upon low‑dose γ‑irradiation, undergoes depolymerisation to <strong>release H₂S</strong>, which then <strong>accelerates further depolymerisation via azido‑mask reaction</strong>, producing an avalanche‑like gas release.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Co‑delivery of H₂S and NO from a single, radiation‑activated construct enables <strong>spatiotemporal control</strong> of synergistic gas therapy, enhancing radiosensitization while remaining <strong>metal‑free</strong> and operable at clinically relevant low radiation doses.</p></div></div>
+  <div class="facts"><span>γ‑radiation releases H₂S</span><span>Feedback amplifies release</span><span>Coacervate delivers H₂S/NO</span></div>
+  <div class="term"><b>Term to know</b><span><em>positive‑feedback self‑amplifying…:</em> A reaction sequence where the product accelerates its own formation, leading to exponential increase in output.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bc</i>Biological Chemistry</span><span class="ap"><i>Su</i>Supramolecular Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Radiation‐Responsive Gaseogenic Coacervates as Artificial Organelles for H 2 S/NO Synergistic Radiosensitization</div>
+    <div class="au">Corresponding: Wei Cao · 5 authors · doi.org/10.1002/anie.7929415</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">06 / 57</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:3;background:#CC79A7"></i><i style="flex:42;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Prodrugs</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Cathepsin B triggers CCB, giving zero‑background CL</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>China Pharmaceutical University · Nanjing Medical University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Enzyme‑triggered assembly</div><div style="--c:#CC79A7">Therapeutic release post‑op</div><div style="--c:#CC79A7">Anal. Chem.</div></div>
+  <div class="for"><b>For</b> Synthetic chemists &amp; imaging researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We <strong>designed and synthesized CCB</strong>, an enzyme‑triggered probe that couples a cathepsin B peptide substrate to a dioxetane‑berberine chemiluminescent/therapeutic unit, enabling in situ aggregation upon cleavage.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The probe provides <strong>zero‑background chemiluminescence</strong> with a tumor‑to‑background ratio of 11.98 and <strong>on‑demand therapeutic release</strong> to remodel the postoperative microenvironment, limiting inflammatory‑driven metastasis.</p></div></div>
+  <div class="facts"><span>Enzyme‑triggered assembly</span><span>Therapeutic release post‑op</span><span>Anal. Chem.</span></div>
+  <div class="term"><b>Term to know</b><span><em>CIEEL:</em> Chemically Initiated Electron Exchange Luminescence, a mechanism where a chemical reaction generates excited states that emit light.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>An</i>Analytical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Zero-Background Aggregation-Enhanced Chemiluminescent Theranostic Agent for Precision Surgical Navigation and Postoperative Microenvironment Remodeling</div>
+    <div class="au">Corresponding: Feng Feng, Wei Qu · 8 authors · doi.org/10.1021/acs.analchem.6c06452</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">07 / 57</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:4;background:#F0E442"></i><i style="flex:41;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Lead optimization</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>UNFRAMED yields compound 7, active vs Gram‑positives</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hong Kong Polytechnic University · Chinese University of Hong Kong <em>+3</em> · Hong Kong SAR China · Australia</span></div>
+  <div class="tiles"><div style="--c:#F0E442">UNFRAMED platform</div><div style="--c:#F0E442">Optimized nusbiarylins</div><div style="--c:#F0E442">Lead compound 7 active</div></div>
+  <div class="for"><b>For</b> Medicinal chemists and AI‑driven drug…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built UNFRAMED, an <strong>unsupervised fragment‑based design platform</strong> that <strong>generates optimized analogues and ranks them with bioactivity prediction</strong>, then applied it to nusbiarylins targeting the NusB‑NusE interaction.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The lead, compound 7, <strong>combines strong Gram‑positive activity, low resistance risk, and oral intestinal exposure</strong>, delivering <strong>in‑vivo efficacy in a C. difficile hamster model</strong>.</p></div></div>
+  <div class="facts"><span>UNFRAMED platform</span><span>Optimized nusbiarylins</span><span>Lead compound 7 active</span></div>
+  <div class="term"><b>Term to know</b><span><em>fragment‑based molecular design:</em> A strategy that builds new molecules by recombining fragments of known compounds to explore chemical space.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ai</i>The Artificial Intelligence</span><span class="ap"><i>Ci</i>Chemoinformatics</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">UNFRAMED: A Generative AI Model for Molecular Optimization and Application in the Development of Antimicrobials</div>
+    <div class="au">Corresponding: Xiao Yang, Cong Ma · 19 authors · doi.org/10.1021/acs.jmedchem.6c01396</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">08 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:5;background:#2FC19A"></i><i style="flex:40;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="awb" style="--c:#ff8a7a">Breakthrough of the day</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>E7 activates hALPL and promotes bone formation in mice</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shanghai Jiao Tong University · Shanghai Ninth People's Hospital <em>+4</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Se-DEL finds hALPL binders</div><div style="--c:#2FC19A">SeNEx D2B gives agonist E7</div><div style="--c:#2FC19A">E7 drives bone formation</div></div>
+  <div class="for"><b>For</b> Drug discovery &amp; bone researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Using a selenium‑containing DEL and SeNEx chemistry‑enabled D2B synthesis, we identified E7, which <strong>directly binds to and activates h ALPL</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>E7 can <strong>restore enzymatic activity of pathogenic h ALPL mutants</strong>, offering a rare small‑molecule agonist for bone disorders and demonstrating the power of DEL‑driven hit discovery combined with in‑situ functional optimization.</p></div></div>
+  <div class="facts"><span>Se-DEL finds hALPL binders</span><span>SeNEx D2B gives agonist E7</span><span>E7 drives bone formation</span></div>
+  <div class="term"><b>Term to know</b><span><em>SeNEx chemistry:</em> A reaction that swaps a selenium atom for a nitrogen atom within a molecule, enabling rapid functional diversification.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Discovery of hALPL agonists for osteogenesis from a selenium-containing DNA-encoded natural product library with validation in male mice</div>
+    <div class="au">Corresponding: Wei Hou, Hongtao Xu, An Qin · 12 authors · doi.org/10.1038/s41467-026-81212-1</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">09 / 57</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:6;background:#CC79A7"></i><i style="flex:39;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Prodrugs</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>Darkness-specific retinoic acid release suppresses acne</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Tianjin University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">RA release in darkness</div><div style="--c:#CC79A7">C. acnes suppression</div><div style="--c:#CC79A7">Transient colonization</div></div>
+  <div class="for"><b>For</b> Synthetic biologists and dermatologists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built EcNRA7, an engineered *E. coli* probiotic that <strong>produces retinoic acid</strong> and <strong>releases it only in darkness</strong> using a synchronized lysis‑optogenetic NIMPLY circuit.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Targeted retinoic acid delivery</strong> suppresses Cutibacterium acnes and modulates inflammation and lipid metabolism, offering a <strong>precision microbiome‑based acne therapy</strong> without phototoxicity.</p></div></div>
+  <div class="facts"><span>RA release in darkness</span><span>C. acnes suppression</span><span>Transient colonization</span></div>
+  <div class="term"><b>Term to know</b><span><em>NIMPLY logic gate:</em> A Boolean operation outputting true only when the first input is true and the second input is false.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Engineered probiotic-mediated retinoic acid delivery for acne vulgaris treatment</div>
+    <div class="au">Corresponding: Guangbo Kang, He Huang · 14 authors · doi.org/10.1038/s41467-026-81139-7</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">10 / 57</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:7;background:#FF7A3D"></i><i style="flex:38;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="awb" style="--c:#d9a8ff">Mechanism of the day</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Bioisosteres</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>Oral 4'-FlU fully blocks OROV replication in mice</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Rega Institute for Medical Research · KU Leuven <em>+4</em> · Belgium · France</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Inhibits OROV replication</div><div style="--c:#FF7A3D">Early chain termination</div><div style="--c:#FF7A3D">Oral dosing blocks disease</div></div>
+  <div class="for"><b>For</b> Antiviral drug discovery scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>4'-FlU was tested against OROV <strong>in vitro</strong> in multiple cell lines and in mouse and hamster infection models, showing <strong>complete inhibition</strong> of viral replication.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Targeting the viral <strong>L protein</strong>, 4'-FlU is incorporated into RNA causing premature chain termination, and resistance did not emerge after prolonged passage, indicating a <strong>high barrier to resistance</strong>.</p></div></div>
+  <div class="facts"><span>Inhibits OROV replication</span><span>Early chain termination</span><span>Oral dosing blocks disease</span></div>
+  <div class="term"><b>Term to know</b><span><em>L protein:</em> The viral RNA-dependent RNA polymerase subunit responsible for genome replication in orthobunyaviruses.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">4’-fluorouridine is a potent inhibitor of Oropouche virus in vitro and in animal infection models</div>
+    <div class="au">Corresponding: Martin Ferrié, Johan H. Neyts · 21 authors · doi.org/10.1038/s41467-026-80529-1</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">11 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:8;background:#2FC19A"></i><i style="flex:37;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="free">Free to read</span><span class="jt big">J Cheminform <b>Q1</b></span></div>
+  <h2>ABFormer achieves 100% accuracy on 22 novel ADCs</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Keshav Memorial College of Engineering · Drugparadigm Research Lab <em>+1</em></span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Transformer ADC predictor</div><div style="--c:#2FC19A">Interface embeddings</div><div style="--c:#2FC19A">100% accuracy on 22 ADCs</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; ADC developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Developed ABFormer, a <strong>transformer framework</strong> that <strong>integrates pretrained antibody‑antigen interaction embeddings</strong> with fine‑tuned molecular encoders for linkers and payloads.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate <strong>early filtering of ADC candidates</strong> cuts experimental cost, and <strong>contextual antibody‑antigen embeddings</strong> give superior prediction, reducing false positives.</p></div></div>
+  <div class="facts"><span>Transformer ADC predictor</span><span>Interface embeddings</span><span>100% accuracy on 22 ADCs</span></div>
+  <div class="term"><b>Term to know</b><span><em>Leave-pair-out evaluation:</em> A cross‑validation method where each test pair of related samples is left out during training to assess model generalization.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ci</i>Chemoinformatics</span><span class="ap"><i>Uc</i>AI in Chemistry: Real Use Cases</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Cheminformatics</div><div class="ti">ABFormer: a transformer-based model to enhance antibody–drug conjugates activity prediction through contextualized antibody-antigen embedding</div>
+    <div class="au">Corresponding: Vani Kondaparthi · 4 authors · doi.org/10.1186/s13321-026-01364-6</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">12 / 57</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:9;background:#3D9BE0"></i><i style="flex:36;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Computational design</span><span class="free">Free to read</span><span class="jt big">Nat Chem Biol <b>Q1</b></span></div>
+  <h2>AI‑designed Turingcin‑46 clears intracellular S. aureus</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Pennsylvania · USA</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">AI designs peptide library</div><div style="--c:#3D9BE0">9 peptides kill S. aureus</div><div style="--c:#3D9BE0">Turingcin‑46 works in mice</div></div>
+  <div class="for"><b>For</b> Peptide chemists &amp; AI drug designers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>ApexDuo <strong>generates peptide sequences</strong> and <strong>prioritizes antimicrobial and cell‑penetrating properties</strong>, leading to synthesis of 60 candidates, of which 52 were soluble.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Dual‑acting peptides can <strong>treat intracellular infections</strong> while retaining <strong>antibacterial potency</strong>, addressing a key limitation of conventional antibiotics.</p></div></div>
+  <div class="facts"><span>AI designs peptide library</span><span>9 peptides kill S. aureus</span><span>Turingcin‑46 works in mice</span></div>
+  <div class="term"><b>Term to know</b><span><em>cell‑penetrating peptide:</em> A peptide that can cross cellular membranes to deliver cargo into the interior of cells.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ai</i>The Artificial Intelligence</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Chemical Biology</div><div class="ti">Design of dual-function antibiotics using deep learning</div>
+    <div class="au">Corresponding: César de la Fuente‐Núñez · 4 authors · doi.org/10.1038/s41589-026-02400-0</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">13 / 57</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:10;background:#CC79A7"></i><i style="flex:35;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Prodrugs</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Sono‑PROTAC releases degrader for BRD4, shrinks tumors</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>East China University of Science and Technology · Dahua Hospital · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Sono‑phore cages PROTAC</div><div style="--c:#CC79A7">Ultrasound cleaves cyanine</div><div style="--c:#CC79A7">Fluorescence shift reports</div></div>
+  <div class="for"><b>For</b> Medicinal chemists &amp; chemical biologists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We created a <strong>meso‑amine‑substituted cyanine</strong> “Sono‑phore” that cages the PROTAC in mitochondria; <strong>ultrasound‑triggered cleavage</strong> releases the active degrader and produces a dual‑channel fluorescence shift.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach gives <strong>spatiotemporal control</strong> of protein degradation, lowering systemic toxicity while offering <strong>real‑time fluorescence monitoring</strong> of activation.</p></div></div>
+  <div class="facts"><span>Sono‑phore cages PROTAC</span><span>Ultrasound cleaves cyanine</span><span>Fluorescence shift reports</span></div>
+  <div class="term"><b>Term to know</b><span><em>Sono‑phore:</em> A molecular moiety that absorbs ultrasound energy to undergo bond cleavage, releasing a caged functional group.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Fluorescent Sono-PROTAC: Sequential In Vivo Targeting Protein Degradation</div>
+    <div class="au">Corresponding: Chenxu Yan, Changjuan Ouyang, Zhiqian Guo · 10 authors · doi.org/10.1021/jacs.6c23096</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">14 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:11;background:#2FC19A"></i><i style="flex:34;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Dual‑channel readout quantifies Matriptase &amp; ADAM17</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shandong Normal University · Qilu Hospital of Shandong University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Au−C≡C peptide anchoring</div><div style="--c:#2FC19A">Dual green/red signal</div><div style="--c:#2FC19A">Low ng mL⁻¹ detection</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; nanomedicine…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Alkyne‑terminated FITC and 5‑TAMRA peptides were <strong>covalently linked to gold nanoparticles via Au−C≡C bonds</strong>, quenching fluorescence until protease cleavage released the dyes, <strong>producing separate green and red signals</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The Au−C≡C interface <strong>prevents thiol‑induced ligand loss</strong>, eliminating false positives, while dual‑channel readout <strong>allows quantitative, low‑limit detection of two NSCLC proteases simultaneously</strong>.</p></div></div>
+  <div class="facts"><span>Au−C≡C peptide anchoring</span><span>Dual green/red signal</span><span>Low ng mL⁻¹ detection</span></div>
+  <div class="term"><b>Term to know</b><span><em>Au−C≡C interfacial chemistry:</em> A covalent bond between gold surface and an alkyne carbon, forming a stable gold–acetyl linkage resistant to thiol exchange.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>An</i>Analytical Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">A Thiol-Resistant Au−C≡C Nanoprobe Enables Orthogonal Dual-Protease Quantification of Matriptase and ADAM17 for High-Fidelity Non-Small Cell Lung Cancer Sensing</div>
+    <div class="au">Corresponding: Yue Tang, Xiaonan Gao · 6 authors · doi.org/10.1021/acs.analchem.6c05480</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">15 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:12;background:#2FC19A"></i><i style="flex:33;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Nanoprobe achieves high-affinity HSA detection in urine</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hunan University of Arts and Science · Chinese Academy of Sciences <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Squaraine nanoprobe</div><div style="--c:#2FC19A">Blocks autofluorescence</div><div style="--c:#2FC19A">HSA affinity -10.4 kcal/mol</div></div>
+  <div class="for"><b>For</b> Analytical chemists, nanochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Constructed a squaraine‑based self‑assembled nanoprobe (NP‑SQ‑NH2‑6) that <strong>suppresses blood autofluorescence</strong> via the inner filter effect and <strong>binds HSA with −10.4 kcal mol⁻¹ affinity</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate urinary albumin measurement is hindered by blood fluorescence and drug competition; this probe <strong>eliminates background</strong> and <strong>outcompetes drugs for HSA binding</strong>, enabling reliable kidney injury monitoring.</p></div></div>
+  <div class="facts"><span>Squaraine nanoprobe</span><span>Blocks autofluorescence</span><span>HSA affinity -10.4 kcal/mol</span></div>
+  <div class="term"><b>Term to know</b><span><em>inner filter effect:</em> Reduction of observed fluorescence caused by absorption of excitation or emission light by other species in the sample.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>An</i>Analytical Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">An Albumin-Targeting High-Affinity Self-Assembled Nanoprobe Overcomes Blood Autofluorescence and Drug Interference for Accurate Urinary Albumin Quantification in Kidney Disease</div>
+    <div class="au">Corresponding: Hong‐Wen Liu, Peng Wang, Xie Wang · 7 authors · doi.org/10.1021/acs.analchem.6c07809</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">16 / 57</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:13;background:#8b97b5"></i><i style="flex:32;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Smartphone AIE sensor quantifies cystatin C</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Qufu Normal University · China</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">AIE fluorescence ratiometry</div><div style="--c:#8b97b5">Deep‑learning image readout</div><div style="--c:#8b97b5">Smartphone POCT readout</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; data scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>An intelligent POCT system combines <strong>BSA‑templated AIEgen</strong> sensing with <strong>deep‑learning smartphone analysis</strong> to quantify cystatin C.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>This approach enables <strong>rapid on‑site testing</strong> of a key CKD biomarker, with <strong>ratiometric fluorescence correlation</strong> delivering sensitive and accurate quantification for early screening and monitoring.</p></div></div>
+  <div class="facts"><span>AIE fluorescence ratiometry</span><span>Deep‑learning image readout</span><span>Smartphone POCT readout</span></div>
+  <div class="term"><b>Term to know</b><span><em>Aggregation‑induced emission (AIE):</em> A photophysical phenomenon where molecules become highly fluorescent upon aggregation, opposite to quenching in solution.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>An</i>Analytical Chemistry</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">A Deep Learning-Empowered Smartphone POCT Platform with Novel AIE Ratiometric Sensing for Accurate Clinical Cystatin C Quantification toward Auxiliary CKD Screening and Monitoring</div>
+    <div class="au">Corresponding: Lian Xia · 8 authors · doi.org/10.1021/acs.analchem.6c06180</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">17 / 57</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:14;background:#56B4E9"></i><i style="flex:31;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>ADME &amp; pharmacokinetics</span><span class="free">Free to read</span><span class="jt big">J. Chem. Inf. Model. <b>Q1</b></span></div>
+  <h2>GSGE graphs achieve MAE 0.329 log10 units on PAMPA</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Leiden University · Johnson &amp; Johnson (United States) <em>+2</em> · Netherlands · USA</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">MAE 0.329 log10</div><div style="--c:#56B4E9">R2 0.802</div><div style="--c:#56B4E9">Works on 6,889 peptides</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; peptide modelers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We introduced <strong>Group‑SELFIES Graph Embeddings (GSGE)</strong>, which <strong>derives a fragment vocabulary from any SMILES corpus and builds fragment‑level graphs</strong> for modeling cyclic peptide permeability.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Hand‑curated vocabularies and proprietary descriptors limit portability; <strong>GSGE offers an open‑source, data‑driven fragment representation</strong> that <strong>improves permeability prediction accuracy and transfers to other assays</strong>.</p></div></div>
+  <div class="facts"><span>MAE 0.329 log10</span><span>R2 0.802</span><span>Works on 6,889 peptides</span></div>
+  <div class="term"><b>Term to know</b><span><em>Group‑SELFIES:</em> A string representation that encodes molecular fragments as SELFIES tokens grouped by chemical similarity, ensuring syntactic validity.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ci</i>Chemoinformatics</span><span class="ap"><i>Ml</i>Chemistry AI &amp; ML Applications</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Chemical Information and Modeling</div><div class="ti">GSGE: Group-SELFIES Graph Embeddings for Cyclic Peptide Membrane Permeability</div>
+    <div class="au">Corresponding: Gerard J. P. van Westen · 7 authors · doi.org/10.1021/acs.jcim.6c01407</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">18 / 57</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:15;background:#E69F00"></i><i style="flex:30;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Structure–activity relationships</span><span class="free">Free to read</span><span class="jt big">J. Chem. Inf. Model. <b>Q1</b></span></div>
+  <h2>Bis‑triazolone piperazines inhibit GR (IC50 ~1.2 µM)</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Gazi University · Kafkas University <em>+3</em> · Turkey</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Five bis‑triazolones made</div><div style="--c:#E69F00">All inhibit GR (µM)</div><div style="--c:#E69F00">Z5 &gt;722‑fold selectivity</div></div>
+  <div class="for"><b>For</b> Medicinal chemists &amp; computational modelers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Synthesized five succinate‑linked bis‑triazolone N‑Mannich derivatives with N‑methylpiperazine arms and <strong>demonstrated GR inhibition (IC50 1.2–3.3 µM)</strong>, with Z5 showing &gt;722‑fold selectivity over acetylcholinesterase.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Two‑arm recognition</strong> enables selective GR targeting; the <strong>potency‑selectivity trade‑off</strong> highlighted by Z5 suggests scaffold optimization can improve selectivity without sacrificing activity.</p></div></div>
+  <div class="facts"><span>Five bis‑triazolones made</span><span>All inhibit GR (µM)</span><span>Z5 &gt;722‑fold selectivity</span></div>
+  <div class="term"><b>Term to know</b><span><em>metadynamics:</em> A computational technique that adds bias to explore rare events and free‑energy landscapes in molecular simulations.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span><span class="ap"><i>Cp</i>Computational Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Chemical Information and Modeling</div><div class="ti">Discovery of Succinate-Bound Piperazine Bis-Triazolones for the Selective Inhibition of Glutathione Reductase via Enhanced-Sampling</div>
+    <div class="au">Corresponding: Ahmet Buğra Ortaakarsu · 11 authors · doi.org/10.1021/acs.jcim.6c03428</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">19 / 57</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:16;background:#8b97b5"></i><i style="flex:29;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Nano Lett. <b>Q1</b></span></div>
+  <h2>Poly(I:C) and TMVs released boost cross-dressing</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Zhejiang University · Westlake University · China</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Programmed microneedle</div><div style="--c:#8b97b5">Sequential poly(I:C) &amp; TMVs</div><div style="--c:#8b97b5">Boosted cross-dressing</div></div>
+  <div class="for"><b>For</b> Immunologists and vaccine developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We developed a <strong>programmed double-layered microneedle</strong> that <strong>sequentially releases poly(I:C) and TMVs</strong> to recruit and activate DCs in an inflammatory microenvironment, enhancing cross-dressing.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Cross-dressing provides <strong>rapid tumor antigen presentation</strong> and drives CD8+ T cell responses; <strong>precise spatiotemporal control</strong> of DC activation and antigen exposure improves this pathway, offering a new strategy for cancer vaccines.</p></div></div>
+  <div class="facts"><span>Programmed microneedle</span><span>Sequential poly(I:C) &amp; TMVs</span><span>Boosted cross-dressing</span></div>
+  <div class="term"><b>Term to know</b><span><em>cross-dressing:</em> Transfer of intact peptide‑MHC class I complexes from one cell to another, enabling antigen presentation without processing.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span><span class="ap"><i>Ap</i>Applied Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nano Letters</div><div class="ti">Potentiating Cross-Dressing for Cancer Vaccination via Spatiotemporally Programmed Microneedles</div>
+    <div class="au">Corresponding: Yu Zhao, Jianqing Gao · 9 authors · doi.org/10.1021/acs.nanolett.6c03505</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">20 / 57</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:17;background:#8b97b5"></i><i style="flex:28;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="free">Free to read</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Microneedles enable localized delivery of phototherapy</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Johannesburg · South Africa</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">MN creates microchannels</div><div style="--c:#8b97b5">Nanomaterials boost therapy</div><div style="--c:#8b97b5">Stimuli‑responsive release</div></div>
+  <div class="for"><b>For</b> Nanomedicine and phototherapy researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>MN patches create microchannels that <strong>deliver photosensitizers and nanomaterials</strong> into skin, where nanomaterial integration <strong>boosts photothermal conversion and ROS generation</strong> for PDT/PTT.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Localized delivery improves spatial control</strong> and therapeutic response; stimuli‑responsive MNs enable <strong>light‑triggered release</strong>, supporting personalized, potentially closed‑loop cancer phototherapy.</p></div></div>
+  <div class="facts"><span>MN creates microchannels</span><span>Nanomaterials boost therapy</span><span>Stimuli‑responsive release</span></div>
+  <div class="term"><b>Term to know</b><span><em>Phototheranostics:</em> A combined approach that integrates phototherapy (PDT/PTT) with diagnostic imaging in a single platform.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Microneedle‐Mediated Light‐Responsive Nanotheranostics: Toward AI‐Driven Personalized Cancer Phototherapy</div>
+    <div class="au">Corresponding: Blassan Plackal Adimuriyil George · 3 authors · doi.org/10.1002/smll.77239</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">21 / 57</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:18;background:#56B4E9"></i><i style="flex:27;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>ADME &amp; pharmacokinetics</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Mito‑targeted gold nanoparticles restore ATP in LHON</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Taipei Veterans General Hospital · National Yang Ming Chiao Tung University <em>+2</em> · Taiwan</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">TPP‑gold nanoparticle</div><div style="--c:#56B4E9">Enhanced mitochondrial ATP</div><div style="--c:#56B4E9">Improved RGC survival</div></div>
+  <div class="for"><b>For</b> Nanochemists &amp; neuro‑biology scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We prepared gold nanoparticle‑bound idebenone, one <strong>TPP‑functionalized</strong>, and compared its <strong>enhanced mitochondrial targeting</strong> to free idebenone.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Targeted delivery <strong>restores ATP production</strong> and mitochondrial respiration, <strong>protects retinal ganglion cells</strong>, and improves visual responses, offering a promising approach for LHON treatment.</p></div></div>
+  <div class="facts"><span>TPP‑gold nanoparticle</span><span>Enhanced mitochondrial ATP</span><span>Improved RGC survival</span></div>
+  <div class="term"><b>Term to know</b><span><em>Triphenylphosphonium (TPP):</em> A lipophilic cation that accumulates in mitochondria due to membrane potential, used for targeting.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Targeted Idebenone Nanoparticles Enhance Mitochondrial Functions and Retinal Ganglion Cell Survival in Leber's Hereditary Optic Neuropathy Models In Vitro and In Vivo</div>
+    <div class="au">Corresponding: Shih‐Hwa Chiou · 16 authors · doi.org/10.1002/smll.77079</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">22 / 57</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:19;background:#56B4E9"></i><i style="flex:26;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>ADME &amp; pharmacokinetics</span><span class="free">Free to read</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Insulin microcapsules: 12‑fold boost on ultrasound</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>McMaster University · Canada</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Silica‑pored microcapsules</div><div style="--c:#56B4E9">Low basal insulin release</div><div style="--c:#56B4E9">12‑fold boost, ultrasound</div></div>
+  <div class="for"><b>For</b> Polymer &amp; drug‑delivery researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Immersion electrospraying <strong>forms microcapsules</strong> containing an aqueous protein core, PLGA shell, and porous silica particles.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The silica network <strong>lowers basal insulin release</strong> yet a 20‑min ultrasound pulse <strong>raises release ~12‑fold</strong>, enabling repeatable dosing.</p></div></div>
+  <div class="facts"><span>Silica‑pored microcapsules</span><span>Low basal insulin release</span><span>12‑fold boost, ultrasound</span></div>
+  <div class="term"><b>Term to know</b><span><em>immersion electrospraying:</em> A spray‑based technique where a liquid is electrosprayed into a non‑conductive bath, forming particles or capsules.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Cork‐Shell Microcapsules with Porous Silica Corks Enabling Both Sustained and Pulsatile Ultrasound‐Triggered Insulin Delivery</div>
+    <div class="au">Corresponding: Todd R. Hoare · 6 authors · doi.org/10.1002/smll.77361</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">23 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:20;background:#2FC19A"></i><i style="flex:25;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">20</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="jt big">J. Agric. Food Chem. <b>Q1</b></span></div>
+  <h2>Hyperforindiol A (4 mg/kg) cuts mouse seizures</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Beijing University of Chinese Medicine · China-Japan Friendship Hospital <em>+3</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Six new BPAPs isolated</div><div style="--c:#2FC19A">Bicyclo[3.3.1]nonane core</div><div style="--c:#2FC19A">4 mg/kg reduces seizures</div></div>
+  <div class="for"><b>For</b> Medicinal chemists &amp; pharmacologists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Six new bicyclic polyprenylated acylphloroglucinols</strong> (hyperforindiols A–F) were isolated from Hypericum perforatum and their structures, featuring a <strong>bicyclo[3.3.1]nonane‑2,4,9‑trione core</strong> with vicinal diols, were elucidated by spectroscopic and computational methods.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Hyperforindiol A (1) <strong>lowered seizure severity</strong> in a mouse model at 4 mg/kg without motor side effects and <strong>suppressed NLRP3 inflammasome activation</strong>, highlighting its potential as a dietary‑derived lead for epilepsy therapy.</p></div></div>
+  <div class="facts"><span>Six new BPAPs isolated</span><span>Bicyclo[3.3.1]nonane core</span><span>4 mg/kg reduces seizures</span></div>
+  <div class="term"><b>Term to know</b><span><em>DP4+:</em> DP4+ is a statistical method that compares calculated and experimental NMR data to assign stereochemistry.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Agricultural and Food Chemistry</div><div class="ti">Bioactive Bicyclic Polyprenylated Acylphloroglucinols from Hypericum perforatum : Characterization and Antiseizure Activity of Hyperforindiol A against NLRP3 Inflammasome Activation</div>
+    <div class="au">Corresponding: Kang Ding, Wei‐Ku Zhang, Jie‐Kun Xu · 10 authors · doi.org/10.1021/acs.jafc.6c13060</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">24 / 57</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:21;background:#F0E442"></i><i style="flex:24;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">21</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Lead optimization</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>PF-07976016: low‑nM GIPR antagonist, oral daily</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Pfizer (United States) · USA</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Low‑nM GIPR antagonist</div><div style="--c:#F0E442">Oral once‑daily dosing</div><div style="--c:#F0E442">Prevents mouse weight gain</div></div>
+  <div class="for"><b>For</b> Medicinal chemists &amp; drug developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A high‑throughput cAMP screen identified a proline‑based series, leading to PF‑07976016, which <strong>shows low‑nanomolar GIPR potency</strong> and <strong>insurmountable non‑competitive antagonism</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Blocking GIPR reduces glucose‑stimulated insulin and limits weight gain; PF‑07976016 <strong>prevents diet‑induced weight gain in mice</strong> and <strong>adds weight loss when combined with liraglutide</strong>.</p></div></div>
+  <div class="facts"><span>Low‑nM GIPR antagonist</span><span>Oral once‑daily dosing</span><span>Prevents mouse weight gain</span></div>
+  <div class="term"><b>Term to know</b><span><em>non‑competitive antagonism:</em> A type of inhibition where the antagonist binds to a site distinct from the agonist binding site, reducing maximal response.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">Discovery of Glucose-Dependent Insulinotropic Polypeptide Receptor (GIPR) Small-Molecule Antagonist Clinical Candidate PF-07976016 as a Treatment of Obesity</div>
+    <div class="au">Corresponding: Kevin J. Filipski · 44 authors · doi.org/10.1021/acs.jmedchem.6c02746</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">25 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:22;background:#2FC19A"></i><i style="flex:23;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">22</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="free">Free to read</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>Bisamide pyridines bind PKC C1 domain, cause apoptosis</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Helsinki · Poznan University of Medical Sciences <em>+1</em> · Finland · Poland</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Enhanced C1 binding</div><div style="--c:#2FC19A">Isoform‑biased ligands</div><div style="--c:#2FC19A">Apoptosis in cancer cells</div></div>
+  <div class="for"><b>For</b> Medicinal &amp; drug discovery chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Generated tertiary bisamide pyridines <strong>enhanced competitive binding</strong> to PKC C1 domain and <strong>induced apoptosis</strong> in cancer cells.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Improved molecular properties and <strong>isoform‑biased interactions</strong> enable more selective PKC modulation for anticancer therapy.</p></div></div>
+  <div class="facts"><span>Enhanced C1 binding</span><span>Isoform‑biased ligands</span><span>Apoptosis in cancer cells</span></div>
+  <div class="term"><b>Term to know</b><span><em>C1 domain:</em> Regulatory domain of protein kinase C that binds diacylglycerol and phorbol esters, modulating enzyme activity.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">Development of Tertiary Bisamide Pyridines as Protein Kinase C Activators with Anticancer Activity</div>
+    <div class="au">Corresponding: Virpi Talman, Jari Yli‐Kauhaluoma · 10 authors · doi.org/10.1021/acs.jmedchem.6c02090</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">26 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:23;background:#2FC19A"></i><i style="flex:22;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">23</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="free">Free to read</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>SBP-5917 reversibly blocks FASN-TE substrate tunnel</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sanford Burnham Prebys Medical Discovery Institute · USA</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Reversible FASN‑TE inhibition</div><div style="--c:#2FC19A">IC₅₀ &lt; 1 µM (enzyme)</div><div style="--c:#2FC19A">Oral bioavailability</div></div>
+  <div class="for"><b>For</b> Medicinal chemists and drug discoverers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Discovered SBP-5917, a reversible small‑molecule that <strong>binds in the substrate tunnel of FASN‑TE</strong> and <strong>inhibits the enzyme with sub‑micromolar IC₅₀</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Reversible inhibition of FASN‑TE provides a tool to study lipogenesis in cancer and offers a starting point for drug development, with <strong>oral bioavailability</strong> and <strong>cellular target engagement</strong> demonstrated.</p></div></div>
+  <div class="facts"><span>Reversible FASN‑TE inhibition</span><span>IC₅₀ &lt; 1 µM (enzyme)</span><span>Oral bioavailability</span></div>
+  <div class="term"><b>Term to know</b><span><em>Thioesterase (TE) domain:</em> The TE domain of fatty acid synthase hydrolyzes thioester intermediates, releasing the final fatty acid product.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">Reversible, Orally Bioavailable Small-Molecule Inhibitors Occupy the Substrate Tunnel of the Thioesterase Domain of Fatty Acid Synthase</div>
+    <div class="au">Corresponding: Nicholas D. P. Cosford · 18 authors · doi.org/10.1021/acs.jmedchem.6c01843</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">27 / 57</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:24;background:#E69F00"></i><i style="flex:21;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">24</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Structure–activity relationships</span><span class="free">Free to read</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>Alanine substitution makes Buforin more membrane‑disruptive</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Indian Institute of Technology Guwahati · India</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Proline → PCA or Ala</div><div style="--c:#E69F00">Backbone kink retained</div><div style="--c:#E69F00">Mode switches to membrane</div></div>
+  <div class="for"><b>For</b> Peptide chemists and antimicrobial…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Proline was replaced by PCA or alanine, and terminal segments were deleted or swapped, producing analogs that <strong>preserve the backbone kink</strong> and <strong>alter the antimicrobial mechanism</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The kink and N‑terminal segment are required for intracellular nucleic‑acid binding; removing them forces a shift to membrane disruption, which can <strong>enhance activity</strong> and <strong>increase charge‑driven potency</strong>.</p></div></div>
+  <div class="facts"><span>Proline → PCA or Ala</span><span>Backbone kink retained</span><span>Mode switches to membrane</span></div>
+  <div class="term"><b>Term to know</b><span><em>ROS-generation:</em> Production of reactive oxygen species that can damage cellular components.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">Retention of Antimicrobial Activity in Buforin Analogs via Sequence Modification−Induced Switching of the Mode of Action</div>
+    <div class="au">Corresponding: Sunanda Chatterjee · 4 authors · doi.org/10.1021/acs.jmedchem.6c02708</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">28 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:25;background:#2FC19A"></i><i style="flex:20;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">25</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="free">Free to read</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>(R)-12b: nanomolar covalent CHK2 inhibitor, selective</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Tübingen · Goethe University Frankfurt <em>+2</em> · Germany</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Cys231 covalent binding</div><div style="--c:#2FC19A">Nanomolar potency</div><div style="--c:#2FC19A">Kinome-wide selectivity</div></div>
+  <div class="for"><b>For</b> Medicinal chemists and kinase researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The compound (R)-12b <strong>covalently binds Cys231 in the CHK2 P‑loop</strong>, delivering <strong>nanomolar biochemical and cellular potency</strong> and broad kinome selectivity.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Selective covalent inhibition provides a powerful chemical probe to study CHK2 function and supports therapeutic exploration, overcoming the lack of selective covalent CHK2 inhibitors.</p></div></div>
+  <div class="facts"><span>Cys231 covalent binding</span><span>Nanomolar potency</span><span>Kinome-wide selectivity</span></div>
+  <div class="term"><b>Term to know</b><span><em>P‑loop:</em> A glycine‑rich loop near the ATP‑binding site of kinases that often participates in phosphate binding.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">Checkmate for CHK2: Discovery of First-in-Class Covalent CHK2 Inhibitors with High Potency and Selectivity</div>
+    <div class="au">Corresponding: Frank M. Böckler, Matthias Gehringer · 15 authors · doi.org/10.1021/acs.jmedchem.6c03166</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">29 / 57</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:26;background:#56B4E9"></i><i style="flex:19;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">26</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>ADME &amp; pharmacokinetics</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>LCPU-329: 42.8% oral bioavailability, tumor regression</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>China Pharmaceutical University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Phthalazinone core</div><div style="--c:#56B4E9">42.8% oral bioavailability</div><div style="--c:#56B4E9">Complete tumor regression</div></div>
+  <div class="for"><b>For</b> Medicinal chemists &amp; drug discovery</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>MD‑guided scaffold hopping yielded LCPU‑329, a phthalazinone‑core, CRBN‑dependent molecular glue that degrades GSPT1 with <strong>nanomolar potency</strong> and <strong>enhanced oral bioavailability</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Higher permeability and reduced hERG liability improve safety; oral dosing in beagles gave 42.8% bioavailability and <strong>complete regression</strong> of Huh7 and KG‑1 xenografts, showing therapeutic potential.</p></div></div>
+  <div class="facts"><span>Phthalazinone core</span><span>42.8% oral bioavailability</span><span>Complete tumor regression</span></div>
+  <div class="term"><b>Term to know</b><span><em>Molecular glue degrader:</em> A small molecule that induces proximity between an E3 ligase and a target protein, leading to ubiquitination and degradation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">Discovery of LCPU-329: A Phthalazinone-Based GSPT1 Molecular Glue Degrader with Superior Oral Bioavailability and Durable Tumor Regression Enabled by MD Guided Scaffold Hopping</div>
+    <div class="au">Corresponding: Zhixia Qiu, Zhiyu Li, Hongxi Wu · 24 authors · doi.org/10.1021/acs.jmedchem.6c02609</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">30 / 57</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:27;background:#E69F00"></i><i style="flex:18;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">27</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Structure–activity relationships</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>PAS analog 9i shows 0.12 µM MIC90 against M. tuberculosis</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Antwerp · Inserm <em>+4</em> · France · Belgium</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Analog 1 MIC90 = 1.7 µM</div><div style="--c:#E69F00">Potency 4 nM</div><div style="--c:#E69F00">9i MIC90 0.12 µM, better PK</div></div>
+  <div class="for"><b>For</b> Medicinal chemists &amp; TB drug researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A screening assay identified PAS analog 1 (MIC₉₀ = 1.7 µM); subsequent SAR work <strong>enhanced potency to 4 nM</strong> and <strong>improved pharmacokinetics</strong>, with analog 9i reaching MIC₉₀ = 0.12 µM and better exposure in mice.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Nanomolar PAS analogs overcome resistance and address poor PK of PAS, offering potential second‑line TB therapy with lower dosing.</p></div></div>
+  <div class="facts"><span>Analog 1 MIC90 = 1.7 µM</span><span>Potency 4 nM</span><span>9i MIC90 0.12 µM, better PK</span></div>
+  <div class="term"><b>Term to know</b><span><em>MIC90:</em> Concentration that inhibits 90 % of bacterial growth in vitro.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">In Depth Investigation of New Para-aminosalicylic Acid Analogs against Mycobacterium tuberculosis: Nanomolar Potency, Improved Pharmacokinetics, and Activity towards Resistant Strains</div>
+    <div class="au">Corresponding: Koen Augustyns · 18 authors · doi.org/10.1021/acs.jmedchem.6c02293</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">31 / 57</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:28;background:#E69F00"></i><i style="flex:17;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">28</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Structure–activity relationships</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>Strong Au–P bond yields mitochondrial accumulation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Centre National de la Recherche Scientifique · Sorbonne Université <em>+4</em> · France · Italy</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Au–P bond measured</div><div style="--c:#E69F00">Strong bond → mitochondria</div><div style="--c:#E69F00">Strength predicts toxicity</div></div>
+  <div class="for"><b>For</b> Inorganic &amp; medicinal chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Measured <strong>Au–P bond dissociation energies</strong> by mass spectrometry and <strong>tracked twelve Au(III) phosphine complexes</strong> from solvent to cells using synchrotron techniques.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>A <strong>strong Au–P bond</strong> preserves lipophilic cation character, enabling rapid uptake and <strong>mitochondrial targeting</strong>, which drives higher antiproliferative activity.</p></div></div>
+  <div class="facts"><span>Au–P bond measured</span><span>Strong bond → mitochondria</span><span>Strength predicts toxicity</span></div>
+  <div class="term"><b>Term to know</b><span><em>carbene:</em> A neutral carbon species with two non‑bonding electrons, often bound to a metal.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">Strength of the Gold−Phosphorous Bond Determines the Speciation, Subcellular Distribution, Antiproliferative Activity, and Mechanism of Action of a Family of Phosphine-Containing Organogold(III) Complexes</div>
+    <div class="au">Corresponding: Michèle Salmain, Héloïse Dossmann, Benoît Bertrand · 18 authors · doi.org/10.1021/acs.jmedchem.6c02383</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">32 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:29;background:#2FC19A"></i><i style="flex:16;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">29</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="free">Free to read</span><span class="jt big">Bioorganic Chemistry <b>Q1</b></span></div>
+  <h2>Sorbicillin upregulates NRF2, reduces liver injury</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Fujian Medical University · Xiamen University · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">NRF2 protein upregulated</div><div style="--c:#2FC19A">KEAP1 Cys151 shift</div><div style="--c:#2FC19A">Liver injury reduced</div></div>
+  <div class="for"><b>For</b> Redox biology &amp; drug discovery scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Screening identified <strong>Sorbicillin as an NRF2 activator</strong>; it <strong>inhibits KEAP1‑mediated NRF2 ubiquitination</strong>, stabilizing NRF2 protein.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Activating NRF2 restores redox balance, shielding cells from oxidative stress; in mice, Sorbicillin <strong>alleviated Concanavalin A‑induced acute liver injury</strong>.</p></div></div>
+  <div class="facts"><span>NRF2 protein upregulated</span><span>KEAP1 Cys151 shift</span><span>Liver injury reduced</span></div>
+  <div class="term"><b>Term to know</b><span><em>KEAP1-mediated ubiquitination:</em> Tagging of NRF2 by the KEAP1 protein for proteasomal degradation via ubiquitin attachment.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Bioorganic Chemistry</div><div class="ti">Sorbicillin protects against acute liver injury by targeting the KEAP1/NRF2 axis</div>
+    <div class="au">Corresponding: Yingchun Liu, Lanqin Wu, Lisheng Li · 12 authors · doi.org/10.1016/j.bioorg.2026.110939</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">33 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:30;background:#2FC19A"></i><i style="flex:15;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">30</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="jt big">ACS Appl. Mater. Interfaces <b>Q1</b></span></div>
+  <h2>Gram‑selective surfaces capture ~100% of UTI bacteria</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Flinders University · Duy Tan University · Australia · Vietnam</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">AIE fluorophore on POx</div><div style="--c:#2FC19A">Antibiotic‑functionalized POx</div><div style="--c:#2FC19A">~100% bacterial capture</div></div>
+  <div class="for"><b>For</b> Researchers in diagnostic surface…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We <strong>covalently immobilized</strong> a PEG‑TPE‑PEG AIE fluorophore on plasma‑polymerized oxazoline coatings and <strong>functionalized</strong> them with vancomycin or colistin, creating Gram‑selective PPV and PPC surfaces.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The platform merges <strong>antibiotic‑guided fluorescence</strong> with <strong>wash‑free detection</strong>, allowing rapid, concentration‑dependent signal without washing steps and enabling near‑complete bacterial capture for diagnostics.</p></div></div>
+  <div class="facts"><span>AIE fluorophore on POx</span><span>Antibiotic‑functionalized POx</span><span>~100% bacterial capture</span></div>
+  <div class="term"><b>Term to know</b><span><em>Aggregation-induced emission (AIE):</em> A photophysical phenomenon where molecules become highly fluorescent upon aggregation, opposite of quenching.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Applied Materials &amp;amp; Interfaces</div><div class="ti">Plasma-Engineered Antibiotic–Aggregation-Induced Emission Biointerfaces for Gram-Selective Bacterial Detection and Capture</div>
+    <div class="au">Corresponding: Richard Bright, Krasimir A. Vasilev · 5 authors · doi.org/10.1021/acsami.6c19998</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">34 / 57</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:31;background:#8b97b5"></i><i style="flex:14;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">31</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">ACS Appl. Mater. Interfaces <b>Q1</b></span></div>
+  <h2>Hydrogel speeds diabetic wound healing and angiogenesis</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Northwestern Polytechnical University · Ltd. · China</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">GOx/CeO₂ nanozyme hydrogel</div><div style="--c:#8b97b5">Antibacterial &amp; angiogenic</div><div style="--c:#8b97b5">Accelerates wound repair</div></div>
+  <div class="for"><b>For</b> Nanomedicine researchers &amp; wound‑healing…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We created a glucose‑responsive hydrogel (CZG‑QP150) embedding GOx and CeO₂ nanozymes in a ZIF‑8/Pluronic‑QCS matrix that <strong>consumes glucose</strong> and <strong>generates oxygen via H₂O₂ decomposition</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The hydrogel simultaneously combats infection, reduces inflammation, and restores angiogenesis, so <strong>hyperglycemia‑driven oxidative stress is mitigated</strong> and <strong>vascular growth is promoted</strong>, leading to faster diabetic wound repair.</p></div></div>
+  <div class="facts"><span>GOx/CeO₂ nanozyme hydrogel</span><span>Antibacterial &amp; angiogenic</span><span>Accelerates wound repair</span></div>
+  <div class="term"><b>Term to know</b><span><em>Zeolitic imidazolate framework-8 (ZIF-8):</em> ZIF-8 is a metal‑organic framework composed of Zn²⁺ nodes linked by 2‑methylimidazolate, forming porous crystalline cages.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Applied Materials &amp;amp; Interfaces</div><div class="ti">Glucose-Responsive Nanozyme Hydrogel for Immunomodulation and Angiogenesis in MRSA-Infected Diabetic Wounds</div>
+    <div class="au">Corresponding: Xianglong Wu, Yanni Zhang, Tingli Lu · 8 authors · doi.org/10.1021/acsami.6c17518</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">35 / 57</div></footer></section>
+<section class="art nochips" style="--b:#B9B9B9">
+  <div class="prog"><i style="flex:32;background:#B9B9B9"></i><i style="flex:13;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">32</span><span class="chip"><i class="dot" style="background:#B9B9B9"></i>Safety &amp; toxicology</span><span class="jt big">ACS Appl. Mater. Interfaces <b>Q1</b></span></div>
+  <h2>Bilayer MNs boost hair regrowth vs minoxidil</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hangzhou Normal University · Third People's Hospital of Hangzhou <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#B9B9B9">Bilayer microneedle system</div><div style="--c:#B9B9B9">Quercetin‑ZIF‑8 layer</div><div style="--c:#B9B9B9">Finasteride‑NLC tip</div></div>
+  <div class="for"><b>For</b> Formulation scientists &amp; dermatology…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built a hierarchical bilayer dissolving microneedle that <strong>separates quercetin‑ZIF‑8 and finasteride‑NLC into distinct layers</strong>, delivering each nanodrug at a specific skin depth.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Targeting HFSCs with antioxidant quercetin and HDPCs with finasteride <strong>provides complementary actions</strong> that improve hair regrowth while reducing toxicity.</p></div></div>
+  <div class="facts"><span>Bilayer microneedle system</span><span>Quercetin‑ZIF‑8 layer</span><span>Finasteride‑NLC tip</span></div>
+  <div class="term"><b>Term to know</b><span><em>Nanostructured lipid carrier:</em> A nanoscale delivery vehicle composed of solid lipid matrix that encapsulates lipophilic drugs for controlled release.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Applied Materials &amp;amp; Interfaces</div><div class="ti">Hierarchical Bilayer Microneedles with Dual Nanodrugs Delivery for Combined Treatment of Androgenetic Alopecia</div>
+    <div class="au">Corresponding: Wei Duan, Jia‐Wei Shen, Xiuzu Song · 10 authors · doi.org/10.1021/acsami.6c17377</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">36 / 57</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:33;background:#8b97b5"></i><i style="flex:12;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">33</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>E2 enhances TAM efferocytosis via NFATC1‑CX3CR1</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Duke University · University of North Carolina at Chapel Hill <em>+1</em> · USA</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">E2 ↑ NFATC1 activity</div><div style="--c:#8b97b5">CX3CR1 up‑regulated</div><div style="--c:#8b97b5">Efferocytosis blocks IFN</div></div>
+  <div class="for"><b>For</b> Immunologists and cancer chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>E2 <strong>activates NFATC1 via calcium</strong>, raising CX3CR1 levels and <strong>boosting macrophage efferocytosis</strong>, which dampens type I interferon signaling.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Enhanced efferocytosis creates an immunosuppressive tumor microenvironment, limiting anti‑tumor immunity; blocking ER or CX3CR1 restores immune activation and improves radiation response.</p></div></div>
+  <div class="facts"><span>E2 ↑ NFATC1 activity</span><span>CX3CR1 up‑regulated</span><span>Efferocytosis blocks IFN</span></div>
+  <div class="term"><b>Term to know</b><span><em>efferocytosis:</em> The process by which phagocytes, especially macrophages, engulf and clear apoptotic cells.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment</div>
+    <div class="au">Corresponding: Donald Patrick McDonnell · 21 authors · doi.org/10.1038/s41467-026-80271-8</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">37 / 57</div></footer></section>
+<section class="art nochips" style="--b:#B9B9B9">
+  <div class="prog"><i style="flex:34;background:#B9B9B9"></i><i style="flex:11;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">34</span><span class="chip"><i class="dot" style="background:#B9B9B9"></i>Safety &amp; toxicology</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>Nanobodies blocking digoxin cut lung metastasis in mice</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>State Key Laboratory of Pharmaceutical Biotechnology · Nanjing University <em>+3</em> · China</span></div>
+  <div class="tiles"><div style="--c:#B9B9B9">ED up in breast cancer</div><div style="--c:#B9B9B9">Nanobodies block ED</div><div style="--c:#B9B9B9">Reduced lung metastasis</div></div>
+  <div class="for"><b>For</b> Immunologists and cancer chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Engineered nanobodies <strong>inhibit endogenous digoxin</strong> and <strong>dual‑target endogenous ouabain</strong>, reducing pulmonary tumor metastasis in mice.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Endogenous digoxin</strong> is up‑regulated in breast cancer and drives <strong>PD‑L1 expression</strong>, promoting immune evasion; blocking it restores antitumour immunity.</p></div></div>
+  <div class="facts"><span>ED up in breast cancer</span><span>Nanobodies block ED</span><span>Reduced lung metastasis</span></div>
+  <div class="term"><b>Term to know</b><span><em>Nanobody:</em> Nanobody: a single-domain antibody fragment derived from camelid heavy‑chain antibodies, small and stable.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Engineered nanobodies target endogenous digitalis-like substances to enhance antitumour immunity and inhibit metastasis in mice</div>
+    <div class="au">Corresponding: Yan Chen, Yan Chen, Yan Chen · 15 authors · doi.org/10.1038/s41467-026-80072-z</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">38 / 57</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:35;background:#CC79A7"></i><i style="flex:10;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">35</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Prodrugs</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>PSMA‑mediated release boosts BET inhibitor efficacy</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Gulbenkian Institute for Molecular Medicine · University of Oxford <em>+4</em> · Portugal · UK</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">PSMA‑targeted conjugate</div><div style="--c:#CC79A7">Conditional RT53 release</div><div style="--c:#CC79A7">Improved tumour activity</div></div>
+  <div class="for"><b>For</b> Medicinal chemists and drug discoverers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Engineered T‑RT53, a small‑molecule‑targeted drug conjugate, that <strong>binds PSMA</strong> and <strong>conditionally releases RT53</strong>, a selective BET inhibitor, in prostate cancer cells.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Selective PSMA targeting <strong>reduces off‑tissue toxicity</strong> while delivering a <strong>highly selective BET inhibitor</strong>, leading to better antitumour activity in mouse models.</p></div></div>
+  <div class="facts"><span>PSMA‑targeted conjugate</span><span>Conditional RT53 release</span><span>Improved tumour activity</span></div>
+  <div class="term"><b>Term to know</b><span><em>Prodrug:</em> A biologically inactive compound that is converted in the body to an active drug.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Targeted delivery of selective BET inhibitors</div>
+    <div class="au">Corresponding: Panagis Filippakopoulos, Gonçalo J. L. Bernardes · 29 authors · doi.org/10.1038/s41467-026-80474-z</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">39 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:36;background:#2FC19A"></i><i style="flex:9;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">36</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>Indole chemotype blocks Kv1.3, stabilizing C‑type</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Muna Therapeutics · leadXpro <em>+3</em> · Switzerland · Finland</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Indole chemotype found</div><div style="--c:#2FC19A">Cryptic pocket binding</div><div style="--c:#2FC19A">C‑type inactive lock</div></div>
+  <div class="for"><b>For</b> Ion channel pharmacologists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A ligand‑based virtual screen <strong>identified an indole chemotype</strong> as a selective Kv1.3 inhibitor; electrophysiology on chimeric channels and cryo‑EM <strong>mapped a cryptic pocket</strong> and revealed the binding mode.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Selective Kv1.3 inhibition is hard because of high sequence conservation; the indole chemotype <strong>binds a cryptic pocket</strong>, expands the selectivity filter and <strong>stabilizes the C‑type inactive state</strong>, offering a structural route to subtype selectivity.</p></div></div>
+  <div class="facts"><span>Indole chemotype found</span><span>Cryptic pocket binding</span><span>C‑type inactive lock</span></div>
+  <div class="term"><b>Term to know</b><span><em>cryptic pocket:</em> A hidden binding site that is not apparent in the apo protein structure but forms upon ligand binding.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Selective small molecule Kv1.3 inhibitors stabilize the channel in a C-type inactive conformation</div>
+    <div class="au">Corresponding: Joachim Vilstrup · 13 authors · doi.org/10.1038/s41467-026-80466-z</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">40 / 57</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:37;background:#3D9BE0"></i><i style="flex:8;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">37</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Computational design</span><span class="free">Free to read</span><span class="jt big">J Cheminform <b>Q1</b></span></div>
+  <h2>IC50 &amp; synergy model; few‑shot adaptation improves rank</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Anhui University · Anhui University of Traditional Chinese Medicine · China</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">IC50 &amp; synergy prediction</div><div style="--c:#3D9BE0">Graphs, text, RNA data</div><div style="--c:#3D9BE0">Few‑shot calibrates model</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; drug discovery</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built a unified multimodal framework that jointly predicts single‑drug IC50 and drug synergy <strong>by integrating graphs, text, and transcriptomic profiles</strong> and added a <strong>few‑shot adaptation</strong> to calibrate with limited data.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate drug response forecasts enable precision oncology; a single model <strong>captures shared patterns</strong> across IC50 and synergy, while <strong>few‑shot adaptation</strong> helps low‑resource domains improve calibration and ranking.</p></div></div>
+  <div class="facts"><span>IC50 &amp; synergy prediction</span><span>Graphs, text, RNA data</span><span>Few‑shot calibrates model</span></div>
+  <div class="term"><b>Term to know</b><span><em>few‑shot adaptation:</em> A learning approach that fine‑tunes a pretrained model using only a small number of new examples.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ci</i>Chemoinformatics</span><span class="ap"><i>Uc</i>AI in Chemistry: Real Use Cases</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Cheminformatics</div><div class="ti">Unified multimodal prediction of single-drug IC50 and drug synergy with few-shot adaptation</div>
+    <div class="au">Corresponding: Renbao Huang · 5 authors · doi.org/10.1186/s13321-026-01360-w</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">41 / 57</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:38;background:#2FC19A"></i><i style="flex:7;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">38</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Target binding</span><span class="free">Free to read</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>Microscale evolution produces dual‑function TLX agonist</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Seoul National University · South Korea</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Microscale synthesis</div><div style="--c:#2FC19A">Direct‑to‑biology screen</div><div style="--c:#2FC19A">TLX dual agonist</div></div>
+  <div class="for"><b>For</b> Chemical biologists &amp; drug discovery teams</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Iterative microscale synthesis <strong>paired with direct‑to‑biology screening</strong> evolved a dual‑function TLX agonist for probing receptor signaling.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>TLX balances self‑renewal and differentiation; a selective agonist enables <strong>dissection of repressor vs activator modes</strong> and <strong>explores regenerative potential</strong> in retinal cells.</p></div></div>
+  <div class="facts"><span>Microscale synthesis</span><span>Direct‑to‑biology screen</span><span>TLX dual agonist</span></div>
+  <div class="term"><b>Term to know</b><span><em>orphan nuclear receptor:</em> A receptor whose natural ligand is unknown, often regulating gene expression.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dd</i>Drug Discovery</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Switching on TLX: Microscale Evolution Yields a Dual‐Function Agonist</div>
+    <div class="au">Corresponding: Seung Bum Park · 1 authors · doi.org/10.1002/anie-26-27368</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">42 / 57</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:39;background:#8b97b5"></i><i style="flex:6;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">39</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="free">Free to read</span><span class="jt big">Coordination Chemistry Reviews <b>Q1</b></span></div>
+  <h2>Copper platforms enable multiple imaging-therapy claims</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Griffith University · Australia</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Four claim types</div><div style="--c:#8b97b5">No quantitative validation</div><div style="--c:#8b97b5">29 copper probes reviewed</div></div>
+  <div class="for"><b>For</b> Nanomedicine and medicinal chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Copper coordination chemistry</strong>, redox activity, and radioactive isotopes allow a single platform to support imaging and therapy, and preclinical imaging <strong>can report formation of a fluorescent cytotoxic product</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding <strong>copper speciation and intracellular trafficking</strong> is essential to interpret signals and link imaging readouts to therapeutic outcomes.</p></div></div>
+  <div class="facts"><span>Four claim types</span><span>No quantitative validation</span><span>29 copper probes reviewed</span></div>
+  <div class="term"><b>Term to know</b><span><em>Theranostics:</em> Combined therapeutic and diagnostic approach using a single agent.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Coordination Chemistry Reviews</div><div class="ti">Copper Theranostics: Claim-specific validation of imaging-therapy relationships</div>
+    <div class="au">Corresponding: Mahendiran Dharmasivam · 5 authors · doi.org/10.1016/j.ccr.2026.218914</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">43 / 57</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:40;background:#3D9BE0"></i><i style="flex:5;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">40</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Computational design</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>AI must distinguish transformation from design rule</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Naples Federico II · Italy</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Transformation ≠ design rule</div><div style="--c:#3D9BE0">AI learning needed</div><div style="--c:#3D9BE0">Medicinal chemistry focus</div></div>
+  <div class="for"><b>For</b> AI chemists and medicinal chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Shows that a <strong>chemical transformation cannot serve as a design rule</strong> and outlines AI learning requirements.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Because <strong>AI models often assume transformations imply design principles</strong>, recognizing the distinction improves medicinal chemistry predictions.</p></div></div>
+  <div class="facts"><span>Transformation ≠ design rule</span><span>AI learning needed</span><span>Medicinal chemistry focus</span></div>
+  <div class="term"><b>Term to know</b><span><em>design rule:</em> A guideline that dictates how molecular features should be incorporated to achieve desired properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ai</i>The Artificial Intelligence</span><span class="ap"><i>Ci</i>Chemoinformatics</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">A Chemical Transformation Is Not a Design Rule: What AI Must Learn for Medicinal Chemistry</div>
+    <div class="au">Corresponding: Antonio Lavecchia · 1 authors · doi.org/10.1021/acs.jmedchem.6c03858</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">44 / 57</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:41;background:#CC79A7"></i><i style="flex:4;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">41</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Prodrugs</span><span class="jt big">Bioorganic Chemistry <b>Q1</b></span></div>
+  <h2>Ferrocene photosensitizer activates PDT in tumors</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chongqing University of Arts and Sciences · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Ferrocene functionalized</div><div style="--c:#CC79A7">Tumor‑activatable</div><div style="--c:#CC79A7">Enhanced PDT</div></div>
+  <div class="for"><b>For</b> Nanomedicine and PDT researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A nanoplatform <strong>functionalized with ferrocene</strong> acts as a <strong>photosensitizer that is activated in tumors</strong>, delivering precise and enhanced photodynamic therapy.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Improves selectivity</strong> by tumor activation and <strong>enhances photosensitizer performance</strong> via ferrocene, leading to more efficient PDT.</p></div></div>
+  <div class="facts"><span>Ferrocene functionalized</span><span>Tumor‑activatable</span><span>Enhanced PDT</span></div>
+  <div class="term"><b>Term to know</b><span><em>Photosensitizer:</em> A molecule that absorbs light and transfers energy to generate reactive species for therapy.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Bioorganic Chemistry</div><div class="ti">Tumor-activatable nanoplatform based on ferrocene-functionalized photosensitizer for precise and enhanced photodynamic therapy</div>
+    <div class="au">Corresponding: Zheng Huang · 7 authors · doi.org/10.1016/j.bioorg.2026.110945</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">45 / 57</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:42;background:#E69F00"></i><i style="flex:3;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">42</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Structure–activity relationships</span><span class="jt big">Bioorganic Chemistry <b>Q1</b></span></div>
+  <h2>Isatin derivatives made; block multiple cancer kinases</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Cairo University · Egyptian Drug Authority <em>+1</em> · Egypt</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Substituted isatin scaffolds</div><div style="--c:#E69F00">Multi‑kinase inhibition</div><div style="--c:#E69F00">Biological activity evaluated</div></div>
+  <div class="for"><b>For</b> Medicinal chemists &amp; drug discovery…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Designed and synthesized</strong> substituted isatin scaffolds and <strong>evaluated them as multi‑target anticancer kinase inhibitors</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Targeting several kinases can overcome resistance; <strong>isatin scaffolds offer a versatile platform for multi‑kinase inhibition</strong>.</p></div></div>
+  <div class="facts"><span>Substituted isatin scaffolds</span><span>Multi‑kinase inhibition</span><span>Biological activity evaluated</span></div>
+  <div class="term"><b>Term to know</b><span><em>Isatin:</em> A heterocyclic compound (indole‑2,3‑dione) used as a scaffold in drug design.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Bioorganic Chemistry</div><div class="ti">Substituted isatin scaffolds as multi-target anticancer kinase inhibitors: design, synthesis, and biological assessments</div>
+    <div class="au">Corresponding: Raghda A. Lotfy, Hatem A. Abdel‐Aziz, Ghada F. Elmasry · 4 authors · doi.org/10.1016/j.bioorg.2026.110918</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">46 / 57</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:43;background:#CC79A7"></i><i style="flex:2;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">43</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Prodrugs</span><span class="jt big">Chemical Engineering Journal <b>Q1</b></span></div>
+  <h2>Plant bioactives delivered for gastric H. pylori therapy</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Key Laboratory of Guangdong Province · South China University of Technology <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Responsive release</div><div style="--c:#CC79A7">Plant‑derived bioactives</div><div style="--c:#CC79A7">Gastric H. pylori therapy</div></div>
+  <div class="for"><b>For</b> Formulation chemists and drug developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A <strong>stimulus‑responsive system</strong> was designed to release <strong>plant‑derived bioactives</strong> in the stomach, targeting Helicobacter pylori infection.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Targeted gastric delivery</strong> can improve efficacy of <strong>natural therapeutics</strong> against H. pylori while reducing systemic exposure.</p></div></div>
+  <div class="facts"><span>Responsive release</span><span>Plant‑derived bioactives</span><span>Gastric H. pylori therapy</span></div>
+  <div class="term"><b>Term to know</b><span><em>Stimulus-responsive:</em> A material that changes its properties or releases cargo in response to an external trigger such as pH or temperature.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ap</i>Applied Chemistry</span><span class="ap"><i>Cg</i>Chemical Engineering</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Engineering Journal</div><div class="ti">Stimulus-responsive delivery of plant-derived bioactives for gastric therapy of Helicobacter pylori</div>
+    <div class="au">Corresponding: Hong Wu · 4 authors · doi.org/10.1016/j.cej.2026.185554</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">47 / 57</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:44;background:#8b97b5"></i><i style="flex:1;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">44</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>EIF4A1 translation drives APOE2 synaptic regulation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nature Communications</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">EIF4A1 translation</div><div style="--c:#8b97b5">APOE2 synaptic regulation</div><div style="--c:#8b97b5">Reduces AD pathways</div></div>
+  <div class="for"><b>For</b> Neuroscience and translational chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>EIF4A1‑dependent translation <strong>mediates APOE2‑driven synaptic regulation</strong> and <strong>attenuates Alzheimer’s disease‑associated pathways</strong> in human neurons.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Modulating translation via EIF4A1</strong> links APOE2 activity to synaptic function, offering a route to <strong>mitigate AD‑related signaling</strong> in neurons.</p></div></div>
+  <div class="facts"><span>EIF4A1 translation</span><span>APOE2 synaptic regulation</span><span>Reduces AD pathways</span></div>
+  <div class="term"><b>Term to know</b><span><em>EIF4A1:</em> EIF4A1: eukaryotic initiation factor 4A1, an RNA helicase that unwinds mRNA secondary structures during translation initiation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bc</i>Biological Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons</div>
+    <div class="au">Corresponding: Lisa M. Ellerby · 16 authors · doi.org/10.1038/s41467-026-80275-4</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">48 / 57</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:45;background:#8b97b5"></i><i style="flex:0;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">45</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Nat. Mater. <b>Q1</b></span></div>
+  <h2>Technique enables material deposition within the body</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>City University of Hong Kong · Hong Kong SAR China</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Printing inside the body</div><div style="--c:#8b97b5">Biocompatible deposition</div><div style="--c:#8b97b5">Defined structures formed</div></div>
+  <div class="for"><b>For</b> Nanochemists and medicinal chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The authors show <strong>in-body printing</strong> of defined structures using a biocompatible approach that operates inside living tissue.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Printing directly in tissue could enable <strong>on-demand fabrication of therapeutic scaffolds</strong> and localized drug depots, reducing invasive surgeries.</p></div></div>
+  <div class="facts"><span>Printing inside the body</span><span>Biocompatible deposition</span><span>Defined structures formed</span></div>
+  <div class="term"><b>Term to know</b><span><em>In-body printing:</em> Fabrication of materials directly within living organisms using compatible methods.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Materials</div><div class="ti">In-body printing</div>
+    <div class="au">Corresponding: Xinge Yu · 3 authors · doi.org/10.1038/s41563-026-02845-7</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">49 / 57</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/5</div>
+  <h2>121 institutions · 22 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>18 papers · 44 inst.</span></span><span class="ic"><b>China Pharmaceutical University</b><i style="color:#CC79A7">03</i><i style="color:#56B4E9">26</i><i style="color:#B9B9B9">34</i></span><span class="ic"><b>Anhui University</b><i style="color:#3D9BE0">37</i></span><span class="ic"><b>Anhui University of Traditional Chinese Medicine</b><i style="color:#3D9BE0">37</i></span><span class="ic"><b>Army Medical University</b><i style="color:#2FC19A">20</i></span><span class="ic"><b>Beijing Normal University</b><i style="color:#CC79A7">02</i></span><span class="ic"><b>Beijing University of Chinese Medicine</b><i style="color:#2FC19A">20</i></span><span class="ic"><b>China-Japan Friendship Hospital</b><i style="color:#2FC19A">20</i></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#2FC19A">12</i></span><span class="ic"><b>Chongqing University of Arts and Sciences</b><i style="color:#CC79A7">41</i></span><span class="ic"><b>Dahua Hospital</b><i style="color:#CC79A7">10</i></span><span class="ic"><b>East China University of Science and Technology</b><i style="color:#CC79A7">10</i></span><span class="ic"><b>Fujian Medical University</b><i style="color:#2FC19A">29</i></span><span class="ic"><b>Guangdong Academy of Agricultural Sciences</b><i style="color:#CC79A7">43</i></span><span class="ic"><b>Hangzhou Hospital of Traditional Chinese Medicine</b><i style="color:#2FC19A">20</i></span><span class="ic"><b>Hangzhou Normal University</b><i style="color:#B9B9B9">32</i></span><span class="ic"><b>Hunan Normal University</b><i style="color:#2FC19A">12</i></span><span class="ic"><b>Hunan University of Arts and Science</b><i style="color:#2FC19A">12</i></span><span class="ic"><b>Jiangsu Cancer Hospital</b><i style="color:#B9B9B9">34</i></span><span class="ic"><b>Key Laboratory of Guangdong Province</b><i style="color:#CC79A7">43</i></span><span class="ic"><b>Laoshan Laboratory</b><i style="color:#2FC19A">11</i></span><span class="ic"><b>Ltd</b><i style="color:#B9B9B9">32</i></span><span class="ic"><b>Ltd.</b><i style="color:#8b97b5">31</i></span><span class="ic"><b>Nanjing Medical University</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Nanjing University</b><i style="color:#B9B9B9">34</i></span><span class="ic"><b>Nanjing University of Chinese Medicine</b><i style="color:#B9B9B9">34</i></span><span class="ic"><b>Northwestern Polytechnical University</b><i style="color:#8b97b5">31</i></span><span class="ic"><b>Qilu Hospital of Shandong University</b><i style="color:#2FC19A">11</i></span><span class="ic"><b>Qufu Normal University</b><i style="color:#8b97b5">13</i></span><span class="ic"><b>Shandong Normal University</b><i style="color:#2FC19A">11</i></span><span class="ic"><b>Shanghai Jiao Tong University</b><i style="color:#2FC19A">05</i></span><span class="ic"><b>Shanghai Ninth People's Hospital</b><i style="color:#2FC19A">05</i></span><span class="ic"><b>Shanghai Tenth People's Hospital</b><i style="color:#2FC19A">05</i></span><span class="ic"><b>ShanghaiTech University</b><i style="color:#2FC19A">05</i></span><span class="ic"><b>South China University of Technology</b><i style="color:#CC79A7">43</i></span><span class="ic"><b>Southwest Hospital</b><i style="color:#2FC19A">20</i></span><span class="ic"><b>State Key Laboratory of Pharmaceutical Biotechnology</b><i style="color:#B9B9B9">34</i></span><span class="ic"><b>Taizhou University</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Third People's Hospital of Hangzhou</b><i style="color:#B9B9B9">32</i></span><span class="ic"><b>Tianjin University</b><i style="color:#CC79A7">06</i></span><span class="ic"><b>Tongji University</b><i style="color:#2FC19A">05</i></span><span class="ic"><b>Westlake University</b><i style="color:#8b97b5">16</i></span><span class="ic"><b>Xiamen University</b><i style="color:#2FC19A">29</i></span><span class="ic"><b>Zhejiang University</b><i style="color:#8b97b5">16</i></span><span class="ic"><b>Zhejiang University of Technology</b><i style="color:#2FC19A">05</i></span></div><div class="tcb"><span class="tcn">USA <span>4 papers · 6 inst.</span></span><span class="ic"><b>Duke Medical Center</b><i style="color:#8b97b5">33</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">50 / 57</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/5</div>
+  <h2>121 institutions · 22 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">USA <i>continued</i> <span>4 papers · 6 inst.</span></span><span class="ic"><b>Duke University</b><i style="color:#8b97b5">33</i></span><span class="ic"><b>Pfizer (United States)</b><i style="color:#F0E442">21</i></span><span class="ic"><b>Sanford Burnham Prebys Medical Discovery Institute</b><i style="color:#2FC19A">23</i></span><span class="ic"><b>University of North Carolina at Chapel Hill</b><i style="color:#8b97b5">33</i></span><span class="ic"><b>University of Pennsylvania</b><i style="color:#3D9BE0">09</i></span></div><div class="tcb"><span class="tcn">Germany · Canada <span>1 paper · 6 inst.</span></span><span class="ic"><b>Coastline Biomedicine Company</b><i style="color:#E69F00">01</i></span><span class="ic"><b>Helmholtz Munich</b><i style="color:#E69F00">01</i></span><span class="ic"><b>Max Planck Institute for Polymer Research</b><i style="color:#E69F00">01</i></span><span class="ic"><b>Stanford University</b><i style="color:#E69F00">01</i></span><span class="ic"><b>Technical University of Munich</b><i style="color:#E69F00">01</i></span><span class="ic"><b>University of Ottawa</b><i style="color:#E69F00">01</i></span></div><div class="tcb"><span class="tcn">Hong Kong SAR China · Australia <span>1 paper · 5 inst.</span></span><span class="ic"><b>Chinese University of Hong Kong</b><i style="color:#F0E442">04</i></span><span class="ic"><b>Hangzhou Wanxiang Polytechnic</b><i style="color:#F0E442">04</i></span><span class="ic"><b>Hong Kong Polytechnic University</b><i style="color:#F0E442">04</i></span><span class="ic"><b>Monash University</b><i style="color:#F0E442">04</i></span><span class="ic"><b>University of Technology Sydney</b><i style="color:#F0E442">04</i></span></div><div class="tcb"><span class="tcn">Belgium · France <span>1 paper · 6 inst.</span></span><span class="ic"><b>Centre National de la Recherche Scientifique</b><i style="color:#FF7A3D">07</i></span><span class="ic"><b>Commissariat à l'Énergie Atomique et aux Énergies Alternatives</b><i style="color:#FF7A3D">07</i></span><span class="ic"><b>Institut de Biologie Structurale</b><i style="color:#FF7A3D">07</i></span><span class="ic"><b>KU Leuven</b><i style="color:#FF7A3D">07</i></span><span class="ic"><b>Rega Institute for Medical Research</b><i style="color:#FF7A3D">07</i></span><span class="ic"><b>Université Grenoble Alpes</b><i style="color:#FF7A3D">07</i></span></div><div class="tcb"><span class="tcn">Netherlands · USA <span>1 paper · 4 inst.</span></span><span class="ic"><b>Janssen (Germany)</b><i style="color:#56B4E9">14</i></span><span class="ic"><b>Johnson &amp; Johnson (Brazil)</b><i style="color:#56B4E9">14</i></span><span class="ic"><b>Johnson &amp; Johnson (United States)</b><i style="color:#56B4E9">14</i></span><span class="ic"><b>Leiden University</b><i style="color:#56B4E9">14</i></span></div><div class="tcb"><span class="tcn">Turkey <span>1 paper · 5 inst.</span></span><span class="ic"><b>Avrasya University</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Bayburt University</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Gazi University</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Kafkas University</b><i style="color:#E69F00">15</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">51 / 57</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 3/5</div>
+  <h2>121 institutions · 22 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Turkey <i>continued</i> <span>1 paper · 5 inst.</span></span><span class="ic"><b>Karadeniz Technical University</b><i style="color:#E69F00">15</i></span></div><div class="tcb"><span class="tcn">South Africa <span>1 paper · 1 inst.</span></span><span class="ic"><b>University of Johannesburg</b><i style="color:#8b97b5">17</i></span></div><div class="tcb"><span class="tcn">Taiwan <span>1 paper · 4 inst.</span></span><span class="ic"><b>Genomics Research Center, Academia Sinica</b><i style="color:#56B4E9">18</i></span><span class="ic"><b>National Tsing Hua University</b><i style="color:#56B4E9">18</i></span><span class="ic"><b>National Yang Ming Chiao Tung University</b><i style="color:#56B4E9">18</i></span><span class="ic"><b>Taipei Veterans General Hospital</b><i style="color:#56B4E9">18</i></span></div><div class="tcb"><span class="tcn">Canada <span>1 paper · 1 inst.</span></span><span class="ic"><b>McMaster University</b><i style="color:#56B4E9">19</i></span></div><div class="tcb"><span class="tcn">Finland · Poland <span>1 paper · 3 inst.</span></span><span class="ic"><b>Poznan University of Medical Sciences</b><i style="color:#2FC19A">22</i></span><span class="ic"><b>University of Helsinki</b><i style="color:#2FC19A">22</i></span><span class="ic"><b>University of Turku</b><i style="color:#2FC19A">22</i></span></div><div class="tcb"><span class="tcn">India <span>1 paper · 1 inst.</span></span><span class="ic"><b>Indian Institute of Technology Guwahati</b><i style="color:#E69F00">24</i></span></div><div class="tcb"><span class="tcn">Germany <span>1 paper · 4 inst.</span></span><span class="ic"><b>Deutsches Konsortium für Translationale Krebsforschung</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>Frankfurt Cancer Institute</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>Goethe University Frankfurt</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>University of Tübingen</b><i style="color:#2FC19A">25</i></span></div><div class="tcb"><span class="tcn">France · Belgium <span>1 paper · 6 inst.</span></span><span class="ic"><b>Assistance Publique – Hôpitaux de Paris</b><i style="color:#E69F00">27</i></span><span class="ic"><b>Inserm</b><i style="color:#E69F00">27</i></span><span class="ic"><b>Sorbonne Université</b><i style="color:#E69F00">27</i></span><span class="ic"><b>Université Paris 1 Panthéon-Sorbonne</b><i style="color:#E69F00">27</i></span><span class="ic"><b>Université Sorbonne Nouvelle</b><i style="color:#E69F00">27</i></span><span class="ic"><b>University of Antwerp</b><i style="color:#E69F00">27</i></span></div><div class="tcb"><span class="tcn">France · Italy <span>1 paper · 6 inst.</span></span><span class="ic"><b>Centre National de la Recherche Scientifique</b><i style="color:#E69F00">28</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">52 / 57</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 4/5</div>
+  <h2>121 institutions · 22 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">France · Italy <i>continued</i> <span>1 paper · 6 inst.</span></span><span class="ic"><b>European Synchrotron Radiation Facility</b><i style="color:#E69F00">28</i></span><span class="ic"><b>Institut Néel</b><i style="color:#E69F00">28</i></span><span class="ic"><b>Institut Parisien de Chimie Moléculaire</b><i style="color:#E69F00">28</i></span><span class="ic"><b>Sorbonne Université</b><i style="color:#E69F00">28</i></span><span class="ic"><b>Université Grenoble Alpes</b><i style="color:#E69F00">28</i></span></div><div class="tcb"><span class="tcn">Australia · Vietnam <span>1 paper · 2 inst.</span></span><span class="ic"><b>Duy Tan University</b><i style="color:#2FC19A">30</i></span><span class="ic"><b>Flinders University</b><i style="color:#2FC19A">30</i></span></div><div class="tcb"><span class="tcn">Portugal · UK <span>1 paper · 6 inst.</span></span><span class="ic"><b>Cardiff University</b><i style="color:#CC79A7">35</i></span><span class="ic"><b>Gulbenkian Institute for Molecular Medicine</b><i style="color:#CC79A7">35</i></span><span class="ic"><b>Institute of Science Tokyo</b><i style="color:#CC79A7">35</i></span><span class="ic"><b>Ludwig Cancer Research</b><i style="color:#CC79A7">35</i></span><span class="ic"><b>The University of Tokyo</b><i style="color:#CC79A7">35</i></span><span class="ic"><b>University of Oxford</b><i style="color:#CC79A7">35</i></span></div><div class="tcb"><span class="tcn">Switzerland · Finland <span>1 paper · 5 inst.</span></span><span class="ic"><b>Aurlide</b><i style="color:#2FC19A">36</i></span><span class="ic"><b>leadXpro</b><i style="color:#2FC19A">36</i></span><span class="ic"><b>Muna Therapeutics</b><i style="color:#2FC19A">36</i></span><span class="ic"><b>Sandexis Medicinal Chemistry Ltd</b><i style="color:#2FC19A">36</i></span><span class="ic"><b>University of Turku</b><i style="color:#2FC19A">36</i></span></div><div class="tcb"><span class="tcn">South Korea <span>1 paper · 1 inst.</span></span><span class="ic"><b>Seoul National University</b><i style="color:#2FC19A">38</i></span></div><div class="tcb"><span class="tcn">Australia <span>1 paper · 1 inst.</span></span><span class="ic"><b>Griffith University</b><i style="color:#8b97b5">39</i></span></div><div class="tcb"><span class="tcn">Italy <span>1 paper · 1 inst.</span></span><span class="ic"><b>University of Naples Federico II</b><i style="color:#3D9BE0">40</i></span></div><div class="tcb"><span class="tcn">Egypt <span>1 paper · 3 inst.</span></span><span class="ic"><b>Cairo University</b><i style="color:#E69F00">42</i></span><span class="ic"><b>Egyptian Drug Authority</b><i style="color:#E69F00">42</i></span><span class="ic"><b>National Research Centre</b><i style="color:#E69F00">42</i></span></div><div class="tcb"><span class="tcn">Hong Kong SAR China <span>1 paper · 1 inst.</span></span><span class="ic"><b>City University of Hong Kong</b><i style="color:#8b97b5">45</i></span></div><div class="tcb"><span class="tcn">Country not stated <span>1 paper · 3 inst.</span></span><span class="ic"><b>Drugparadigm Research Lab</b><i style="color:#2FC19A">08</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">53 / 57</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 5/5</div>
+  <h2>121 institutions · 22 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Country not stated <i>continued</i> <span>1 paper · 3 inst.</span></span><span class="ic"><b>Keshav Memorial College of Engineering</b><i style="color:#2FC19A">08</i></span><span class="ic"><b>Keshav Memorial Engineering College</b><i style="color:#2FC19A">08</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">54 / 57</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>Which functional group directs phenoxazine RTAs to lysosomal membranes?</h2><div class="qos"><div class="qo"><span>A</span>Basic amines</div><div class="qo"><span>B</span>Hydrophobic tails</div><div class="qo"><span>C</span>Carboxylic acids</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">55 / 57</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>A · Basic amines</h2><div class="qos"><div class="qo ok"><span>A</span>Basic amines</div><div class="qo no"><span>B</span>Hydrophobic tails</div><div class="qo no"><span>C</span>Carboxylic acids</div></div>
+    <p class="qwhy">The paper states basic amines direct RTAs to lysosomal membranes, localizing them near bis‑allylic phospholipid sites. <span class="qref">Paper 01 is on slide 05 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">56 / 57</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 45 papers, with clickable links: <span class="u">chemisters.com/medicinal-chemistry/2026-12-21</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="on">Me</i></div>
+    <div><b>Not quite medicinal chemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Me · Medicinal Chemistry</div><div class="num">57 / 57</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function fit(){
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>

@@ -1,0 +1,648 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Chemoinformatics · 22 new Q1 papers · Mon, 21 Dec 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#917df2;--a2:#dc89f0;--tile:#1e1936;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><path d='M40 0H0v40' stroke='%23917df2' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/40px 40px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Ci</div><div class="eyebrow">Chemisters Daily<br>Mon, 21 Dec 2026</div></div>
+    <h1>Molecular descriptors drive Li‑S rate predictions</h1>
+    
+    <div class="stats"><div><b>22</b><span>new papers</span></div><div><b>11</b><span>countries</span></div><div><b>59</b><span>institutions</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#CC79A7"><div class="t3n">01</div><div class="t3t">Data‑driven discovery of redox mediators</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>Advanced Energy Materials</div></div><div class="t3" style="--b:#FF7A3D"><div class="t3n">02<span class="fr">FREE</span></div><div class="t3t">Transferable exchange‑repulsion model</div><div class="t3j"><i class="dot" style="background:#FF7A3D"></i>J. Chem. Theory Comput.</div></div><div class="t3" style="--b:#FF7A3D"><div class="t3n">03</div><div class="t3t">Self-powered droplet chemosensor with ML</div><div class="t3j"><i class="dot" style="background:#FF7A3D"></i>Small</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#8b97b5"></i><span class="ix">04</span><span class="t">Reciprocal GA discovers block copolymer phases</span><span class="fr">FREE</span><span class="jt">Macromolecules</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">05</span><span class="t">AI platform generates antimicrobial leads</span><span class="jt">J. Med. Chem.</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">06</span><span class="t">History-aware text boosts polymer predictions</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">07</span><span class="t">ML predicts two-electron density matrix</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">08</span><span class="t">Learning electrostatics with polarizable…</span><span class="fr">FREE</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">09</span><span class="t">ML predicts dipoles &amp; polarizabilities</span><span class="jt">Nat Commun</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">10</span><span class="t">Transformer ADC predictor</span><span class="fr">FREE</span><span class="jt">J Cheminform</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">11</span><span class="t">IR validation of predicted MS/MS fragments</span><span class="fr">FREE</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">12</span><span class="t">ML finds Mn O3 cathodes for Na‑ion batteries</span><span class="jt">Journal of Power Sources</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">13</span><span class="t">Graph embeddings predict peptide permeability</span><span class="fr">FREE</span><span class="jt">J. Chem. Inf. Model.</span></li></ol><div class="more">+ 9 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Molecular representations <b>5</b></span><span><i class="dot" style="background:#56B4E9"></i>QSAR &amp; QSPR <b>5</b></span><span><i class="dot" style="background:#2FC19A"></i>Chemical databases <b>1</b></span><span><i class="dot" style="background:#F0E442"></i>Virtual screening <b>3</b></span><span><i class="dot" style="background:#CC79A7"></i>Chemical space <b>1</b></span><span><i class="dot" style="background:#FF7A3D"></i>Model validation <b>5</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>2</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe"><span class="qchip">Quiz inside</span>Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">01 / 31</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#56B4E9"></i><span class="ix">14</span><span class="t">3D info boosts TM complex predictions</span><span class="jt">J. Chem. Inf. Model.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">15</span><span class="t">Open-source rule-based IUPAC naming</span><span class="fr">FREE</span><span class="jt">J. Chem. Inf. Model.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">16</span><span class="t">Unified multimodal IC50 &amp; synergy prediction</span><span class="fr">FREE</span><span class="jt">J Cheminform</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">17</span><span class="t">Ontology-driven integration for flow batteries</span><span class="fr">FREE</span><span class="jt">J Cheminform</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">18</span><span class="t">Graph model predicts molecular odors</span><span class="fr">FREE</span><span class="jt">J Cheminform</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">19</span><span class="t">Closed-loop OCSR with minimum risk training</span><span class="fr">FREE</span><span class="jt">J Cheminform</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">20</span><span class="t">AI‑task‑chained framework for electrolytes</span><span class="jt">Advanced Materials</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">21</span><span class="t">AI guides plant peptide discovery</span><span class="jt">J. Agric. Food Chem.</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">22</span><span class="t">AI learns limits of transformation rules</span><span class="jt">J. Med. Chem.</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">02 / 31</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Today's papers link data‑driven molecular descriptors to macroscopic performance, validate new physics‑based models with minimal parameters, and showcase AI‑enhanced low‑cost sensors, highlighting the impact of concise feature analysis and transferable potentials.</p>
+  <div class="bar"><div style="flex:5;background:#E69F00"><span>5</span></div><div style="flex:5;background:#56B4E9"><span>5</span></div><div style="flex:1;background:#2FC19A"><span>1</span></div><div style="flex:3;background:#F0E442"><span>3</span></div><div style="flex:1;background:#CC79A7"><span>1</span></div><div style="flex:5;background:#FF7A3D"><span>5</span></div><div style="flex:2;background:#8b97b5"><span>2</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Molecular representations <b>5</b></span><span><i class="dot" style="background:#56B4E9"></i>QSAR &amp; QSPR <b>5</b></span><span><i class="dot" style="background:#2FC19A"></i>Chemical databases <b>1</b></span><span><i class="dot" style="background:#F0E442"></i>Virtual screening <b>3</b></span><span><i class="dot" style="background:#CC79A7"></i>Chemical space <b>1</b></span><span><i class="dot" style="background:#FF7A3D"></i>Model validation <b>5</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>2</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Data‑driven discovery of redox mediators</div><div class="aws">slide 04 →</div></div><div class="aw" style="--c:#d9a8ff"><div class="awl">Mechanism</div><div class="awt">IR validation of predicted MS/MS fragments</div><div class="aws">slide 14 →</div></div><div class="awn">No breakthrough, record today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">03 / 31</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Chemical space</span><span class="jt big">Advanced Energy Materials <b>Q1</b></span></div>
+  <h2>Predicts Li‑S rate capability with 9.96% error</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Electronic Science and Technology of China · Beijing Institute of Technology <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">9.96 % MAE prediction</div><div style="--c:#CC79A7">C–Ch–Li bond shift key</div><div style="--c:#CC79A7">454 Wh kg⁻¹ pouch cell</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; data scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A data‑driven framework <strong>integrates microscopic molecular descriptors with macroscopic cell‑state features</strong> and <strong>predicts rate capability with a 9.96 % mean absolute percentage error</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Feature analysis shows the <strong>C–Ch–Li bond shift</strong> and molecular van der Waals volume dominate rate performance, enabling targeted screening of dichalcogenides that accelerate all sulfur redox steps.</p></div></div>
+  <div class="facts"><span>9.96 % MAE prediction</span><span>C–Ch–Li bond shift key</span><span>454 Wh kg⁻¹ pouch cell</span></div>
+  <div class="term"><b>Term to know</b><span><em>C–Ch–Li bond shift:</em> A 13C NMR fingerprint indicating a shift of the carbon–chalcogen–lithium bond in redox mediator–lithium polysulfide reaction products.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Energy Materials</div><div class="ti">Navigating Chemical Space for Redox Comediators: A Data‐Driven Approach towards High‐Rate Lithium‐Sulfur Batteries</div>
+    <div class="au">Corresponding: Xinyan Liu, Hong‐Jie Peng · 8 authors · doi.org/10.1002/aenm.71864</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">04 / 31</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:#FF7A3D"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Model validation</span><span class="free">Free to read</span><span class="jt big">J. Chem. Theory Comput. <b>Q1</b></span></div>
+  <h2>AVDO model achieves sub‑kcal/mol exchange repulsion</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Luxembourg · Luxembourg</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Sub‑kcal/mol accuracy</div><div style="--c:#FF7A3D">Two universal parameters</div><div style="--c:#FF7A3D">J. Chem. Theory Comput.</div></div>
+  <div class="for"><b>For</b> Computational &amp; theoretical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We developed the <strong>anisotropic valence density overlap (AVDO) model</strong> for exchange‑repulsion, achieving <strong>sub‑kcal/mol accuracy</strong> on organic dimers with only two universal parameters.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>With <strong>only two universal parameters</strong> the model is <strong>transferable across H, C, N, O, F, P, S, Cl, Br</strong>, simplifying force‑field development and supporting next‑generation machine‑learned potentials.</p></div></div>
+  <div class="facts"><span>Sub‑kcal/mol accuracy</span><span>Two universal parameters</span><span>J. Chem. Theory Comput.</span></div>
+  <div class="term"><b>Term to know</b><span><em>anisotropic valence density overlap:</em> A method that estimates exchange‑repulsion by overlapping direction‑dependent valence electron densities of interacting atoms.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cp</i>Computational Chemistry</span><span class="ap"><i>Tr</i>Theoretical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Chemical Theory and Computation</div><div class="ti">A Transferable Model of Molecular Exchange–Repulsion Interaction from Anisotropic Valence Density Overlap</div>
+    <div class="au">Corresponding: Alexandre Tkatchenko · 2 authors · doi.org/10.1021/acs.jctc.6c01282</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">05 / 31</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#FF7A3D"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Model validation</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Droplet sensor classifies solvents, predicts µM ions</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sungkyunkwan University · University of Massachusetts Amherst <em>+1</em> · South Korea · USA</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Self‑powered voltage</div><div style="--c:#FF7A3D">ML predicts µM ions</div><div style="--c:#FF7A3D">99% accuracy beverage ID</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; data scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built a <strong>self‑powered droplet chemosensor</strong> with a novel electrode that generates transient voltage spikes on impact, and used <strong>machine‑learning models</strong> to classify liquids and predict ionic concentrations.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>A low‑cost, self‑powered sensor that requires no external power and provides stable, multidimensional data for accurate chemical analysis, <strong>leveraging AI for robust classification</strong>.</p></div></div>
+  <div class="facts"><span>Self‑powered voltage</span><span>ML predicts µM ions</span><span>99% accuracy beverage ID</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electronic tongue:</em> Electronic tongue: an array of sensors that mimics human taste perception to discriminate complex liquid samples.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span><span class="ap"><i>An</i>Analytical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Machine Learning‐Assisted Self‐Powered Droplet Chemosensor for Robust Chemical Analysis</div>
+    <div class="au">Corresponding: Kyungwho Choi · 8 authors · doi.org/10.1002/smll.77259</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">06 / 31</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="free">Free to read</span><span class="jt big">Macromolecules <b>Q1</b></span></div>
+  <h2>GA finds gyroid, σ and other phases in diblock copolymers</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>National Taiwan University · National Institutes of Applied Research · Taiwan</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Recovers classical phases</div><div style="--c:#8b97b5">Finds gyroid &amp; σ</div><div style="--c:#8b97b5">Symmetry‑guided search</div></div>
+  <div class="for"><b>For</b> Polymer simulation scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We created RSGA‑SCFT, a <strong>reciprocal‑space genetic algorithm</strong> linked to <strong>variable‑cell SCFT</strong>, enabling symmetry‑guided exploration of diblock copolymer morphologies.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Finding the <strong>globally stable phase</strong> is hard because SCFT landscapes contain many metastable minima; the new GA aligns with <strong>reciprocal‑space symmetry</strong>, reducing manual cell‑size tuning and improving search efficiency.</p></div></div>
+  <div class="facts"><span>Recovers classical phases</span><span>Finds gyroid &amp; σ</span><span>Symmetry‑guided search</span></div>
+  <div class="term"><b>Term to know</b><span><em>Frank‑Kasper σ phase:</em> A complex intermetallic-like packing motif in block copolymers characterized by unequal coordination numbers.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cp</i>Computational Chemistry</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Macromolecules</div><div class="ti">Reciprocal-Space Genetic Algorithm Coupled with Self-Consistent Field Theory for Computational Phase Discovery in Block Copolymer Systems</div>
+    <div class="au">Corresponding: Hsiu-Yu Yu · 3 authors · doi.org/10.1021/acs.macromol.6c02073</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">07 / 31</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Virtual screening</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>UNFRAMED yields compound 7, active vs Gram‑positives</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hong Kong Polytechnic University · Chinese University of Hong Kong <em>+3</em> · Hong Kong SAR China · Australia</span></div>
+  <div class="tiles"><div style="--c:#F0E442">UNFRAMED platform</div><div style="--c:#F0E442">Optimized nusbiarylins</div><div style="--c:#F0E442">Lead compound 7 active</div></div>
+  <div class="for"><b>For</b> Medicinal chemists and AI‑driven drug…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built UNFRAMED, an <strong>unsupervised fragment‑based design platform</strong> that <strong>generates optimized analogues and ranks them with bioactivity prediction</strong>, then applied it to nusbiarylins targeting the NusB‑NusE interaction.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The lead, compound 7, <strong>combines strong Gram‑positive activity, low resistance risk, and oral intestinal exposure</strong>, delivering <strong>in‑vivo efficacy in a C. difficile hamster model</strong>.</p></div></div>
+  <div class="facts"><span>UNFRAMED platform</span><span>Optimized nusbiarylins</span><span>Lead compound 7 active</span></div>
+  <div class="term"><b>Term to know</b><span><em>fragment‑based molecular design:</em> A strategy that builds new molecules by recombining fragments of known compounds to explore chemical space.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ai</i>The Artificial Intelligence</span><span class="ap"><i>Me</i>Medicinal Chemistry</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">UNFRAMED: A Generative AI Model for Molecular Optimization and Application in the Development of Antimicrobials</div>
+    <div class="au">Corresponding: Xiao Yang, Cong Ma · 19 authors · doi.org/10.1021/acs.jmedchem.6c01396</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">08 / 31</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>HHT lifts polymer property prediction for six metrics</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>State Key Laboratory of Chemical Engineering · Zhejiang University <em>+4</em> · China · Hong Kong SAR China</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">8,831 curated records</div><div style="--c:#8b97b5">Six properties predicted</div><div style="--c:#8b97b5">Embeds synthesis history</div></div>
+  <div class="for"><b>For</b> Polymer scientists &amp; ML researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Created <strong>Holistic History‑aware Text (HHT)</strong> that <strong>encodes polymer composition, synthesis routes and processing conditions as natural‑language</strong>, embeds them with a frozen pretrained language model, and adds a regression head for property prediction.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Polymer properties depend on more than repeat‑unit chemistry</strong>; by <strong>capturing synthesis and processing history</strong>, HHT enables models to distinguish materials with identical monomers but different performance, expanding learning to heterogeneous literature data.</p></div></div>
+  <div class="facts"><span>8,831 curated records</span><span>Six properties predicted</span><span>Embeds synthesis history</span></div>
+  <div class="term"><b>Term to know</b><span><em>large language model:</em> Large language model: a pretrained neural network that processes text to generate contextual embeddings.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Ml</i>Chemistry AI &amp; ML Applications</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">History-aware text representations for polymer property prediction from literature-derived records</div>
+    <div class="au">Corresponding: Hanyu Gao, Pingwei Liu · 10 authors · doi.org/10.1038/s41467-026-81103-5</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">09 / 31</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Molecular representations</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>Machine-learned 2‑RDM yields CC‑quality energies</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Rutgers, The State University of New Jersey · Jilin University <em>+1</em> · USA · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">2‑RDM predicted</div><div style="--c:#E69F00">CC‑quality energies</div><div style="--c:#E69F00">MD without training</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; AI researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We train models to predict the two‑electron reduced density matrix, achieving <strong>exceptional accuracy</strong> and enabling <strong>training‑free energy and force predictions</strong> for molecular dynamics.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Learning the 2‑RDM provides a <strong>universal electronic‑structure proxy</strong>, giving direct access to many observables and allowing <strong>high‑fidelity simulations</strong> beyond conventional ab initio limits.</p></div></div>
+  <div class="facts"><span>2‑RDM predicted</span><span>CC‑quality energies</span><span>MD without training</span></div>
+  <div class="term"><b>Term to know</b><span><em>two-electron reduced density matrix:</em> A matrix that encodes the probability of finding any two electrons in given spin‑orbitals, summarizing electronic correlation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cp</i>Computational Chemistry</span><span class="ap"><i>Ai</i>The Artificial Intelligence</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Machine learning the two-electron reduced density matrix in molecules and condensed phases</div>
+    <div class="au">Corresponding: Michele Pavanello · 5 authors · doi.org/10.1038/s41467-026-79833-7</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">10 / 31</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#FF7A3D"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Model validation</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>ML potentials yield IR spectra with multipoles</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of California, Berkeley · Lawrence Livermore National Laboratory <em>+1</em> · USA</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Learns atomic multipoles</div><div style="--c:#FF7A3D">Improves PES accuracy</div><div style="--c:#FF7A3D">Predicts IR spectra</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; materials…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>They introduced a <strong>semi‑local framework</strong> where local equivariant descriptors predict <strong>latent monopoles, dipoles and quadrupoles</strong>, and a non‑self‑consistent linear response captures residual charge transfer and polarization.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate long‑range electrostatics are essential for ionic, polar and interfacial systems; the new model provides <strong>physically meaningful electrical responses</strong> such as <strong>Born effective charges</strong> and infrared spectra without direct supervision.</p></div></div>
+  <div class="facts"><span>Learns atomic multipoles</span><span>Improves PES accuracy</span><span>Predicts IR spectra</span></div>
+  <div class="term"><b>Term to know</b><span><em>Born effective charge:</em> Tensor describing how atomic polarization changes with atomic displacement, used to interpret infrared activity.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cp</i>Computational Chemistry</span><span class="ap"><i>Tr</i>Theoretical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Polarizable atomic multipoles for learning long-range electrostatics</div>
+    <div class="au">Corresponding: Bingqing Cheng · 8 authors · doi.org/10.1038/s41467-026-79891-x</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">11 / 31</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>QSAR &amp; QSPR</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>MACE-MDP yields first‑principles dipoles &amp; tensors fast</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nature Communications</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">1.8 M electric calculations</div><div style="--c:#56B4E9">Dipole &amp; tensor prediction</div><div style="--c:#56B4E9">Fast IR/Raman spectra</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; data scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>They compiled the SPICE‑α dataset of &gt;1.8 M calculations and <strong>trained MACE‑MDP on it</strong>, enabling <strong>joint prediction of molecular dipole moments and full polarizability tensors</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate dipole and polarizability predictions <strong>match first‑principles quality while cutting computational cost</strong>, and the model <strong>extends from small molecules to crystals</strong>, supporting rapid IR/Raman spectra simulation and polymorph screening.</p></div></div>
+  <div class="facts"><span>1.8 M electric calculations</span><span>Dipole &amp; tensor prediction</span><span>Fast IR/Raman spectra</span></div>
+  <div class="term"><b>Term to know</b><span><em>anisotropic polarizability tensor:</em> A tensor describing direction‑dependent response of a molecule’s electron cloud to an electric field.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cp</i>Computational Chemistry</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">MACE-MDP: a general dipole and polarizability model for organic molecules and materials</div>
+    <div class="au">Corresponding: Johannes T. Margraf · 4 authors · doi.org/10.1038/s41467-026-80460-5</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">12 / 31</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>QSAR &amp; QSPR</span><span class="free">Free to read</span><span class="jt big">J Cheminform <b>Q1</b></span></div>
+  <h2>ABFormer achieves 100% accuracy on 22 novel ADCs</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Keshav Memorial College of Engineering · Drugparadigm Research Lab <em>+1</em></span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Transformer ADC predictor</div><div style="--c:#56B4E9">Interface embeddings</div><div style="--c:#56B4E9">100% accuracy on 22 ADCs</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; ADC developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Developed ABFormer, a <strong>transformer framework</strong> that <strong>integrates pretrained antibody‑antigen interaction embeddings</strong> with fine‑tuned molecular encoders for linkers and payloads.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate <strong>early filtering of ADC candidates</strong> cuts experimental cost, and <strong>contextual antibody‑antigen embeddings</strong> give superior prediction, reducing false positives.</p></div></div>
+  <div class="facts"><span>Transformer ADC predictor</span><span>Interface embeddings</span><span>100% accuracy on 22 ADCs</span></div>
+  <div class="term"><b>Term to know</b><span><em>Leave-pair-out evaluation:</em> A cross‑validation method where each test pair of related samples is left out during training to assess model generalization.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Uc</i>AI in Chemistry: Real Use Cases</span><span class="ap"><i>Me</i>Medicinal Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Cheminformatics</div><div class="ti">ABFormer: a transformer-based model to enhance antibody–drug conjugates activity prediction through contextualized antibody-antigen embedding</div>
+    <div class="au">Corresponding: Vani Kondaparthi · 4 authors · doi.org/10.1186/s13321-026-01364-6</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">13 / 31</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#FF7A3D"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="awb" style="--c:#d9a8ff">Mechanism of the day</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Model validation</span><span class="free">Free to read</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>IR spectroscopy confirms many UFM fragment structures</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Radboud University Nijmegen · HFML-FELIX <em>+3</em> · Netherlands · UK</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">UFM predicts many ions</div><div style="--c:#FF7A3D">IRIS confirms structures</div><div style="--c:#FF7A3D">Isomeric ions coexist</div></div>
+  <div class="for"><b>For</b> Mass spectrometrists &amp; modelers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The Universal Fragmentation Model <strong>predicted gas‑phase ion structures</strong>, which were <strong>validated by infrared ion spectroscopy (IRIS)</strong> for protonated phenylalanine, its isomers and related fragments.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>IRIS shows that fragment structures depend on <strong>pathway accessibility and kinetic trapping</strong>, not just thermodynamic stability, providing mechanistic insight beyond mass data.</p></div></div>
+  <div class="facts"><span>UFM predicts many ions</span><span>IRIS confirms structures</span><span>Isomeric ions coexist</span></div>
+  <div class="term"><b>Term to know</b><span><em>Infrared ion spectroscopy (IRIS):</em> IRIS records infrared spectra of gas‑phase ions to determine their structures.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>An</i>Analytical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Spectroscopic Validation of MS/MS Fragment Ion Structures Predicted by Mechanistic Fragmentation Modeling</div>
+    <div class="au">Corresponding: Béla Paizs, Jos Oomens · 8 authors · doi.org/10.1021/acs.analchem.6c07358</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">14 / 31</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Virtual screening</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>ML discovers Mn‑O3 cathodes with phase retention</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Power Sources</span></div>
+  <div class="tiles"><div style="--c:#F0E442">ML‑driven cathode find</div><div style="--c:#F0E442">O3‑type Mn layered oxide</div><div style="--c:#F0E442">Extended phase retention</div></div>
+  <div class="for"><b>For</b> Battery materials researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Machine learning</strong> identified O3‑type Mn‑based layered oxide cathodes <strong>with extended phase retention</strong> for high‑energy sodium‑ion batteries.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>These cathodes target high‑energy sodium‑ion battery applications.</p></div></div>
+  <div class="facts"><span>ML‑driven cathode find</span><span>O3‑type Mn layered oxide</span><span>Extended phase retention</span></div>
+  <div class="term"><b>Term to know</b><span><em>O3-type layered oxide:</em> A layered transition‑metal oxide where the metal layers adopt an O3 stacking sequence in the crystal lattice.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Uc</i>AI in Chemistry: Real Use Cases</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">Machine learning-driven discovery of O3-type Mn-based layered oxide cathodes with extended phase retention for high-energy sodium-ion batteries</div>
+    <div class="au">Corresponding: Xin Tan · 6 authors · doi.org/10.1016/j.jpowsour.2026.242313</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">15 / 31</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Molecular representations</span><span class="free">Free to read</span><span class="jt big">J. Chem. Inf. Model. <b>Q1</b></span></div>
+  <h2>GSGE graphs achieve MAE 0.329 log10 units on PAMPA</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Leiden University · Johnson &amp; Johnson (United States) <em>+2</em> · Netherlands · USA</span></div>
+  <div class="tiles"><div style="--c:#E69F00">MAE 0.329 log10</div><div style="--c:#E69F00">R2 0.802</div><div style="--c:#E69F00">Works on 6,889 peptides</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; peptide modelers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We introduced <strong>Group‑SELFIES Graph Embeddings (GSGE)</strong>, which <strong>derives a fragment vocabulary from any SMILES corpus and builds fragment‑level graphs</strong> for modeling cyclic peptide permeability.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Hand‑curated vocabularies and proprietary descriptors limit portability; <strong>GSGE offers an open‑source, data‑driven fragment representation</strong> that <strong>improves permeability prediction accuracy and transfers to other assays</strong>.</p></div></div>
+  <div class="facts"><span>MAE 0.329 log10</span><span>R2 0.802</span><span>Works on 6,889 peptides</span></div>
+  <div class="term"><b>Term to know</b><span><em>Group‑SELFIES:</em> A string representation that encodes molecular fragments as SELFIES tokens grouped by chemical similarity, ensuring syntactic validity.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ml</i>Chemistry AI &amp; ML Applications</span><span class="ap"><i>Me</i>Medicinal Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Chemical Information and Modeling</div><div class="ti">GSGE: Group-SELFIES Graph Embeddings for Cyclic Peptide Membrane Permeability</div>
+    <div class="au">Corresponding: Gerard J. P. van Westen · 7 authors · doi.org/10.1021/acs.jcim.6c01407</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">16 / 31</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>QSAR &amp; QSPR</span><span class="jt big">J. Chem. Inf. Model. <b>Q1</b></span></div>
+  <h2>SMILES‑only GAT reaches R²≈0.91 for HOMO‑LUMO gap</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Jinan University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">SMILES‑only GAT R²≈0.905</div><div style="--c:#56B4E9">WBO adds +0.014 R²</div><div style="--c:#56B4E9">Geometry need charge</div></div>
+  <div class="for"><b>For</b> ML chemists &amp; inorganic researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The <strong>SMILES‑only GAT ensemble</strong> attains a <strong>mean R² of 0.905</strong> across eight properties and 0.884 on five key electronic properties.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Including <strong>bond lengths and Wiberg bond orders</strong> modestly improves predictions, showing that chemical graph information can <strong>rival geometry‑aware models</strong> for frontier‑orbital energies.</p></div></div>
+  <div class="facts"><span>SMILES‑only GAT R²≈0.905</span><span>WBO adds +0.014 R²</span><span>Geometry need charge</span></div>
+  <div class="term"><b>Term to know</b><span><em>Wiberg bond order:</em> A quantum‑chemical measure of bond strength derived from the density matrix, indicating electron sharing between two atoms.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ml</i>Chemistry AI &amp; ML Applications</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Chemical Information and Modeling</div><div class="ti">Complementary Roles of Bond-Restricted Attention and Geometry-Aware Message Passing in Transition-Metal Complex Property Prediction</div>
+    <div class="au">Corresponding: Juan Li · 5 authors · doi.org/10.1021/acs.jcim.6c03863</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">17 / 31</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Molecular representations</span><span class="free">Free to read</span><span class="jt big">J. Chem. Inf. Model. <b>Q1</b></span></div>
+  <h2>Openclatura generates IUPAC names 98% round‑trip valid</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Helmholtz Institute Jena · Helmholtz-Zentrum Berlin für Materialien und Energie <em>+2</em> · Germany</span></div>
+  <div class="tiles"><div style="--c:#E69F00">98% round‑trip valid</div><div style="--c:#E69F00">≈40× faster on CPU</div><div style="--c:#E69F00">Deterministic, traceable</div></div>
+  <div class="for"><b>For</b> Cheminformatics developers &amp; scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Openclatura <strong>generates IUPAC names from structures</strong> via a rule‑based, agentic workflow and <strong>achieves 98% round‑trip validation</strong> against OPSIN, running ~40× faster on one CPU core.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate, fast, deterministic naming supports cheminformatics pipelines and data standards; the <strong>inspectable decision trace</strong> and natural‑language descriptions aid transparency and integration into automated workflows.</p></div></div>
+  <div class="facts"><span>98% round‑trip valid</span><span>≈40× faster on CPU</span><span>Deterministic, traceable</span></div>
+  <div class="term"><b>Term to know</b><span><em>agentic workflow:</em> An agentic workflow uses autonomous rule‑generation agents to construct and refine transformation rules.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Chemical Information and Modeling</div><div class="ti">Openclatura – An Open-Source Nomenclature Framework for Rule-Based Molecule Naming</div>
+    <div class="au">Corresponding: Rostislav Fedorov · 4 authors · doi.org/10.1021/acs.jcim.6c02662</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">18 / 31</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>QSAR &amp; QSPR</span><span class="free">Free to read</span><span class="jt big">J Cheminform <b>Q1</b></span></div>
+  <h2>IC50 &amp; synergy model; few‑shot adaptation improves rank</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Anhui University · Anhui University of Traditional Chinese Medicine · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">IC50 &amp; synergy prediction</div><div style="--c:#56B4E9">Graphs, text, RNA data</div><div style="--c:#56B4E9">Few‑shot calibrates model</div></div>
+  <div class="for"><b>For</b> Computational chemists &amp; drug discovery</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We built a unified multimodal framework that jointly predicts single‑drug IC50 and drug synergy <strong>by integrating graphs, text, and transcriptomic profiles</strong> and added a <strong>few‑shot adaptation</strong> to calibrate with limited data.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate drug response forecasts enable precision oncology; a single model <strong>captures shared patterns</strong> across IC50 and synergy, while <strong>few‑shot adaptation</strong> helps low‑resource domains improve calibration and ranking.</p></div></div>
+  <div class="facts"><span>IC50 &amp; synergy prediction</span><span>Graphs, text, RNA data</span><span>Few‑shot calibrates model</span></div>
+  <div class="term"><b>Term to know</b><span><em>few‑shot adaptation:</em> A learning approach that fine‑tunes a pretrained model using only a small number of new examples.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Uc</i>AI in Chemistry: Real Use Cases</span><span class="ap"><i>Me</i>Medicinal Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Cheminformatics</div><div class="ti">Unified multimodal prediction of single-drug IC50 and drug synergy with few-shot adaptation</div>
+    <div class="au">Corresponding: Renbao Huang · 5 authors · doi.org/10.1186/s13321-026-01360-w</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">19 / 31</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Chemical databases</span><span class="free">Free to read</span><span class="jt big">J Cheminform <b>Q1</b></span></div>
+  <h2>OFBO provides queryable, low-storage flow-battery data</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Fraunhofer Institute for Algorithms and Scientific Computing · RWTH Aachen University <em>+1</em> · Germany</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">OFBO ontology created</div><div style="--c:#2FC19A">OBDA cuts storage</div><div style="--c:#2FC19A">Enables data querying</div></div>
+  <div class="for"><b>For</b> Chemoinformatics and electrochemistry…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We <strong>introduce OFBO</strong> and an <strong>ontology‑based data access framework</strong> that semantically links experimental and computational electrolyte data into a virtual knowledge graph.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Reducing storage and speeding data loading <strong>facilitates FAIR‑aligned reuse</strong> and enables scalable integration for automated flow‑battery research.</p></div></div>
+  <div class="facts"><span>OFBO ontology created</span><span>OBDA cuts storage</span><span>Enables data querying</span></div>
+  <div class="term"><b>Term to know</b><span><em>Ontology-based data access:</em> A method that uses a formal ontology to query and retrieve data without storing it in a separate database.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Cheminformatics</div><div class="ti">Ontology-driven data integration for flow batteries</div>
+    <div class="au">Corresponding: Jan Hamaekers · 6 authors · doi.org/10.1186/s13321-026-01366-4</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">20 / 31</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>QSAR &amp; QSPR</span><span class="free">Free to read</span><span class="jt big">J Cheminform <b>Q1</b></span></div>
+  <h2>OdorGrapher outperforms baselines in odor prediction</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>State Key Laboratory of Clean Energy Utilization · Zhejiang University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">5,951 odor records</div><div style="--c:#56B4E9">160 odor descriptors</div><div style="--c:#56B4E9">Higher mean PR‑AUC</div></div>
+  <div class="for"><b>For</b> Chemoinformatics researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We <strong>harmonized three odor databases</strong> into 5,951 records and <strong>developed OdorGrapher</strong>, a graph model using atom‑bond message passing, hybrid readout, descriptor‑family refinement and imbalance‑aware optimization.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>OdorGrapher delivers <strong>higher mean PR‑AUC than OpenPOM</strong> and the best average performance across baselines, showing <strong>broad descriptor‑level improvements</strong> and enabling chemical context via enrichment analysis.</p></div></div>
+  <div class="facts"><span>5,951 odor records</span><span>160 odor descriptors</span><span>Higher mean PR‑AUC</span></div>
+  <div class="term"><b>Term to know</b><span><em>atom–bond message passing:</em> A graph neural network technique that updates atom features based on neighboring atoms and the bonds connecting them.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Cheminformatics</div><div class="ti">OdorGrapher: long-tail-aware graph learning for multi-label molecular odor prediction</div>
+    <div class="au">Corresponding: Longchao Yao · 4 authors · doi.org/10.1186/s13321-026-01357-5</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">21 / 31</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Molecular representations</span><span class="free">Free to read</span><span class="jt big">J Cheminform <b>Q1</b></span></div>
+  <h2>COMO improves OCSR accuracy on real-world diagrams</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>City University of Hong Kong · Hong Kong SAR China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">MRT added to OCSR</div><div style="--c:#E69F00">COMO outperforms baselines</div><div style="--c:#E69F00">Works on real diagrams</div></div>
+  <div class="for"><b>For</b> Chemoinformatics &amp; AI researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Introduced <strong>Minimum Risk Training</strong> to optical chemical structure recognition, creating the COMO framework that directly optimizes molecule‑level objectives and <strong>reduces exposure bias</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Optimizing at the molecule level aligns training with the ultimate evaluation criteria, <strong>improving chemical validity</strong> and structural similarity, especially for noisy real‑world diagrams where previous token‑level MLE methods struggled.</p></div></div>
+  <div class="facts"><span>MRT added to OCSR</span><span>COMO outperforms baselines</span><span>Works on real diagrams</span></div>
+  <div class="term"><b>Term to know</b><span><em>Minimum Risk Training:</em> A training method that directly optimizes expected task-specific loss rather than token‑level likelihood.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span><span class="ap"><i>Ai</i>The Artificial Intelligence</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Cheminformatics</div><div class="ti">COMO: closed-loop optical molecule recognition with minimum risk training</div>
+    <div class="au">Corresponding: Qing Ke · 2 authors · doi.org/10.1186/s13321-026-01363-7</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">22 / 31</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">20</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Molecular representations</span><span class="jt big">Advanced Materials <b>Q1</b></span></div>
+  <h2>Task‑chained AI framework guides electrolyte discovery</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Fujian Normal University · Sungkyunkwan University <em>+4</em> · China · South Korea</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Task‑chained framework</div><div style="--c:#E69F00">Predict‑experiment link</div><div style="--c:#E69F00">Shows data &amp; workflow gaps</div></div>
+  <div class="for"><b>For</b> Electrolyte researchers &amp; AI developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The authors <strong>present a task‑chained decision framework</strong> that reorganizes recent <strong>AI‑enabled electrolyte research</strong> by linking representation, prediction, generation, screening, optimization, and experimental validation.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>A coherent workflow <strong>bridges computational design and lab experiments</strong>, making electrolyte discovery <strong>more reliable, interpretable, and scalable</strong> by addressing fragmented data and disconnected optimization steps.</p></div></div>
+  <div class="facts"><span>Task‑chained framework</span><span>Predict‑experiment link</span><span>Shows data &amp; workflow gaps</span></div>
+  <div class="term"><b>Term to know</b><span><em>task‑chained decision framework:</em> A sequential AI workflow where each task’s output feeds the next, guiding electrolyte design from representation to experimental validation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Dt</i>Chemical Data Science &amp; Automation</span><span class="ap"><i>Uc</i>AI in Chemistry: Real Use Cases</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Materials</div><div class="ti">A Task‐Chained Framework for Artificial Intelligence‐Driven Electrolyte Discovery</div>
+    <div class="au">Corresponding: Xianhui Zhang, Yanhong Li, Ho Seok Park · 12 authors · doi.org/10.1002/adma.76093</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">23 / 31</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">21</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Virtual screening</span><span class="jt big">J. Agric. Food Chem. <b>Q1</b></span></div>
+  <h2>AI models prioritize plant peptides for testing</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanjing Forestry University · Huaian First People’s Hospital <em>+3</em> · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">AI prioritizes peptides</div><div style="--c:#F0E442">Generative peptide design</div><div style="--c:#F0E442">Limited release data</div></div>
+  <div class="for"><b>For</b> Food chemists and peptide researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>AI models <strong>helped prioritize peptides</strong> for experimental testing, while <strong>generative models proposed new sequences</strong> for synthesis.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Linking proteolytic release to activity</strong> accelerates functional‑food development; <strong>AI can raise the hit rate</strong> of active peptides and lower screening costs.</p></div></div>
+  <div class="facts"><span>AI prioritizes peptides</span><span>Generative peptide design</span><span>Limited release data</span></div>
+  <div class="term"><b>Term to know</b><span><em>Proteolytic release:</em> Liberation of peptide fragments from parent proteins by enzymatic cleavage.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Fd</i>Food Chemistry</span><span class="ap"><i>Uc</i>AI in Chemistry: Real Use Cases</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Agricultural and Food Chemistry</div><div class="ti">AI-Assisted Discovery of Plant Protein-Derived Bioactive Peptides: Linking Proteolytic Release, Structure–Activity Relationships, and Food-Relevant Validation</div>
+    <div class="au">Corresponding: Lei Du, Chenhuan Lai, Qiang Yong · 8 authors · doi.org/10.1021/acs.jafc.6c14672</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">24 / 31</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#FF7A3D"></i></div>
+  <div class="meta"><span class="k">22</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Model validation</span><span class="jt big">J. Med. Chem. <b>Q1</b></span></div>
+  <h2>AI must distinguish transformation from design rule</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Naples Federico II · Italy</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Transformation ≠ design rule</div><div style="--c:#FF7A3D">AI learning needed</div><div style="--c:#FF7A3D">Medicinal chemistry focus</div></div>
+  <div class="for"><b>For</b> AI chemists and medicinal chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Shows that a <strong>chemical transformation cannot serve as a design rule</strong> and outlines AI learning requirements.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Because <strong>AI models often assume transformations imply design principles</strong>, recognizing the distinction improves medicinal chemistry predictions.</p></div></div>
+  <div class="facts"><span>Transformation ≠ design rule</span><span>AI learning needed</span><span>Medicinal chemistry focus</span></div>
+  <div class="term"><b>Term to know</b><span><em>design rule:</em> A guideline that dictates how molecular features should be incorporated to achieve desired properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ai</i>The Artificial Intelligence</span><span class="ap"><i>Me</i>Medicinal Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Medicinal Chemistry</div><div class="ti">A Chemical Transformation Is Not a Design Rule: What AI Must Learn for Medicinal Chemistry</div>
+    <div class="au">Corresponding: Antonio Lavecchia · 1 authors · doi.org/10.1021/acs.jmedchem.6c03858</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">25 / 31</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/3</div>
+  <h2>59 institutions · 11 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>5 papers · 13 inst.</span></span><span class="ic"><b>Anhui University</b><i style="color:#56B4E9">16</i></span><span class="ic"><b>Anhui University of Traditional Chinese Medicine</b><i style="color:#56B4E9">16</i></span><span class="ic"><b>Beijing Institute of Technology</b><i style="color:#CC79A7">01</i></span><span class="ic"><b>East China University of Science and Technology</b><i style="color:#F0E442">21</i></span><span class="ic"><b>Huai'an University</b><i style="color:#F0E442">21</i></span><span class="ic"><b>Huaian First People’s Hospital</b><i style="color:#F0E442">21</i></span><span class="ic"><b>Huaiyin Normal University</b><i style="color:#F0E442">21</i></span><span class="ic"><b>Jinan University</b><i style="color:#56B4E9">14</i></span><span class="ic"><b>Nanjing Forestry University</b><i style="color:#F0E442">21</i></span><span class="ic"><b>State Key Laboratory of Clean Energy Utilization</b><i style="color:#56B4E9">18</i></span><span class="ic"><b>Tsinghua University</b><i style="color:#CC79A7">01</i></span><span class="ic"><b>University of Electronic Science and Technology of China</b><i style="color:#CC79A7">01</i></span><span class="ic"><b>Zhejiang University</b><i style="color:#56B4E9">18</i></span></div><div class="tcb"><span class="tcn">Germany <span>2 papers · 7 inst.</span></span><span class="ic"><b>Fraunhofer Institute for Algorithms and Scientific Computing</b><i style="color:#2FC19A">17</i></span><span class="ic"><b>Fraunhofer Institute for Chemical Technology</b><i style="color:#2FC19A">17</i></span><span class="ic"><b>Friedrich Schiller University Jena</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Hamburg University of Technology</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Helmholtz Institute Jena</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Helmholtz-Zentrum Berlin für Materialien und Energie</b><i style="color:#E69F00">15</i></span><span class="ic"><b>RWTH Aachen University</b><i style="color:#2FC19A">17</i></span></div><div class="tcb"><span class="tcn">Luxembourg <span>1 paper · 1 inst.</span></span><span class="ic"><b>University of Luxembourg</b><i style="color:#FF7A3D">02</i></span></div><div class="tcb"><span class="tcn">South Korea · USA <span>1 paper · 3 inst.</span></span><span class="ic"><b>Chung-Ang University</b><i style="color:#FF7A3D">03</i></span><span class="ic"><b>Sungkyunkwan University</b><i style="color:#FF7A3D">03</i></span><span class="ic"><b>University of Massachusetts Amherst</b><i style="color:#FF7A3D">03</i></span></div><div class="tcb"><span class="tcn">Taiwan <span>1 paper · 2 inst.</span></span><span class="ic"><b>National Institutes of Applied Research</b><i style="color:#8b97b5">04</i></span><span class="ic"><b>National Taiwan University</b><i style="color:#8b97b5">04</i></span></div><div class="tcb"><span class="tcn">Hong Kong SAR China · Australia <span>1 paper · 5 inst.</span></span><span class="ic"><b>Chinese University of Hong Kong</b><i style="color:#F0E442">05</i></span><span class="ic"><b>Hangzhou Wanxiang Polytechnic</b><i style="color:#F0E442">05</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">26 / 31</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/3</div>
+  <h2>59 institutions · 11 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Hong Kong SAR China · Australia <i>continued</i> <span>1 paper · 5 inst.</span></span><span class="ic"><b>Hong Kong Polytechnic University</b><i style="color:#F0E442">05</i></span><span class="ic"><b>Monash University</b><i style="color:#F0E442">05</i></span><span class="ic"><b>University of Technology Sydney</b><i style="color:#F0E442">05</i></span></div><div class="tcb"><span class="tcn">China · Hong Kong SAR China <span>1 paper · 6 inst.</span></span><span class="ic"><b>Hong Kong University of Science and Technology</b><i style="color:#8b97b5">06</i></span><span class="ic"><b>King Abdullah University of Science and Technology</b><i style="color:#8b97b5">06</i></span><span class="ic"><b>Saudi Arabia Basic Industries (Saudi Arabia)</b><i style="color:#8b97b5">06</i></span><span class="ic"><b>State Key Laboratory of Chemical Engineering</b><i style="color:#8b97b5">06</i></span><span class="ic"><b>University of Florida</b><i style="color:#8b97b5">06</i></span><span class="ic"><b>Zhejiang University</b><i style="color:#8b97b5">06</i></span></div><div class="tcb"><span class="tcn">USA · China <span>1 paper · 3 inst.</span></span><span class="ic"><b>Jilin University</b><i style="color:#E69F00">07</i></span><span class="ic"><b>Lodz University of Technology</b><i style="color:#E69F00">07</i></span><span class="ic"><b>Rutgers, The State University of New Jersey</b><i style="color:#E69F00">07</i></span></div><div class="tcb"><span class="tcn">USA <span>1 paper · 3 inst.</span></span><span class="ic"><b>Lawrence Berkeley National Laboratory</b><i style="color:#FF7A3D">08</i></span><span class="ic"><b>Lawrence Livermore National Laboratory</b><i style="color:#FF7A3D">08</i></span><span class="ic"><b>University of California, Berkeley</b><i style="color:#FF7A3D">08</i></span></div><div class="tcb"><span class="tcn">Netherlands · UK <span>1 paper · 5 inst.</span></span><span class="ic"><b>HFML-FELIX</b><i style="color:#FF7A3D">11</i></span><span class="ic"><b>Imperial College London</b><i style="color:#FF7A3D">11</i></span><span class="ic"><b>Radboud University Nijmegen</b><i style="color:#FF7A3D">11</i></span><span class="ic"><b>Rosalind Franklin Institute</b><i style="color:#FF7A3D">11</i></span><span class="ic"><b>University of Amsterdam</b><i style="color:#FF7A3D">11</i></span></div><div class="tcb"><span class="tcn">Netherlands · USA <span>1 paper · 4 inst.</span></span><span class="ic"><b>Janssen (Germany)</b><i style="color:#E69F00">13</i></span><span class="ic"><b>Johnson &amp; Johnson (Brazil)</b><i style="color:#E69F00">13</i></span><span class="ic"><b>Johnson &amp; Johnson (United States)</b><i style="color:#E69F00">13</i></span><span class="ic"><b>Leiden University</b><i style="color:#E69F00">13</i></span></div><div class="tcb"><span class="tcn">Hong Kong SAR China <span>1 paper · 1 inst.</span></span><span class="ic"><b>City University of Hong Kong</b><i style="color:#E69F00">19</i></span></div><div class="tcb"><span class="tcn">China · South Korea <span>1 paper · 6 inst.</span></span><span class="ic"><b>City University of Hong Kong</b><i style="color:#E69F00">20</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">27 / 31</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 3/3</div>
+  <h2>59 institutions · 11 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China · South Korea <i>continued</i> <span>1 paper · 6 inst.</span></span><span class="ic"><b>Fujian Normal University</b><i style="color:#E69F00">20</i></span><span class="ic"><b>Georgia Institute of Technology</b><i style="color:#E69F00">20</i></span><span class="ic"><b>SES AI Corp  Woburn Massachusetts USA</b><i style="color:#E69F00">20</i></span><span class="ic"><b>Sungkyunkwan University</b><i style="color:#E69F00">20</i></span><span class="ic"><b>Tsinghua University</b><i style="color:#E69F00">20</i></span></div><div class="tcb"><span class="tcn">Italy <span>1 paper · 1 inst.</span></span><span class="ic"><b>University of Naples Federico II</b><i style="color:#FF7A3D">22</i></span></div><div class="tcb"><span class="tcn">Country not stated <span>1 paper · 3 inst.</span></span><span class="ic"><b>Drugparadigm Research Lab</b><i style="color:#56B4E9">10</i></span><span class="ic"><b>Keshav Memorial College of Engineering</b><i style="color:#56B4E9">10</i></span><span class="ic"><b>Keshav Memorial Engineering College</b><i style="color:#56B4E9">10</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">28 / 31</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>Which molecular feature most influences Li‑S rate capability in the study?</h2><div class="qos"><div class="qo"><span>A</span>C–Ch–Li bond shift</div><div class="qo"><span>B</span>Molecular dipole moment</div><div class="qo"><span>C</span>Electrode thickness</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">29 / 31</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>A · C–Ch–Li bond shift</h2><div class="qos"><div class="qo ok"><span>A</span>C–Ch–Li bond shift</div><div class="qo no"><span>B</span>Molecular dipole moment</div><div class="qo no"><span>C</span>Electrode thickness</div></div>
+    <p class="qwhy">Feature analysis identified the C–Ch–Li bond shift (and van der Waals volume) as dominant for rate performance. <span class="qref">Paper 01 is on slide 04 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">30 / 31</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 22 papers, with clickable links: <span class="u">chemisters.com/chemoinformatics/2026-12-21</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="on">Ci</i></div>
+    <div><b>Not quite chemoinformatics?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ci · Chemoinformatics</div><div class="num">31 / 31</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function fit(){
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>

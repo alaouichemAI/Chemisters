@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theoretical Chemistry · 10 new Q1 papers · Mon, 21 Dec 2026 | Chemisters</title>
+<meta name="description" content="Today's papers showcase compact models that preserve high accuracy: the AVDO exchange‑repulsion model and the FOG basis‑set scheme both achieve sub‑kcal/mol precision with only two universal parameters, while a quantum‑Boltzmann SCF introduces non‑idempotent densities to capture static correlation without multi‑reference…">
+<link rel="canonical" href="https://chemisters.com/theoretical-chemistry/2026-12-21/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Theoretical Chemistry · 10 new Q1 papers · Mon, 21 Dec 2026","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"ScholarlyArticle","headline":"A Transferable Model of Molecular Exchange–Repulsion Interaction from Anisotropic Valence Density Overlap","url":"https://doi.org/10.1021/acs.jctc.6c01282","isPartOf":"Journal of Chemical Theory and Computation"}},{"@type":"ListItem","position":2,"item":{"@type":"ScholarlyArticle","headline":"Accelerating the Basis Set Convergence via a General, Non-Atom-Centered Floating Orbital Grid Approach: Benchmarks and Large-Scale CCSD(T) Demonstrations","url":"https://doi.org/10.1021/acs.jctc.6c01778","isPartOf":"Journal of Chemical Theory and Computation"}},{"@type":"ListItem","position":3,"item":{"@type":"ScholarlyArticle","headline":"Quantum Boltzmann equation self-consistent-field for the entropic regularization of mean-field singularities","url":"https://doi.org/10.1063/5.0357086","isPartOf":"The Journal of Chemical Physics"}},{"@type":"ListItem","position":4,"item":{"@type":"ScholarlyArticle","headline":"Polarizable atomic multipoles for learning long-range electrostatics","url":"https://doi.org/10.1038/s41467-026-79891-x","isPartOf":"Nature Communications"}},{"@type":"ListItem","position":5,"item":{"@type":"ScholarlyArticle","headline":"State- and Spin-Dependent Behavior of Short-Range DFT Corrections for Excited States","url":"https://doi.org/10.1021/acs.jctc.6c01863","isPartOf":"Journal of Chemical Theory and Computation"}},{"@type":"ListItem","position":6,"item":{"@type":"ScholarlyArticle","headline":"Quantum thermodynamics near the border of a one-dimensional Bose gas","url":"https://doi.org/10.1063/5.0358345","isPartOf":"The Journal of Chemical Physics"}},{"@type":"ListItem","position":7,"item":{"@type":"ScholarlyArticle","headline":"Collective Variables for Sampling Slow Hydrated-Electron Reactions. The Reduction of Urea","url":"https://doi.org/10.1021/acs.jpclett.6c03814","isPartOf":"The Journal of Physical Chemistry Letters"}},{"@type":"ListItem","position":8,"item":{"@type":"ScholarlyArticle","headline":"Origin of Charge Ordering in Quasi-One-Dimensional ZrTe3","url":"https://doi.org/10.1021/acsnano.6c10842","isPartOf":"ACS Nano"}},{"@type":"ListItem","position":9,"item":{"@type":"ScholarlyArticle","headline":"CrSBr Nanoribbons: From Experimental Realization to Theoretical Assessment of the Electronic and Magnetic Properties","url":"https://doi.org/10.1002/smll.77250","isPartOf":"Small"}},{"@type":"ListItem","position":10,"item":{"@type":"ScholarlyArticle","headline":"From absorption/emission to transient pump-probe spectra: solvent-dependent QM/MM photodynamics of retinal in acetonitrile and dichloromethane","url":"https://doi.org/10.1016/j.molliq.2026.130122","isPartOf":"Journal of Molecular Liquids"}}]}</script>
+<style>
+:root{--a:#7d98f2;--a2:#b289f0;--tile:#15213d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.55}
+a{color:var(--a2)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:46px}nav a{text-decoration:none}
+.hero{display:flex;gap:24px;align-items:center;margin-bottom:22px}
+.tile{width:96px;height:96px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 40px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+h1{font:800 clamp(28px,5vw,44px)/1.1 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:10px 0 18px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#cdd6ee;margin-bottom:34px}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--b);border-radius:16px;padding:22px 24px;margin-bottom:16px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--b)}.br{color:#fff;border:1px solid var(--b);border-radius:99px;padding:3px 10px;text-transform:uppercase;letter-spacing:.05em}
+.free{background:#5be3a8;color:#062b1d;font-weight:700;border-radius:99px;padding:3px 10px;text-transform:uppercase}
+.j{margin-left:auto}.j b{background:#ffd36e;color:#0b1020;border-radius:4px;padding:0 5px}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:6px}
+.inst{font-weight:600;color:#cdd6ee;font-size:15px;margin-bottom:8px}
+article p{margin-bottom:8px}.ti{font-style:italic;color:#93a0bf;font-size:15px}.au{font:500 13px 'JetBrains Mono';color:#93a0bf}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px;font-weight:700}.links .oa{color:#5be3a8}.doi{font:500 12px 'JetBrains Mono';color:#93a0bf}
+.kit{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px dashed #1f2a45;font-size:14px;color:#93a0bf}.kit a{font-weight:700;text-decoration:none;border:1px solid var(--a2);border-radius:8px;padding:5px 10px}
+.retracted{background:#3a1218;border:1px solid #ff7d8a;color:#ffd4d9;border-radius:10px;padding:10px 14px;margin-bottom:10px;font-weight:700}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 16%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 22px Unbounded;margin-bottom:8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a2);border:1px solid var(--a2)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a href="/">← chemisters.com</a><a href="/theoretical-chemistry/">Theoretical Chemistry</a></nav>
+<div class="hero"><div class="tile">Tr</div><div><div class="eyebrow">Chemisters Daily · Monday, 21 December 2026</div><h1>AVDO and FOG hit sub‑kcal/mol with two parameters</h1></div></div>
+<p class="lead">Today's papers showcase compact models that preserve high accuracy: the AVDO exchange‑repulsion model and the FOG basis‑set scheme both achieve sub‑kcal/mol precision with only two universal parameters, while a quantum‑Boltzmann SCF introduces non‑idempotent densities to capture static correlation without multi‑reference… <strong>10 papers from Q1 journals</strong>, each with a link to the original. <a href="slides.html">See the carousel</a>.</p>
+<div class="legend"><span><i style="background:#E69F00"></i>Quantum chemistry</span><span><i style="background:#56B4E9"></i>Density functional theory</span><span><i style="background:#2FC19A"></i>Statistical mechanics</span><span><i style="background:#F0E442"></i>Molecular dynamics</span></div>
+
+  <article id="p1" data-doi="10.1021/acs.jctc.6c01282" style="--b:#E69F00">
+    <div class="top"><span class="n">01</span><span class="br">Quantum chemistry</span><span class="free">Free to read</span><span class="j">Journal of Chemical Theory and Computation <b>Q1</b></span></div>
+    <h2>AVDO model achieves sub‑kcal/mol exchange repulsion</h2>
+    <p class="inst">University of Luxembourg · Luxembourg</p>
+    <p>We developed the anisotropic valence density overlap (AVDO) model for exchange‑repulsion, achieving sub‑kcal/mol accuracy on organic dimers with only two universal parameters. With only two universal parameters the model is transferable across H, C, N, O, F, P, S, Cl, Br, simplifying force‑field development and supporting next‑generation machine‑learned potentials.</p>
+    <p class="ti">“A Transferable Model of Molecular Exchange–Repulsion Interaction from Anisotropic Valence Density Overlap”</p>
+    <p class="au">Corresponding: Alexandre Tkatchenko · 2 authors</p>
+    <div class="links"><a href="https://doi.org/10.1021/acs.jctc.6c01282" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://doi.org/10.1021/acs.jctc.6c01282" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1021/acs.jctc.6c01282</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s03">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p1" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p2" data-doi="10.1021/acs.jctc.6c01778" style="--b:#E69F00">
+    <div class="top"><span class="n">02</span><span class="br">Quantum chemistry</span><span class="free">Free to read</span><span class="j">Journal of Chemical Theory and Computation <b>Q1</b></span></div>
+    <h2>FOG matches aug-cc-pVXZ accuracy with fewer functions</h2>
+    <p class="inst">Budapest University of Technology and Economics · Hungarian Academy of Sciences · Hungary</p>
+    <p>The floating orbital grid (FOG) accelerates basis set convergence by adding non‑atom‑centered Gaussian functions near subsystems, and matches or surpasses aug‑cc‑pVXZ accuracy with far fewer basis functions. FOG provides systematically improved basis set convergence, allowing practically accurate CBS extrapolation even for large supramolecular or catalyst–substrate transition‑state complexes and flexible drug molecules.</p>
+    <p class="ti">“Accelerating the Basis Set Convergence via a General, Non-Atom-Centered Floating Orbital Grid Approach: Benchmarks and Large-Scale CCSD(T) Demonstrations”</p>
+    <p class="au">Corresponding: Péter R. Nagy · 2 authors</p>
+    <div class="links"><a href="https://doi.org/10.1021/acs.jctc.6c01778" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://doi.org/10.1021/acs.jctc.6c01778" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1021/acs.jctc.6c01778</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s04">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p2" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p3" data-doi="10.1063/5.0357086" style="--b:#E69F00">
+    <div class="top"><span class="n">03</span><span class="br">Quantum chemistry</span><span class="free">Free to read</span><span class="j">The Journal of Chemical Physics <b>Q1</b></span></div>
+    <h2>Quantum Boltzmann SCF gives non-idempotent density</h2>
+    <p class="inst">Inc.</p>
+    <p>A quantum Boltzmann equation self‑consistent‑field is formulated, propagating the one‑electron reduced density matrix in an AO basis and relaxing it with a BGK collision operator toward a Fermi‑Dirac equilibrium defined by the instantaneous Fock matrix. The kinetic relaxation provides a dual pathway to resolve mean‑field singularities, allowing non‑idempotent steady‑state densities that capture static correlation without multi‑reference wavefunctions, and recovers correlated adiabatic surfaces for degenerate cases.</p>
+    <p class="ti">“Quantum Boltzmann equation self-consistent-field for the entropic regularization of mean-field singularities”</p>
+    <p class="au">Corresponding: Romit Chakraborty · 1 authors</p>
+    <div class="links"><a href="https://doi.org/10.1063/5.0357086" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://arxiv.org/abs/2608.14979" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1063/5.0357086</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s05">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p3" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p4" data-doi="10.1038/s41467-026-79891-x" style="--b:#F0E442">
+    <div class="top"><span class="n">04</span><span class="br">Molecular dynamics</span><span class="free">Free to read</span><span class="j">Nature Communications <b>Q1</b></span></div>
+    <h2>ML potentials yield IR spectra with multipoles</h2>
+    <p class="inst">University of California, Berkeley · Lawrence Livermore National Laboratory · Lawrence Berkeley National Laboratory · USA</p>
+    <p>They introduced a semi‑local framework where local equivariant descriptors predict latent monopoles, dipoles and quadrupoles, and a non‑self‑consistent linear response captures residual charge transfer and polarization. Accurate long‑range electrostatics are essential for ionic, polar and interfacial systems; the new model provides physically meaningful electrical responses such as Born effective charges and infrared spectra without direct supervision.</p>
+    <p class="ti">“Polarizable atomic multipoles for learning long-range electrostatics”</p>
+    <p class="au">Corresponding: Bingqing Cheng · 8 authors</p>
+    <div class="links"><a href="https://doi.org/10.1038/s41467-026-79891-x" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://doi.org/10.1038/s41467-026-79891-x" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1038/s41467-026-79891-x</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s06">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p4" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p5" data-doi="10.1021/acs.jctc.6c01863" style="--b:#56B4E9">
+    <div class="top"><span class="n">05</span><span class="br">Density functional theory</span><span class="free">Free to read</span><span class="j">Journal of Chemical Theory and Computation <b>Q1</b></span></div>
+    <h2>Short-range DFT corrections vary by state and spin</h2>
+    <p class="inst">Consejo Superior de Investigaciones Científicas · University of the Basque Country · Institute of Advanced Chemistry of Catalonia · Donostia International Physics Center · Ikerbasque · Spain</p>
+    <p>A systematic assessment of WFT‑srDFT for low‑lying singlet and triplet excitations was performed using RASCI wave functions on 28 organic chromophores. The work shows strong state‑ and spin‑dependent behavior of short‑range DFT corrections, exposing key limitations and offering guidelines for improved WFT‑srDFT methods.</p>
+    <p class="ti">“State- and Spin-Dependent Behavior of Short-Range DFT Corrections for Excited States”</p>
+    <p class="au">Corresponding: David Casanova · 2 authors</p>
+    <div class="links"><a href="https://doi.org/10.1021/acs.jctc.6c01863" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://doi.org/10.1021/acs.jctc.6c01863" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1021/acs.jctc.6c01863</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s07">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p5" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p6" data-doi="10.1063/5.0358345" style="--b:#2FC19A">
+    <div class="top"><span class="n">06</span><span class="br">Statistical mechanics</span><span class="free">Free to read</span><span class="j">The Journal of Chemical Physics <b>Q1</b></span></div>
+    <h2>Quantum thermodynamics near the border of a one-dimensi</h2>
+    <p class="inst">University of Potsdam · Germany</p>
+    <p>Solved the Bogoliubov equations for a quasi‑1D ultracold Bose gas in a half‑open well, going beyond the local density approximation to map particle and energy content near the edge. Edge excitations reveal how condensate density gradients enhance density‑dominated modes, affecting particle excess and energy, important for accurate thermodynamic descriptions of low‑dimensional quantum gases.</p>
+    <p class="ti">“Quantum thermodynamics near the border of a one-dimensional Bose gas”</p>
+    <p class="au">Corresponding: Carsten Henkel · 1 authors</p>
+    <div class="links"><a href="https://doi.org/10.1063/5.0358345" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://arxiv.org/abs/2608.28164" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1063/5.0358345</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s08">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p6" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p7" data-doi="10.1021/acs.jpclett.6c03814" style="--b:#E69F00">
+    <div class="top"><span class="n">07</span><span class="br">Quantum chemistry</span><span class="j">The Journal of Physical Chemistry Letters <b>Q1</b></span></div>
+    <h2>Collective variables locate states for urea reduction</h2>
+    <p class="inst">University of Kansas · University of Notre Dame · USA</p>
+    <p>Defined two collective variables—solvent polarization and molecular distortion—to track hydrated‑electron transfer, used umbrella sampling to locate tentative transition‑state structures for urea reduction and generated an ensemble of reactive trajectories. Using nuclear motions as collective variables provides a practical way to sample slow electron‑transfer events that are otherwise inaccessible to direct ab initio dynamics, enabling mechanistic insight into hydrated‑electron reductions.</p>
+    <p class="ti">“Collective Variables for Sampling Slow Hydrated-Electron Reactions. The Reduction of Urea”</p>
+    <p class="au">Corresponding: Ward H. Thompson · 4 authors</p>
+    <div class="links"><a href="https://doi.org/10.1021/acs.jpclett.6c03814" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1021/acs.jpclett.6c03814</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s09">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p7" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p8" data-doi="10.1021/acsnano.6c10842" style="--b:#56B4E9">
+    <div class="top"><span class="n">08</span><span class="br">Density functional theory</span><span class="free">Free to read</span><span class="j">ACS Nano <b>Q1</b></span></div>
+    <h2>Strong electron‑phonon coupling drives CDW in ZrTe3</h2>
+    <p class="inst">Politecnico di Milano · University of Milan · École Polytechnique Fédérale de Lausanne · Istituto di Fotonica e Nanotecnologie · Institute of Structure of Matter · Synchrotron SOLEIL · Italy · Switzerland</p>
+    <p>Combined time‑and angle‑resolved photoemission with broadband transient reflectivity and DFPT to track ultrafast dynamics in ZrTe3, revealing coherent oscillations of strongly coupled Ag phonons and the amplitude mode at the 1D states. The CDW arises from strong electron‑phonon coupling that exceeds the weak‑coupling limit, indicating the lattice drives the transition rather than Fermi‑surface nesting, moving ZrTe3 beyond the classical Peierls picture.</p>
+    <p class="ti">“Origin of Charge Ordering in Quasi-One-Dimensional ZrTe3”</p>
+    <p class="au">Corresponding: Ettore Carpene · 23 authors</p>
+    <div class="links"><a href="https://doi.org/10.1021/acsnano.6c10842" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://doi.org/10.1021/acsnano.6c10842" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1021/acsnano.6c10842</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s10">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p8" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p9" data-doi="10.1002/smll.77250" style="--b:#F0E442">
+    <div class="top"><span class="n">09</span><span class="br">Molecular dynamics</span><span class="free">Free to read</span><span class="j">Small <b>Q1</b></span></div>
+    <h2>CrSBr nanoribbons: semiconducting, reduced gap, half‑metal</h2>
+    <p class="inst">Helmholtz-Zentrum Dresden-Rossendorf · Massachusetts Institute of Technology · University of Eastern Finland · Technische Universität Dresden · University of Chemistry and Technology, Prague · Germany · USA</p>
+    <p>We exfoliated CrSBr flakes into nanoribbons and used an electron beam cutting in a scanning TEM to create ribbons with edges along the a, b, and diagonal directions. The ribbon orientation controls the electronic structure, giving semiconducting, narrowed‑gap, or half‑metal behavior, making CrSBr nanoribbons promising for spintronic and optoelectronic applications.</p>
+    <p class="ti">“CrSBr Nanoribbons: From Experimental Realization to Theoretical Assessment of the Electronic and Magnetic Properties”</p>
+    <p class="au">Corresponding: Daniil Kruklinskii, Arkady V. Krasheninnikov · 10 authors</p>
+    <div class="links"><a href="https://doi.org/10.1002/smll.77250" target="_blank" rel="noopener">Read the paper →</a><a class="oa" href="https://doi.org/10.1002/smll.77250" target="_blank" rel="noopener">Free version</a><span class="doi">doi.org/10.1002/smll.77250</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s11">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p9" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+  <article id="p10" data-doi="10.1016/j.molliq.2026.130122" style="--b:#E69F00">
+    <div class="top"><span class="n">10</span><span class="br">Quantum chemistry</span><span class="j">Journal of Molecular Liquids <b>Q1</b></span></div>
+    <h2>Solvent effects on retinal QM/MM photodynamics</h2>
+    <p class="inst">Manisa Celal Bayar University · Turkey</p>
+    <p>Performed QM/MM photodynamics of retinal, generating absorption and emission spectra and transient pump‑probe spectra in acetonitrile and dichloromethane. Solvent polarity influences retinal’s excited‑state behavior, so comparing acetonitrile and dichloromethane helps interpret visual photochemistry and improve computational models.</p>
+    <p class="ti">“From absorption/emission to transient pump-probe spectra: solvent-dependent QM/MM photodynamics of retinal in acetonitrile and dichloromethane”</p>
+    <p class="au">Corresponding: Çağlar Karaca · 1 authors</p>
+    <div class="links"><a href="https://doi.org/10.1016/j.molliq.2026.130122" target="_blank" rel="noopener">Read the paper →</a><span class="doi">doi.org/10.1016/j.molliq.2026.130122</span></div>
+    <div class="kit"><span>Author of this paper?</span><a href="slides.html#s12">Download your slide</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Ftheoretical-chemistry%2F2026-12-21%2F%23p10" target="_blank" rel="noopener">Share on LinkedIn</a></div>
+  </article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Theoretical Chemistry · Monday, 21 December 2026</footer>
+</div>
+<script>
+fetch('/data/daily/retractions.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(list=>{(list||[]).forEach(x=>{const el=document.querySelector('article[data-doi="'+x.doi+'"]');if(el&&!el.querySelector('.retracted')){const d=document.createElement('div');d.className='retracted';d.textContent='This paper has since been retracted (notice: doi.org/'+x.notice+').';el.prepend(d);}});}).catch(()=>{});
+</script></body></html>
