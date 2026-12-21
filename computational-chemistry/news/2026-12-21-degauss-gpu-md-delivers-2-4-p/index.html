@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEGAUSS combines Gaussian charges with a… | Chemisters</title>
+<meta name="description" content="DEGAUSS yields a 2.4-2.6-fold speedup per MD step on GPU. The implementation runs in AMBER pmemd and preserves energy conservation.">
+<link rel="canonical" href="https://chemisters.com/computational-chemistry/news/2026-12-21-degauss-gpu-md-delivers-2-4-p/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Chemisters"><meta property="og:title" content="DEGAUSS combines Gaussian charges with a double-exponential vdW term, eliminating the…"><meta property="og:description" content="DEGAUSS yields a 2.4-2.6-fold speedup per MD step on GPU. The implementation runs in AMBER pmemd and preserves energy conservation."><meta property="og:url" content="https://chemisters.com/computational-chemistry/news/2026-12-21-degauss-gpu-md-delivers-2-4-p/"><meta property="article:published_time" content="2026-12-21"><meta property="article:section" content="Computational Chemistry"><meta property="og:image" content="https://chemisters.com/computational-chemistry/news/2026-12-21-degauss-gpu-md-delivers-2-4-p/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="DEGAUSS yields a 2.4–2.6‑fold speedup per MD step on GPU. The implementation runs in AMBER pmemd and preserves energy…">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="DEGAUSS combines Gaussian charges with a double-exponential vdW…"><meta name="twitter:description" content="DEGAUSS yields a 2.4-2.6-fold speedup per MD step on GPU. The implementation runs in AMBER pmemd and preserves energy conservation."><meta name="twitter:image" content="https://chemisters.com/computational-chemistry/news/2026-12-21-degauss-gpu-md-delivers-2-4-p/share.jpg">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"NewsArticle","headline":"DEGAUSS GPU MD Delivers 2.4-2.6-Fold Speedup","description":"DEGAUSS yields a 2.4-2.6-fold speedup per MD step on GPU. The implementation runs in AMBER pmemd and preserves energy conservation.","datePublished":"2026-12-21","dateModified":"2026-12-21","mainEntityOfPage":{"@type":"WebPage","@id":"https://chemisters.com/computational-chemistry/news/2026-12-21-degauss-gpu-md-delivers-2-4-p/"},"url":"https://chemisters.com/computational-chemistry/news/2026-12-21-degauss-gpu-md-delivers-2-4-p/","inLanguage":"en","author":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"publisher":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"articleSection":"Computational Chemistry","image":["https://chemisters.com/computational-chemistry/news/2026-12-21-degauss-gpu-md-delivers-2-4-p/share.jpg"],"about":{"@type":"Thing","name":"Computational Chemistry"},"isBasedOn":["https://doi.org/10.1021/acs.jctc.6c02085","https://doi.org/10.1002/slct.75586"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chemisters","item":"https://chemisters.com/"},{"@type":"ListItem","position":2,"name":"Computational Chemistry","item":"https://chemisters.com/computational-chemistry/"},{"@type":"ListItem","position":3,"name":"Computational Chemistry posts","item":"https://chemisters.com/computational-chemistry/posts/"},{"@type":"ListItem","position":4,"name":"DEGAUSS GPU MD Delivers 2.4-2.6-Fold Speedup","item":"https://chemisters.com/computational-chemistry/news/2026-12-21-degauss-gpu-md-delivers-2-4-p/"}]},{"@context":"https://schema.org","@type":"Quiz","name":"What is the reported speedup per MD step of DEGAUSS compared with the GTI softcore stage?","about":"Computational Chemistry","hasPart":[{"@type":"Question","name":"What is the reported speedup per MD step of DEGAUSS compared with the GTI softcore stage?","eduQuestionType":"Multiple choice","suggestedAnswer":[{"@type":"Answer","text":"1.5‑fold","position":0},{"@type":"Answer","text":"3‑fold","position":2}],"acceptedAnswer":{"@type":"Answer","text":"2.4–2.6‑fold","position":1,"answerExplanation":{"@type":"Comment","text":"The abstract states a 2.4–2.6‑fold speedup in wall‑clock time per MD step relative to the AMBER GPU GTI softcore van der Waals stage."}}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#4fb3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:40px}nav a{text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font:800 17px Unbounded,sans-serif;color:#e9eefc}.brand img{width:40px;height:40px;border-radius:10px;display:block}nav{flex-wrap:wrap;gap:12px}
+.hero{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+.tile{width:88px;height:88px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 45%,#0f1730),#0f1730);border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+h1{font:800 clamp(24px,3.6vw,34px)/1.2 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:8px 0 26px}
+.cover{display:block;width:100%;height:auto;max-width:420px;border-radius:16px;margin:0 0 30px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--a);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--a)}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:8px}
+h3{font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:16px 0 6px}
+article p{margin-bottom:8px}
+.team{font-weight:600;color:#cdd6ee}
+ul,ol{margin:4px 0 8px 22px}li{margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.st{background:#141e3a;border-radius:12px;padding:10px 14px}.st b{display:block;font:800 22px Unbounded;color:var(--a)}.st span{font-size:14px;color:#cdd6ee}
+.chem{background:#fff;border-radius:16px;padding:14px;margin:12px 0;overflow-x:auto}.chem .row{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto}.chem .mol{display:flex;flex-direction:column;align-items:center}.chem .nm{font:600 16px Figtree;color:#1b2440;text-align:center;max-width:240px}.chem .rl{font-size:13px;color:#5b6580;text-align:center}.chem .op{font:600 30px Figtree;color:#1b2440}.chem .cond{font:600 13px Figtree;color:#39435c;text-align:center;max-width:180px}.chem .arw{display:flex;flex-direction:column;align-items:center}.chem svg{max-width:100%;height:auto}
+.cap{font-size:13px;color:#93a0bf;margin-top:-4px}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-weight:700}
+.src{font:500 13px 'JetBrains Mono';color:#93a0bf;word-break:break-all}
+.share{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;border:1px solid var(--a);border-radius:8px;padding:5px 10px;font-size:14px}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 14%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 20px Unbounded;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--a)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a class="brand" href="/"><img src="/images/Chemisters_logo.png" alt="" width="40" height="40"><span>Chemisters</span></a><span><a href="/computational-chemistry/posts/">All Computational Chemistry posts</a> · <a href="/computational-chemistry/">Computational Chemistry</a></span></nav>
+<div class="hero"><div class="tile">Cp</div><div><div class="eyebrow">Computational Chemistry · 21 December 2026</div><h1>DEGAUSS yields a 2.4-2.6-fold speedup per MD step on GPU. The implementation runs in AMBER pmemd and preserves energy conservation.</h1></div></div>
+<p class="lead">2 stories in Computational Chemistry today, each with its source link.</p>
+<img class="cover" src="cover.jpg" width="1080" height="1350" alt="First slide of the carousel: DEGAUSS yields a 2.4–2.6‑fold speedup per MD step on GPU. The implementation runs in AMBER pmemd and preserves energy conservation.">
+<article id="s1">
+  <div class="top"><span class="n">01</span><span>Journal of Chemical Theory and Computation · December 21, 2026</span></div>
+  <h2>DEGAUSS GPU MD Delivers 2.4-2.6-Fold Speedup</h2>
+  
+  <p>DEGAUSS adds Gaussian charges to a double-exponential vdW term, enabling direct alchemical scaling in AMBER pmemd. GPU acceleration yields a 2.4-2.6-fold speedup per MD step and matches hydration free energies within 0.2 kcal mol<sup>−1</sup> of Lennard-Jones values.</p>
+  <div class="stats"><div class="st"><b>2.4-2.6-fold</b><span>Speedup per MD step vs GTI softcore</span></div><div class="st"><b>0.2 kcal/mol</b><span>Maximum deviation from Lennard-Jones hydration free energies</span></div></div>
+  
+  <h3>Why it matters</h3><p>The speedup reduces wall-clock time for alchemical free-energy calculations, letting researchers explore more windows or larger systems on existing GPU hardware. Removing the softcore potential simplifies protocol setup and improves reproducibility across labs.</p>
+  <h3>Key points</h3><ol><li>DEGAUSS combines Gaussian charges with a double-exponential vdW term, eliminating the need for a softcore potential.</li><li>Implemented in AMBER pmemd, the GPU code passes energy, force and conservation tests using PME electrostatics.</li><li>The on‑GPU MBAR module evaluates three energy coefficients, delivering a 2.4-2.6-fold speedup for three solutes.</li></ol>
+  <h3>Terms</h3><ul><li><b>DEGAUSS</b>: A method that merges Gaussian charge distributions with a double-exponential van der Waals potential to enable direct alchemical scaling.</li><li><b>MBAR</b>: Multistate Bennett Acceptance Ratio, a statistical estimator that combines data from multiple alchemical states to compute free-energy differences efficiently.</li></ul>
+  <p class="cap">"DEGAUSS in AMBER: GPU Molecular Dynamics and Alchemical Free-Energy Calculations" by Zhen Huang, Yong Duan, Xiongwu Wu et al. · summary based on the abstract</p>
+  <div class="links"><a href="https://doi.org/10.1021/acs.jctc.6c02085" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.1021/acs.jctc.6c02085</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-21-degauss-gpu-md-delivers-2-4-p%2F%23s1" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article id="s2">
+  <div class="top"><span class="n">02</span><span>ChemistrySelect · December 21, 2026</span></div>
+  <h2>Z2228348553 and Z1980993192 Inhibit SARS‑CoV-2 Mpro</h2>
+  
+  <p>Screening 3933 antiviral compounds with a shared pharmacophore model highlighted Z2228348553 and Z1980993192 as top computational hits against SARS‑CoV-2 Mpro, showing favorable binding energetics and stable interactions in 100-ns molecular dynamics simulations.</p>
+  <div class="stats"><div class="st"><b>3933</b><span>antiviral compounds screened</span></div><div class="st"><b>100-ns</b><span>molecular dynamics simulation length</span></div><div class="st"><b>4</b><span>compounds selected for detailed analysis</span></div></div>
+  
+  <h3>Why it matters</h3><p>These two scaffolds add new chemotypes to the limited pool of Mpro inhibitors, offering alternatives to remdesivir and nirmatrelvir. The pharmacophore-driven workflow reduces thousands of candidates to a few high-confidence leads, saving experimental time and resources.</p>
+  <h3>Key points</h3><ol><li>A shared pharmacophore model derived from Mpro complexes guided the virtual screen of 3933 antivirals.</li><li>Four candidates were docked; Z2228348553 and Z1980993192 showed the most favorable predicted binding energies.</li><li>Density functional theory calculations characterized the electronic properties of the two leading ligands.</li><li>100-ns molecular dynamics simulations confirmed stable protein-ligand interactions for the top hits.</li></ol>
+  <h3>Terms</h3><ul><li><b>pharmacophore model</b>: A three-dimensional arrangement of chemical features required for a ligand to bind a target protein, derived from known complexes.</li><li><b>MM/GBSA</b>: A computational method that combines molecular mechanics energies with a generalized Born surface area term to estimate protein-ligand binding free energies.</li></ul>
+  <p class="cap">"Pharmacophore-Guided Drug Repositioning Identifies Novel Inhibitors of SARS‑CoV-2 Main Protease: An Integrated Molecular Docking and Molecular Dynamics Simulation Study" by Rashmi Tyagi, Manish Kumar Tripathi, Mitul Srivastava et al. · summary based on the abstract</p>
+  <div class="links"><a href="https://doi.org/10.1002/slct.75586" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.1002/slct.75586</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-21-degauss-gpu-md-delivers-2-4-p%2F%23s2" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article class="quiz"><div class="top"><span class="n">Quiz</span></div><h2>What is the reported speedup per MD step of DEGAUSS compared with the GTI softcore stage?</h2><ol type="A"><li>1.5-fold</li><li>2.4-2.6-fold</li><li>3-fold</li></ol><details><summary>Show the answer</summary><p><b>B: 2.4-2.6-fold</b>. The abstract states a 2.4-2.6-fold speedup in wall-clock time per MD step relative to the AMBER GPU GTI softcore van der Waals stage.</p></details></article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Computational Chemistry · 21 December 2026</footer>
+</div></body></html>
