@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gaussian 16 was used for geometry optimization… | Chemisters</title>
+<meta name="description" content="Computational workflow combining Gaussian 16, ADMET modeling, and AutoDock Vina shows norepinephrine's weak affinity for tau fibrils.">
+<link rel="canonical" href="https://chemisters.com/computational-chemistry/news/2026-12-23-norepinephrine-shows-weak-binding-to-tau-video/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Chemisters"><meta property="og:title" content="Gaussian 16 was used for geometry optimization and electronic analysis of norepinephrine"><meta property="og:description" content="Computational workflow combining Gaussian 16, ADMET modeling, and AutoDock Vina shows norepinephrine's weak affinity for tau fibrils."><meta property="og:url" content="https://chemisters.com/computational-chemistry/news/2026-12-23-norepinephrine-shows-weak-binding-to-tau-video/"><meta property="article:published_time" content="2026-12-23"><meta property="article:section" content="Computational Chemistry"><meta property="og:image" content="https://chemisters.com/computational-chemistry/news/2026-12-23-norepinephrine-shows-weak-binding-to-tau-video/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Computational workflow combining Gaussian 16, ADMET modeling, and AutoDock Vina shows norepinephrine’s weak affinity…">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Gaussian 16 was used for geometry optimization and electronic…"><meta name="twitter:description" content="Computational workflow combining Gaussian 16, ADMET modeling, and AutoDock Vina shows norepinephrine's weak affinity for tau fibrils."><meta name="twitter:image" content="https://chemisters.com/computational-chemistry/news/2026-12-23-norepinephrine-shows-weak-binding-to-tau-video/share.jpg">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"NewsArticle","headline":"Norepinephrine Shows Weak Binding to Tau Fibrils","description":"Computational workflow combining Gaussian 16, ADMET modeling, and AutoDock Vina shows norepinephrine's weak affinity for tau fibrils.","datePublished":"2026-12-23","dateModified":"2026-12-23","mainEntityOfPage":{"@type":"WebPage","@id":"https://chemisters.com/computational-chemistry/news/2026-12-23-norepinephrine-shows-weak-binding-to-tau-video/"},"url":"https://chemisters.com/computational-chemistry/news/2026-12-23-norepinephrine-shows-weak-binding-to-tau-video/","inLanguage":"en","author":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"publisher":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"articleSection":"Computational Chemistry","image":["https://chemisters.com/computational-chemistry/news/2026-12-23-norepinephrine-shows-weak-binding-to-tau-video/share.jpg"],"about":{"@type":"Thing","name":"Computational Chemistry"},"isBasedOn":["https://doi.org/10.54565/jphcfum.1974367"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chemisters","item":"https://chemisters.com/"},{"@type":"ListItem","position":2,"name":"Computational Chemistry","item":"https://chemisters.com/computational-chemistry/"},{"@type":"ListItem","position":3,"name":"Computational Chemistry posts","item":"https://chemisters.com/computational-chemistry/posts/"},{"@type":"ListItem","position":4,"name":"Norepinephrine Shows Weak Binding to Tau Fibrils","item":"https://chemisters.com/computational-chemistry/news/2026-12-23-norepinephrine-shows-weak-binding-to-tau-video/"}]},{"@context":"https://schema.org","@type":"Quiz","name":"Which software performed the quantum chemical calculations?","about":"Computational Chemistry","hasPart":[{"@type":"Question","name":"Which software performed the quantum chemical calculations?","eduQuestionType":"Multiple choice","suggestedAnswer":[{"@type":"Answer","text":"AutoDock Vina","position":1},{"@type":"Answer","text":"PyMOL","position":2}],"acceptedAnswer":{"@type":"Answer","text":"Gaussian 16","position":0,"answerExplanation":{"@type":"Comment","text":"The article specifies that geometry optimizations and electronic analysis were performed with Gaussian 16, while docking used AutoDock Vina and visualization used PyMOL, confirming Gaussian 16 as the quantum chemistry tool."}}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#4fb3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:40px}nav a{text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font:800 17px Unbounded,sans-serif;color:#e9eefc}.brand img{width:40px;height:40px;border-radius:10px;display:block}nav{flex-wrap:wrap;gap:12px}
+.hero{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+.tile{width:88px;height:88px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 45%,#0f1730),#0f1730);border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+h1{font:800 clamp(24px,3.6vw,34px)/1.2 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:8px 0 26px}
+.cover{display:block;width:100%;height:auto;max-width:420px;border-radius:16px;margin:0 0 30px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--a);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--a)}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:8px}
+h3{font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:16px 0 6px}
+article p{margin-bottom:8px}
+.team{font-weight:600;color:#cdd6ee}
+ul,ol{margin:4px 0 8px 22px}li{margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.st{background:#141e3a;border-radius:12px;padding:10px 14px}.st b{display:block;font:800 22px Unbounded;color:var(--a)}.st span{font-size:14px;color:#cdd6ee}
+.chem{background:#fff;border-radius:16px;padding:14px;margin:12px 0;overflow-x:auto}.chem .row{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto}.chem .mol{display:flex;flex-direction:column;align-items:center}.chem .nm{font:600 16px Figtree;color:#1b2440;text-align:center;max-width:240px}.chem .rl{font-size:13px;color:#5b6580;text-align:center}.chem .op{font:600 30px Figtree;color:#1b2440}.chem .cond{font:600 13px Figtree;color:#39435c;text-align:center;max-width:180px}.chem .arw{display:flex;flex-direction:column;align-items:center}.chem svg{max-width:100%;height:auto}
+.cap{font-size:13px;color:#93a0bf;margin-top:-4px}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-weight:700}
+.src{font:500 13px 'JetBrains Mono';color:#93a0bf;word-break:break-all}
+.share{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;border:1px solid var(--a);border-radius:8px;padding:5px 10px;font-size:14px}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 14%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 20px Unbounded;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--a)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a class="brand" href="/"><img src="/images/Chemisters_logo.png" alt="" width="40" height="40"><span>Chemisters</span></a><span><a href="/computational-chemistry/posts/">All Computational Chemistry posts</a> · <a href="/computational-chemistry/">Computational Chemistry</a></span></nav>
+<div class="hero"><div class="tile">Cp</div><div><div class="eyebrow">Computational Chemistry · 23 December 2026</div><h1>Computational workflow combining Gaussian 16, ADMET modeling, and AutoDock Vina shows norepinephrine's weak affinity for tau fibrils.</h1></div></div>
+<p class="lead">One story in Computational Chemistry today, each with its source link.</p>
+<img class="cover" src="cover.jpg" width="1080" height="1350" alt="First slide of the carousel: Computational workflow combining Gaussian 16, ADMET modeling, and AutoDock Vina shows norepinephrine’s weak affinity for tau fibrils.">
+<article id="s1">
+  <div class="top"><span class="n">01</span><span>Journal of Physical Chemistry and Functional Materials · December 22, 2026</span></div>
+  <h2>Norepinephrine Shows Weak Binding to Tau Fibrils</h2>
+  <p class="team">Team: Malatya Turgut Özal Üniversitesi · Fırat University</p>
+  <p>Norepinephrine was evaluated with quantum chemistry, ADMET, and AutoDock Vina docking, revealing only weak affinity for tau fibrils and providing a reusable computational pipeline for neurodegenerative targets.</p>
+  
+  <div class="chem" role="img" aria-label="Structure drawing: Structure: Norepinephrine (from PubChem, drawn with RDKit)"><div class="row"><div class="mol"><?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='226px' height='257px' viewBox='0 0 226 257'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 123.0,162.8 L 149.5,163.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 125.3,158.9 L 147.3,159.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 149.5,163.2 L 163.2,140.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 163.2,140.4 L 150.2,117.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 158.5,140.3 L 147.8,121.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 150.2,117.1 L 123.6,116.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 123.6,116.8 L 110.0,139.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 125.8,120.8 L 114.6,139.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 110.0,139.6 L 83.4,139.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 83.4,139.3 L 70.4,116.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 70.4,116.1 L 60.5,116.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 60.5,116.0 L 50.6,115.8' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-6 atom-9' d='M 83.4,139.3 L 80.3,146.4 L 78.6,145.4 Z' style='fill:#000000;fill-rule:evenodd;fill-opacity:1;stroke:#000000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-8 atom-6 atom-9' d='M 73.8,151.5 L 77.2,153.5 L 80.3,146.4 L 78.6,145.4 Z' style='fill:#FF0000;fill-rule:evenodd;fill-opacity:1;stroke:#FF0000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-9 atom-3 atom-10' d='M 150.2,117.1 L 154.3,110.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-3 atom-10' d='M 154.3,110.2 L 158.4,103.3' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-2 atom-11' d='M 163.2,140.4 L 172.4,140.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-2 atom-11' d='M 172.4,140.5 L 181.7,140.6' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-11 atom-5 atom-0' d='M 110.0,139.6 L 123.0,162.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 124.3,162.9 L 123.0,162.8 L 122.3,161.7' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 148.2,163.2 L 149.5,163.2 L 150.2,162.1' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 124.9,116.8 L 123.6,116.8 L 122.9,117.9' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 84.7,139.3 L 83.4,139.3 L 82.7,138.1' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 71.0,117.2 L 70.4,116.1 L 69.9,116.1' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-8' d='M 13.7 107.9
+L 15.8 107.9
+L 15.8 114.6
+L 23.8 114.6
+L 23.8 107.9
+L 25.9 107.9
+L 25.9 123.5
+L 23.8 123.5
+L 23.8 116.3
+L 15.8 116.3
+L 15.8 123.5
+L 13.7 123.5
+L 13.7 107.9
+' fill='#0000FF'/>
+<path class='atom-8' d='M 29.0 123.0
+Q 29.4 122.0, 30.3 121.5
+Q 31.2 120.9, 32.4 120.9
+Q 34.0 120.9, 34.8 121.8
+Q 35.7 122.6, 35.7 124.1
+Q 35.7 125.6, 34.6 127.0
+Q 33.4 128.5, 31.1 130.1
+L 35.9 130.1
+L 35.9 131.3
+L 28.9 131.3
+L 28.9 130.3
+Q 30.9 129.0, 32.0 128.0
+Q 33.1 126.9, 33.7 126.0
+Q 34.2 125.1, 34.2 124.2
+Q 34.2 123.2, 33.8 122.6
+Q 33.3 122.1, 32.4 122.1
+Q 31.6 122.1, 31.0 122.4
+Q 30.5 122.7, 30.1 123.5
+L 29.0 123.0
+' fill='#0000FF'/>
+<path class='atom-8' d='M 40.4 107.9
+L 45.5 116.2
+Q 46.0 117.0, 46.8 118.5
+Q 47.6 120.0, 47.6 120.0
+L 47.6 107.9
+L 49.7 107.9
+L 49.7 123.5
+L 47.6 123.5
+L 42.1 114.5
+Q 41.5 113.4, 40.8 112.2
+Q 40.1 111.0, 39.9 110.6
+L 39.9 123.5
+L 37.9 123.5
+L 37.9 107.9
+L 40.4 107.9
+' fill='#0000FF'/>
+<path class='atom-9' d='M 47.2 154.4
+L 49.4 154.4
+L 49.4 161.1
+L 57.3 161.1
+L 57.3 154.4
+L 59.4 154.4
+L 59.4 170.0
+L 57.3 170.0
+L 57.3 162.8
+L 49.4 162.8
+L 49.4 170.0
+L 47.2 170.0
+L 47.2 154.4
+' fill='#FF0000'/>
+<path class='atom-9' d='M 62.6 162.2
+Q 62.6 158.4, 64.5 156.4
+Q 66.3 154.3, 69.8 154.3
+Q 73.2 154.3, 75.1 156.4
+Q 76.9 158.4, 76.9 162.2
+Q 76.9 166.0, 75.1 168.1
+Q 73.2 170.3, 69.8 170.3
+Q 66.3 170.3, 64.5 168.1
+Q 62.6 166.0, 62.6 162.2
+M 69.8 168.5
+Q 72.2 168.5, 73.4 166.9
+Q 74.7 165.3, 74.7 162.2
+Q 74.7 159.1, 73.4 157.6
+Q 72.2 156.0, 69.8 156.0
+Q 67.4 156.0, 66.1 157.6
+Q 64.8 159.1, 64.8 162.2
+Q 64.8 165.3, 66.1 166.9
+Q 67.4 168.5, 69.8 168.5
+' fill='#FF0000'/>
+<path class='atom-10' d='M 156.6 94.3
+Q 156.6 90.6, 158.5 88.5
+Q 160.3 86.4, 163.8 86.4
+Q 167.2 86.4, 169.1 88.5
+Q 170.9 90.6, 170.9 94.3
+Q 170.9 98.1, 169.0 100.3
+Q 167.2 102.4, 163.8 102.4
+Q 160.3 102.4, 158.5 100.3
+Q 156.6 98.1, 156.6 94.3
+M 163.8 100.7
+Q 166.1 100.7, 167.4 99.1
+Q 168.7 97.5, 168.7 94.3
+Q 168.7 91.3, 167.4 89.7
+Q 166.1 88.2, 163.8 88.2
+Q 161.4 88.2, 160.1 89.7
+Q 158.8 91.3, 158.8 94.3
+Q 158.8 97.5, 160.1 99.1
+Q 161.4 100.7, 163.8 100.7
+' fill='#FF0000'/>
+<path class='atom-10' d='M 173.3 86.6
+L 175.5 86.6
+L 175.5 93.2
+L 183.4 93.2
+L 183.4 86.6
+L 185.5 86.6
+L 185.5 102.2
+L 183.4 102.2
+L 183.4 95.0
+L 175.5 95.0
+L 175.5 102.2
+L 173.3 102.2
+L 173.3 86.6
+' fill='#FF0000'/>
+<path class='atom-11' d='M 182.6 140.8
+Q 182.6 137.0, 184.4 134.9
+Q 186.3 132.8, 189.7 132.8
+Q 193.2 132.8, 195.0 134.9
+Q 196.9 137.0, 196.9 140.8
+Q 196.9 144.5, 195.0 146.7
+Q 193.2 148.8, 189.7 148.8
+Q 186.3 148.8, 184.4 146.7
+Q 182.6 144.6, 182.6 140.8
+M 189.7 147.1
+Q 192.1 147.1, 193.4 145.5
+Q 194.7 143.9, 194.7 140.8
+Q 194.7 137.7, 193.4 136.2
+Q 192.1 134.6, 189.7 134.6
+Q 187.4 134.6, 186.1 136.1
+Q 184.8 137.7, 184.8 140.8
+Q 184.8 143.9, 186.1 145.5
+Q 187.4 147.1, 189.7 147.1
+' fill='#FF0000'/>
+<path class='atom-11' d='M 199.3 133.0
+L 201.4 133.0
+L 201.4 139.6
+L 209.4 139.6
+L 209.4 133.0
+L 211.5 133.0
+L 211.5 148.6
+L 209.4 148.6
+L 209.4 141.4
+L 201.4 141.4
+L 201.4 148.6
+L 199.3 148.6
+L 199.3 133.0
+' fill='#FF0000'/>
+</svg>
+<div class="nm">Norepinephrine</div><div class="rl">ligand</div></div></div></div><p class="cap">Structure: Norepinephrine (from PubChem, drawn with RDKit)</p>
+  <h3>Why it matters</h3><p>For computational chemists, the workflow shows how to combine high-level electronic structure data with pharmacokinetic filters and flexible docking in a single study. The weak binding result suggests norepinephrine alone is unlikely to block tau aggregation, guiding researchers toward more potent analogues.</p>
+  <h3>Key points</h3><ol><li>Gaussian 16 was used for geometry optimization and electronic analysis of norepinephrine.</li><li>ADMET descriptors evaluated drug-likeness and toxicity potential of norepinephrine.</li><li>AutoDock Vina docking placed norepinephrine in the tau fibril site and identified weak non-covalent contacts.</li><li>PyMOL and NCIPLOT visualized the interaction surfaces, confirming limited binding strength.</li></ol>
+  <h3>Terms</h3><ul><li><b>ADMET</b>: Absorption, Distribution, Metabolism, Excretion, and Toxicity predictions for a compound's drug-like properties.</li><li><b>Molecular docking</b>: Computational placement of a ligand into a protein binding site to estimate binding orientation and affinity.</li></ul>
+  <p class="cap">"Integrated Quantum Chemical, ADMET, and Molecular Docking Characterization of Norepinephrine: A Computational Study of Weak Tau Fibril Interaction" by Mehmet Hanifi Kebiroglu, Mücahit Yılmaz</p>
+  <div class="links"><a href="https://doi.org/10.54565/jphcfum.1974367" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.54565/jphcfum.1974367</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-23-norepinephrine-shows-weak-binding-to-tau-video%2F%23s1" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article class="quiz"><div class="top"><span class="n">Quiz</span></div><h2>Which software performed the quantum chemical calculations?</h2><ol type="A"><li>Gaussian 16</li><li>AutoDock Vina</li><li>PyMOL</li></ol><details><summary>Show the answer</summary><p><b>A: Gaussian 16</b>. The article specifies that geometry optimizations and electronic analysis were performed with Gaussian 16, while docking used AutoDock Vina and visualization used PyMOL, confirming Gaussian 16 as the quantum chemistry tool.</p></details></article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Computational Chemistry · 23 December 2026</footer>
+</div></body></html>
