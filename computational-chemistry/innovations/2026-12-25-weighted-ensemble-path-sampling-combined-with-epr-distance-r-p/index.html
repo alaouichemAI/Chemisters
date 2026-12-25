@@ -1,0 +1,692 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weighted Ensemble Path Sampling Combined with… | Chemisters</title>
+<meta name="description" content="We combine weighted ensemble path sampling with EPR distances to capture long-timescale protein conformational transitions in an unbiased manner.">
+<link rel="canonical" href="https://chemisters.com/computational-chemistry/innovations/2026-12-25-weighted-ensemble-path-sampling-combined-with-epr-distance-r-p/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Chemisters"><meta property="og:title" content="Weighted Ensemble Path Sampling Combined with EPR Distance Restraints"><meta property="og:description" content="We combine weighted ensemble path sampling with EPR distances to capture long-timescale protein conformational transitions in an unbiased manner."><meta property="og:url" content="https://chemisters.com/computational-chemistry/innovations/2026-12-25-weighted-ensemble-path-sampling-combined-with-epr-distance-r-p/"><meta property="article:published_time" content="2026-12-25"><meta property="article:section" content="Computational Chemistry"><meta property="og:image" content="https://chemisters.com/computational-chemistry/innovations/2026-12-25-weighted-ensemble-path-sampling-combined-with-epr-distance-r-p/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Weighted Ensemble Path Sampling Combined with EPR Distance Restraints">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Weighted Ensemble Path Sampling Combined with EPR Distance Restraints"><meta name="twitter:description" content="We combine weighted ensemble path sampling with EPR distances to capture long-timescale protein conformational transitions in an unbiased manner."><meta name="twitter:image" content="https://chemisters.com/computational-chemistry/innovations/2026-12-25-weighted-ensemble-path-sampling-combined-with-epr-distance-r-p/share.jpg">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Weighted Ensemble Path Sampling Combined with EPR Distance Restraints","description":"We combine weighted ensemble path sampling with EPR distances to capture long-timescale protein conformational transitions in an unbiased manner.","datePublished":"2026-12-25","dateModified":"2026-12-25","mainEntityOfPage":{"@type":"WebPage","@id":"https://chemisters.com/computational-chemistry/innovations/2026-12-25-weighted-ensemble-path-sampling-combined-with-epr-distance-r-p/"},"url":"https://chemisters.com/computational-chemistry/innovations/2026-12-25-weighted-ensemble-path-sampling-combined-with-epr-distance-r-p/","inLanguage":"en","author":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"publisher":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"articleSection":"Computational Chemistry","image":["https://chemisters.com/computational-chemistry/innovations/2026-12-25-weighted-ensemble-path-sampling-combined-with-epr-distance-r-p/share.jpg"],"about":{"@type":"Thing","name":"Weighted Ensemble Path Sampling Combined with EPR Distance Restraints"},"isBasedOn":["https://doi.org/10.1039/d5sc08971a"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chemisters","item":"https://chemisters.com/"},{"@type":"ListItem","position":2,"name":"Computational Chemistry","item":"https://chemisters.com/computational-chemistry/"},{"@type":"ListItem","position":3,"name":"Computational Chemistry posts","item":"https://chemisters.com/computational-chemistry/posts/"},{"@type":"ListItem","position":4,"name":"Weighted Ensemble Path Sampling Combined with EPR Distance Restraints","item":"https://chemisters.com/computational-chemistry/innovations/2026-12-25-weighted-ensemble-path-sampling-combined-with-epr-distance-r-p/"}]},{"@context":"https://schema.org","@type":"Quiz","name":"How many closed-to-open pathways were simulated?","about":"Computational Chemistry","hasPart":[{"@type":"Question","name":"How many closed-to-open pathways were simulated?","eduQuestionType":"Multiple choice","suggestedAnswer":[{"@type":"Answer","text":"100","position":1},{"@type":"Answer","text":"500","position":2}],"acceptedAnswer":{"@type":"Answer","text":"381","position":0,"answerExplanation":{"@type":"Comment","text":"The paper reports that we simulated 381 closed-to-open pathways of the ligand-free LAOBP protein within 29 days on eight A100 GPUs."}}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#4fb3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:40px}nav a{text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font:800 17px Unbounded,sans-serif;color:#e9eefc}.brand img{width:40px;height:40px;border-radius:10px;display:block}nav{flex-wrap:wrap;gap:12px}
+.hero{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+.tile{width:88px;height:88px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 45%,#0f1730),#0f1730);border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+h1{font:800 clamp(24px,3.6vw,34px)/1.2 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:8px 0 26px}
+.cover{display:block;width:100%;height:auto;max-width:420px;border-radius:16px;margin:0 0 30px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--a);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--a)}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:8px}
+h3{font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:16px 0 6px}
+article p{margin-bottom:8px}
+.team{font-weight:600;color:#cdd6ee}
+ul,ol{margin:4px 0 8px 22px}li{margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.st{background:#141e3a;border-radius:12px;padding:10px 14px}.st b{display:block;font:800 22px Unbounded;color:var(--a)}.st span{font-size:14px;color:#cdd6ee}
+.chem{background:#fff;border-radius:16px;padding:14px;margin:12px 0;overflow-x:auto}.chem .row{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto}.chem .mol{display:flex;flex-direction:column;align-items:center}.chem .nm{font:600 16px Figtree;color:#1b2440;text-align:center;max-width:240px}.chem .rl{font-size:13px;color:#5b6580;text-align:center}.chem .op{font:600 30px Figtree;color:#1b2440}.chem .cond{font:600 13px Figtree;color:#39435c;text-align:center;max-width:180px}.chem .arw{display:flex;flex-direction:column;align-items:center}.chem svg{max-width:100%;height:auto}
+.cap{font-size:13px;color:#93a0bf;margin-top:-4px}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-weight:700}
+.src{font:500 13px 'JetBrains Mono';color:#93a0bf;word-break:break-all}
+.share{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;border:1px solid var(--a);border-radius:8px;padding:5px 10px;font-size:14px}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 14%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 20px Unbounded;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--a)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a class="brand" href="/"><img src="/images/Chemisters_logo.png" alt="" width="40" height="40"><span>Chemisters</span></a><span><a href="/computational-chemistry/posts/">All Computational Chemistry posts</a> · <a href="/computational-chemistry/">Computational Chemistry</a></span></nav>
+<div class="hero"><div class="tile">Cp</div><div><div class="eyebrow">Computational Chemistry · Innovation Brief · 25 December 2026</div><h1>Weighted Ensemble Path Sampling Combined with EPR Distance Restraints</h1></div></div>
+<p class="lead">We combine weighted ensemble path sampling with EPR distances to capture long-timescale protein conformational transitions in an unbiased manner.</p>
+<img class="cover" src="cover.jpg" width="1080" height="1350" alt="First slide of the carousel: Weighted Ensemble Path Sampling Combined with EPR Distance Restraints">
+<article>
+  <div class="top"><span class="n">Computational Chemistry</span><span>Chemical Science · 2026-03-26</span></div>
+  <h2>Weighted Ensemble Path Sampling Combined with EPR Distance Restraints</h2>
+  <p class="team">Team: Shramana Palit, Darian T. Yang, Xiaowei Bogetti, Anthony T. Bogetti, Olivia Wood, Sunil Saxena, + 1 more · University of Pittsburgh · Stony Brook University</p>
+  <p><b>In short:</b> We combine weighted ensemble path sampling with EPR distances to capture long-timescale protein conformational transitions in an unbiased manner. <a href="#src1">[1]</a></p>
+  <div class="stats"><div class="st"><b>381</b><span>closed‑to-open pathways simulated</span></div></div>
+  <div class="chem" role="img" aria-label="Structure drawing: Structures: lysine, arginine, ornithine (from PubChem, drawn with RDKit)"><div class="row"><div class="mol"><?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='296px' height='165px' viewBox='0 0 296 165'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 137.8,74.6 L 110.2,90.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 110.2,90.8 L 82.3,75.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 82.3,75.0 L 72.0,81.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 72.0,81.0 L 61.7,87.1' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-0 atom-4' d='M 137.8,74.6 L 165.6,90.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 165.6,90.4 L 193.2,74.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 193.2,74.2 L 221.0,90.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 218.6,88.7 L 218.7,100.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 218.7,100.9 L 218.7,113.1' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 223.4,88.6 L 223.5,100.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 223.5,100.9 L 223.5,113.1' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-6 atom-8' d='M 221.0,90.0 L 230.7,84.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-6 atom-8' d='M 230.7,84.4 L 240.4,78.7' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-5 atom-9' d='M 192.8,70.5 L 193.6,70.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-5 atom-9' d='M 192.3,66.9 L 193.9,66.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-5 atom-9' d='M 191.9,63.2 L 194.3,63.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-5 atom-9' d='M 191.5,59.5 L 194.7,59.5' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-5 atom-9' d='M 191.1,55.8 L 195.1,55.8' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-5 atom-9' d='M 190.6,52.1 L 195.4,52.1' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.3px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 136.4,75.4 L 137.8,74.6 L 139.2,75.4' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 111.5,90.0 L 110.2,90.8 L 108.8,90.0' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 83.7,75.7 L 82.3,75.0 L 81.8,75.3' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 164.2,89.6 L 165.6,90.4 L 167.0,89.6' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 191.8,75.0 L 193.2,74.2 L 194.6,75.0' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 219.6,89.3 L 221.0,90.0 L 221.5,89.8' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-3' d='M 24.7 83.3
+L 26.8 83.3
+L 26.8 90.0
+L 34.8 90.0
+L 34.8 83.3
+L 36.9 83.3
+L 36.9 98.9
+L 34.8 98.9
+L 34.8 91.7
+L 26.8 91.7
+L 26.8 98.9
+L 24.7 98.9
+L 24.7 83.3
+' fill='#0000FF'/>
+<path class='atom-3' d='M 39.9 98.4
+Q 40.3 97.4, 41.2 96.9
+Q 42.1 96.3, 43.3 96.3
+Q 44.9 96.3, 45.8 97.2
+Q 46.6 98.0, 46.6 99.5
+Q 46.6 101.0, 45.5 102.4
+Q 44.4 103.9, 42.1 105.5
+L 46.8 105.5
+L 46.8 106.7
+L 39.9 106.7
+L 39.9 105.7
+Q 41.8 104.4, 42.9 103.4
+Q 44.1 102.3, 44.6 101.4
+Q 45.2 100.5, 45.2 99.6
+Q 45.2 98.6, 44.7 98.0
+Q 44.2 97.5, 43.3 97.5
+Q 42.5 97.5, 42.0 97.8
+Q 41.4 98.1, 41.0 98.9
+L 39.9 98.4
+' fill='#0000FF'/>
+<path class='atom-3' d='M 51.3 83.3
+L 56.4 91.6
+Q 56.9 92.4, 57.7 93.9
+Q 58.5 95.4, 58.6 95.4
+L 58.6 83.3
+L 60.7 83.3
+L 60.7 98.9
+L 58.5 98.9
+L 53.0 89.9
+Q 52.4 88.8, 51.7 87.6
+Q 51.1 86.4, 50.9 86.0
+L 50.9 98.9
+L 48.8 98.9
+L 48.8 83.3
+L 51.3 83.3
+' fill='#0000FF'/>
+<path class='atom-7' d='M 214.1 122.1
+Q 214.1 118.3, 215.9 116.3
+Q 217.7 114.2, 221.2 114.2
+Q 224.7 114.2, 226.5 116.3
+Q 228.4 118.3, 228.4 122.1
+Q 228.4 125.9, 226.5 128.0
+Q 224.6 130.2, 221.2 130.2
+Q 217.8 130.2, 215.9 128.0
+Q 214.1 125.9, 214.1 122.1
+M 221.2 128.4
+Q 223.6 128.4, 224.9 126.8
+Q 226.2 125.2, 226.2 122.1
+Q 226.2 119.0, 224.9 117.5
+Q 223.6 115.9, 221.2 115.9
+Q 218.8 115.9, 217.5 117.5
+Q 216.3 119.0, 216.3 122.1
+Q 216.3 125.2, 217.5 126.8
+Q 218.8 128.4, 221.2 128.4
+' fill='#FF0000'/>
+<path class='atom-8' d='M 241.4 73.9
+Q 241.4 70.2, 243.3 68.1
+Q 245.1 66.0, 248.6 66.0
+Q 252.0 66.0, 253.9 68.1
+Q 255.7 70.2, 255.7 73.9
+Q 255.7 77.7, 253.9 79.8
+Q 252.0 82.0, 248.6 82.0
+Q 245.2 82.0, 243.3 79.8
+Q 241.4 77.7, 241.4 73.9
+M 248.6 80.2
+Q 251.0 80.2, 252.2 78.6
+Q 253.5 77.0, 253.5 73.9
+Q 253.5 70.9, 252.2 69.3
+Q 251.0 67.7, 248.6 67.7
+Q 246.2 67.7, 244.9 69.3
+Q 243.6 70.8, 243.6 73.9
+Q 243.6 77.1, 244.9 78.6
+Q 246.2 80.2, 248.6 80.2
+' fill='#FF0000'/>
+<path class='atom-8' d='M 258.2 66.2
+L 260.3 66.2
+L 260.3 72.8
+L 268.2 72.8
+L 268.2 66.2
+L 270.4 66.2
+L 270.4 81.7
+L 268.2 81.7
+L 268.2 74.5
+L 260.3 74.5
+L 260.3 81.7
+L 258.2 81.7
+L 258.2 66.2
+' fill='#FF0000'/>
+<path class='atom-9' d='M 189.5 34.4
+L 194.6 42.7
+Q 195.1 43.5, 196.0 45.0
+Q 196.8 46.5, 196.8 46.5
+L 196.8 34.4
+L 198.9 34.4
+L 198.9 50.0
+L 196.7 50.0
+L 191.3 41.0
+Q 190.6 39.9, 189.9 38.7
+Q 189.3 37.5, 189.1 37.2
+L 189.1 50.0
+L 187.1 50.0
+L 187.1 34.4
+L 189.5 34.4
+' fill='#0000FF'/>
+<path class='atom-9' d='M 201.9 34.4
+L 204.0 34.4
+L 204.0 41.1
+L 211.9 41.1
+L 211.9 34.4
+L 214.0 34.4
+L 214.0 50.0
+L 211.9 50.0
+L 211.9 42.8
+L 204.0 42.8
+L 204.0 50.0
+L 201.9 50.0
+L 201.9 34.4
+' fill='#0000FF'/>
+<path class='atom-9' d='M 217.1 49.5
+Q 217.5 48.5, 218.4 48.0
+Q 219.3 47.4, 220.5 47.4
+Q 222.1 47.4, 222.9 48.3
+Q 223.8 49.1, 223.8 50.6
+Q 223.8 52.1, 222.7 53.5
+Q 221.6 55.0, 219.2 56.6
+L 224.0 56.6
+L 224.0 57.8
+L 217.1 57.8
+L 217.1 56.8
+Q 219.0 55.5, 220.1 54.5
+Q 221.3 53.4, 221.8 52.5
+Q 222.4 51.6, 222.4 50.7
+Q 222.4 49.7, 221.9 49.1
+Q 221.4 48.6, 220.5 48.6
+Q 219.7 48.6, 219.1 48.9
+Q 218.6 49.2, 218.2 50.0
+L 217.1 49.5
+' fill='#0000FF'/>
+</svg>
+<div class="nm">lysine</div><div class="rl">ligand</div></div><div class="mol"><?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='326px' height='165px' viewBox='0 0 326 165'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 158.4,71.1 L 132.0,87.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 132.0,87.9 L 104.2,73.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 104.2,73.4 L 77.8,90.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 75.4,88.9 L 75.9,100.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 75.9,100.7 L 76.4,112.6' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 80.1,88.7 L 80.6,100.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 80.6,100.5 L 81.1,112.4' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-3 atom-5' d='M 77.8,90.1 L 68.1,85.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-3 atom-5' d='M 68.1,85.0 L 58.3,79.9' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-2 atom-6' d='M 104.2,73.4 L 102.6,62.7 L 105.0,62.6 Z' style='fill:#000000;fill-rule:evenodd;fill-opacity:1;stroke:#000000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-5 atom-2 atom-6' d='M 105.7,51.9 L 101.0,52.1 L 102.6,62.7 L 105.0,62.6 Z' style='fill:#0000FF;fill-rule:evenodd;fill-opacity:1;stroke:#0000FF;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-6 atom-0 atom-7' d='M 158.4,71.1 L 186.1,85.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 186.1,85.7 L 195.8,79.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 195.8,79.5 L 205.6,73.3' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 219.5,72.6 L 229.8,78.0' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 229.8,78.0 L 240.2,83.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 217.3,76.7 L 226.5,81.5' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 226.5,81.5 L 235.6,86.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-9 atom-10' d='M 240.2,83.4 L 250.0,77.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-9 atom-10' d='M 250.0,77.3 L 259.7,71.1' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-9 atom-11' d='M 240.2,83.4 L 240.7,94.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-9 atom-11' d='M 240.7,94.7 L 241.1,105.9' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 157.1,72.0 L 158.4,71.1 L 159.8,71.9' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 133.3,87.1 L 132.0,87.9 L 130.6,87.2' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 105.6,74.1 L 104.2,73.4 L 102.9,74.2' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 79.1,89.3 L 77.8,90.1 L 77.3,89.9' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 184.7,84.9 L 186.1,85.7 L 186.6,85.4' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-4' d='M 72.0 121.4
+Q 72.0 117.7, 73.8 115.6
+Q 75.6 113.5, 79.1 113.5
+Q 82.6 113.5, 84.4 115.6
+Q 86.3 117.7, 86.3 121.4
+Q 86.3 125.2, 84.4 127.4
+Q 82.5 129.5, 79.1 129.5
+Q 75.7 129.5, 73.8 127.4
+Q 72.0 125.2, 72.0 121.4
+M 79.1 127.7
+Q 81.5 127.7, 82.8 126.1
+Q 84.1 124.5, 84.1 121.4
+Q 84.1 118.4, 82.8 116.8
+Q 81.5 115.3, 79.1 115.3
+Q 76.7 115.3, 75.4 116.8
+Q 74.2 118.3, 74.2 121.4
+Q 74.2 124.6, 75.4 126.1
+Q 76.7 127.7, 79.1 127.7
+' fill='#FF0000'/>
+<path class='atom-5' d='M 27.6 67.9
+L 29.7 67.9
+L 29.7 74.5
+L 37.6 74.5
+L 37.6 67.9
+L 39.8 67.9
+L 39.8 83.5
+L 37.6 83.5
+L 37.6 76.3
+L 29.7 76.3
+L 29.7 83.5
+L 27.6 83.5
+L 27.6 67.9
+' fill='#FF0000'/>
+<path class='atom-5' d='M 43.0 75.6
+Q 43.0 71.9, 44.8 69.8
+Q 46.7 67.7, 50.1 67.7
+Q 53.6 67.7, 55.4 69.8
+Q 57.3 71.9, 57.3 75.6
+Q 57.3 79.4, 55.4 81.6
+Q 53.5 83.7, 50.1 83.7
+Q 46.7 83.7, 44.8 81.6
+Q 43.0 79.4, 43.0 75.6
+M 50.1 82.0
+Q 52.5 82.0, 53.8 80.4
+Q 55.1 78.8, 55.1 75.6
+Q 55.1 72.6, 53.8 71.0
+Q 52.5 69.5, 50.1 69.5
+Q 47.7 69.5, 46.4 71.0
+Q 45.2 72.6, 45.2 75.6
+Q 45.2 78.8, 46.4 80.4
+Q 47.7 82.0, 50.1 82.0
+' fill='#FF0000'/>
+<path class='atom-6' d='M 99.5 34.3
+L 104.6 42.6
+Q 105.1 43.4, 105.9 44.9
+Q 106.8 46.3, 106.8 46.4
+L 106.8 34.3
+L 108.9 34.3
+L 108.9 49.9
+L 106.7 49.9
+L 101.3 40.9
+Q 100.6 39.8, 99.9 38.6
+Q 99.3 37.4, 99.1 37.0
+L 99.1 49.9
+L 97.1 49.9
+L 97.1 34.3
+L 99.5 34.3
+' fill='#0000FF'/>
+<path class='atom-6' d='M 111.8 34.3
+L 114.0 34.3
+L 114.0 41.0
+L 121.9 41.0
+L 121.9 34.3
+L 124.0 34.3
+L 124.0 49.9
+L 121.9 49.9
+L 121.9 42.7
+L 114.0 42.7
+L 114.0 49.9
+L 111.8 49.9
+L 111.8 34.3
+' fill='#0000FF'/>
+<path class='atom-6' d='M 127.1 49.4
+Q 127.5 48.4, 128.4 47.9
+Q 129.3 47.3, 130.5 47.3
+Q 132.1 47.3, 132.9 48.1
+Q 133.8 49.0, 133.8 50.5
+Q 133.8 52.0, 132.7 53.4
+Q 131.5 54.8, 129.2 56.5
+L 134.0 56.5
+L 134.0 57.7
+L 127.0 57.7
+L 127.0 56.7
+Q 129.0 55.4, 130.1 54.3
+Q 131.2 53.3, 131.8 52.4
+Q 132.3 51.5, 132.3 50.6
+Q 132.3 49.6, 131.9 49.0
+Q 131.4 48.5, 130.5 48.5
+Q 129.7 48.5, 129.1 48.8
+Q 128.6 49.1, 128.2 49.9
+L 127.1 49.4
+' fill='#0000FF'/>
+<path class='atom-8' d='M 209.1 61.1
+L 214.2 69.4
+Q 214.7 70.2, 215.5 71.7
+Q 216.3 73.1, 216.4 73.2
+L 216.4 61.1
+L 218.4 61.1
+L 218.4 76.7
+L 216.3 76.7
+L 210.8 67.7
+Q 210.2 66.6, 209.5 65.4
+Q 208.8 64.2, 208.6 63.8
+L 208.6 76.7
+L 206.6 76.7
+L 206.6 61.1
+L 209.1 61.1
+' fill='#0000FF'/>
+<path class='atom-10' d='M 263.2 58.9
+L 268.3 67.2
+Q 268.8 68.0, 269.6 69.4
+Q 270.4 70.9, 270.5 71.0
+L 270.5 58.9
+L 272.6 58.9
+L 272.6 74.5
+L 270.4 74.5
+L 264.9 65.5
+Q 264.3 64.4, 263.6 63.2
+Q 263.0 62.0, 262.8 61.6
+L 262.8 74.5
+L 260.7 74.5
+L 260.7 58.9
+L 263.2 58.9
+' fill='#0000FF'/>
+<path class='atom-10' d='M 275.5 58.9
+L 277.6 58.9
+L 277.6 65.5
+L 285.6 65.5
+L 285.6 58.9
+L 287.7 58.9
+L 287.7 74.5
+L 285.6 74.5
+L 285.6 67.3
+L 277.6 67.3
+L 277.6 74.5
+L 275.5 74.5
+L 275.5 58.9
+' fill='#0000FF'/>
+<path class='atom-10' d='M 290.8 73.9
+Q 291.1 73.0, 292.0 72.4
+Q 292.9 71.9, 294.2 71.9
+Q 295.7 71.9, 296.6 72.7
+Q 297.5 73.6, 297.5 75.1
+Q 297.5 76.6, 296.4 78.0
+Q 295.2 79.4, 292.9 81.1
+L 297.7 81.1
+L 297.7 82.3
+L 290.7 82.3
+L 290.7 81.3
+Q 292.7 79.9, 293.8 78.9
+Q 294.9 77.9, 295.5 77.0
+Q 296.0 76.1, 296.0 75.1
+Q 296.0 74.1, 295.5 73.6
+Q 295.1 73.0, 294.2 73.0
+Q 293.4 73.0, 292.8 73.4
+Q 292.3 73.7, 291.9 74.4
+L 290.8 73.9
+' fill='#0000FF'/>
+<path class='atom-11' d='M 238.1 106.9
+L 243.2 115.2
+Q 243.7 116.0, 244.5 117.4
+Q 245.3 118.9, 245.3 119.0
+L 245.3 106.9
+L 247.4 106.9
+L 247.4 122.5
+L 245.3 122.5
+L 239.8 113.5
+Q 239.2 112.4, 238.5 111.2
+Q 237.8 110.0, 237.6 109.6
+L 237.6 122.5
+L 235.6 122.5
+L 235.6 106.9
+L 238.1 106.9
+' fill='#0000FF'/>
+<path class='atom-11' d='M 250.4 106.9
+L 252.5 106.9
+L 252.5 113.5
+L 260.5 113.5
+L 260.5 106.9
+L 262.6 106.9
+L 262.6 122.5
+L 260.5 122.5
+L 260.5 115.3
+L 252.5 115.3
+L 252.5 122.5
+L 250.4 122.5
+L 250.4 106.9
+' fill='#0000FF'/>
+<path class='atom-11' d='M 265.6 121.9
+Q 266.0 121.0, 266.9 120.4
+Q 267.8 119.9, 269.1 119.9
+Q 270.6 119.9, 271.5 120.7
+Q 272.4 121.6, 272.4 123.1
+Q 272.4 124.6, 271.2 126.0
+Q 270.1 127.4, 267.8 129.1
+L 272.5 129.1
+L 272.5 130.3
+L 265.6 130.3
+L 265.6 129.3
+Q 267.5 127.9, 268.6 126.9
+Q 269.8 125.9, 270.3 125.0
+Q 270.9 124.1, 270.9 123.1
+Q 270.9 122.1, 270.4 121.6
+Q 269.9 121.0, 269.1 121.0
+Q 268.2 121.0, 267.7 121.4
+Q 267.1 121.7, 266.7 122.4
+L 265.6 121.9
+' fill='#0000FF'/>
+</svg>
+<div class="nm">arginine</div><div class="rl">ligand</div></div><div class="mol"><?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='267px' height='165px' viewBox='0 0 267 165'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 108.7,82.7 L 138.1,67.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 138.1,67.8 L 165.7,85.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 165.7,85.9 L 195.1,71.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 197.5,72.6 L 198.2,60.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 198.2,60.0 L 198.9,47.5' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 192.6,72.3 L 193.3,59.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 193.3,59.8 L 194.0,47.2' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-3 atom-5' d='M 195.1,71.0 L 204.8,77.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-3 atom-5' d='M 204.8,77.4 L 214.4,83.7' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-2 atom-6' d='M 165.7,85.9 L 166.3,97.4 L 163.8,97.3 Z' style='fill:#000000;fill-rule:evenodd;fill-opacity:1;stroke:#000000;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-5 atom-2 atom-6' d='M 161.9,108.7 L 166.9,108.9 L 166.3,97.4 L 163.8,97.3 Z' style='fill:#0000FF;fill-rule:evenodd;fill-opacity:1;stroke:#0000FF;stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-6 atom-0 atom-7' d='M 108.7,82.7 L 81.1,64.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 81.1,64.6 L 69.9,70.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 69.9,70.3 L 58.7,75.9' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 110.2,81.9 L 108.7,82.7 L 107.3,81.8' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 136.6,68.6 L 138.1,67.8 L 139.5,68.7' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 164.3,85.0 L 165.7,85.9 L 167.2,85.1' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 193.6,71.8 L 195.1,71.0 L 195.6,71.3' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 82.5,65.5 L 81.1,64.6 L 80.6,64.9' style='fill:none;stroke:#000000;stroke-width:2.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-4' d='M 189.8 38.2
+Q 189.8 34.4, 191.6 32.3
+Q 193.5 30.3, 197.0 30.3
+Q 200.4 30.3, 202.3 32.3
+Q 204.1 34.4, 204.1 38.2
+Q 204.1 42.0, 202.2 44.1
+Q 200.4 46.2, 197.0 46.2
+Q 193.5 46.2, 191.6 44.1
+Q 189.8 42.0, 189.8 38.2
+M 197.0 44.5
+Q 199.3 44.5, 200.6 42.9
+Q 201.9 41.3, 201.9 38.2
+Q 201.9 35.1, 200.6 33.6
+Q 199.3 32.0, 197.0 32.0
+Q 194.6 32.0, 193.3 33.6
+Q 192.0 35.1, 192.0 38.2
+Q 192.0 41.3, 193.3 42.9
+Q 194.6 44.5, 197.0 44.5
+' fill='#FF0000'/>
+<path class='atom-5' d='M 215.5 89.1
+Q 215.5 85.4, 217.4 83.3
+Q 219.2 81.2, 222.7 81.2
+Q 226.1 81.2, 228.0 83.3
+Q 229.8 85.4, 229.8 89.1
+Q 229.8 92.9, 227.9 95.1
+Q 226.1 97.2, 222.7 97.2
+Q 219.2 97.2, 217.4 95.1
+Q 215.5 92.9, 215.5 89.1
+M 222.7 95.4
+Q 225.0 95.4, 226.3 93.9
+Q 227.6 92.2, 227.6 89.1
+Q 227.6 86.1, 226.3 84.5
+Q 225.0 83.0, 222.7 83.0
+Q 220.3 83.0, 219.0 84.5
+Q 217.7 86.0, 217.7 89.1
+Q 217.7 92.3, 219.0 93.9
+Q 220.3 95.4, 222.7 95.4
+' fill='#FF0000'/>
+<path class='atom-5' d='M 232.2 81.4
+L 234.4 81.4
+L 234.4 88.0
+L 242.3 88.0
+L 242.3 81.4
+L 244.4 81.4
+L 244.4 97.0
+L 242.3 97.0
+L 242.3 89.8
+L 234.4 89.8
+L 234.4 97.0
+L 232.2 97.0
+L 232.2 81.4
+' fill='#FF0000'/>
+<path class='atom-6' d='M 160.4 111.0
+L 165.5 119.2
+Q 166.0 120.0, 166.8 121.5
+Q 167.6 123.0, 167.7 123.1
+L 167.7 111.0
+L 169.7 111.0
+L 169.7 126.6
+L 167.6 126.6
+L 162.1 117.5
+Q 161.5 116.5, 160.8 115.3
+Q 160.1 114.1, 159.9 113.7
+L 159.9 126.6
+L 157.9 126.6
+L 157.9 111.0
+L 160.4 111.0
+' fill='#0000FF'/>
+<path class='atom-6' d='M 172.7 111.0
+L 174.8 111.0
+L 174.8 117.6
+L 182.8 117.6
+L 182.8 111.0
+L 184.9 111.0
+L 184.9 126.6
+L 182.8 126.6
+L 182.8 119.4
+L 174.8 119.4
+L 174.8 126.6
+L 172.7 126.6
+L 172.7 111.0
+' fill='#0000FF'/>
+<path class='atom-6' d='M 187.9 126.0
+Q 188.3 125.0, 189.2 124.5
+Q 190.1 124.0, 191.4 124.0
+Q 192.9 124.0, 193.8 124.8
+Q 194.7 125.6, 194.7 127.1
+Q 194.7 128.7, 193.5 130.1
+Q 192.4 131.5, 190.1 133.2
+L 194.8 133.2
+L 194.8 134.3
+L 187.9 134.3
+L 187.9 133.4
+Q 189.8 132.0, 191.0 131.0
+Q 192.1 130.0, 192.7 129.1
+Q 193.2 128.1, 193.2 127.2
+Q 193.2 126.2, 192.7 125.7
+Q 192.2 125.1, 191.4 125.1
+Q 190.5 125.1, 190.0 125.4
+Q 189.4 125.8, 189.1 126.5
+L 187.9 126.0
+' fill='#0000FF'/>
+<path class='atom-8' d='M 21.7 71.7
+L 23.8 71.7
+L 23.8 78.3
+L 31.7 78.3
+L 31.7 71.7
+L 33.8 71.7
+L 33.8 87.2
+L 31.7 87.2
+L 31.7 80.1
+L 23.8 80.1
+L 23.8 87.2
+L 21.7 87.2
+L 21.7 71.7
+' fill='#0000FF'/>
+<path class='atom-8' d='M 36.9 86.7
+Q 37.3 85.7, 38.2 85.2
+Q 39.1 84.6, 40.3 84.6
+Q 41.9 84.6, 42.7 85.5
+Q 43.6 86.3, 43.6 87.8
+Q 43.6 89.3, 42.5 90.8
+Q 41.4 92.2, 39.0 93.9
+L 43.8 93.9
+L 43.8 95.0
+L 36.9 95.0
+L 36.9 94.1
+Q 38.8 92.7, 39.9 91.7
+Q 41.1 90.7, 41.6 89.7
+Q 42.2 88.8, 42.2 87.9
+Q 42.2 86.9, 41.7 86.3
+Q 41.2 85.8, 40.3 85.8
+Q 39.5 85.8, 38.9 86.1
+Q 38.4 86.5, 38.0 87.2
+L 36.9 86.7
+' fill='#0000FF'/>
+<path class='atom-8' d='M 48.3 71.7
+L 53.4 79.9
+Q 53.9 80.7, 54.7 82.2
+Q 55.5 83.7, 55.6 83.8
+L 55.6 71.7
+L 57.6 71.7
+L 57.6 87.2
+L 55.5 87.2
+L 50.0 78.2
+Q 49.4 77.2, 48.7 76.0
+Q 48.0 74.7, 47.8 74.4
+L 47.8 87.2
+L 45.8 87.2
+L 45.8 71.7
+L 48.3 71.7
+' fill='#0000FF'/>
+</svg>
+<div class="nm">ornithine</div><div class="rl">ligand</div></div></div></div><p class="cap">Structures: lysine, arginine, ornithine (from PubChem, drawn with RDKit)</p>
+  <h3>Sampling Slow Protein Motions</h3><ul><li>The key advantage of WE sampling is its ability to generate unbiased pathways and direct estimates of rates, all without the use of any external biasing forces or alterations of the energy landscape. <a href="#src1">[1]</a></li></ul>
+  <h3>Weighted Ensemble Path Sampling</h3><p>Weighted ensemble (WE) strategy is particularly powerful for sampling pathways and rates of rare events, including large-scale conformational transitions in proteins. <a href="#src1">[1]</a></p><ul><li><b>weighted ensemble</b>: A simulation method that runs many parallel trajectories with statistical weights to enhance sampling of rare events.</li><li><b>EPR spectroscopy</b>: A technique that measures distances between spin labels in proteins using magnetic resonance.</li></ul>
+  <h3>How Weighted Ensemble Sampling Works</h3><ol><li>In a WE simulation multiple MD trajectories are run in parallel and assigned statistical weights. <a href="#src1">[1]</a></li><li>The algorithm then proceeds iteratively in two steps: dynamics are propagated for a short time interval τ, and trajectories are resampled based on progress. <a href="#src1">[1]</a></li></ol><p><b>For experts:</b> Trajectory weights are rigorously tracked throughout, maintaining a statistically unbiased distribution with a total probability of one. <a href="#src1">[1]</a></p>
+  <h3>Key Results</h3><ul><li>Selective mutagenesis of these residues leads to stabilization of the open state of the protein <a href="#src1">[1]</a></li></ul>
+  <h3>Why It Matters</h3><ul><li>Large-amplitude protein conformational changes are essential for cellular processes. <a href="#src1">[1]</a></li><li>Understanding the mechanisms of binding-induced conformational changes is critical for understanding how biological processes are regulated. <a href="#src1">[1]</a></li></ul>
+  <h3>Limitations and Next Steps</h3><p>Stage: lab</p><ul><li>&quot;The energy landscape. The main caveat of the WE strategy is the requirement of a proper progress coordinate to monitor the slowest relevant.&quot; <a href="#src1">[1]</a></li></ul>
+  <h3>Sources</h3><ol><li id="src1"><b>Chemical Science</b>: Large-scale protein conformational transitions revealed by weighted ensemble simulations and EPR<br><a href="https://doi.org/10.1039/d5sc08971a" target="_blank" rel="noopener">https://doi.org/10.1039/d5sc08971a</a></li></ol>
+  <div class="links"><a href="https://doi.org/10.1039/d5sc08971a" target="_blank" rel="noopener">Read the paper →</a><span class="src">doi.org/10.1039/d5sc08971a</span></div>
+  <div class="links"><a href="https://europepmc.org/article/PMC/PMC13041562" target="_blank" rel="noopener">Free full text (legal open access) →</a><span class="src">https://europepmc.org/article/PMC/PMC13041562</span></div>
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Finnovations%2F2026-12-25-weighted-ensemble-path-sampling-combined-with-epr-distance-r-p%2F" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article class="quiz"><div class="top"><span class="n">Quiz</span></div><h2>How many closed‑to-open pathways were simulated?</h2><ol type="A"><li>381</li><li>100</li><li>500</li></ol><details><summary>Show the answer</summary><p><b>A: 381</b>. The paper reports that we simulated 381 closed‑to-open pathways of the ligand-free LAOBP protein within 29 days on eight A100 GPUs.</p></details></article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Computational Chemistry · 25 December 2026</footer>
+</div></body></html>
