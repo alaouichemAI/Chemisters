@@ -1,0 +1,596 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Organic Chemistry · 19 new Q1 papers · Fri, 25 Dec 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#7aa2ff;--a2:#b49bff;--tile:#15213d;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='84' height='97'><path d='M42 2l38 22v44L42 90 4 68V24z M42 14l28 16v32L42 78 14 62V30z' stroke='%237aa2ff' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/84px 97px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Or</div><div class="eyebrow">Chemisters Daily<br>Fri, 25 Dec 2026</div></div>
+    <h1>Zone‑selective protection enables divergent analogues</h1>
+    
+    <div class="stats"><div><b>19</b><span>new papers</span></div><div><b>4</b><span>driven by visible light</span></div><div><b>11</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#E69F00"><div class="t3n">01</div><div class="t3t">Total synthesis of 19 agarofurans</div><div class="t3j"><i class="dot" style="background:#E69F00"></i>J. Am. Chem. Soc.</div></div><div class="t3" style="--b:#E69F00"><div class="t3n">02</div><div class="t3t">Strain‑driven cascade builds tricycles</div><div class="t3j"><i class="dot" style="background:#E69F00"></i>J. Am. Chem. Soc.</div></div><div class="t3" style="--b:#CC79A7"><div class="t3n">03</div><div class="t3t">Electrochemical transcarbonylation to chiral…</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>J. Am. Chem. Soc.</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#E69F00"></i><span class="ix">04</span><span class="t">Quaternary bilayer solar cell with 19.84% PCE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">05</span><span class="t">Asymmetric synthesis of abietane diterpenoids</span><span class="jt">J. Org. Chem.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">06</span><span class="t">Visible-light strain‑release pyrroline synthesis</span><span class="fr">FREE</span><span class="jt">Chemistry A European J</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">07</span><span class="t">Cyclopropylphosphonium via [2+1] annulation</span><span class="jt">Angew Chem Int Ed</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">08</span><span class="t">Aryldiazonium salts enable three heterocycles</span><span class="jt">J. Org. Chem.</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">09</span><span class="t">Ir(III)-photoredox dimerization of oxindoles</span><span class="jt">J. Org. Chem.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">10</span><span class="t">Heck intercepted by Pd(IV)</span><span class="jt">J. Org. Chem.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">11</span><span class="t">One-pot 2‑arylthiodifluoromethyl benzothiazoles</span><span class="jt">J. Org. Chem.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">12</span><span class="t">Wavelength tunes phototransistor response</span><span class="jt">J. Phys. Chem. Lett.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">13</span><span class="t">Asymmetric dearomatization of anilines</span><span class="jt">ACS Catal.</span></li></ol><div class="more">+ 6 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Total synthesis <b>3</b></span><span><i class="dot" style="background:#56B4E9"></i>Reaction mechanisms <b>1</b></span><span><i class="dot" style="background:#2FC19A"></i>Stereochemistry <b>3</b></span><span><i class="dot" style="background:#F0E442"></i>Heterocyclic chemistry <b>4</b></span><span><i class="dot" style="background:#CC79A7"></i>Catalysis &amp; organometallics <b>2</b></span><span><i class="dot" style="background:#FF7A3D"></i>Natural products <b>1</b></span><span><i class="dot" style="background:#3D9BE0"></i>Polymer chemistry <b>1</b></span><span><i class="dot" style="background:#B9B9B9"></i>Green organic chemistry <b>1</b></span><span><i class="dot" style="background:#E69F00"></i>Photochemistry <b>3</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe"><span class="qchip">Quiz inside</span>Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">01 / 27</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#2FC19A"></i><span class="ix">14</span><span class="t">Enantioselective De Mayo of β‑ketoesters</span><span class="jt">ACS Catal.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">15</span><span class="t">Steric nano‑grid enables stable deep‑blue ASE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#B9B9B9"></i><span class="ix">16</span><span class="t">Ring expansion to stereodefined lactones</span><span class="fr">FREE</span><span class="jt">Chemistry A European J</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">17</span><span class="t">Site‑selective fluorination tunes OMIEC</span><span class="jt">Small</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">18</span><span class="t">Bromination tunes TzIn optics</span><span class="fr">FREE</span><span class="jt">Chemistry A European J</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">19</span><span class="t">Electrochemical Ni‑catalyzed C–N cyclisation</span><span class="fr">FREE</span><span class="jt">Chemistry A European J</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">02 / 27</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Today's selection highlights zone‑selective deprotection for rapid analog synthesis, strain‑driven cascade cyclizations for tricyclic cores, and electrochemical nickel transcarbonylation delivering chiral ketones with high enantioselectivity.</p>
+  <div class="bar"><div style="flex:3;background:#E69F00"><span>3</span></div><div style="flex:1;background:#56B4E9"><span>1</span></div><div style="flex:3;background:#2FC19A"><span>3</span></div><div style="flex:4;background:#F0E442"><span>4</span></div><div style="flex:2;background:#CC79A7"><span>2</span></div><div style="flex:1;background:#FF7A3D"><span>1</span></div><div style="flex:1;background:#3D9BE0"><span>1</span></div><div style="flex:1;background:#B9B9B9"><span>1</span></div><div style="flex:3;background:#E69F00"><span>3</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Total synthesis <b>3</b></span><span><i class="dot" style="background:#56B4E9"></i>Reaction mechanisms <b>1</b></span><span><i class="dot" style="background:#2FC19A"></i>Stereochemistry <b>3</b></span><span><i class="dot" style="background:#F0E442"></i>Heterocyclic chemistry <b>4</b></span><span><i class="dot" style="background:#CC79A7"></i>Catalysis &amp; organometallics <b>2</b></span><span><i class="dot" style="background:#FF7A3D"></i>Natural products <b>1</b></span><span><i class="dot" style="background:#3D9BE0"></i>Polymer chemistry <b>1</b></span><span><i class="dot" style="background:#B9B9B9"></i>Green organic chemistry <b>1</b></span><span><i class="dot" style="background:#E69F00"></i>Photochemistry <b>3</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Total synthesis of 19 agarofurans</div><div class="aws">slide 04 →</div></div><div class="aw" style="--c:#d9a8ff"><div class="awl">Mechanism</div><div class="awt">Heck intercepted by Pd(IV)</div><div class="aws">slide 13 →</div></div><div class="awn">No breakthrough, record today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">03 / 27</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Total synthesis</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Divergent synthesis of 19 multiply acylated agarofurans</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>The University of Tokyo · Japan</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Three protective zones</div><div style="--c:#E69F00">Selective O‑acylation</div><div style="--c:#E69F00">Three structure revisions</div></div>
+  <div class="for"><b>For</b> Synthetic organic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Zone‑selective deprotection <strong>defines three zones</strong> for orthogonal protection, enabling <strong>selective acylation of specific hydroxy groups</strong> and C–H oxidation to access evonine and hyponines.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The strategy <strong>overcomes the challenge of differentiating six similar hydroxy groups</strong> by using protective‑group zones, allowing rapid divergent synthesis of many analogues.</p></div></div>
+  <div class="facts"><span>Three protective zones</span><span>Selective O‑acylation</span><span>Three structure revisions</span></div>
+  <div class="term"><b>Term to know</b><span><em>zone-selective functionalization:</em> A strategy that uses orthogonal protecting groups to create distinct regions of a molecule for independent chemical modification.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Divergent Total Synthesis of 19 Multiply Acylated Dihydro-β-agarofurans Enabled by Zone-Selective Functionalization</div>
+    <div class="au">Corresponding: Masayuki Inoue · 4 authors · doi.org/10.1021/jacs.6c22147</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">04 / 27</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Total synthesis</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Strain‑driven cascade builds tricycles, Dysiherbol A</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shanghai Jiao Tong University · Zhejiang University of Technology <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">single‑step cascade</div><div style="--c:#E69F00">5‑endo‑trig cyclization</div><div style="--c:#E69F00">Dysiherbol A synthesis</div></div>
+  <div class="for"><b>For</b> Synthetic organic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Nb(NTf2)5 catalyzes a <strong>single‑step scaffold reorganization</strong>, triggering a <strong>Baldwin‑disfavored 5‑endo‑trig cyclization</strong> to give a tricyclic carbocation.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The method <strong>rapidly constructs angular tricycles</strong> found in many terpenes and <strong>permits total synthesis of the anticancer natural product Dysiherbol A</strong>.</p></div></div>
+  <div class="facts"><span>single‑step cascade</span><span>5‑endo‑trig cyclization</span><span>Dysiherbol A synthesis</span></div>
+  <div class="term"><b>Term to know</b><span><em>triatropic rearrangement:</em> A concerted shift of a σ‑bond across a carbocation, moving a substituent to a new position.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Strain-Driven Cyclization/Triatropic Rearrangement Cascade for Polycycle Construction and Total Synthesis of Dysiherbol A</div>
+    <div class="au">Corresponding: Yong‐Qiang Tu · 7 authors · doi.org/10.1021/jacs.6c20539</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">05 / 27</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Catalysis &amp; organometallics</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Nickel transcarbonylation gives chiral ketones</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nankai University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Carboxyl C → carbonyl</div><div style="--c:#CC79A7">Nickel electro‑catalyzed</div><div style="--c:#CC79A7">Chiral ketones, high ee</div></div>
+  <div class="for"><b>For</b> Synthetic chemists, asymmetric synthesis</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Electrochemical nickel‑catalyzed <strong>transcarbonylation</strong> transfers the carboxyl carbon into a nickel‑bound carbonyl, followed by <strong>enantioselective three‑component coupling</strong> to give chiral ketones.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The method <strong>recycles the carboxyl carbon as a carbonyl unit</strong>, providing a complementary route to ketones without CO2 loss, and enables <strong>high enantioselectivity</strong> for dialkyl ketones.</p></div></div>
+  <div class="facts"><span>Carboxyl C → carbonyl</span><span>Nickel electro‑catalyzed</span><span>Chiral ketones, high ee</span></div>
+  <div class="term"><b>Term to know</b><span><em>Ligand‑relay strategy:</em> A sequential ligand exchange that couples carbonyl generation to subsequent enantioselective coupling steps.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones</div>
+    <div class="au">Corresponding: Qi-Lin Zhou · 6 authors · doi.org/10.1021/jacs.6c25011</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">06 / 27</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Photochemistry</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Quaternary bilayer OSC reaches 19.84% efficiency</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Beijing Jiaotong University · Shandong Normal University <em>+3</em> · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">19.84% PCE</div><div style="--c:#E69F00">Sequential bilayer BHJ</div><div style="--c:#E69F00">Balanced charge transport</div></div>
+  <div class="for"><b>For</b> Organic photovoltaic researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Sequential deposition of a crystalline D18‑Cl:L8‑BO‑C4 bottom layer <strong>templates molecular ordering</strong> for a top D18:L8‑BO layer, yielding <strong>faster exciton dissociation</strong> and balanced charge transport.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The crystalline template <strong>enhances crystallinity</strong> of the top layer, leading to <strong>higher charge‑carrier mobilities</strong> and reduced recombination, which improves current and fill factor.</p></div></div>
+  <div class="facts"><span>19.84% PCE</span><span>Sequential bilayer BHJ</span><span>Balanced charge transport</span></div>
+  <div class="term"><b>Term to know</b><span><em>bulk heterojunction:</em> A blend of donor and acceptor materials forming interpenetrating networks for efficient exciton separation in organic photovoltaics.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Highly Crystalline Bottom‐Layer Template Strategy for High‐Performance Quaternary Bilayer Bulk Heterojunction Organic Solar Cells</div>
+    <div class="au">Corresponding: Qianqian Sun · 12 authors · doi.org/10.1002/smll.77444</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">07 / 27</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Total synthesis</span><span class="jt big">J. Org. Chem. <b>Q1</b></span></div>
+  <h2>Asymmetric synthesis of abietane diterpenoids</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Indian Institute of Science Education and Research Kolkata · Indian Institute of Science Education and Research, Bhopal · India</span></div>
+  <div class="tiles"><div style="--c:#E69F00">δ‑Csp³–H activation</div><div style="--c:#E69F00">four stereocenters set</div><div style="--c:#E69F00">total syntheses completed</div></div>
+  <div class="for"><b>For</b> Natural product synthetic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Remote δ‑Csp³–H activation <strong>forms a highly functionalized diketone</strong> that undergoes <strong>stereoselective reductions and benzylic deoxygenation to build the abietane backbone</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The sequence enables construction of four contiguous stereogenic centers and provides access to nepetabrate I, isonepetabrate I and antiochic acid, illustrating <strong>remote C‑H functionalization in complex diterpene synthesis</strong>.</p></div></div>
+  <div class="facts"><span>δ‑Csp³–H activation</span><span>four stereocenters set</span><span>total syntheses completed</span></div>
+  <div class="term"><b>Term to know</b><span><em>δ‑Csp³–H activation:</em> Selective functionalization of a carbon‑hydrogen bond at a δ‑position relative to a functional group.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Organic Chemistry</div><div class="ti">Asymmetric Syntheses of (+)−Nepetabrate I, (+)−Isonepetabrate I, and (+)−Antiochic Acid via a Remote Csp3−H Functionalization</div>
+    <div class="au">Corresponding: Alakesh Bisai · 6 authors · doi.org/10.1021/acs.joc.6c02651</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">08 / 27</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Heterocyclic chemistry</span><span class="free">Free to read</span><span class="jt big">Chemistry A European J <b>Q1</b></span></div>
+  <h2>Cyclization of cyclopropyl enamines to pyrrolines</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Cagliari · Istituto Nazionale di Fisica Nucleare, Sezione di Cagliari · Italy</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Visible-light cyclization</div><div style="--c:#F0E442">Broad pyrroline scope</div><div style="--c:#F0E442">Flow‑compatible</div></div>
+  <div class="for"><b>For</b> Synthetic and medicinal chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Visible-light oxidation of cyclopropyl enamines <strong>cleaves the C–C bond</strong> to give a distonic β‑iminium radical, which <strong>cyclizes intramolecularly (5‑exo‑trig)</strong> to form pyrrolines.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The method provides <strong>direct access to diverse, densely substituted pyrrolines</strong> under mild, redox‑neutral conditions, enabling late‑stage modification of pharmaceuticals and scale‑up in flow.</p></div></div>
+  <div class="facts"><span>Visible-light cyclization</span><span>Broad pyrroline scope</span><span>Flow‑compatible</span></div>
+  <div class="term"><b>Term to know</b><span><em>Distonic β‑iminium radical:</em> A radical species with a separated charge and radical center, here a β‑iminium cation paired with a carbon‑centered radical.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemistry – A European Journal</div><div class="ti">Strain‐Release Photoredox Cyclization of Cyclopropyl Enamines Enables Efficient Pyrroline Synthesis</div>
+    <div class="au">Corresponding: Francesco Secci, Alberto Luridiana · 7 authors · doi.org/10.1002/chem.72036</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">09 / 27</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Stereochemistry</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>Cyclopropylphosphonium salts via [2+1] annulation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanyang Technological University · Singapore</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Cyclopropylphosphonium</div><div style="--c:#2FC19A">Diastereoselective [2+1]</div><div style="--c:#2FC19A">One‑pot alkylidene product</div></div>
+  <div class="for"><b>For</b> Synthetic organic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The reaction proceeds by <strong>Michael addition of phosphonium ylides to alkenylsulfonium salts</strong>, followed by acyl migration and nucleophilic displacement, giving <strong>diastereoselective polysubstituted cyclopropylphosphonium salts</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The method provides <strong>rapid access to highly substituted cyclopropanes</strong>, and the cyclopropylphosphonium intermediates can be transformed <strong>in one pot to alkylidenecyclopropanes or used for C–H cyclopropanation of N‑heteroarenes</strong>.</p></div></div>
+  <div class="facts"><span>Cyclopropylphosphonium</span><span>Diastereoselective [2+1]</span><span>One‑pot alkylidene product</span></div>
+  <div class="term"><b>Term to know</b><span><em>phosphonium ylide:</em> A phosphonium ylide is a neutral molecule with a positively charged phosphorus adjacent to a carbanion, acting as a nucleophilic carbon source.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Synthesis of Cyclopropylphosphonium Salts Through [2+1] Annulation Between Alkenylsulfonium Salts and Carbonyl‐Stabilized Phosphonium Ylides</div>
+    <div class="au">Corresponding: Shunsuke Chiba · 4 authors · doi.org/10.1002/anie-26-25468</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">10 / 27</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Heterocyclic chemistry</span><span class="jt big">J. Org. Chem. <b>Q1</b></span></div>
+  <h2>Synthesis of pyrazoles, isoxazolines, isoxazoles</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Xinxiang University · Shangqiu Normal University · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Pyrazoles from alkynes</div><div style="--c:#F0E442">Isoxazolines from alkenes</div><div style="--c:#F0E442">Isoxazoles from alkynes</div></div>
+  <div class="for"><b>For</b> Synthetic and medicinal chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Aryldiazonium tetrafluoroborates <strong>serve as tunable catalysts</strong> for pyrazole cyclization/N–H insertion and <strong>drive three‑component coupling</strong> to give isoxazolines and isoxazoles.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>single platform</strong> provides access to three nitrogen‑rich heterocycles under mild conditions with broad substrate scope, simplifying routes for drug‑like molecules.</p></div></div>
+  <div class="facts"><span>Pyrazoles from alkynes</span><span>Isoxazolines from alkenes</span><span>Isoxazoles from alkynes</span></div>
+  <div class="term"><b>Term to know</b><span><em>Diazo ester:</em> A compound bearing a diazo group attached to an ester, acting as a carbene precursor in cyclizations.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Organic Chemistry</div><div class="ti">Tunable Roles of Aryldiazonium Tetrafluoroborates: Divergent Synthesis of Pyrazoles, Isoxazolines, and Isoxazoles</div>
+    <div class="au">Corresponding: Kai‐Kai Wang, Lantao Liu · 7 authors · doi.org/10.1021/acs.joc.6c02467</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">11 / 27</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#FF7A3D"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Natural products</span><span class="jt big">J. Org. Chem. <b>Q1</b></span></div>
+  <h2>Ir(III)-photoredox dimerization gives three alkaloids</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Indian Institute of Science Education and Research Kolkata · India</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Ir‑photoredox dimerization</div><div style="--c:#FF7A3D">3‑halo‑2‑oxindoles</div><div style="--c:#FF7A3D">Three alkaloids made</div></div>
+  <div class="for"><b>For</b> Natural product synthetic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Ir(III)-photoredox <strong>reductive dimerization</strong> of 3‑halo‑2‑oxindoles forms the <strong>vicinal all‑carbon quaternary centers</strong> found in (−)-chimonanthine, (−)-folicanthine and (+)-calycanthine.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>These dimeric cyclotryptamine alkaloids possess an <strong>elongated labile C‑3a–C‑3a′ bond</strong> and display <strong>impressive biological activities</strong>, making them valuable targets for total synthesis.</p></div></div>
+  <div class="facts"><span>Ir‑photoredox dimerization</span><span>3‑halo‑2‑oxindoles</span><span>Three alkaloids made</span></div>
+  <div class="term"><b>Term to know</b><span><em>vicinal all‑carbon quaternary…:</em> Two adjacent carbon atoms each bearing four substituents, creating a stereogenic center with no hydrogen attached.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Organic Chemistry</div><div class="ti">Synthesis of Dimeric Cyclotryptamine Alkaloids via Diastereoselective Ir(III)-Photoredox Reductive Dimerization: (−)-Folicanthine, (−)-Chimonanthine, and (+)-Calycanthine</div>
+    <div class="au">Corresponding: Alakesh Bisai · 4 authors · doi.org/10.1021/acs.joc.6c02618</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">12 / 27</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="awb" style="--c:#d9a8ff">Mechanism of the day</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Reaction mechanisms</span><span class="jt big">J. Org. Chem. <b>Q1</b></span></div>
+  <h2>Heck pathway intercepted by Pd(IV) enabling O‑ and N‑derivatives</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Frumkin Institute of Physical Chemistry and Electrochemistry Russian Academy of Sciences · N.D. Zelinsky Institute of Organic Chemistry · Russia</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Heck intercepted by Pd(IV)</div><div style="--c:#56B4E9">SN2 nucleophile delivery</div><div style="--c:#56B4E9">O/N derivatives formed</div></div>
+  <div class="for"><b>For</b> Organometallic and mechanistic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>DFT and experiments show a <strong>second intramolecular oxidative addition</strong> creates a Pd(IV) intermediate that blocks β‑hydride elimination and enables <strong>SN2‑type nucleophile delivery</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Intercepting Pd(II) alkyls with Pd(IV) provides a route to O‑ and N‑functionalized products via an unusual <strong>SN2‑type step</strong>.</p></div></div>
+  <div class="facts"><span>Heck intercepted by Pd(IV)</span><span>SN2 nucleophile delivery</span><span>O/N derivatives formed</span></div>
+  <div class="term"><b>Term to know</b><span><em>oxidative addition:</em> A process where a metal inserts into a σ‑bond, increasing its oxidation state and forming new metal‑ligand bonds.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Organic Chemistry</div><div class="ti">Intercepting the Heck Pathway with Pd(IV): Mechanistic Origin of Nucleophile Delivery</div>
+    <div class="au">Corresponding: Stepan M. Korobkov, Vasily A. Migulin · 2 authors · doi.org/10.1021/acs.joc.6c02425</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">13 / 27</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Heterocyclic chemistry</span><span class="jt big">J. Org. Chem. <b>Q1</b></span></div>
+  <h2>One-pot silver-catalyzed benzothiazoles with CF2SAr</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shanghai University · Taizhou University Taizhou · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">One‑pot radical cascade</div><div style="--c:#F0E442">2‑arylthiodifluoromethyl…</div><div style="--c:#F0E442">Benzothiazole formation</div></div>
+  <div class="for"><b>For</b> Synthetic organic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Silver catalysis <strong>generates radicals</strong> that add an arylthiodifluoromethyl group and <strong>trigger cyclization of isonitriles</strong> to form 2‑arylthiodifluoromethyl benzothiazoles in one pot.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The method gives <strong>medium‑to‑excellent yields</strong> and introduces a valuable CF2SAr motif onto benzothiazoles, offering a step‑economical alternative to two‑step sequences.</p></div></div>
+  <div class="facts"><span>One‑pot radical cascade</span><span>2‑arylthiodifluoromethyl…</span><span>Benzothiazole formation</span></div>
+  <div class="term"><b>Term to know</b><span><em>radical decarboxylative cascade:</em> A sequence where a radical formed by decarboxylation adds to a substrate and then undergoes further radical transformations.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Rm</i>Reactive Matter</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Organic Chemistry</div><div class="ti">A One-Pot Strategy to 2-Substituted Benzothiazoles via Silver-Catalyzed Radical Decarboxylative Cascade Arylthiodifluoromethylation/Cyclization of Isonitriles</div>
+    <div class="au">Corresponding: Hanshen Xin · 7 authors · doi.org/10.1021/acs.joc.6c02067</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">14 / 27</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Photochemistry</span><span class="jt big">J. Phys. Chem. Lett. <b>Q1</b></span></div>
+  <h2>340 nm linear nonvolatile; visible light nonlinear</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shaoxing University · Nanjing University <em>+1</em> · China · Hong Kong SAR China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">340 nm linear nonvolatile</div><div style="--c:#E69F00">Visible light nonlinear…</div><div style="--c:#E69F00">Programmable at 7 μW cm⁻²</div></div>
+  <div class="for"><b>For</b> Organic electronics researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>At 340 nm the device shows <strong>positive photoconductivity</strong> with nearly linear, nonvolatile conductance potentiation; visible‑to‑NIR light induces <strong>negative photoconductivity</strong> with nonlinear, volatile responses spanning multiple relaxation times.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Wavelength‑dependent <strong>interfacial charge redistribution</strong> creates two distinct photoresponse regimes, enabling <strong>linear updates</strong> for readout weighting and nonlinear dynamics for reservoir state generation.</p></div></div>
+  <div class="facts"><span>340 nm linear nonvolatile</span><span>Visible light nonlinear…</span><span>Programmable at 7 μW cm⁻²</span></div>
+  <div class="term"><b>Term to know</b><span><em>Photoconductivity:</em> Change in a material's electrical conductivity upon illumination.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">The Journal of Physical Chemistry Letters</div><div class="ti">Wavelength-Controlled Conductance-Update Linearity and Relaxation Dynamics in an Organic Heterojunction Phototransistor for Reservoir and Readout Computing</div>
+    <div class="au">Corresponding: Yun Li · 13 authors · doi.org/10.1021/acs.jpclett.6c03375</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">15 / 27</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Stereochemistry</span><span class="jt big">ACS Catal. <b>Q1</b></span></div>
+  <h2>One-pot CPA-catalyzed Ugi/Himbert dearomatization</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Chinese Academy of Sciences · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">One-pot Ugi/Himbert cascade</div><div style="--c:#2FC19A">Axial chiral anilides</div><div style="--c:#2FC19A">Bridged cyclic dienes</div></div>
+  <div class="for"><b>For</b> Asymmetric synthesis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Chiral phosphoric acid <strong>catalyzes the Ugi step</strong>, forming axially chiral anilides with an allene; a Himbert [4+2] cycloaddition then <strong>delivers dearomatized bridged dienes</strong> with up to 94 % ee.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The sequence creates <strong>axial-to-central chirality transfer</strong> in a single pot, providing chiral ligands and expanding asymmetric dearomatization of anilines.</p></div></div>
+  <div class="facts"><span>One-pot Ugi/Himbert cascade</span><span>Axial chiral anilides</span><span>Bridged cyclic dienes</span></div>
+  <div class="term"><b>Term to know</b><span><em>Himbert reaction:</em> A [4+2] cycloaddition of allenes with aryl imines forming bridged cyclic products.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Catalysis</div><div class="ti">Asymmetric Dearomatization of Anilines via a One-Pot Chiral Phosphoric Acid-Catalyzed Ugi and Himbert Reaction</div>
+    <div class="au">Corresponding: Shu-Li You · 5 authors · doi.org/10.1021/acscatal.6c08531</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">16 / 27</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Stereochemistry</span><span class="jt big">ACS Catal. <b>Q1</b></span></div>
+  <h2>Sc/pybox‑catalyzed enantioselective De Mayo</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Wisconsin–Madison · USA</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">β‑ketoesters used</div><div style="--c:#2FC19A">Sc/pybox Lewis acid</div><div style="--c:#2FC19A">Two scandium enolates</div></div>
+  <div class="for"><b>For</b> Asymmetric synthesis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A triplet sensitizer and a chiral Sc/pybox Lewis acid <strong>co‑catalyze the [2+2]/retro‑aldol De Mayo sequence</strong> of β‑ketoesters, delivering <strong>enantioenriched acyl‑alkylated products</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Controlling enolate speciation revealed two competing scandium enolate complexes; <strong>understanding this enabled improved enantioselectivity for more acidic β‑ketoesters</strong>.</p></div></div>
+  <div class="facts"><span>β‑ketoesters used</span><span>Sc/pybox Lewis acid</span><span>Two scandium enolates</span></div>
+  <div class="term"><b>Term to know</b><span><em>Scandium enolate speciation:</em> Formation of distinct scandium‑bound enolate species that influence reactivity and selectivity in catalytic cycles.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Catalysis</div><div class="ti">Enantioselective De Mayo Reactions of β-Ketoesters Enabled by Controlled Enolate Speciation</div>
+    <div class="au">Corresponding: Tehshik P. Yoon · 5 authors · doi.org/10.1021/acscatal.6c09460</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">17 / 27</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Photochemistry</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Molecular gridization gives low‑threshold deep‑blue ASE</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanjing University of Posts and Telecommunications · Changzhou Vocational Institute of Engineering <em>+3</em> · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Steric nano‑grid</div><div style="--c:#E69F00">60% deep‑blue efficiency</div><div style="--c:#E69F00">ASE stable after 380 °C</div></div>
+  <div class="for"><b>For</b> Organic photonics researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Steric nano‑grid <strong>prevents intermolecular aggregation</strong> and <strong>maintains conjugation</strong>, delivering deep‑blue amplified spontaneous emission with &gt;60% efficiency and low threshold.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The grid architecture <strong>reduces optical loss</strong> and <strong>enhances thermal stability</strong>, allowing ASE after annealing at 380 °C and improving photostability.</p></div></div>
+  <div class="facts"><span>Steric nano‑grid</span><span>60% deep‑blue efficiency</span><span>ASE stable after 380 °C</span></div>
+  <div class="term"><b>Term to know</b><span><em>nano‑grid:</em> A sterically constrained, grid‑like hydrocarbon architecture that limits aggregation of π‑conjugated units.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Molecular Gridization Enables Low‐Threshold and Persistent Deep‐Blue Organic Amplified Spontaneous Emission</div>
+    <div class="au">Corresponding: Man Xu, Quanyou Feng, Linghai Xie · 16 authors · doi.org/10.1002/smll.77220</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">18 / 27</div></footer></section>
+<section class="art nochips" style="--b:#B9B9B9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#B9B9B9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#B9B9B9"></i>Green organic chemistry</span><span class="free">Free to read</span><span class="jt big">Chemistry A European J <b>Q1</b></span></div>
+  <h2>NIS ring opening yields Z‑alkenyl esters, then lactones</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Regensburg · Germany</span></div>
+  <div class="tiles"><div style="--c:#B9B9B9">Z‑alkenyl esters formed</div><div style="--c:#B9B9B9">up to 96 % yield</div><div style="--c:#B9B9B9">lactones &amp; lactams made</div></div>
+  <div class="for"><b>For</b> Synthetic &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>N‑Iodosuccinimide <strong>opens cyclopropanated dihydrofurans and dihydropyrroles</strong> in DMC/H₂O, delivering <strong>stereodefined linear formyl esters and formamides with a trisubstituted (Z) double bond</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The method provides a <strong>green, high‑yielding route</strong> to valuable lactones and lactams, enabling <strong>conversion of biomass‑derived furans and pyrroles into stereochemically defined building blocks</strong>.</p></div></div>
+  <div class="facts"><span>Z‑alkenyl esters formed</span><span>up to 96 % yield</span><span>lactones &amp; lactams made</span></div>
+  <div class="term"><b>Term to know</b><span><em>trisubstituted (Z) double bond:</em> A carbon‑carbon double bond bearing three substituents and having the higher‑priority groups on the same side (Z configuration).</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Sy</i>Synthetic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemistry – A European Journal</div><div class="ti">Stereocontrolled Access to Six‐Membered Lactones and Lactams by Ring Expansion of Cyclopropanated Furans and Pyrroles</div>
+    <div class="au">Corresponding: Oliver Reiser · 3 authors · doi.org/10.1002/chem.72040</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">19 / 27</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#3D9BE0"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Polymer chemistry</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>3,3′‑difluorinated polythiophene boosts OMIEC performance</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sichuan University · China</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">3,3′‑difluorination ↑ µC*</div><div style="--c:#3D9BE0">Restricts locally vs J‑agg</div><div style="--c:#3D9BE0">Tetrafluorination blocks</div></div>
+  <div class="for"><b>For</b> Polymer and organic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Site‑selective fluorination <strong>redistributes intramolecular interactions</strong> and <strong>creates conformational restriction</strong>, leading to distinct packing and mixed‑conduction behavior.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Different fluorination sites <strong>modulate backbone rigidity</strong> and <strong>ionic‑electronic coupling</strong>, so 3,3′‑difluorination yields higher mobility and transconductance, while tetrafluorination hampers ionic doping.</p></div></div>
+  <div class="facts"><span>3,3′‑difluorination ↑ µC*</span><span>Restricts locally vs J‑agg</span><span>Tetrafluorination blocks</span></div>
+  <div class="term"><b>Term to know</b><span><em>OMIEC:</em> Organic mixed ionic‑electronic conductor, a polymer that transports both ions and electrons.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Site‐Selective Fluorination Modulates Conformational Lock Regimes and Ionic‐Electronic Coupling in Glycolated Polythiophenes</div>
+    <div class="au">Corresponding: Liang‐Wen Feng · 4 authors · doi.org/10.1002/smll.77358</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">20 / 27</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Heterocyclic chemistry</span><span class="free">Free to read</span><span class="jt big">Chemistry A European J <b>Q1</b></span></div>
+  <h2>Direct bromination of TzIn enables red‑shifted absorption</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Centre National de la Recherche Scientifique · Institut des Sciences Chimiques de Rennes <em>+3</em> · France</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Bromination at 1&amp;3</div><div style="--c:#F0E442">Cross‑coupling donors</div><div style="--c:#F0E442">Red‑shifted absorption</div></div>
+  <div class="for"><b>For</b> Heterocyclic and photochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Direct bromination <strong>at positions 1 and 3</strong> of TzIn enables <strong>cross‑coupling with donor groups</strong>, giving substituted derivatives.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The donor substituents <strong>introduce a charge‑transfer transition</strong>, producing <strong>large red‑shifts in UV‑vis absorption</strong> while reductions stay reversible at low potential.</p></div></div>
+  <div class="facts"><span>Bromination at 1&amp;3</span><span>Cross‑coupling donors</span><span>Red‑shifted absorption</span></div>
+  <div class="term"><b>Term to know</b><span><em>Charge‑transfer transition:</em> Electronic excitation where electron density moves from donor to acceptor within a molecule, altering its absorption spectrum.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemistry – A European Journal</div><div class="ti">Direct Functionalization of Tetrazo[1,2‐ b ]indazoles: Strong Impact on the Optical and Redox Properties</div>
+    <div class="au">Corresponding: Paul Fleurat‐Lessard, Julien Roger, Pierre‐Antoine Bouit · 8 authors · doi.org/10.1002/chem.71999</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">21 / 27</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Catalysis &amp; organometallics</span><span class="free">Free to read</span><span class="jt big">Chemistry A European J <b>Q1</b></span></div>
+  <h2>Electrochemical Ni‑catalyzed C–N coupling to indolines</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>The University of Western Australia · Australia</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Electrochemical C–N coupling</div><div style="--c:#CC79A7">Nickel‑catalyzed indoline</div><div style="--c:#CC79A7">Two Ni catalytic cycles</div></div>
+  <div class="for"><b>For</b> Synthetic organic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Electrochemical activation enables nickel‑catalyzed intramolecular C–N coupling, forming indolines. <strong>Two catalytic cycles</strong> involving <strong>Ni(I/II/III) and Ni(0/II)</strong> are suggested by mechanistic study.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Electrochemical conditions avoid external oxidants, and nickel offers a cost‑effective catalyst for C–N bond formation. <strong>Substrate electronics</strong> and <strong>reaction parameters</strong> influence cyclisation efficiency.</p></div></div>
+  <div class="facts"><span>Electrochemical C–N coupling</span><span>Nickel‑catalyzed indoline</span><span>Two Ni catalytic cycles</span></div>
+  <div class="term"><b>Term to know</b><span><em>intramolecular C–N coupling:</em> Formation of a C–N bond within the same molecule, creating a ring structure.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemistry – A European Journal</div><div class="ti">Design and Optimization of Electrochemically Enabled, Nickel‐Catalyzed, Intramolecular C─N Coupling Reactions</div>
+    <div class="au">Corresponding: George A. Koutsantonis, Reto Dorta, Scott G. Stewart · 6 authors · doi.org/10.1002/chem.72034</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">22 / 27</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/2</div>
+  <h2>39 institutions · 11 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>8 papers · 20 inst.</span></span><span class="ic"><b>Beijing Jiaotong University</b><i style="color:#E69F00">04</i></span><span class="ic"><b>Changzhou Vocational Institute of Engineering</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Henan University</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Jianghan University</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Lanzhou University</b><i style="color:#E69F00">02</i></span><span class="ic"><b>Nanjing Tech University</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Nanjing University of Posts and Telecommunications</b><i style="color:#E69F00">15</i></span><span class="ic"><b>Nankai University</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Shandong Normal University</b><i style="color:#E69F00">04</i></span><span class="ic"><b>Shandong University</b><i style="color:#E69F00">04</i></span><span class="ic"><b>Shanghai Jiao Tong University</b><i style="color:#E69F00">02</i></span><span class="ic"><b>Shanghai University</b><i style="color:#F0E442">11</i></span><span class="ic"><b>Shangqiu Normal University</b><i style="color:#F0E442">08</i></span><span class="ic"><b>Sichuan University</b><i style="color:#3D9BE0">17</i></span><span class="ic"><b>State Key Laboratory of Crystal Materials</b><i style="color:#E69F00">04</i></span><span class="ic"><b>Taishan University</b><i style="color:#E69F00">04</i></span><span class="ic"><b>Taizhou University Taizhou</b><i style="color:#F0E442">11</i></span><span class="ic"><b>University of Chinese Academy of Sciences</b><i style="color:#2FC19A">13</i></span><span class="ic"><b>Xinxiang University</b><i style="color:#F0E442">08</i></span><span class="ic"><b>Zhejiang University of Technology</b><i style="color:#E69F00">02</i></span></div><div class="tcb"><span class="tcn">India <span>2 papers · 2 inst.</span></span><span class="ic"><b>Indian Institute of Science Education and Research Kolkata</b><i style="color:#E69F00">05</i><i style="color:#FF7A3D">09</i></span><span class="ic"><b>Indian Institute of Science Education and Research, Bhopal</b><i style="color:#E69F00">05</i></span></div><div class="tcb"><span class="tcn">Japan <span>1 paper · 1 inst.</span></span><span class="ic"><b>The University of Tokyo</b><i style="color:#E69F00">01</i></span></div><div class="tcb"><span class="tcn">Italy <span>1 paper · 2 inst.</span></span><span class="ic"><b>Istituto Nazionale di Fisica Nucleare, Sezione di Cagliari</b><i style="color:#F0E442">06</i></span><span class="ic"><b>University of Cagliari</b><i style="color:#F0E442">06</i></span></div><div class="tcb"><span class="tcn">Singapore <span>1 paper · 1 inst.</span></span><span class="ic"><b>Nanyang Technological University</b><i style="color:#2FC19A">07</i></span></div><div class="tcb"><span class="tcn">Russia <span>1 paper · 2 inst.</span></span><span class="ic"><b>Frumkin Institute of Physical Chemistry and Electrochemistry Russian Academy of Sciences</b><i style="color:#56B4E9">10</i></span><span class="ic"><b>N.D. Zelinsky Institute of Organic Chemistry</b><i style="color:#56B4E9">10</i></span></div><div class="tcb"><span class="tcn">China · Hong Kong SAR China <span>1 paper · 3 inst.</span></span><span class="ic"><b>Hong Kong Polytechnic University</b><i style="color:#E69F00">12</i></span><span class="ic"><b>Nanjing University</b><i style="color:#E69F00">12</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">23 / 27</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/2</div>
+  <h2>39 institutions · 11 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China · Hong Kong SAR China <i>continued</i> <span>1 paper · 3 inst.</span></span><span class="ic"><b>Shaoxing University</b><i style="color:#E69F00">12</i></span></div><div class="tcb"><span class="tcn">USA <span>1 paper · 1 inst.</span></span><span class="ic"><b>University of Wisconsin–Madison</b><i style="color:#2FC19A">14</i></span></div><div class="tcb"><span class="tcn">Germany <span>1 paper · 1 inst.</span></span><span class="ic"><b>University of Regensburg</b><i style="color:#B9B9B9">16</i></span></div><div class="tcb"><span class="tcn">France <span>1 paper · 5 inst.</span></span><span class="ic"><b>Centre National de la Recherche Scientifique</b><i style="color:#F0E442">18</i></span><span class="ic"><b>Institut de Chimie Moléculaire de l'Université de Bourgogne</b><i style="color:#F0E442">18</i></span><span class="ic"><b>Institut des Sciences Chimiques de Rennes</b><i style="color:#F0E442">18</i></span><span class="ic"><b>Université Bourgogne Europe</b><i style="color:#F0E442">18</i></span><span class="ic"><b>Université de Rennes</b><i style="color:#F0E442">18</i></span></div><div class="tcb"><span class="tcn">Australia <span>1 paper · 1 inst.</span></span><span class="ic"><b>The University of Western Australia</b><i style="color:#CC79A7">19</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">24 / 27</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>What method differentiates six similar hydroxy groups in the agarofuran synthesis?</h2><div class="qos"><div class="qo"><span>A</span>Zone‑selective deprotection</div><div class="qo"><span>B</span>Global protection</div><div class="qo"><span>C</span>Selective oxidation</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">25 / 27</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>A · Zone‑selective deprotection</h2><div class="qos"><div class="qo ok"><span>A</span>Zone‑selective deprotection</div><div class="qo no"><span>B</span>Global protection</div><div class="qo no"><span>C</span>Selective oxidation</div></div>
+    <p class="qwhy">Zone‑selective deprotection defines three orthogonal protection zones, allowing selective acylation of specific hydroxy groups. <span class="qref">Paper 01 is on slide 04 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">26 / 27</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 19 papers, with clickable links: <span class="u">chemisters.com/organic-chemistry/2026-12-25</span></div></div>
+  <div class="table"><div class="minitable"><i class="on">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="">Hc</i></div>
+    <div><b>Not quite organic chemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Or · Organic Chemistry</div><div class="num">27 / 27</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function fit(){
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>
