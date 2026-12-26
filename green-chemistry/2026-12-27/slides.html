@@ -1,0 +1,484 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Green Chemistry · 12 new Q1 papers · Sun, 27 Dec 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#f27d91;--a2:#f0b989;--tile:#2e1c12;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='120'><path d='M10 0c40 30 40 30 0 60s-40 30 0 60M50 0c-40 30-40 30 0 60s40 30 0 60' stroke='%23f27d91' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/60px 120px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Gr</div><div class="eyebrow">Chemisters Daily<br>Sun, 27 Dec 2026</div></div>
+    <h1>Pulse‑charge electrosynthesis boosts olefin yield</h1>
+    
+    <div class="stats"><div><b>12</b><span>new papers</span></div><div><b>2</b><span>driven by visible light</span></div><div><b>9</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#2FC19A"><div class="t3n">01</div><div class="t3t">Pulsed decarboxylative olefination of fatty acids</div><div class="t3j"><i class="dot" style="background:#2FC19A"></i>Angew Chem Int Ed</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">02</div><div class="t3t">Electrooxidation of HMF to DFF</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Small</div></div><div class="t3" style="--b:#CC79A7"><div class="t3n">03</div><div class="t3t">PLA toughened 8‑fold by lipoic acid</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>Small</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#56B4E9"></i><span class="ix">04</span><span class="t">PET depolymerization via PW12 ball‑milling</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">05</span><span class="t">PC to jet‑fuel C15 dicycloalkanes</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">06</span><span class="t">PET → formate by Cu2+ photoelectrolysis</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">07</span><span class="t">Nitrobenzene→aniline, 95% conv., 92% yield, 1 h</span><span class="jt">J. Am. Chem. Soc.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">08</span><span class="t">Polystyrene → ethylbenzene via KH/C</span><span class="jt">Angew Chem Int Ed</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">09</span><span class="t">Ponderosa pine lignin via high‑boiling solvents</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">10</span><span class="t">Base‑free HMF oxidation to FDCA</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">11</span><span class="t">IL capture + H2 reduction to syngas</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">12</span><span class="t">DES‑modified films for passive sampling</span><span class="jt">ChemSusChem</span></li></ol><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Safer solvents <b>2</b></span><span><i class="dot" style="background:#56B4E9"></i>Catalysis <b>5</b></span><span><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks <b>2</b></span><span><i class="dot" style="background:#F0E442"></i>Energy efficiency <b>2</b></span><span><i class="dot" style="background:#CC79A7"></i>Design for degradation <b>1</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe"><span class="qchip">Quiz inside</span>Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">01 / 19</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Today's papers show electro‑controlled decarboxylation delivering 74.9% olefin from lauric acid, a Fe‑Ni dual‑site catalyst achieving 90% DFF selectivity, and lipoic‑acid polymerization increasing PLA toughness eightfold, highlighting design‑driven efficiency and degradability.</p>
+  <div class="bar"><div style="flex:2;background:#E69F00"><span>2</span></div><div style="flex:5;background:#56B4E9"><span>5</span></div><div style="flex:2;background:#2FC19A"><span>2</span></div><div style="flex:2;background:#F0E442"><span>2</span></div><div style="flex:1;background:#CC79A7"><span>1</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Safer solvents <b>2</b></span><span><i class="dot" style="background:#56B4E9"></i>Catalysis <b>5</b></span><span><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks <b>2</b></span><span><i class="dot" style="background:#F0E442"></i>Energy efficiency <b>2</b></span><span><i class="dot" style="background:#CC79A7"></i>Design for degradation <b>1</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Pulsed decarboxylative olefination of fatty acids</div><div class="aws">slide 03 →</div></div><div class="awn">No breakthrough, record, mechanism today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">02 / 19</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>74.9% yield of C11 olefin from lauric acid</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Department of Chemistry and Shanghai Key Laboratory of Molecular Catalysis and Innovative Materials Fudan University  Shanghai China · East China University of Science and Technology · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">74.9% yield, 90.1% sel</div><div style="--c:#2FC19A">Works C8‑C18 acids</div><div style="--c:#2FC19A">10 g scale two‑electrode</div></div>
+  <div class="for"><b>For</b> Electroorganic chemists &amp; renewable chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Coupled control of half‑cycle charge balance and <strong>F⁻‑mediated interfacial proton chemistry</strong> gives high yields; <strong>log(Qa/Qc)</strong> is the key descriptor, with high yields near Qa/Qc = 1.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Pulse‑charge delivery and interfacial proton chemistry act as a <strong>design principle for decarboxylative electrosynthesis</strong>, enabling selective olefin formation from renewable acids.</p></div></div>
+  <div class="facts"><span>74.9% yield, 90.1% sel</span><span>Works C8‑C18 acids</span><span>10 g scale two‑electrode</span></div>
+  <div class="term"><b>Term to know</b><span><em>Pulsed decarboxylative olefination:</em> Electrochemical method using alternating charge pulses to remove CO₂ and form olefins.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids</div>
+    <div class="au">Corresponding: Xuejing Yang · 9 authors · doi.org/10.1002/anie.1618145</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">03 / 19</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Fe‑Ni dual‑site catalyst gives 90% DFF selectivity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Guangxi University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">90.0% DFF selectivity</div><div style="--c:#56B4E9">Fe0.10‑NiO catalyst</div><div style="--c:#56B4E9">800 h stable operation</div></div>
+  <div class="for"><b>For</b> Electrochemists &amp; biomass conversion…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Fe‑incorporated NiO <strong>selectively adsorbs</strong> the hydroxymethyl end of HMF, enabling <strong>proton‑coupled electron transfer</strong> while preserving the aldehyde.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>HSAB principle</strong> creates a dual Lewis‑acid interface that <strong>recognizes end‑groups</strong>, directing oxidation to the alcohol and suppressing overoxidation.</p></div></div>
+  <div class="facts"><span>90.0% DFF selectivity</span><span>Fe0.10‑NiO catalyst</span><span>800 h stable operation</span></div>
+  <div class="term"><b>Term to know</b><span><em>Hard–soft acid–base (HSAB) principle:</em> Concept that hard acids prefer hard bases and soft acids prefer soft bases, guiding selective interactions.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ki</i>Chemical Kinetics</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Aldehyde‐Preserving Electrooxidation of 5‐Hydroxymethylfurfural Under Mild Conditions Enabled by End‐Group Recognition at Fe/Ni Dual Lewis‐Acid Interfaces</div>
+    <div class="au">Corresponding: Shibin Yin · 9 authors · doi.org/10.1002/smll.77301</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">04 / 19</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Design for degradation</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>PLA toughened 8‑fold via lipoic acid polymerization</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Kumoh National Institute of Technology · Korea Research Institute of Chemical Technology <em>+1</em> · South Korea</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">8‑fold toughness rise</div><div style="--c:#CC79A7">20‑fold boost with Fe³⁺</div><div style="--c:#CC79A7">Faster biodegradation</div></div>
+  <div class="for"><b>For</b> Polymer chemists &amp; sustainability</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Thermally induced ring‑opening polymerization of α‑lipoic acid <strong>forms extensible PLpOH</strong> within PLA, giving an <strong>8‑fold toughness increase</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Metal‑carboxylate coordination with Fe³⁺ <strong>further boosts toughness 20‑fold</strong> and accelerates <strong>bio‑disintegration</strong>, enabling recyclable, low‑impact plastics.</p></div></div>
+  <div class="facts"><span>8‑fold toughness rise</span><span>20‑fold boost with Fe³⁺</span><span>Faster biodegradation</span></div>
+  <div class="term"><b>Term to know</b><span><em>ring‑opening polymerization:</em> Polymerization where a cyclic monomer opens its ring to form a linear polymer chain.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Toughening and Sustainability Enhancement of Poly(lactic acid) via Melt Blending–Induced In Situ Polymerization of α‐Lipoic Acid</div>
+    <div class="au">Corresponding: Chungryong Choi · 8 authors · doi.org/10.1002/smll.77423</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">05 / 19</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>Mechanochemical PW12 pretreatment gives 99.9% TPA</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Key Laboratory of Automobile Materials, Ministry of Education, Jilin University · Northeast Normal University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">99.9% TPA yield</div><div style="--c:#56B4E9">2.9 h for 50% yield</div><div style="--c:#56B4E9">PW12 reusable 5 cycles</div></div>
+  <div class="for"><b>For</b> Researchers in polymer recycling</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Brønsted acidity of PW12 <strong>activates PET ester groups</strong> during ball‑milling, anchoring polyoxoanions and <strong>destabilizing crystalline domains</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The pretreated PET hydrolyzes rapidly in 0.1 M NaOH at 23 °C, giving <strong>99.9 % terephthalic acid</strong>; PW12 can be recovered and reused with little loss.</p></div></div>
+  <div class="facts"><span>99.9% TPA yield</span><span>2.9 h for 50% yield</span><span>PW12 reusable 5 cycles</span></div>
+  <div class="term"><b>Term to know</b><span><em>Polyoxometalate:</em> Polyoxometalate: a metal‑oxygen cluster that can act as a strong solid Brønsted acid.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cc</i>Sustainable Materials &amp; Circular Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Polyoxometalates‐Assisted Mechanochemical Treatment on Polyester Wastes for Monomer Recovery Under Ambient Conditions</div>
+    <div class="au">Corresponding: Qing Jiang · 11 authors · doi.org/10.1002/cssc.71343</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">06 / 19</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>PC waste → C15 dicycloalkanes, 89.5% yield</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>School of Materials Science and Engineering &amp;amp; National Institute for Advanced Materials Nankai University  Tianjin P. R. China · Research Institute of Petroleum Processing SINOPEC  Beijing P. R. China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">89.5% yield</div><div style="--c:#56B4E9">C15 dicycloalkanes</div><div style="--c:#56B4E9">mild 180 °C, 3 MPa H2</div></div>
+  <div class="for"><b>For</b> Catalysis researchers and plastic upcyclers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Bimetallic PdMn/ZSM‑5 <strong>cleaves C–O bonds</strong> of polycarbonate and <strong>hydrogenates aromatics</strong> to give C15 dicycloalkanes in one pot.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Upcycling plastic to jet‑fuel range fuels reduces waste and provides renewable hydrocarbons; the <strong>EFAL sites enable selective depolymerisation</strong> and <strong>Pd‑Mn synergy drives full hydrogenation</strong>.</p></div></div>
+  <div class="facts"><span>89.5% yield</span><span>C15 dicycloalkanes</span><span>mild 180 °C, 3 MPa H2</span></div>
+  <div class="term"><b>Term to know</b><span><em>EFAL:</em> extra‑framework aluminum species in zeolites that act as Lewis acid sites for bond cleavage.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Id</i>Industrial Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Bifunctional PdMn/ZSM‐5 Catalyst for Hydrodeoxygenation of Polycarbonate Waste Into Jet‐Fuel‐Range C 15 Dicycloalkanes</div>
+    <div class="au">Corresponding: Weili Dai · 5 authors · doi.org/10.1002/cssc.71334</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">07 / 19</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Renewable feedstocks</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>PET plastics upcycled to formate with 89% FE</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Key Laboratory of Energy Thermal Conversion and Control of Ministry of Education School of Energy and Environment Southeast University  Nanjing China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">89% FE for formate</div><div style="--c:#2FC19A">96% selectivity</div><div style="--c:#2FC19A">124 mmol·m⁻²·h⁻¹ rate</div></div>
+  <div class="for"><b>For</b> Plastic recycling photoelectrochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Cu2+ redox mediator <strong>lowers oxidation overpotential</strong> of ethylene glycol and <strong>drives selective conversion to formate</strong> on an Au/α‑Fe2O3 photoanode.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Upcycling PET into value‑added formate <strong>converts plastic waste</strong> into a useful chemical.</p></div></div>
+  <div class="facts"><span>89% FE for formate</span><span>96% selectivity</span><span>124 mmol·m⁻²·h⁻¹ rate</span></div>
+  <div class="term"><b>Term to know</b><span><em>photoelectrocatalysis:</em> use of light-absorbing electrodes to drive catalytic redox reactions under applied bias.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Selective Upcycling of PET Plastics to Formate via Cu 2+ ‐Mediated Photoelectrocatalysis</div>
+    <div class="au">Corresponding: Huiyan Zhang · 10 authors · doi.org/10.1002/cssc.71356</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">08 / 19</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>g‑NCDs reduce nitrobenzene to aniline 95% conv. in 1 h</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Indian Institute of Technology Bombay · India</span></div>
+  <div class="tiles"><div style="--c:#F0E442">95% nitrobenzene conv.</div><div style="--c:#F0E442">92% aniline yield</div><div style="--c:#F0E442">broad functional tolerance</div></div>
+  <div class="for"><b>For</b> Photocatalysis researchers &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>g‑NCDs <strong>photoinduced electron transfer</strong> to nitrobenzene, generating radical intermediates, and <strong>proton environment controls selectivity</strong>, giving high aniline yield.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Separating electron‑transfer kinetics from proton‑dependent steps allows tuning of rate and chemoselectivity, enabling rapid, selective reduction under solar light.</p></div></div>
+  <div class="facts"><span>95% nitrobenzene conv.</span><span>92% aniline yield</span><span>broad functional tolerance</span></div>
+  <div class="term"><b>Term to know</b><span><em>photoinduced electron transfer:</em> transfer of an electron from an excited photocatalyst to a substrate upon light absorption.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Functional Decoupling of Kinetic and Selectivity Responses in Metal-Free Photocatalytic Nitroarene Reduction</div>
+    <div class="au">Corresponding: Arnab Dutta · 7 authors · doi.org/10.1021/jacs.6c17087</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">09 / 19</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Energy efficiency</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>Polystyrene → ethylbenzene at 160‑250 °C, 2 bar H₂</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>ETH Zurich · Sorbonne Université · Switzerland · France</span></div>
+  <div class="tiles"><div style="--c:#F0E442">PS → ethylbenzene</div><div style="--c:#F0E442">2 bar H₂, 160‑250 °C</div><div style="--c:#F0E442">KH/C reusable</div></div>
+  <div class="for"><b>For</b> Polymer recyclers &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Reusable carbon‑supported potassium hydride <strong>depolymerizes PS</strong> to ethylbenzene, with minor toluene and cumene, under <strong>2 bar H₂</strong> and 160‑250 °C; hetero‑aromatic styrenics give alkyl‑pyridines.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Provides a <strong>mild, low‑pressure hydrogenative recycling</strong> route for waste PS, yielding a valuable platform chemical; the <strong>one‑pot KH/MgO generation</strong> works in air, broadening practical use.</p></div></div>
+  <div class="facts"><span>PS → ethylbenzene</span><span>2 bar H₂, 160‑250 °C</span><span>KH/C reusable</span></div>
+  <div class="term"><b>Term to know</b><span><em>β‑scission:</em> Radical cleavage of a carbon–carbon bond β to a radical center, producing a smaller radical and a neutral fragment.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Hydrogenative Depolymerization of Styrenic Polymers Using Supported Potassium Hydride</div>
+    <div class="au">Corresponding: Alexey Fedorov · 3 authors · doi.org/10.1002/anie.4616235</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">10 / 19</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Organosolv pulping of pine lignin in BDO and GVL</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Forest Products Laboratory · University of Wisconsin–Madison <em>+2</em> · USA</span></div>
+  <div class="tiles"><div style="--c:#E69F00">AC preserves native lignin</div><div style="--c:#E69F00">AU retains β‑O‑4</div><div style="--c:#E69F00">BDO lignin high OH</div></div>
+  <div class="for"><b>For</b> Lignin chemists &amp; material scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Low‑severity acidolysis <strong>preserves native lignin structure</strong>; high‑severity autocatalysis <strong>retains more β‑O‑4 linkages than kraft</strong>; BDO lignin shows <strong>higher hydroxyl content and lower Tg</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Preserved structure <strong>enables depolymerization strategies</strong>; BDO lignin <strong>suitable for extrusion and copolymerization</strong>, while GVL lignin <strong>offers hydrophobic packaging potential</strong>.</p></div></div>
+  <div class="facts"><span>AC preserves native lignin</span><span>AU retains β‑O‑4</span><span>BDO lignin high OH</span></div>
+  <div class="term"><b>Term to know</b><span><em>β‑O‑4 linkage:</em> A common ether bond connecting phenylpropane units in lignin, crucial for its depolymerization.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cc</i>Sustainable Materials &amp; Circular Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp;amp; Engineering</div><div class="ti">Toward Efficient Valorization of Ponderosa Pine Lignin through Structural Preservation in High-Boiling-Point Solvent Systems</div>
+    <div class="au">Corresponding: Biljana M. Bujanovic · 12 authors · doi.org/10.1021/acssuschemeng.6c09932</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">11 / 19</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>RuMnOx catalyst gives 84% FDCA in 6 h, 97% in 24 h</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Department of Chemistry Western University  London Canada · Department of Chemical Engineering Western University  London Canada <em>+2</em> · Hong Kong SAR China · Canada</span></div>
+  <div class="scheme vis" data-check="{&quot;keeps&quot;:&quot;c1ccoc1&quot;,&quot;hl&quot;:&quot;C(=O)O&quot;,&quot;color&quot;:&quot;#56B4E9&quot;}"><div class="row"><div class="mol" data-m="{&quot;smi&quot;:&quot;O=CC(O)C=CO&quot;}"></div>
+      <div class="arrow"><div class="cond">oxidation</div><svg viewBox="0 0 160 24" width="150" height="24"><line x1="2" y1="12" x2="146" y2="12" stroke="#1b2440" stroke-width="3"/><path d="M146 4 L158 12 L146 20Z" fill="#1b2440"/></svg></div>
+      <div class="prod"><div class="mol" data-m="{&quot;smi&quot;:&quot;O=C(O)c1ccoc1C(=O)O&quot;}"></div></div></div><div class="change"><i style="background:#56B4E9"></i>oxidation of aldehyde and alcohol to di‑carboxylic acid</div></div><template class="fb"><div class="tiles"><div style="--c:#56B4E9">84% FDCA in 6 h</div><div style="--c:#56B4E9">97% FDCA in 24 h</div><div style="--c:#56B4E9">No base required</div></div></template>
+  <div class="for"><b>For</b> Catalysis researchers &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>RuMnOx <strong>oxidizes HMF to FDCA without base</strong> and <strong>reaches 84% yield in 6 h</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Avoids alkaline additives</strong> and <strong>simplifies FDCA purification</strong>, improving sustainability.</p></div></div>
+  <div class="facts"><span>84% FDCA in 6 h</span><span>97% FDCA in 24 h</span><span>No base required</span></div>
+  <div class="term"><b>Term to know</b><span><em>MOF-derived catalyst:</em> A catalyst prepared from a metal‑organic framework after thermal transformation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Efficient Base‐Free Oxidation of HMF to FDCA Using MOF‐Derived Ruthenium‐Anchored MnO x Catalysts</div>
+    <div class="au">Corresponding: Chunbao Xu · 7 authors · doi.org/10.1002/cssc.71327</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">12 / 19</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Catalysis</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>CO2 capture and H2 reduction to syngas in ionic liquid</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>The University of Texas at Austin · Washington State University <em>+2</em> · USA</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">CO2 captured in IL</div><div style="--c:#56B4E9">In‑situ H2 reduction</div><div style="--c:#56B4E9">CuCoOx/C catalyst</div></div>
+  <div class="for"><b>For</b> Researchers in CO2 utilization</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>CO2 is <strong>absorbed in ionic liquids</strong> and <strong>reduced in situ with H2</strong> over a CuCoOx/C catalyst, enabling integrated capture and conversion to syngas.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The IL‑based ICCC route operates at lower temperature, saving energy, and uses flue‑gas CO2 as feedstock, giving a favorable levelized syngas cost.</p></div></div>
+  <div class="facts"><span>CO2 captured in IL</span><span>In‑situ H2 reduction</span><span>CuCoOx/C catalyst</span></div>
+  <div class="term"><b>Term to know</b><span><em>ICCC:</em> Integrated carbon capture and conversion, where CO2 is captured and directly transformed to products in one process.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Ionic Liquids and Catalysts for Integrated CO 2 Capture and Hydrogenation to Sustainable Syngas</div>
+    <div class="au">Corresponding: Michael Baldea · 11 authors · doi.org/10.1002/cssc.71245</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">13 / 19</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Safer solvents</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>Polymeric films with DES enable passive sampling</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Universitat de Girona · Spain</span></div>
+  <div class="tiles"><div style="--c:#E69F00">30 % DES in film</div><div style="--c:#E69F00">Chlorpyrifos extraction</div><div style="--c:#E69F00">0.33–0.72 L day⁻¹ rates</div></div>
+  <div class="for"><b>For</b> Environmental analysts &amp; sampler developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Polymeric films <strong>incorporate 30 % deep eutectic solvents</strong> and <strong>extract chlorpyrifos</strong> from water, then function as a passive sampler with rates 0.72–0.33 L day⁻¹.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The DES phase provides a sorbent matrix that <strong>captures organic micropollutants</strong> and <strong>allows calibration with performance reference compounds</strong>, enabling week‑long deployments and assessment of stability.</p></div></div>
+  <div class="facts"><span>30 % DES in film</span><span>Chlorpyrifos extraction</span><span>0.33–0.72 L day⁻¹ rates</span></div>
+  <div class="term"><b>Term to know</b><span><em>Deep eutectic solvent:</em> A liquid mixture of hydrogen‑bond donor and acceptor that melts below the components’ individual melting points.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span><span class="ap"><i>An</i>Analytical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Deep Eutectic Solvents in Thin Films: A Sorbent Phase for the Passive Sampling of Organic Micropollutants. A Proof of Concept</div>
+    <div class="au">Corresponding: Enriqueta Anticó · 4 authors · doi.org/10.1002/cssc.71322</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">14 / 19</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/2</div>
+  <h2>28 institutions · 9 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>3 papers · 6 inst.</span></span><span class="ic"><b>Department of Chemistry and Shanghai Key Laboratory of Molecular Catalysis and Innovative Materials Fudan University  Shanghai China</b><i style="color:#2FC19A">01</i></span><span class="ic"><b>East China University of Science and Technology</b><i style="color:#2FC19A">01</i></span><span class="ic"><b>Guangxi University</b><i style="color:#56B4E9">02</i></span><span class="ic"><b>Jilin University</b><i style="color:#56B4E9">04</i></span><span class="ic"><b>Key Laboratory of Automobile Materials, Ministry of Education, Jilin University</b><i style="color:#56B4E9">04</i></span><span class="ic"><b>Northeast Normal University</b><i style="color:#56B4E9">04</i></span></div><div class="tcb"><span class="tcn">USA <span>2 papers · 8 inst.</span></span><span class="ic"><b>Department of Chemical Engineering Northeastern University  Boston Massachusetts USA</b><i style="color:#56B4E9">11</i></span><span class="ic"><b>Forest Products Laboratory</b><i style="color:#E69F00">09</i></span><span class="ic"><b>Howard University</b><i style="color:#E69F00">09</i></span><span class="ic"><b>Pacific Northwest National Laboratory</b><i style="color:#56B4E9">11</i></span><span class="ic"><b>SUNY College of Environmental Science and Forestry</b><i style="color:#E69F00">09</i></span><span class="ic"><b>The University of Texas at Austin</b><i style="color:#56B4E9">11</i></span><span class="ic"><b>University of Wisconsin–Madison</b><i style="color:#E69F00">09</i></span><span class="ic"><b>Washington State University</b><i style="color:#56B4E9">11</i></span></div><div class="tcb"><span class="tcn">South Korea <span>1 paper · 3 inst.</span></span><span class="ic"><b>Korea Research Institute of Chemical Technology</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Kumoh National Institute of Technology</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Kyungpook National University</b><i style="color:#CC79A7">03</i></span></div><div class="tcb"><span class="tcn">India <span>1 paper · 1 inst.</span></span><span class="ic"><b>Indian Institute of Technology Bombay</b><i style="color:#F0E442">07</i></span></div><div class="tcb"><span class="tcn">Switzerland · France <span>1 paper · 2 inst.</span></span><span class="ic"><b>ETH Zurich</b><i style="color:#F0E442">08</i></span><span class="ic"><b>Sorbonne Université</b><i style="color:#F0E442">08</i></span></div><div class="tcb"><span class="tcn">Hong Kong SAR China · Canada <span>1 paper · 4 inst.</span></span><span class="ic"><b>Department of Chemical Engineering Western University  London Canada</b><i style="color:#56B4E9">10</i></span><span class="ic"><b>Department of Chemistry Western University  London Canada</b><i style="color:#56B4E9">10</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">15 / 19</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/2</div>
+  <h2>28 institutions · 9 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Hong Kong SAR China · Canada <i>continued</i> <span>1 paper · 4 inst.</span></span><span class="ic"><b>Hong Kong Polytechnic University</b><i style="color:#56B4E9">10</i></span><span class="ic"><b>University of Saskatchewan</b><i style="color:#56B4E9">10</i></span></div><div class="tcb"><span class="tcn">Spain <span>1 paper · 1 inst.</span></span><span class="ic"><b>Universitat de Girona</b><i style="color:#E69F00">12</i></span></div><div class="tcb"><span class="tcn">Country not stated <span>2 papers · 3 inst.</span></span><span class="ic"><b>Key Laboratory of Energy Thermal Conversion and Control of Ministry of Education School of Energy and Environment Southeast University  Nanjing China</b><i style="color:#2FC19A">06</i></span><span class="ic"><b>Research Institute of Petroleum Processing SINOPEC  Beijing P. R. China</b><i style="color:#56B4E9">05</i></span><span class="ic"><b>School of Materials Science and Engineering &amp;amp; National Institute for Advanced Materials Nankai University  Tianjin P. R. China</b><i style="color:#56B4E9">05</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">16 / 19</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>Which descriptor predicts high olefin yield in the electrosynthesis study?</h2><div class="qos"><div class="qo"><span>A</span>log(Qa/Qc)</div><div class="qo"><span>B</span>pH</div><div class="qo"><span>C</span>temperature</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">17 / 19</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>A · log(Qa/Qc)</h2><div class="qos"><div class="qo ok"><span>A</span>log(Qa/Qc)</div><div class="qo no"><span>B</span>pH</div><div class="qo no"><span>C</span>temperature</div></div>
+    <p class="qwhy">The study identifies log(Qa/Qc) as the key descriptor, with high yields near Qa/Qc = 1. <span class="qref">Paper 01 is on slide 03 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">18 / 19</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 12 papers, with clickable links: <span class="u">chemisters.com/green-chemistry/2026-12-27</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="on">Gr</i></div>
+    <div><b>Not quite green chemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Gr · Green Chemistry</div><div class="num">19 / 19</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function fit(){
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>

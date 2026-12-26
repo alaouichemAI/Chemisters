@@ -1,0 +1,612 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Energy Chemistry · 20 new Q1 papers · Sun, 27 Dec 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#89f27d;--a2:#89f0c0;--tile:#1b2513;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='50'><path d='M0 35l17-20 17 20 17-20 17 20 17-20 15 20' stroke='%2389f27d' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/100px 50px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Eg</div><div class="eyebrow">Chemisters Daily<br>Sun, 27 Dec 2026</div></div>
+    <h1>Fe sq‑py sites lower OER barrier in Ni oxyhydroxide</h1>
+    
+    <div class="stats"><div><b>20</b><span>new papers</span></div><div><b>3</b><span>with no transition metal</span></div><div><b>5</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#56B4E9"><div class="t3n">01</div><div class="t3t">Fe sq‑py sites stabilize LOM OER</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>J. Am. Chem. Soc.</div></div><div class="t3" style="--b:#2FC19A"><div class="t3n">02</div><div class="t3t">PtCo/MoC catalyst with ultrastable MOR</div><div class="t3j"><i class="dot" style="background:#2FC19A"></i>J. Am. Chem. Soc.</div></div><div class="t3" style="--b:#CC79A7"><div class="t3n">03</div><div class="t3t">Near‑unity CO₂→CO electrocatalysis</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>J. Am. Chem. Soc.</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#F0E442"></i><span class="ix">04</span><span class="t">Ti3C2Tx‑NH2 boosts CsPbI2Br solar cells</span><span class="jt">Small</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">05</span><span class="t">Dual‑additive processing for solar cells</span><span class="jt">Small</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">06</span><span class="t">Bipolar porphyrin cathode for durable batteries</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">07</span><span class="t">DAT additive boosts CO2 reduction</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">08</span><span class="t">O2‑LCO more thermally stable than O3‑LCO</span><span class="jt">J. Am. Chem. Soc.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">09</span><span class="t">Quinone mediator boosts Li‑CO2 battery capacity</span><span class="jt">Small</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">10</span><span class="t">Operando strain tracking in H2V3O8 cathodes</span><span class="jt">Small</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">11</span><span class="t">Silane network boosts Li+ transport</span><span class="jt">Small</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">12</span><span class="t">Se‑MoCo LDH dendritic electrode</span><span class="jt">Small</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">13</span><span class="t">IL capture + H2 reduction to syngas</span><span class="jt">ChemSusChem</span></li></ol><div class="more">+ 7 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Batteries <b>7</b></span><span><i class="dot" style="background:#56B4E9"></i>Hydrogen <b>2</b></span><span><i class="dot" style="background:#2FC19A"></i>Fuel cells <b>2</b></span><span><i class="dot" style="background:#F0E442"></i>Solar materials <b>2</b></span><span><i class="dot" style="background:#CC79A7"></i>Carbon capture &amp; use <b>4</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>3</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe"><span class="qchip">Quiz inside</span>Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">01 / 28</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#56B4E9"></i><span class="ix">14</span><span class="t">Magnetic field boosts OER via lattice O</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">15</span><span class="t">Cu2O@SiO2 steers CO2 to methane</span><span class="jt">ChemSusChem</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">16</span><span class="t">Fe/C anode: 577 mAh g⁻¹, 82% after 500 cycles</span><span class="jt">ACS Appl. Mater. Interfaces</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">17</span><span class="t">Confinement engineering boosts energy materials</span><span class="jt">Advanced Materials</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">18</span><span class="t">Sulfur‑TiO2 supercapacitor study</span><span class="jt">Journal of Power Sources</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">19</span><span class="t">Rolled graphene/ZnAl LDH/V2O5 electrode</span><span class="jt">Journal of Power Sources</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">20</span><span class="t">Ni migration in SOFC electrodes</span><span class="jt">Journal of Power Sources</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">02 / 28</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Today's papers highlight how precise atomic engineering—Fe square‑pyramidal sites in Ni oxyhydroxide, MoC‑mediated PtCo intermetallics, and π‑extended Co‑porphyrins—enhances electrocatalysis for water splitting, methanol oxidation, and CO₂ reduction, delivering record activities and selectivities.</p>
+  <div class="bar"><div style="flex:7;background:#E69F00"><span>7</span></div><div style="flex:2;background:#56B4E9"><span>2</span></div><div style="flex:2;background:#2FC19A"><span>2</span></div><div style="flex:2;background:#F0E442"><span>2</span></div><div style="flex:4;background:#CC79A7"><span>4</span></div><div style="flex:3;background:#8b97b5"><span>3</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Batteries <b>7</b></span><span><i class="dot" style="background:#56B4E9"></i>Hydrogen <b>2</b></span><span><i class="dot" style="background:#2FC19A"></i>Fuel cells <b>2</b></span><span><i class="dot" style="background:#F0E442"></i>Solar materials <b>2</b></span><span><i class="dot" style="background:#CC79A7"></i>Carbon capture &amp; use <b>4</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>3</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Fe sq‑py sites stabilize LOM OER</div><div class="aws">slide 04 →</div></div><div class="aw" style="--c:#d9a8ff"><div class="awl">Mechanism</div><div class="awt">O2‑LCO more thermally stable than O3‑LCO</div><div class="aws">slide 11 →</div></div><div class="awn">No breakthrough, record today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">03 / 28</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Hydrogen</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Fe sq‑py sites in Ni oxyhydroxide enable stable LOM OER</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chinese Academy of Sciences · Harbin Institute of Technology · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">sq‑py Fe in Ni matrix</div><div style="--c:#56B4E9">nonbonding O states</div><div style="--c:#56B4E9">stable 1 A cm⁻² at 1.8 V</div></div>
+  <div class="for"><b>For</b> Electrocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Incorporating square‑pyramidal Fe into octahedral Ni oxyhydroxide <strong>reduces d‑orbital degeneracy</strong> and <strong>creates nonbonding oxygen states</strong> that allow electron withdrawal while keeping M–O bond order.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Stabilizing the dz2 orbital <strong>weakens metal–O overlap</strong>, localizing O lone‑pairs as ONB states, which <strong>lower the O–O coupling barrier</strong> and preserve catalyst structure during water electrolysis.</p></div></div>
+  <div class="facts"><span>sq‑py Fe in Ni matrix</span><span>nonbonding O states</span><span>stable 1 A cm⁻² at 1.8 V</span></div>
+  <div class="term"><b>Term to know</b><span><em>nonbonding oxygen (ONB) states:</em> Oxygen lone‑pair orbitals that do not form σ bonds with metal, appearing near the Fermi level.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Coordination-engineered Non-bonding States for Stable Lattice Oxygen Oxidation in Water Electrolysis</div>
+    <div class="au">Corresponding: Zhongwei Chen · 8 authors · doi.org/10.1021/jacs.6c19176</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">04 / 28</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Fuel cells</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>PtCo/MoC intermetallics give 15.42 A mgPt‑1 MOR activity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Xi'an Jiaotong University · Xi'an University of Science and Technology · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">15.42 A mgPt⁻¹ MOR</div><div style="--c:#2FC19A">200 h negligible degradation</div><div style="--c:#2FC19A">MoC electron reservoir</div></div>
+  <div class="for"><b>For</b> Fuel‑cell catalyst developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Embedding a MoC heterocore creates internal phase interfaces that act as electron reservoirs, <strong>modifying the surface electronic structure</strong> of i‑PtCo and <strong>suppressing Co leaching</strong> during MOR.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The internal interface provides electron transfer that reconfigures intermediate adsorption, switching the pathway to a <strong>CO‑poisoning‑free direct dehydrogenation</strong>, thus delivering high activity and unprecedented durability.</p></div></div>
+  <div class="facts"><span>15.42 A mgPt⁻¹ MOR</span><span>200 h negligible degradation</span><span>MoC electron reservoir</span></div>
+  <div class="term"><b>Term to know</b><span><em>intermetallic:</em> An ordered alloy of two metals with a defined crystal structure and distinct electronic properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Heterocore-Modulated PtCo Intermetallics with Enhanced Interfacial Electron Transfer for Efficient and Ultrastable Methanol Electrooxidation</div>
+    <div class="au">Corresponding: Mingshang Jin · 8 authors · doi.org/10.1021/jacs.6c19084</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">05 / 28</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Carbon capture &amp; use</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Near‑unity CO₂→CO conversion π‑extended Co‑porphyrin</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>East China Normal University · Jingdezhen Ceramic University <em>+2</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">≈100% CO FE</div><div style="--c:#CC79A7">&gt;50 h stability</div><div style="--c:#CC79A7">π‑extended Co‑porphyrin</div></div>
+  <div class="for"><b>For</b> Electrochemists &amp; bioelectrochemistry</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Thiophene‑unit electropolymerization creates a π‑extended Co‑porphyrin interface that <strong>stabilizes key intermediates</strong> and <strong>lowers the CO₂ adsorption barrier</strong>, delivering near‑100% CO Faradaic efficiency over &gt;50 h.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The platform enables on‑demand CO generation with programmable voltage and duration, providing spatiotemporal immunomodulation for inflammatory disease treatment, validated in vitro and in vivo.</p></div></div>
+  <div class="facts"><span>≈100% CO FE</span><span>&gt;50 h stability</span><span>π‑extended Co‑porphyrin</span></div>
+  <div class="term"><b>Term to know</b><span><em>Faradaic efficiency:</em> Faradaic efficiency: fraction of electrons that produce the desired product in an electrochemical reaction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Near-Unity CO 2 -to-CO Electrocatalysis through Enhanced π-Electron Delocalization for Precision Immunomodulation of Inflammation</div>
+    <div class="au">Corresponding: Yi Shi · 12 authors · doi.org/10.1021/jacs.6c23255</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">06 / 28</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Solar materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Ti3C2Tx‑NH2 enables 16.46% CsPbI2Br solar cells</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Lanzhou University · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Voc ↑ to 1.356 V</div><div style="--c:#F0E442">PCE ↑ to 16.46 %</div><div style="--c:#F0E442">Defect passivation</div></div>
+  <div class="for"><b>For</b> Perovskite solar cell researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Amine‑functionalized Ti3C2Tx <strong>coordinates with Pb2+ and halide defects</strong> and <strong>modulates the work function for better energy‑level alignment</strong>, improving bulk and interface quality.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Defect passivation <strong>reduces nonradiative recombination</strong> while the adjusted work function <strong>enhances interfacial energy alignment</strong>, together raising Voc and overall efficiency.</p></div></div>
+  <div class="facts"><span>Voc ↑ to 1.356 V</span><span>PCE ↑ to 16.46 %</span><span>Defect passivation</span></div>
+  <div class="term"><b>Term to know</b><span><em>Work function:</em> The energy needed to remove an electron from a solid to vacuum; it influences charge transfer at interfaces.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">16.46% Carbon‐Based Hole‐Transport‐Layer‐Free CsPbI 2 Br Solar Cells Enabled by Amine‐Functionalized Ti 3 C 2 T x MXene</div>
+    <div class="au">Corresponding: Junshuai Li · 12 authors · doi.org/10.1002/smll.77282</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">07 / 28</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Solar materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Dual additives raise PM6:L8‑BO PCE to 19.1%</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Central South University · National University of Defense Technology · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">PCE up to 19.1%</div><div style="--c:#F0E442">Compact intermolecular…</div><div style="--c:#F0E442">Reduced recombination</div></div>
+  <div class="for"><b>For</b> Organic photovoltaic researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The <strong>cooperative nucleation effect</strong> of solid TCN and liquid DIO <strong>synchronizes donor/acceptor crystallization</strong>, producing compact, well‑ordered stacking.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Synchronous crystallization builds a fibrous interpenetrating network that <strong>suppresses bimolecular and trap‑assisted recombination</strong>, improving exciton dissociation and charge collection.</p></div></div>
+  <div class="facts"><span>PCE up to 19.1%</span><span>Compact intermolecular…</span><span>Reduced recombination</span></div>
+  <div class="term"><b>Term to know</b><span><em>dual additive strategy:</em> Using two additives of different physical states to jointly control morphology and crystallization in organic solar‑cell blends.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Dual‐Additive Processing Enables Concurrent Donor/Acceptor Crystallization for Efficient Organic Solar Cells</div>
+    <div class="au">Corresponding: Hai Xu · 8 authors · doi.org/10.1002/smll.77263</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">08 / 28</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Batteries</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>Porphyrin cathode gives 121 mAh g⁻¹ over 1000 cycles</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Xiangtan University · Hunan University of Science and Technology · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">121 mAh g⁻¹ 1000 cycles</div><div style="--c:#E69F00">15 000‑cycle durability</div><div style="--c:#E69F00">120 Wh kg⁻¹ symmetric</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; materials chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Ethynyl groups <strong>polymerize in situ</strong> during cycling, and bithiophene units <strong>add redox sites</strong> for stable capacity.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Dual N and S sites <strong>coordinate Li⁺/Na⁺</strong> enabling reversible ion storage, giving long‑term cycling stability.</p></div></div>
+  <div class="facts"><span>121 mAh g⁻¹ 1000 cycles</span><span>15 000‑cycle durability</span><span>120 Wh kg⁻¹ symmetric</span></div>
+  <div class="term"><b>Term to know</b><span><em>bipolar redox activity:</em> simultaneous oxidation and reduction processes occurring at different sites of the same molecule.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">A Bipolar Porphyrin Cathode Enabled by Ethynyl and Bithiophene Functionalization for Durable Alkali‐Ion Batteries</div>
+    <div class="au">Corresponding: Ping Gao · 8 authors · doi.org/10.1002/cssc.71347</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">09 / 28</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Carbon capture &amp; use</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>DAT additive raises C2+ selectivity to 36% on Cu foam</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Bayreuth · Freie Universität Berlin <em>+1</em> · Germany</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">C2+ FE 36% at –1.05 V</div><div style="--c:#CC79A7">DAT changes foam shape</div><div style="--c:#CC79A7">DAT lowers CO overpotential</div></div>
+  <div class="for"><b>For</b> Electrochemists &amp; nanocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Adding 3,5‑diamino‑1,2,4‑triazole (DAT) to the Cu electrodeposition bath <strong>changes foam morphology</strong> and <strong>increases C2+ Faradaic efficiency to 36 % at –1.05 V</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>DAT incorporation <strong>lowers the overpotential for *CO formation</strong> and <strong>promotes local alkalization</strong>, leading to more *CO adsorption and enhanced C‑C coupling for C2+ products.</p></div></div>
+  <div class="facts"><span>C2+ FE 36% at –1.05 V</span><span>DAT changes foam shape</span><span>DAT lowers CO overpotential</span></div>
+  <div class="term"><b>Term to know</b><span><em>dynamic hydrogen bubble templating:</em> Using evolving H₂ bubbles as temporary molds to shape metal deposition into porous foam structures.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Additive‐Based Enhancement of Carbon Dioxide Reduction Into C 2+ Products at Cu Foam Electrodes Synthesized via Dynamic Hydrogen Bubble Templating</div>
+    <div class="au">Corresponding: Christina Roth · 10 authors · doi.org/10.1002/cssc.71307</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">10 / 28</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="awb" style="--c:#d9a8ff">Mechanism of the day</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Batteries</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>O2‑LCO shows higher thermal stability than O3‑LCO</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Xi'an Jiaotong University · Sichuan University <em>+4</em> · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">O2‑LCO O‑release at 260 °C</div><div style="--c:#E69F00">Delayed spinel ordering</div><div style="--c:#E69F00">Higher pouch trigger T</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; materials chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Highly delithiated O2‑LCO <strong>releases oxygen at a higher onset temperature (260 °C)</strong> and forms a <strong>persistent disordered intermediate that delays long‑range spinel ordering</strong> during heating.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>oxygen stacking sequence</strong> governs thermal reconstruction, giving O2‑LCO a <strong>higher thermal‑runaway trigger temperature (173.2 °C)</strong> and better capacity retention after storage.</p></div></div>
+  <div class="facts"><span>O2‑LCO O‑release at 260 °C</span><span>Delayed spinel ordering</span><span>Higher pouch trigger T</span></div>
+  <div class="term"><b>Term to know</b><span><em>Delithiation:</em> Removal of lithium ions from a layered electrode material during charging.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes</div>
+    <div class="au">Corresponding: Xiaoping Ouyang · 16 authors · doi.org/10.1021/jacs.6c20046</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">11 / 28</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Batteries</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Quinone mediator raises Li‑CO2 capacity to 5641 mAh g⁻¹</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>The University of Texas at Dallas · Argonne National Laboratory <em>+1</em> · USA</span></div>
+  <div class="tiles"><div style="--c:#E69F00">DCBQ mediator</div><div style="--c:#E69F00">Capacity 5641 mAh g⁻¹</div><div style="--c:#E69F00">40 cycles</div></div>
+  <div class="for"><b>For</b> Battery scientists and electrochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The quinone redox mediator <strong>reduces polarization</strong> and <strong>increases discharge capacity to 5641 mAh g⁻¹</strong> in Li‑CO2 cells.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Dispersed Li₂CO₃ deposition <strong>enhances reaction accessibility</strong>, leading to higher capacity and longer cycling.</p></div></div>
+  <div class="facts"><span>DCBQ mediator</span><span>Capacity 5641 mAh g⁻¹</span><span>40 cycles</span></div>
+  <div class="term"><b>Term to know</b><span><em>Quinone redox mediator:</em> A soluble quinone that shuttles electrons to extend redox activity beyond the electrode surface.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">A Quinone Redox Mediator Enables Dispersed Li 2 CO 3 Deposition for High‐Capacity Li‐CO 2 Batteries</div>
+    <div class="au">Corresponding: Laisuo Su · 4 authors · doi.org/10.1002/smll.77286</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">12 / 28</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Batteries</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>H2V3O8 cathode contracts on discharge, expands on charge</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanjing University of Aeronautics and Astronautics · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Contraction on discharge</div><div style="--c:#E69F00">Expansion on charge</div><div style="--c:#E69F00">Strain rise before failure</div></div>
+  <div class="for"><b>For</b> Battery researchers &amp; materials scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Fiber‑optic sensors <strong>track operando electrode strain</strong> of H₂V₃O₈, showing <strong>contraction on discharge and expansion on charge</strong> linked to a‑axis lattice changes.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Strain variation precedes abrupt failure, offering a mechanical precursor, while polypyrrole coating <strong>modifies strain response</strong>, improves capacity retention and rate performance.</p></div></div>
+  <div class="facts"><span>Contraction on discharge</span><span>Expansion on charge</span><span>Strain rise before failure</span></div>
+  <div class="term"><b>Term to know</b><span><em>Fiber Bragg grating:</em> Fiber Bragg grating: an optical fiber sensor with periodic refractive index variations that reflect specific wavelengths, used to measure strain.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Operando Fiber‐Optic Decoding of Multiscale Chemo‐Mechanical Evolution in Layered H 2 V 3 O 8 Cathodes for Aqueous Zinc‐Ion Batteries</div>
+    <div class="au">Corresponding: Kongjun Zhu · 13 authors · doi.org/10.1002/smll.77293</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">13 / 28</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Batteries</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Silane network improves Li+ transport in thick graphite</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Pohang University of Science and Technology · Hanyang University <em>+1</em> · South Korea</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Silane interphase on graphite</div><div style="--c:#E69F00">Li+ surface transport up</div><div style="--c:#E69F00">800 cycles, 76.5% retain</div></div>
+  <div class="for"><b>For</b> Battery materials researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Silane-derived interphase <strong>creates continuous surface pathways</strong> with fixed anionic sites, enabling <strong>hopping‑capable Li+ transport</strong> across graphite.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Surface percolation <strong>homogenizes Li+ flux</strong>, reducing SOC gradients and suppressing Li plating during fast charge.</p></div></div>
+  <div class="facts"><span>Silane interphase on graphite</span><span>Li+ surface transport up</span><span>800 cycles, 76.5% retain</span></div>
+  <div class="term"><b>Term to know</b><span><em>ionic percolation bridging:</em> A strategy that forms a continuous surface‑bound network to provide continuous ion pathways across electrode particles.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Reconstructing Ion Transport Topology in Thick Graphite Electrodes via Ionic Percolation Bridging</div>
+    <div class="au">Corresponding: Sang‐Min Lee · 8 authors · doi.org/10.1002/smll.77464</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">14 / 28</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Se‑MoCo LDH dendrite gives 2442 F g⁻¹</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Kyung Hee University · Lahore University of Management Sciences · South Korea · Pakistan</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Dendritic LDH nanosheets</div><div style="--c:#8b97b5">2442 F g⁻¹ capacitance</div><div style="--c:#8b97b5">93 % retention 10 k cycles</div></div>
+  <div class="for"><b>For</b> Electrochemists and energy materials…</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Se incorporation <strong>creates a dendritic core–shell architecture</strong> and <strong>lowers surface potential to –1.03 V</strong>, enhancing redox activity.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The hierarchical structure provides <strong>high surface area</strong> and <strong>efficient electron transport</strong>, delivering large capacitance and stable cycling.</p></div></div>
+  <div class="facts"><span>Dendritic LDH nanosheets</span><span>2442 F g⁻¹ capacitance</span><span>93 % retention 10 k cycles</span></div>
+  <div class="term"><b>Term to know</b><span><em>core–shell-like architecture:</em> A structure where an inner core is surrounded by a distinct outer shell, giving hierarchical morphology.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Electronic Reconstruction and Morphological Evolution in Se–MoCo LDH With a Proposed Core–Shell‐Like Architecture for Quasi‐Solid‐State Supercapacitors</div>
+    <div class="au">Corresponding: Daewon Kim · 7 authors · doi.org/10.1002/smll.77357</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">15 / 28</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Carbon capture &amp; use</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>CO2 capture and H2 reduction to syngas in ionic liquid</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>The University of Texas at Austin · Washington State University <em>+2</em> · USA</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">CO2 captured in IL</div><div style="--c:#CC79A7">In‑situ H2 reduction</div><div style="--c:#CC79A7">CuCoOx/C catalyst</div></div>
+  <div class="for"><b>For</b> Researchers in CO2 utilization</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>CO2 is <strong>absorbed in ionic liquids</strong> and <strong>reduced in situ with H2</strong> over a CuCoOx/C catalyst, enabling integrated capture and conversion to syngas.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The IL‑based ICCC route operates at lower temperature, saving energy, and uses flue‑gas CO2 as feedstock, giving a favorable levelized syngas cost.</p></div></div>
+  <div class="facts"><span>CO2 captured in IL</span><span>In‑situ H2 reduction</span><span>CuCoOx/C catalyst</span></div>
+  <div class="term"><b>Term to know</b><span><em>ICCC:</em> Integrated carbon capture and conversion, where CO2 is captured and directly transformed to products in one process.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Gr</i>Green Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Ionic Liquids and Catalysts for Integrated CO 2 Capture and Hydrogenation to Sustainable Syngas</div>
+    <div class="au">Corresponding: Michael Baldea · 11 authors · doi.org/10.1002/cssc.71245</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">16 / 28</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Hydrogen</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>1.0 T magnetic field gives 2.6‑fold OER current rise</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Zhejiang Key Laboratory for Island Green Energy and New Materials Institute of Electrochemistry School of Materials Science and Engineering Taizhou University  Taizhou Zhejiang China · Harbin Institute of Technology · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Co/Co3O4 core–shell</div><div style="--c:#56B4E9">Magnetic coupling</div><div style="--c:#56B4E9">2.6‑fold current rise</div></div>
+  <div class="for"><b>For</b> Electrocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A Co/Co3O4 core–shell catalyst <strong>couples ferromagnetic and paramagnetic phases</strong>; under 1 T field the OER current density <strong>increases 2.6‑fold at 1.63 V vs RHE</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Magnetic field <strong>activates lattice oxygen</strong>, shifting O‑O bond formation to a lattice‑oxygen mechanism, which enhances OER performance.</p></div></div>
+  <div class="facts"><span>Co/Co3O4 core–shell</span><span>Magnetic coupling</span><span>2.6‑fold current rise</span></div>
+  <div class="term"><b>Term to know</b><span><em>lattice oxygen mechanism:</em> An OER pathway where lattice oxygen atoms participate directly in O‑O bond formation rather than solely adsorbed water species.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Promoting Lattice Oxygen Participation in the Oxygen Evolution Reaction by Magnetic Field</div>
+    <div class="au">Corresponding: Bo Song · 6 authors · doi.org/10.1002/cssc.71353</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">17 / 28</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Carbon capture &amp; use</span><span class="jt big">ChemSusChem <b>Q1</b></span></div>
+  <h2>Cu2O@SiO2 catalyst gives 57% CH4 at 400 mA cm⁻²</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>East China University of Science and Technology · National Enterprise Technology Center/Inner Mongolia Autonomous Region Key Laboratory of Energy Low‐Carbon Conversion for Circular Economy Inner Mongolia Erdos Electric Power and Metallurgy Group Co. · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">57% CH4 FE</div><div style="--c:#CC79A7">400 mA cm⁻² operation</div><div style="--c:#CC79A7">SiO2 interface active</div></div>
+  <div class="for"><b>For</b> Electrochemists &amp; catalyst designers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Microwave‑synthesized Cu2O@SiO2 <strong>promotes accumulation of *CHO and *OCH2 intermediates</strong> at the amorphous SiO2 interface, <strong>shifting selectivity from C2H4 to CH4</strong> under high current density.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The SiO2 layer <strong>modifies the interfacial water environment</strong>, facilitating sequential hydrogenation steps that favor deep reduction to methane, offering a strategy to tune Cu‑based electrocatalysts.</p></div></div>
+  <div class="facts"><span>57% CH4 FE</span><span>400 mA cm⁻² operation</span><span>SiO2 interface active</span></div>
+  <div class="term"><b>Term to know</b><span><em>Faradaic efficiency:</em> Ratio of electrons that produce a desired product to total electrons passed.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemSusChem</div><div class="ti">Steering CO 2 Electroreduction Toward Methane via Cu 2 O@SiO 2 Interfacial Engineering</div>
+    <div class="au">Corresponding: Hua Gui Yang · 9 authors · doi.org/10.1002/cssc.71333</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">18 / 28</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Batteries</span><span class="jt big">ACS Appl. Mater. Interfaces <b>Q1</b></span></div>
+  <h2>Fe/C anode: 577 mAh g⁻¹, 82% after 500 cycles</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Science and Technology Beijing · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">577 mAh g⁻¹ Fe capacity</div><div style="--c:#E69F00">82% after 500 cycles</div><div style="--c:#E69F00">Porous carbon matrix</div></div>
+  <div class="for"><b>For</b> Battery materials researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>PAA and PVP coordinate Fe species</strong> during pyrolysis, forming a defective carbon matrix and confined Fe particles, yielding a <strong>porous Fe/C framework with small particle size</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Balancing <strong>Fe accessibility</strong> and <strong>structural stability</strong> improves capacity and cycle life, delivering ~577 mAh g⁻¹ and 82% retention after 500 cycles.</p></div></div>
+  <div class="facts"><span>577 mAh g⁻¹ Fe capacity</span><span>82% after 500 cycles</span><span>Porous carbon matrix</span></div>
+  <div class="term"><b>Term to know</b><span><em>dual‑polymer coordination:</em> Using two polymers to simultaneously tune metal–carbon interfaces during material synthesis.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Applied Materials &amp;amp; Interfaces</div><div class="ti">Dual-Polymer Coordination Modulated Fe/C Anode for Balancing Active-Site Accessibility and Structural Integrity toward Long-Lifespan Iron-Air Batteries</div>
+    <div class="au">Corresponding: Fang Lian · 5 authors · doi.org/10.1021/acsami.6c22448</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">19 / 28</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Advanced Materials <b>Q1</b></span></div>
+  <h2>Confinement design links stability &amp; transport</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanjing Forestry University · Huzhou Normal University <em>+3</em> · China</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">0D–3D confinement taxonomy</div><div style="--c:#8b97b5">Photocatalysis gain spectrum</div><div style="--c:#8b97b5">Na‑storage state map</div></div>
+  <div class="for"><b>For</b> Energy materials researchers &amp; chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The review constructs a <strong>mechanism‑oriented framework</strong> that connects confined species, restricting boundaries, affected degrees of freedom, mechanistic evidence, and transport penalties.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Emphasizing <strong>species–boundary matching</strong>, the authors show that balancing <strong>stabilization and transport</strong> is central to designing catalysts, photocatalysts, supercapacitors and batteries.</p></div></div>
+  <div class="facts"><span>0D–3D confinement taxonomy</span><span>Photocatalysis gain spectrum</span><span>Na‑storage state map</span></div>
+  <div class="term"><b>Term to know</b><span><em>microenvironment modulation:</em> Adjustment of the local chemical environment around a confined species to influence its reactivity and stability.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Materials</div><div class="ti">Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement</div>
+    <div class="au">Corresponding: Hao Wu · 9 authors · doi.org/10.1002/adma.75979</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">20 / 28</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Batteries</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>Sulfur‑modified TiO2 electrodes show correlated performance</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Power Sources</span></div>
+  <div class="tiles"><div style="--c:#E69F00">S‑TiO2 electrode structure</div><div style="--c:#E69F00">Performance correlation</div><div style="--c:#E69F00">Symmetric supercapacitor</div></div>
+  <div class="for"><b>For</b> Electrochemists &amp; energy researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Sulfur incorporation</strong> alters TiO2 electrode structure and <strong>affects supercapacitor performance</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Linking structure to performance <strong>guides design</strong> of better symmetric supercapacitors.</p></div></div>
+  <div class="facts"><span>S‑TiO2 electrode structure</span><span>Performance correlation</span><span>Symmetric supercapacitor</span></div>
+  <div class="term"><b>Term to know</b><span><em>symmetric supercapacitor:</em> A capacitor device using identical electrodes on both sides, storing charge via ion adsorption.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">Structure-property-performance correlations in sulfur-modified TiO2 electrodes for symmetric supercapacitors</div>
+    <div class="au">Corresponding: Majid Khan · 10 authors · doi.org/10.1016/j.jpowsour.2026.242316</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">21 / 28</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#8b97b5"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>Ultrasonic synthesis of graphene/ZnAl LDH/V2O5</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Power Sources</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Rolled graphene nanosheets</div><div style="--c:#8b97b5">ZnAl LDH component</div><div style="--c:#8b97b5">V2O5 nanoparticles</div></div>
+  <div class="for"><b>For</b> Researchers in supercapacitor materials</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Ultrasonic‑assisted synthesis <strong>creates a rolled graphene/ZnAl LDH/V2O5 ternary electrode</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The ternary electrode combines carbon nanosheets, LDH and V2O5 to <strong>enhance supercapacitor performance</strong>.</p></div></div>
+  <div class="facts"><span>Rolled graphene nanosheets</span><span>ZnAl LDH component</span><span>V2O5 nanoparticles</span></div>
+  <div class="term"><b>Term to know</b><span><em>LDH:</em> Layered double hydroxide, an inorganic material with positively charged layers and exchangeable interlayer anions.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">Ultrasonic-assisted synthesis of rolled graphene nanosheets/Zn–Al LDH/V2O5 nanoparticle ternary electrode for supercapacitor applications</div>
+    <div class="au">Corresponding: Ahmed S. Al-Asadi · 2 authors · doi.org/10.1016/j.jpowsour.2026.242297</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">22 / 28</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i></div>
+  <div class="meta"><span class="k">20</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Fuel cells</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>Study of Ni migration in patterned SOFC electrodes</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Power Sources</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Ni migration studied</div><div style="--c:#2FC19A">Patterned SOFC electrodes</div><div style="--c:#2FC19A">Source identified</div></div>
+  <div class="for"><b>For</b> Fuel cell researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The paper investigates the <strong>source of nickel migration</strong> in solid oxide fuel cell <strong>patterned electrodes</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Ni migration</strong> impacts SOFC durability; understanding it can improve <strong>SOFC</strong> performance and lifespan.</p></div></div>
+  <div class="facts"><span>Ni migration studied</span><span>Patterned SOFC electrodes</span><span>Source identified</span></div>
+  <div class="term"><b>Term to know</b><span><em>SOFC:</em> Solid oxide fuel cell, an electrochemical device that generates electricity from high‑temperature oxidation of fuel.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">A study on the source of Ni migration in SOFC patterned electrodes</div>
+    <div class="au">Corresponding: Naoki Shikazono · 6 authors · doi.org/10.1016/j.jpowsour.2026.242327</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">23 / 28</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/2</div>
+  <h2>41 institutions · 5 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>12 papers · 26 inst.</span></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#56B4E9">01</i><i style="color:#E69F00">08</i></span><span class="ic"><b>Harbin Institute of Technology</b><i style="color:#56B4E9">01</i><i style="color:#56B4E9">14</i></span><span class="ic"><b>Nanjing University</b><i style="color:#CC79A7">03</i><i style="color:#8b97b5">17</i></span><span class="ic"><b>Xi'an Jiaotong University</b><i style="color:#2FC19A">02</i><i style="color:#E69F00">08</i></span><span class="ic"><b>Beijing Normal University</b><i style="color:#E69F00">08</i></span><span class="ic"><b>Central South University</b><i style="color:#F0E442">05</i></span><span class="ic"><b>Chemical Defense Institute</b><i style="color:#E69F00">08</i></span><span class="ic"><b>East China Normal University</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>East China University of Science and Technology</b><i style="color:#CC79A7">15</i></span><span class="ic"><b>Hunan University of Science and Technology</b><i style="color:#E69F00">06</i></span><span class="ic"><b>Huzhou Normal University</b><i style="color:#8b97b5">17</i></span><span class="ic"><b>Jingdezhen Ceramic University</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Lanzhou University</b><i style="color:#F0E442">04</i></span><span class="ic"><b>Nanjing Forestry University</b><i style="color:#8b97b5">17</i></span><span class="ic"><b>Nanjing University of Aeronautics and Astronautics</b><i style="color:#E69F00">10</i></span><span class="ic"><b>National Enterprise Technology Center/Inner Mongolia Autonomous Region Key Laboratory of Energy Low‐Carbon Conversion for Circular Economy Inner Mongolia Erdos Electric Power and Metallurgy Group Co.</b><i style="color:#CC79A7">15</i></span><span class="ic"><b>National University of Defense Technology</b><i style="color:#F0E442">05</i></span><span class="ic"><b>Shanghai Jiao Tong University</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Sichuan University</b><i style="color:#E69F00">08</i></span><span class="ic"><b>Suzhou University of Science and Technology</b><i style="color:#8b97b5">17</i></span><span class="ic"><b>University of Science and Technology Beijing</b><i style="color:#E69F00">16</i></span><span class="ic"><b>University of Shanghai for Science and Technology</b><i style="color:#8b97b5">17</i></span><span class="ic"><b>Wuhan Institute of Marine Electric Propulsion</b><i style="color:#E69F00">08</i></span><span class="ic"><b>Xi'an University of Science and Technology</b><i style="color:#2FC19A">02</i></span><span class="ic"><b>Xiangtan University</b><i style="color:#E69F00">06</i></span><span class="ic"><b>Zhejiang Key Laboratory for Island Green Energy and New Materials Institute of Electrochemistry School of Materials Science and Engineering Taizhou University  Taizhou Zhejiang China</b><i style="color:#56B4E9">14</i></span></div><div class="tcb"><span class="tcn">USA <span>2 papers · 7 inst.</span></span><span class="ic"><b>Argonne National Laboratory</b><i style="color:#E69F00">09</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">24 / 28</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/2</div>
+  <h2>41 institutions · 5 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">USA <i>continued</i> <span>2 papers · 7 inst.</span></span><span class="ic"><b>Department of Chemical Engineering Northeastern University  Boston Massachusetts USA</b><i style="color:#CC79A7">13</i></span><span class="ic"><b>Pacific Northwest National Laboratory</b><i style="color:#CC79A7">13</i></span><span class="ic"><b>The University of Texas at Austin</b><i style="color:#CC79A7">13</i></span><span class="ic"><b>The University of Texas at Dallas</b><i style="color:#E69F00">09</i></span><span class="ic"><b>University of New Mexico</b><i style="color:#E69F00">09</i></span><span class="ic"><b>Washington State University</b><i style="color:#CC79A7">13</i></span></div><div class="tcb"><span class="tcn">Germany <span>1 paper · 3 inst.</span></span><span class="ic"><b>Freie Universität Berlin</b><i style="color:#CC79A7">07</i></span><span class="ic"><b>Helmholtz-Zentrum Berlin für Materialien und Energie</b><i style="color:#CC79A7">07</i></span><span class="ic"><b>University of Bayreuth</b><i style="color:#CC79A7">07</i></span></div><div class="tcb"><span class="tcn">South Korea <span>1 paper · 3 inst.</span></span><span class="ic"><b>Gyeongsang National University</b><i style="color:#E69F00">11</i></span><span class="ic"><b>Hanyang University</b><i style="color:#E69F00">11</i></span><span class="ic"><b>Pohang University of Science and Technology</b><i style="color:#E69F00">11</i></span></div><div class="tcb"><span class="tcn">South Korea · Pakistan <span>1 paper · 2 inst.</span></span><span class="ic"><b>Kyung Hee University</b><i style="color:#8b97b5">12</i></span><span class="ic"><b>Lahore University of Management Sciences</b><i style="color:#8b97b5">12</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">25 / 28</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>What orbital stabilization is responsible for lowering the O–O coupling barrier?</h2><div class="qos"><div class="qo"><span>A</span>Stabilization of the dz2 orbital</div><div class="qo"><span>B</span>Strengthening of eg orbitals</div><div class="qo"><span>C</span>Splitting of t2g orbitals</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">26 / 28</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>A · Stabilization of the dz2 orbital</h2><div class="qos"><div class="qo ok"><span>A</span>Stabilization of the dz2 orbital</div><div class="qo no"><span>B</span>Strengthening of eg orbitals</div><div class="qo no"><span>C</span>Splitting of t2g orbitals</div></div>
+    <p class="qwhy">The paper states that stabilizing the dz2 orbital weakens metal–O overlap, localizing O lone‑pairs and lowering the O–O coupling barrier. <span class="qref">Paper 01 is on slide 04 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">27 / 28</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 20 papers, with clickable links: <span class="u">chemisters.com/energy-chemistry/2026-12-27</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="on">Eg</i></div>
+    <div><b>Not quite energy chemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Eg · Energy Chemistry</div><div class="num">28 / 28</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function fit(){
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>
