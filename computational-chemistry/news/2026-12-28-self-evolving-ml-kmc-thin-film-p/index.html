@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The KMC framework builds a regression model… | Chemisters</title>
+<meta name="description" content="The ML-KMC framework replaces nudged elastic band calculations with fast ML estimations, improving efficiency while keeping diffusion-kinetics fidelity.">
+<link rel="canonical" href="https://chemisters.com/computational-chemistry/news/2026-12-28-self-evolving-ml-kmc-thin-film-p/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Chemisters"><meta property="og:title" content="The KMC framework builds a regression model for rate parameters directly during the…"><meta property="og:description" content="The ML-KMC framework replaces nudged elastic band calculations with fast ML estimations, improving efficiency while keeping diffusion-kinetics fidelity."><meta property="og:url" content="https://chemisters.com/computational-chemistry/news/2026-12-28-self-evolving-ml-kmc-thin-film-p/"><meta property="article:published_time" content="2026-12-28"><meta property="article:section" content="Computational Chemistry"><meta property="og:image" content="https://chemisters.com/computational-chemistry/news/2026-12-28-self-evolving-ml-kmc-thin-film-p/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The ML‑KMC framework replaces nudged elastic band calculations with fast ML estimations, improving efficiency while…">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The KMC framework builds a regression model for rate parameters…"><meta name="twitter:description" content="The ML-KMC framework replaces nudged elastic band calculations with fast ML estimations, improving efficiency while keeping diffusion-kinetics fidelity."><meta name="twitter:image" content="https://chemisters.com/computational-chemistry/news/2026-12-28-self-evolving-ml-kmc-thin-film-p/share.jpg">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"NewsArticle","headline":"Self-Evolving ML-KMC Thin-Film Growth","description":"The ML-KMC framework replaces nudged elastic band calculations with fast ML estimations, improving efficiency while keeping diffusion-kinetics fidelity.","datePublished":"2026-12-28","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://chemisters.com/computational-chemistry/news/2026-12-28-self-evolving-ml-kmc-thin-film-p/"},"url":"https://chemisters.com/computational-chemistry/news/2026-12-28-self-evolving-ml-kmc-thin-film-p/","inLanguage":"en","author":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"publisher":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"articleSection":"Computational Chemistry","image":["https://chemisters.com/computational-chemistry/news/2026-12-28-self-evolving-ml-kmc-thin-film-p/share.jpg"],"about":{"@type":"Thing","name":"Computational Chemistry"},"isBasedOn":["https://www.sciencedirect.com/science/article/pii/S0927025626008219?dgcid=rss_sd_all","https://doi.org/10.1002/qua.70360"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chemisters","item":"https://chemisters.com/"},{"@type":"ListItem","position":2,"name":"Computational Chemistry","item":"https://chemisters.com/computational-chemistry/"},{"@type":"ListItem","position":3,"name":"Computational Chemistry posts","item":"https://chemisters.com/computational-chemistry/posts/"},{"@type":"ListItem","position":4,"name":"Self-Evolving ML-KMC Thin-Film Growth","item":"https://chemisters.com/computational-chemistry/news/2026-12-28-self-evolving-ml-kmc-thin-film-p/"}]},{"@context":"https://schema.org","@type":"Quiz","name":"What computational step does the ML‑KMC framework replace?","about":"Computational Chemistry","hasPart":[{"@type":"Question","name":"What computational step does the ML‑KMC framework replace?","eduQuestionType":"Multiple choice","suggestedAnswer":[{"@type":"Answer","text":"Molecular dynamics","position":0},{"@type":"Answer","text":"Density functional theory","position":2}],"acceptedAnswer":{"@type":"Answer","text":"Nudged elastic band calculations","position":1,"answerExplanation":{"@type":"Comment","text":"The abstract states the method replaces expensive nudged elastic band calculations with quick ML estimations, improving efficiency while keeping fidelity."}}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#4fb3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:40px}nav a{text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font:800 17px Unbounded,sans-serif;color:#e9eefc}.brand img{width:40px;height:40px;border-radius:10px;display:block}nav{flex-wrap:wrap;gap:12px}
+.hero{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+.tile{width:88px;height:88px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 45%,#0f1730),#0f1730);border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+h1{font:800 clamp(24px,3.6vw,34px)/1.2 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:8px 0 26px}
+.cover{display:block;width:100%;height:auto;max-width:420px;border-radius:16px;margin:0 0 30px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--a);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--a)}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:8px}
+h3{font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:16px 0 6px}
+article p{margin-bottom:8px}
+.team{font-weight:600;color:#cdd6ee}
+ul,ol{margin:4px 0 8px 22px}li{margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.st{background:#141e3a;border-radius:12px;padding:10px 14px}.st b{display:block;font:800 22px Unbounded;color:var(--a)}.st span{font-size:14px;color:#cdd6ee}
+.chem{background:#fff;border-radius:16px;padding:14px;margin:12px 0;overflow-x:auto}.chem .row{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto}.chem .mol{display:flex;flex-direction:column;align-items:center}.chem .nm{font:600 16px Figtree;color:#1b2440;text-align:center;max-width:240px}.chem .rl{font-size:13px;color:#5b6580;text-align:center}.chem .op{font:600 30px Figtree;color:#1b2440}.chem .cond{font:600 13px Figtree;color:#39435c;text-align:center;max-width:180px}.chem .arw{display:flex;flex-direction:column;align-items:center}.chem svg{max-width:100%;height:auto}
+.cap{font-size:13px;color:#93a0bf;margin-top:-4px}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-weight:700}
+.src{font:500 13px 'JetBrains Mono';color:#93a0bf;word-break:break-all}
+.share{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;border:1px solid var(--a);border-radius:8px;padding:5px 10px;font-size:14px}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 14%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 20px Unbounded;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--a)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a class="brand" href="/"><img src="/images/Chemisters_logo.png" alt="" width="40" height="40"><span>Chemisters</span></a><span><a href="/computational-chemistry/posts/">All Computational Chemistry posts</a> · <a href="/computational-chemistry/">Computational Chemistry</a></span></nav>
+<div class="hero"><div class="tile">Cp</div><div><div class="eyebrow">Computational Chemistry · 28 December 2026</div><h1>The ML‑KMC framework replaces nudged elastic band calculations with fast ML estimations, improving efficiency while keeping diffusion-kinetics fidelity.</h1></div></div>
+<p class="lead">2 stories in Computational Chemistry today, each with its source link.</p>
+<img class="cover" src="cover.jpg" width="1080" height="1350" alt="First slide of the carousel: The ML‑KMC framework replaces nudged elastic band calculations with fast ML estimations, improving efficiency while keeping diffusion‑kinetics fidelity.">
+<article id="s1">
+  <div class="top"><span class="n">01</span><span>Computational Materials Science · December 10, 2026</span></div>
+  <h2>Self-Evolving ML‑KMC Thin-Film Growth</h2>
+  
+  <p>The self-evolving ML‑KMC framework trains on‑the-fly atomic environments, replacing nudged elastic band calculations with fast ML estimates and enabling efficient, high-fidelity thin-film growth simulations, as shown for Ag on Ag {1 1 1}.</p>
+  
+  
+  <h3>Why it matters</h3><p>For computational chemists, the method cuts the expensive nudged elastic band step, allowing longer or larger thin-film simulations without sacrificing kinetic accuracy. It also adapts automatically to new atomic configurations, reducing manual parameter tuning and accelerating material-design cycles.</p>
+  <h3>Key points</h3><ol><li>The KMC framework builds a regression model for rate parameters directly during the simulation.</li><li>High-uncertainty atomic environments are added to the training set, letting the ML model self-evolve as the film grows.</li><li>In the Ag {1 1 1} case study, simulated adatom islands match both theoretical expectations and experimental measurements.</li></ol>
+  <h3>Terms</h3><ul><li><b>kinetic Monte Carlo</b>: A stochastic simulation method that models system evolution by sampling discrete events with rates derived from atomic processes.</li><li><b>nudged elastic band</b>: A computational technique that finds minimum-energy pathways and activation barriers between two atomic configurations.</li></ul>
+  <p class="cap">"A self-evolving machine-learning-based kinetic Monte Carlo method for modelling thin-film growth" by Jyri Kimari, Flyura Djurabekova, Kostas Sarakinos · summary based on the abstract</p>
+  <div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0927025626008219?dgcid=rss_sd_all" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://www.sciencedirect.com/science/article/pii/S0927025626008219?dgcid=rss_sd_all</span></div>
+  <div class="links"><a href="https://doi.org/10.1016/j.commatsci.2026.115302" target="_blank" rel="noopener">Free full text (legal open access) →</a><span class="src">https://doi.org/10.1016/j.commatsci.2026.115302</span></div>
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-28-self-evolving-ml-kmc-thin-film-p%2F%23s1" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article id="s2">
+  <div class="top"><span class="n">02</span><span>International Journal of Quantum Chemistry · December 24, 2026</span></div>
+  <h2>TCzBN‑4S-S Reduces ΔEST to 0.09 eV</h2>
+  <p class="team">Team: Huzhou Normal University · Huzhou College</p>
+  <p>Four MR-TADF emitters were designed; TCzBN‑4S-S shows the smallest ΔEST (0.09 eV), lowest reorganization energy (50.8 meV) and strongest spin-orbit coupling (0.11 cm<sup>−1</sup>), delivering fast ISC/RISC rates.</p>
+  <div class="stats"><div class="st"><b>0.09 eV</b><span>smallest singlet-triplet gap (ΔEST)</span></div><div class="st"><b>50.8 meV</b><span>minimum reorganization energy</span></div><div class="st"><b>0.11 cm<sup>−1</sup></b><span>maximum spin-orbit coupling</span></div></div>
+  
+  <h3>Why it matters</h3><p>For display engineers, the reduced ΔEST and enhanced k_RISC mean higher external quantum efficiency without sacrificing color purity. The low reorganization energy minimizes vibrational losses, improving device stability. TCzBN‑4S-S therefore provides a concrete molecular blueprint for deep-blue MR-TADF OLEDs.</p>
+  <h3>Key points</h3><ol><li>TCzBN‑4S-S achieves a ΔEST of 0.09 eV, the lowest among the designed series.</li><li>The sulfur-bridged 4S series introduces a moderate molecular twist that fine-tunes frontier orbital alignment.</li><li>Reorganization energy drops to 50.8 meV, reducing vibrational loss during emission.</li><li>Spin-orbit coupling reaches up to 0.11 cm<sup>−1</sup>, accelerating ISC and RISC rate constants to 10<sup>4</sup>−10<sup>6</sup> s<sup>−1</sup> and 10<sup>2</sup>−10<sup>4</sup> s<sup>−1</sup> respectively.</li></ol>
+  <h3>Terms</h3><ul><li><b>ΔE_ST</b>: Energy difference between the lowest singlet and triplet excited states; smaller values favor faster reverse intersystem crossing.</li><li><b>RISC</b>: Reverse intersystem crossing, the process that converts triplet excitons back to singlets, key for TADF efficiency.</li></ul>
+  <p class="cap">"Quantum-Chemical Insights Into the Synergistic Effects of Peripheral Chalcogen Incorporation and Heavy-Atom Substitution in Multiple-Resonance TADF Emitters" by Yue Zhang, Tao Zhang, Tianbao Gao et al. · summary based on the abstract</p>
+  <div class="links"><a href="https://doi.org/10.1002/qua.70360" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.1002/qua.70360</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fcomputational-chemistry%2Fnews%2F2026-12-28-self-evolving-ml-kmc-thin-film-p%2F%23s2" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article class="quiz"><div class="top"><span class="n">Quiz</span></div><h2>What computational step does the ML‑KMC framework replace?</h2><ol type="A"><li>Molecular dynamics</li><li>Nudged elastic band calculations</li><li>Density functional theory</li></ol><details><summary>Show the answer</summary><p><b>B: Nudged elastic band calculations</b>. The abstract states the method replaces expensive nudged elastic band calculations with quick ML estimations, improving efficiency while keeping fidelity.</p></details></article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Computational Chemistry · 28 December 2026</footer>
+</div></body></html>
