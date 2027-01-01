@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The framework couples a finite-difference… | Chemisters</title>
+<meta name="description" content="Increasing temperature suppresses polymer crystal growth, yielding lower growth rates and sparser morphologies.">
+<link rel="canonical" href="https://chemisters.com/polymer-chemistry/news/2027-01-01-coupled-phase-field-model-captures-polymer/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Chemisters"><meta property="og:title" content="The framework couples a finite-difference phase-field solver with an MRT-Lattice…"><meta property="og:description" content="Increasing temperature suppresses polymer crystal growth, yielding lower growth rates and sparser morphologies."><meta property="og:url" content="https://chemisters.com/polymer-chemistry/news/2027-01-01-coupled-phase-field-model-captures-polymer/"><meta property="article:published_time" content="2027-01-01"><meta property="article:section" content="Polymer Chemistry"><meta property="og:image" content="https://chemisters.com/polymer-chemistry/news/2027-01-01-coupled-phase-field-model-captures-polymer/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Increasing temperature suppresses polymer crystal growth, yielding lower growth rates and sparser morphologies.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The framework couples a finite-difference phase-field solver with an…"><meta name="twitter:description" content="Increasing temperature suppresses polymer crystal growth, yielding lower growth rates and sparser morphologies."><meta name="twitter:image" content="https://chemisters.com/polymer-chemistry/news/2027-01-01-coupled-phase-field-model-captures-polymer/share.jpg">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"NewsArticle","headline":"Coupled Phase-Field Model Captures Polymer Crystallization","description":"Increasing temperature suppresses polymer crystal growth, yielding lower growth rates and sparser morphologies.","datePublished":"2027-01-01","dateModified":"2027-01-01","mainEntityOfPage":{"@type":"WebPage","@id":"https://chemisters.com/polymer-chemistry/news/2027-01-01-coupled-phase-field-model-captures-polymer/"},"url":"https://chemisters.com/polymer-chemistry/news/2027-01-01-coupled-phase-field-model-captures-polymer/","inLanguage":"en","author":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"publisher":{"@type":"Organization","name":"Chemisters","url":"https://chemisters.com/","logo":{"@type":"ImageObject","url":"https://chemisters.com/images/Chemisters_logo.png"}},"articleSection":"Polymer Chemistry","image":["https://chemisters.com/polymer-chemistry/news/2027-01-01-coupled-phase-field-model-captures-polymer/share.jpg"],"about":{"@type":"Thing","name":"Polymer Chemistry"},"isBasedOn":["https://doi.org/10.1515/polyeng-2026-0122","https://www.azom.com/news.aspx?newsID=66210"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chemisters","item":"https://chemisters.com/"},{"@type":"ListItem","position":2,"name":"Polymer Chemistry","item":"https://chemisters.com/polymer-chemistry/"},{"@type":"ListItem","position":3,"name":"Polymer Chemistry posts","item":"https://chemisters.com/polymer-chemistry/posts/"},{"@type":"ListItem","position":4,"name":"Coupled Phase-Field Model Captures Polymer Crystallization","item":"https://chemisters.com/polymer-chemistry/news/2027-01-01-coupled-phase-field-model-captures-polymer/"}]},{"@context":"https://schema.org","@type":"Quiz","name":"Which lattice scheme solves the momentum equation in the model?","about":"Polymer Chemistry","hasPart":[{"@type":"Question","name":"Which lattice scheme solves the momentum equation in the model?","eduQuestionType":"Multiple choice","suggestedAnswer":[{"@type":"Answer","text":"D2Q5","position":1},{"@type":"Answer","text":"D3Q19","position":2}],"acceptedAnswer":{"@type":"Answer","text":"D2Q9","position":0,"answerExplanation":{"@type":"Comment","text":"The authors state that the D2Q9 lattice scheme is adopted for the momentum equation, while D2Q5 is used for energy."}}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#4fb3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b16;color:#e9eefc;font-family:Figtree,sans-serif;line-height:1.6}
+a{color:var(--a)}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;font:500 14px 'JetBrains Mono',monospace;color:#93a0bf;margin-bottom:40px}nav a{text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font:800 17px Unbounded,sans-serif;color:#e9eefc}.brand img{width:40px;height:40px;border-radius:10px;display:block}nav{flex-wrap:wrap;gap:12px}
+.hero{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+.tile{width:88px;height:88px;border-radius:16px;flex:none;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 45%,#0f1730),#0f1730);border:2px solid color-mix(in srgb,var(--a) 65%,transparent)}
+.eyebrow{font:700 13px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+h1{font:800 clamp(24px,3.6vw,34px)/1.2 Unbounded;margin:6px 0}
+.lead{font-size:19px;color:#cdd6ee;margin:8px 0 26px}
+.cover{display:block;width:100%;height:auto;max-width:420px;border-radius:16px;margin:0 0 30px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+article{background:#0f1730;border:1px solid #1f2a45;border-left:5px solid var(--a);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 12px 'JetBrains Mono';color:#93a0bf;margin-bottom:8px}
+.n{font:800 18px Unbounded;color:var(--a)}
+h2{font:700 21px/1.3 Unbounded;margin-bottom:8px}
+h3{font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:16px 0 6px}
+article p{margin-bottom:8px}
+.team{font-weight:600;color:#cdd6ee}
+ul,ol{margin:4px 0 8px 22px}li{margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.st{background:#141e3a;border-radius:12px;padding:10px 14px}.st b{display:block;font:800 22px Unbounded;color:var(--a)}.st span{font-size:14px;color:#cdd6ee}
+.chem{background:#fff;border-radius:16px;padding:14px;margin:12px 0;overflow-x:auto}.chem .row{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto}.chem .mol{display:flex;flex-direction:column;align-items:center}.chem .nm{font:600 16px Figtree;color:#1b2440;text-align:center;max-width:240px}.chem .rl{font-size:13px;color:#5b6580;text-align:center}.chem .op{font:600 30px Figtree;color:#1b2440}.chem .cond{font:600 13px Figtree;color:#39435c;text-align:center;max-width:180px}.chem .arw{display:flex;flex-direction:column;align-items:center}.chem svg{max-width:100%;height:auto}
+.cap{font-size:13px;color:#93a0bf;margin-top:-4px}
+.links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px;font-weight:700}
+.src{font:500 13px 'JetBrains Mono';color:#93a0bf;word-break:break-all}
+.share{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;border:1px solid var(--a);border-radius:8px;padding:5px 10px;font-size:14px}
+.cta{margin-top:40px;background:color-mix(in srgb,var(--a) 14%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:26px}
+.cta h3{font:800 20px Unbounded;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 8px}
+.btn{display:inline-block;margin-top:12px;margin-right:10px;background:var(--a);color:#0b1020;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--a)}
+footer{margin-top:40px;font:500 13px 'JetBrains Mono';color:#93a0bf;text-align:center}
+</style></head><body><div class="wrap">
+<nav><a class="brand" href="/"><img src="/images/Chemisters_logo.png" alt="" width="40" height="40"><span>Chemisters</span></a><span><a href="/polymer-chemistry/posts/">All Polymer Chemistry posts</a> · <a href="/polymer-chemistry/">Polymer Chemistry</a></span></nav>
+<div class="hero"><div class="tile">Py</div><div><div class="eyebrow">Polymer Chemistry · 1 January 2027</div><h1>Increasing temperature suppresses polymer crystal growth, yielding lower growth rates and sparser morphologies.</h1></div></div>
+<p class="lead">2 stories in Polymer Chemistry today, each with its source link.</p>
+<img class="cover" src="cover.jpg" width="1080" height="1350" alt="First slide of the carousel: Increasing temperature suppresses polymer crystal growth, yielding lower growth rates and sparser morphologies.">
+<article id="s1">
+  <div class="top"><span class="n">01</span><span>Journal of Polymer Engineering · December 31, 2026</span></div>
+  <h2>Coupled Phase-Field Model Captures Polymer Crystallization</h2>
+  <p class="team">Team: Yangzhou University</p>
+  <p>A coupled phase-field and MRT‑LBM model reproduces spherulite and shish-kebab growth, showing temperature suppresses growth and melt flow reshapes morphology.</p>
+  
+  
+  <h3>Why it matters</h3><p>The simulations show how temperature gradients and melt flow change polymer crystal growth, with faster growth upstream and slower growth downstream. They also show that confinement in a complex cavity redirects the flow and alters the temperature field, changing the crystal morphologies.</p>
+  <h3>Key points</h3><ol><li>The framework couples a finite-difference phase-field solver with an MRT-Lattice Boltzmann flow solver.</li><li>D2Q9 and D2Q5 lattice schemes are used for momentum and energy equations respectively.</li><li>Higher temperatures produce lower growth rates and sparser spherulite morphologies in the simulations.</li><li>Melt flow accelerates crystal growth on the upstream side while inhibiting downstream growth.</li></ol>
+  <h3>Terms</h3><ul><li><b>phase-field framework</b>: A computational approach that represents crystal interfaces as continuous fields to model nucleation and growth.</li><li><b>MRT‑LBM</b>: A lattice Boltzmann variant using multiple relaxation times for improved stability in flow and heat transfer simulations.</li></ul>
+  <p class="cap">"Phase-field lattice Boltzmann modeling of polymer crystallization under coupled thermal, flow, and confinement effects" by Qiang Li, Ying Zhou</p>
+  <div class="links"><a href="https://doi.org/10.1515/polyeng-2026-0122" target="_blank" rel="noopener">Read the paper →</a><span class="src">https://doi.org/10.1515/polyeng-2026-0122</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fpolymer-chemistry%2Fnews%2F2027-01-01-coupled-phase-field-model-captures-polymer%2F%23s1" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article id="s2">
+  <div class="top"><span class="n">02</span><span>AZoM · December 31, 2026</span></div>
+  <h2>Micro-Wrinkled Block Copolymer Switches Opacity</h2>
+  <p class="team">From: Oak Ridge National Laboratory</p>
+  <p>The ORNL block copolymer becomes opaque under tension by forming micro-wrinkles that scatter light, and reverts to transparency when released, surviving over 100 stretch-release cycles without fatigue.</p>
+  <div class="stats"><div class="st"><b>250,000</b><span>atoms in MD model</span></div></div>
+  
+  <h3>Why it matters</h3><p>For researchers designing adaptive optics, the material offers a mechanically robust way to modulate light transmission with strain. Its cycling over 100 times without fatigue could support uses in smart windows, soft-robotic sensors and shape-memory devices.</p>
+  <h3>Key points</h3><ol><li>The block copolymer contains two rigid outer blocks with boronic-ester-linked nanoparticles and an elastic nanoparticle-free core.</li><li>Stretching aligns nanoparticles into micro-wrinkles that scatter light, making the film opaque; release restores clarity.</li><li>Cyclic tensile tests demonstrated more than 100 clear‑to-cloudy transitions without observable fatigue or failure.</li><li>Molecular dynamics on Frontier simulated ~250,000 atoms, revealing how dynamic hydrogen and covalent bonds reorganize the interface under strain.</li></ol>
+  <h3>Terms</h3><ul><li><b>boronic ester</b>: A chemical group in which a boron atom is bonded to two oxygen atoms, used here to attach nanoparticles to the polymer.</li><li><b>dynamic hydrogen bonds</b>: Reversible hydrogen bonds that can break and reform under mechanical strain, allowing the material to reorganize without permanent damage.</li></ul>
+  <p class="cap">"Micro-Wrinkles Scatter Light to Switch a Block Copolymer From Clear to Opaque"</p>
+  <div class="links"><a href="https://www.azom.com/news.aspx?newsID=66210" target="_blank" rel="noopener">Read the original article →</a><span class="src">https://www.azom.com/news.aspx?newsID=66210</span></div>
+  
+  <a class="share" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchemisters.com%2Fpolymer-chemistry%2Fnews%2F2027-01-01-coupled-phase-field-model-captures-polymer%2F%23s2" target="_blank" rel="noopener">Share on LinkedIn</a>
+</article>
+<article class="quiz"><div class="top"><span class="n">Quiz</span></div><h2>Which lattice scheme solves the momentum equation in the model?</h2><ol type="A"><li>D2Q9</li><li>D2Q5</li><li>D3Q19</li></ol><details><summary>Show the answer</summary><p><b>A: D2Q9</b>. The authors state that the D2Q9 lattice scheme is adopted for the momentum equation, while D2Q5 is used for energy.</p></details></article>
+<div class="cta"><h3>Published in an indexed journal?</h3>
+<p>Chemisters features researchers' work across its chemistry pages, in your own words and free of charge.</p>
+<a class="btn" href="/publish/">Read the guidelines</a><a class="btn ghost" href="/">Explore all pages</a></div>
+<footer>Chemisters · Polymer Chemistry · 1 January 2027</footer>
+</div></body></html>
