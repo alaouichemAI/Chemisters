@@ -1,0 +1,976 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Catalytic Chemistry · 42 new Q1 papers · Fri, 1 Jan 2027</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#f2c77d;--a2:#d5f089;--tile:#2e1c12;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110'><ellipse cx='55' cy='55' rx='40' ry='14' stroke='%23f2c77d' stroke-opacity='0.10' fill='none' stroke-width='1.4'/><ellipse cx='55' cy='55' rx='14' ry='40' stroke='%23f2c77d' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/110px 110px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tiles:has(>div:nth-child(2):last-child){grid-template-columns:1fr 1fr}.tiles:has(>div:only-child){grid-template-columns:1fr}.tiles:empty{display:none}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Ct</div><div class="eyebrow">Chemisters Daily<br>Fri, 1 Jan 2027</div></div>
+    <h1>Membrane reactors boost i‑butane conversion</h1>
+    
+    <div class="stats"><div><b>42</b><span>new papers</span></div><div><b>3</b><span>driven by visible light</span></div><div><b>13</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#56B4E9"><div class="t3n">01</div><div class="t3t">i‑Butane → n‑Butane using catalytic membrane</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Angew Chem Int Ed</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">02</div><div class="t3t">Near‑quantitative HMF → FDCA, mild conditions</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Angew Chem Int Ed</div></div><div class="t3" style="--b:#CC79A7"><div class="t3n">03</div><div class="t3t">FePc on graphitic graphene for ORR</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>Adv Funct Materials</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#CC79A7"></i><span class="ix">04</span><span class="t">Fe‑Mn dual‑atom catalyst for ORR</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">05</span><span class="t">Ce‑SA doped CoSe2/CoP2 heterostructure</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">06</span><span class="t">Amorphous GdFeCoNiP catalyst for NO3RR/OER</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">07</span><span class="t">RuS2/Ni3S2 gives 19 mV overpotential</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">08</span><span class="t">Fe‑N‑Se single‑atom catalyst for ORR</span><span class="fr">FREE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">09</span><span class="t">Pt‑CeOx‑TiO2 interface stops Pt over‑oxidation</span><span class="jt">Small</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">10</span><span class="t">Self-supported WN‑Ni3N‑Ru for seawater HER</span><span class="jt">Small</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">11</span><span class="t">HE spinel oxide enables NO3RR and OER</span><span class="jt">Small</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">12</span><span class="t">Passivized Pt/MXene catalyst for methane</span><span class="fr">FREE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">13</span><span class="t">Hetero‑motif junctions for photocatalysis</span><span class="jt">J. Am. Chem. Soc.</span></li></ol><div class="more">+ 29 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Homogeneous catalysis <b>4</b></span><span><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis <b>12</b></span><span><i class="dot" style="background:#2FC19A"></i>Organocatalysis <b>1</b></span><span><i class="dot" style="background:#F0E442"></i>Photocatalysis <b>4</b></span><span><i class="dot" style="background:#CC79A7"></i>Electrocatalysis <b>18</b></span><span><i class="dot" style="background:#FF7A3D"></i>Asymmetric catalysis <b>1</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>2</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe"><span class="qchip">Quiz inside</span>Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">01 / 52</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#E69F00"></i><span class="ix">14</span><span class="t">Ipso/ortho carboamination via 1,4‑Ni/H shift</span><span class="jt">Angew Chem Int Ed</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">15</span><span class="t">Electrochemical azido‑oxygenation of acrylic acids</span><span class="jt">Org. Lett.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">16</span><span class="t">Borylation of two secondary C–H bonds</span><span class="jt">Org. Lett.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">17</span><span class="t">Atroposelective Wittig for heterobiaryl alkenes</span><span class="jt">Org. Lett.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">18</span><span class="t">XAT photoredox 1,3‑difunctionalization</span><span class="jt">Org. Lett.</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">19</span><span class="t">Enantioselective allylic alkylation of acids</span><span class="jt">Org. Lett.</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">20</span><span class="t">Ni–halide vs Ni–phenyl change ethylene polymer</span><span class="jt">ACS Catal.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">21</span><span class="t">Air-Stable Hydrogen Evolution by Pd-Selenourea…</span><span class="fr">FREE</span><span class="jt">Inorg. Chem. Front.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">22</span><span class="t">B/N‑doped Fe SAC boosts Fenton‑like</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">23</span><span class="t">Fe‑SA on N‑C activates PMS for GAT degradation</span><span class="jt">Small</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">24</span><span class="t">SiO2‑coated CuZnO &gt;90% methanol selectivity</span><span class="jt">Small</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">25</span><span class="t">Electrode‑scale degradation front observed</span><span class="jt">Small</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">26</span><span class="t">Amide COF improves light absorption</span><span class="jt">Small</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">27</span><span class="t">Zn‑doped NiFe LDH low OER overpotential</span><span class="fr">FREE</span><span class="jt">ACS Sustain. Chem. Eng.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">28</span><span class="t">Amorphous PdCuCoNiBi anode for glycerol</span><span class="jt">ChemCatChem</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">29</span><span class="t">Selective furfural → furfuryl alcohol</span><span class="jt">ChemCatChem</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">30</span><span class="t">Sn‑ZSM‑11 gives 61.5% 5‑HMF from fructose</span><span class="jt">ChemCatChem</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">31</span><span class="t">1,4‑carboalkenylation of butadiene</span><span class="jt">Org. Lett.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">32</span><span class="t">NiFe‑NiSe heterojunction for alkaline OER</span><span class="jt">Applied Catalysis B: Environment and Energy</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">33</span><span class="t">Stage‑specific protection for seawater OER</span><span class="jt">Small</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">02 / 52</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#E69F00"></i><span class="ix">34</span><span class="t">Rare‑earth clusters for CO₂ catalysis</span><span class="jt">Small</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">35</span><span class="t">Spin‑state effects on MnO2 OER catalysts</span><span class="jt">Small</span></li><li><i class="dot" style="background:#8b97b5"></i><span class="ix">36</span><span class="t">2D-IR insights into catalytic mechanisms</span><span class="jt">Chem. Rev.</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">37</span><span class="t">Mn–WS2 nanosheets with NGQD for H2 evolution</span><span class="jt">Journal of Power Sources</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">38</span><span class="t">Porous g-C3N4/CoNi-MOF heterojunction…</span><span class="jt">Journal of Power Sources</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">39</span><span class="t">Particle size controls Pt3Co@Pt performance</span><span class="jt">Journal of Power Sources</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">40</span><span class="t">CsPbBr3@ZIF-8 enables decoupled photoredox</span><span class="jt">Applied Surface Science</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">41</span><span class="t">Mn mullite oxides for VOC removal</span><span class="jt">Coordination Chemistry Reviews</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">42</span><span class="t">MOFs tuned for nitrate to ammonia</span><span class="jt">Coordination Chemistry Reviews</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">03 / 52</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Heterogeneous membrane reactors achieve 64 % i‑butane conversion while engineered Pt@MOF catalysts give &gt;99 % FDCA from HMF at room temperature; electrocatalysts reach ORR half‑wave potentials up to 0.90 V with exceptional durability.</p>
+  <div class="bar"><div style="flex:4;background:#E69F00"><span>4</span></div><div style="flex:12;background:#56B4E9"><span>12</span></div><div style="flex:1;background:#2FC19A"><span>1</span></div><div style="flex:4;background:#F0E442"><span>4</span></div><div style="flex:18;background:#CC79A7"><span>18</span></div><div style="flex:1;background:#FF7A3D"><span>1</span></div><div style="flex:2;background:#8b97b5"><span>2</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Homogeneous catalysis <b>4</b></span><span><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis <b>12</b></span><span><i class="dot" style="background:#2FC19A"></i>Organocatalysis <b>1</b></span><span><i class="dot" style="background:#F0E442"></i>Photocatalysis <b>4</b></span><span><i class="dot" style="background:#CC79A7"></i>Electrocatalysis <b>18</b></span><span><i class="dot" style="background:#FF7A3D"></i>Asymmetric catalysis <b>1</b></span><span><i class="dot" style="background:#8b97b5"></i>Other <b>2</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">i‑Butane → n‑Butane using catalytic membrane</div><div class="aws">slide 05 →</div></div><div class="aw" style="--c:#d9a8ff"><div class="awl">Mechanism</div><div class="awt">Electrode‑scale degradation front observed</div><div class="aws">slide 29 →</div></div><div class="awn">No breakthrough, record today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">04 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:1;background:#56B4E9"></i><i style="flex:41;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>i‑Butane → n‑Butane 64% in membrane reactor</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>East China Normal University · East China University of Science and Technology <em>+1</em> · China · Germany</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">64% i‑butane conversion</div><div style="--c:#56B4E9">63.5% n‑butane yield</div><div style="--c:#56B4E9">300 h stable operation</div></div>
+  <div class="for"><b>For</b> Catalysis and process engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The Pt‑Zn/WO3@MFI catalytic membrane reactor <strong>removes n‑butane continuously</strong>, shifting equilibrium and achieving <strong>64 % i‑butane conversion and 63.5 % n‑butane yield</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Continuous n‑butane removal prevents catalyst deactivation and by‑product formation, giving <strong>stable operation for 300 h</strong> and higher selectivity than a fixed‑bed reactor.</p></div></div>
+  <div class="facts"><span>64% i‑butane conversion</span><span>63.5% n‑butane yield</span><span>300 h stable operation</span></div>
+  <div class="term"><b>Term to know</b><span><em>membrane reactor:</em> a reactor that combines catalytic reaction with selective membrane separation in one unit.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Cg</i>Chemical Engineering</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Overcoming Thermodynamic Equilibrium Limitations of i ‐Butane Conversion to n ‐Butane Through Bifunctional Catalytic Membrane Reactor</div>
+    <div class="au">Corresponding: Minghui Zhu, Aisheng Huang · 7 authors · doi.org/10.1002/anie.4681170</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">05 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:2;background:#56B4E9"></i><i style="flex:40;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>HMF fully to FDCA (&gt;99% yield) at room temp, base‑free</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>South China University of Technology · State Key Laboratory of Luminescent Materials and Devices · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Full HMF conversion</div><div style="--c:#56B4E9">&gt;99% FDCA yield</div><div style="--c:#56B4E9">Room‑temp, base‑free</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; green chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The <strong>electron‑deficient Pt surface</strong> on Pt@m‑CeMOF enables <strong>&gt;99% FDCA yield</strong> from HMF under base‑free, room‑temperature, atmospheric O₂ conditions.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Microenvironment engineering</strong> tunes Pt electronic states, while the <strong>hierarchical porous architecture</strong> and increased hydrophilicity create a favorable environment for efficient HMF oxidation.</p></div></div>
+  <div class="facts"><span>Full HMF conversion</span><span>&gt;99% FDCA yield</span><span>Room‑temp, base‑free</span></div>
+  <div class="term"><b>Term to know</b><span><em>Microenvironment engineering:</em> Design of local catalyst surroundings (e.g., electronic, structural) to enhance reaction performance.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Gr</i>Green Chemistry</span><span class="ap"><i>Id</i>Industrial Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions</div>
+    <div class="au">Corresponding: Kui Shen · 5 authors · doi.org/10.1002/anie.4454422</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">06 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:3;background:#CC79A7"></i><i style="flex:39;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>FePc/HCCG gives 0.90 V ORR and durable Zn‑air battery</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Soochow University · Peking University <em>+3</em> · China · UK</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">0.90 V half‑wave potential</div><div style="--c:#CC79A7">≈0.1 % H₂O₂ yield</div><div style="--c:#CC79A7">99 % current after 20 h</div></div>
+  <div class="for"><b>For</b> Fuel‑cell and battery researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Supporting FePc on highly crystalline cubic graphene <strong>creates a continuous sp²‑C framework</strong> that <strong>optimizes oxygen intermediate adsorption</strong>, delivering a half‑wave potential up to 0.90 V and ≈0.1 % H₂O₂ yield.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The high graphitization and self‑supporting architecture <strong>grant extraordinary long‑term durability</strong>, with 99 % current retained after 20 h and only 12 mV decay after 30 000 cycles.</p></div></div>
+  <div class="facts"><span>0.90 V half‑wave potential</span><span>≈0.1 % H₂O₂ yield</span><span>99 % current after 20 h</span></div>
+  <div class="term"><b>Term to know</b><span><em>Single‑atom catalyst:</em> A catalyst where isolated metal atoms are dispersed on a support, offering maximal atom efficiency and unique reactivity.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Graphene‐Supported Molecular Fe–N 4 Electrocatalysts: High‐Graphiticity‐Driven Interfacial Synergy for Efficient and Robust Oxygen Reduction</div>
+    <div class="au">Corresponding: Zhongfan Liu · 21 authors · doi.org/10.1002/adfm.80532</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">07 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:4;background:#CC79A7"></i><i style="flex:38;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Fe‑Mn dual‑atom catalyst gives 0.91 V ORR</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Fuzhou University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Fe–Mn dual‑atom sites</div><div style="--c:#CC79A7">M–N5 coordination</div><div style="--c:#CC79A7">0.91 V half‑wave potential</div></div>
+  <div class="for"><b>For</b> Electro‑chemists &amp; battery researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Fe–N5 and Mn–N5 sites <strong>bind O₂ in a bridge‑adsorption mode</strong> and <strong>cleave the O‑O bond directly</strong> during ORR.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Adjacent Fe and Mn atoms create a <strong>synergistic electronic environment</strong> that tunes O₂ adsorption, boosting activity and stability in metal‑air batteries.</p></div></div>
+  <div class="facts"><span>Fe–Mn dual‑atom sites</span><span>M–N5 coordination</span><span>0.91 V half‑wave potential</span></div>
+  <div class="term"><b>Term to know</b><span><em>bridge‑adsorption:</em> O₂ binds simultaneously to two adjacent metal atoms, forming a bridge between them.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Nitrogen‑Rich Coordinated FeMn Dual‑Atom Catalyst for Efficient Oxygen Reduction Reaction in Metal‐Air Batteries</div>
+    <div class="au">Corresponding: Shu‐Qi Deng, Jinli Yao, Wei Yan · 9 authors · doi.org/10.1002/adfm.80319</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">08 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:5;background:#CC79A7"></i><i style="flex:37;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Ce‑single‑atom doped CoSe2/CoP2 for Li‑S capacity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Lanzhou University of Technology · Harbin Institute of Technology · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Ce‑SA lattice distortion</div><div style="--c:#CC79A7">Enhanced BIEF</div><div style="--c:#CC79A7">953.5 mAh g⁻¹ capacity</div></div>
+  <div class="for"><b>For</b> Li‑S battery researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Ce single‑atoms cause <strong>lattice distortion</strong> and a <strong>low‑to‑high spin transition</strong> of Co²⁺, raising e_g occupation and promoting charge transfer to Li‑polysulfides.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The distortion and spin change <strong>increase eg electron density</strong>, enhancing chemisorption and <strong>accelerating polysulfide redox kinetics</strong> for better battery performance.</p></div></div>
+  <div class="facts"><span>Ce‑SA lattice distortion</span><span>Enhanced BIEF</span><span>953.5 mAh g⁻¹ capacity</span></div>
+  <div class="term"><b>Term to know</b><span><em>built‑in electric field (BIEF):</em> An internal electric field within a heterostructure that drives charge separation and transport.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Asymmetric Lattice‐Orbital‐Spin Regulation Induced by Cerium Single‐Atom Doping in CoSe 2 /CoP 2 Heterojunctions for Enhanced Built‐In Electric Field and Accelerated Polysulfide Redox Kinetics</div>
+    <div class="au">Corresponding: Henan Jia, Fuling Tang, Junlei Qi · 8 authors · doi.org/10.1002/adfm.80628</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">09 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:6;background:#CC79A7"></i><i style="flex:36;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>GdFeCoNiP amorphous alloy gives 92% NH3 FE</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanjing University of Science and Technology · Ltd  Shenzhen China <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Amorphous GdFeCoNiP alloy</div><div style="--c:#CC79A7">OER overpotential 286 mV</div><div style="--c:#CC79A7">NH3 FE 92.27 %</div></div>
+  <div class="for"><b>For</b> Electrocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Electrodeposited GdFeCoNiP on Ni foam <strong>forms a homogeneous amorphous alloy</strong> and <strong>delivers 286 mV OER overpotential at 100 mA cm⁻²</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Pulsed potentials <strong>regulate nitrate reduction pathway</strong> and <strong>enhance ammonia selectivity</strong>, enabling 92.27 % Faradaic efficiency and stable 120 h operation.</p></div></div>
+  <div class="facts"><span>Amorphous GdFeCoNiP alloy</span><span>OER overpotential 286 mV</span><span>NH3 FE 92.27 %</span></div>
+  <div class="term"><b>Term to know</b><span><em>Faradaic efficiency:</em> Fraction of electrons that produce the desired product in an electrochemical reaction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Multicomponent Amorphization Synergizes with Dynamic Potential Control in GdFeCoNiP for High‐Efficiency NO 3 RR‐OER Bifunctionality</div>
+    <div class="au">Corresponding: Shuangqin Chen, Ruohan Yu, Si Lan · 12 authors · doi.org/10.1002/adfm.80595</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">10 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:7;background:#CC79A7"></i><i style="flex:35;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>RuS2/Ni3S2 catalyst: 19 mV overpotential at 10 mA cm⁻²</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanjing Normal University · Jiangsu Collaborative Innovation Center of Biomedical Functional Materials <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">19 mV overpotential</div><div style="--c:#CC79A7">Stable 500 h at 500 mA cm⁻²</div><div style="--c:#CC79A7">Ru‑S‑Ni asymmetric link</div></div>
+  <div class="for"><b>For</b> Electrocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The asymmetric Ru‑S‑Ni interface <strong>shifts charge from Ru to Ni</strong>, altering Ru 4d orbital occupancy and <strong>weakening Ru‑H binding</strong>, which enables efficient H₂ evolution.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Bioinspired sulfur‑bridged coupling mimics [NiFe] hydrogenase, providing a strategy to <strong>tune metal d‑states</strong> for optimal hydrogen adsorption and release in alkaline water electrolysis.</p></div></div>
+  <div class="facts"><span>19 mV overpotential</span><span>Stable 500 h at 500 mA cm⁻²</span><span>Ru‑S‑Ni asymmetric link</span></div>
+  <div class="term"><b>Term to know</b><span><em>heterometallic coupling:</em> Interaction between two different metal centers mediated by a bridging ligand, affecting electronic structure.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Hydrogenase‐Inspired Asymmetric Sulfur‐Bridged Coupling Reshapes Ru 4 d States for Alkaline Hydrogen Evolution</div>
+    <div class="au">Corresponding: Jiachen Zhang, Yawen Tang, Hanjun Sun · 6 authors · doi.org/10.1002/adfm.80503</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">11 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:8;background:#CC79A7"></i><i style="flex:34;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="free">Free to read</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Donut-like Fe‑N‑Se/C gives 0.89 V ORR half‑wave</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Science and Technology of China · Changzhou University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Donut‑like Fe‑N‑Se/C</div><div style="--c:#CC79A7">0.89 V half‑wave</div><div style="--c:#CC79A7">Small</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; energy engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A donut‑shaped carbon matrix with Se‑doped Fe‑N₄ sites <strong>raises the ORR half‑wave potential to 0.89 V</strong> and <strong>maintains 96.8% current after 15 h</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Curved carbon and Se doping <strong>tune Fe electronic structure</strong>, weakening *OH adsorption and <strong>enhancing ORR activity</strong>.</p></div></div>
+  <div class="facts"><span>Donut‑like Fe‑N‑Se/C</span><span>0.89 V half‑wave</span><span>Small</span></div>
+  <div class="term"><b>Term to know</b><span><em>single‑atom catalyst:</em> Single‑atom catalyst: a material where isolated metal atoms are dispersed on a support, providing uniform active sites.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Synergistic Modulation of Fe Atom Electronic Structure by Curved Substrate and Se‐Doping for Boosting Oxygen Reduction</div>
+    <div class="au">Corresponding: Jian Rong, Yuzhe Zhang, Zhongyu Li · 10 authors · doi.org/10.1002/smll.77520</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">12 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:9;background:#56B4E9"></i><i style="flex:33;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Pt‑CeOx‑TiO2 interface prevents Pt oxidation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Guangdong Provincial Key Laboratory of Atmospheric Environment and Pollution Control · South China University of Technology <em>+3</em> · China · Taiwan</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">H‑quench makes O vacancies</div><div style="--c:#56B4E9">Pt clusters stay metallic</div><div style="--c:#56B4E9">Room‑temp CO oxidation</div></div>
+  <div class="for"><b>For</b> Heterogeneous catalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Hydrogen‑quenching creates <strong>CeOₓ nano‑islands with O vacancies</strong> and anchors sub‑nanometer Pt clusters that <strong>stay metallic</strong> and boost lattice‑oxygen reactivity.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>reactive surface lattice oxygen</strong> enables Mars‑van Krevelen CO oxidation at room temperature without O₂ and <strong>protecting Pt</strong> by spatially decoupling CO adsorption from O₂ activation.</p></div></div>
+  <div class="facts"><span>H‑quench makes O vacancies</span><span>Pt clusters stay metallic</span><span>Room‑temp CO oxidation</span></div>
+  <div class="term"><b>Term to know</b><span><em>Mars‑van Krevelen mechanism:</em> Catalytic cycle where lattice oxygen participates in oxidation and is regenerated by gas‑phase oxidant.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Suppressing Pt Over‐Oxidation in CO Oxidation via Defect‐Rich Interfaces Engineered by Hydrogen Atmosphere Quenching</div>
+    <div class="au">Corresponding: Guangxu Chen · 9 authors · doi.org/10.1002/smll.77407</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">13 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:10;background:#CC79A7"></i><i style="flex:32;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>WN‑Ni3N‑Ru cathode needs 132 mV for 100 mA cm⁻² in seawater</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Jining University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">132 mV at 100 mA cm⁻²</div><div style="--c:#CC79A7">Stable 100 h operation</div><div style="--c:#CC79A7">1 A cm⁻² at 2.32 V, 60 °C</div></div>
+  <div class="for"><b>For</b> Electrocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Constructed a self‑supported WN‑Ni₃N‑Ru heterostructure that <strong>modulates interfacial electronic environment</strong> and <strong>enhances charge transfer</strong> for alkaline HER.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Electronic modulation at WN/Ni₃N/Ru interfaces <strong>accelerates hydrogen evolution</strong> and lowers overpotential, enabling efficient seawater electrolysis.</p></div></div>
+  <div class="facts"><span>132 mV at 100 mA cm⁻²</span><span>Stable 100 h operation</span><span>1 A cm⁻² at 2.32 V, 60 °C</span></div>
+  <div class="term"><b>Term to know</b><span><em>interfacial electronic modulation:</em> Adjustment of electron density at a material interface to improve catalytic charge transfer.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Interfacial Electronic Modulation of Self‐Supported WN‐Ni 3 N‐Ru Heterostructures for Alkaline Seawater Hydrogen Evolution</div>
+    <div class="au">Corresponding: Ji‐Sen Li · 5 authors · doi.org/10.1002/smll.77533</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">14 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:11;background:#CC79A7"></i><i style="flex:31;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>AlFeCoNiCu oxide couples nitrate reduction with OER</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Korea Institute of Energy Technology · Sungkyunkwan University <em>+2</em> · South Korea · Canada</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">HEO-500 spinel</div><div style="--c:#CC79A7">35.1% half-cell EE</div><div style="--c:#CC79A7">97% FE after 100 h</div></div>
+  <div class="for"><b>For</b> Electrochemists and energy materials researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>HEO‑500 shows <strong>bifunctional activity</strong> for nitrate reduction and OER, achieving a <strong>half‑cell energy efficiency of 35.1 % at –0.2 V vs RHE</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The complete AlFeCoNiCu framework provides <strong>high configurational entropy</strong> and <strong>uniform element distribution</strong>, which stabilizes the spinel and enhances both NO3RR kinetics and OER durability.</p></div></div>
+  <div class="facts"><span>HEO-500 spinel</span><span>35.1% half-cell EE</span><span>97% FE after 100 h</span></div>
+  <div class="term"><b>Term to know</b><span><em>High‑entropy oxide:</em> High‑entropy oxide: a solid solution containing five or more principal elements, giving high configurational entropy and unique properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Multielement Cooperation in a High‐Entropy Spinel Oxide Enables Bifunctional Nitrate Reduction and Oxygen Evolution</div>
+    <div class="au">Corresponding: Uk Sim · 14 authors · doi.org/10.1002/smll.77470</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">15 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:12;background:#56B4E9"></i><i style="flex:30;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="free">Free to read</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Pt nanolayer MXene achieves 95% hydrocarbon selectivity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Louisiana Tech University · Iowa State University · USA</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">95% hydrocarbon select.</div><div style="--c:#56B4E9">72 h stable operation</div><div style="--c:#56B4E9">Edge sites are active</div></div>
+  <div class="for"><b>For</b> Heterogeneous catalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The Pt nanolayer/MXene catalyst <strong>maintains 95% hydrocarbon selectivity</strong> at 7% methane conversion and <strong>operates 72 h continuously</strong> with minimal deactivation.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Selective Passivized Catalysis <strong>shields terrace sites</strong> while <strong>edge sites activate C–H bonds</strong>, giving high activity and suppressing side reactions, demonstrated for non‑oxidative methane coupling.</p></div></div>
+  <div class="facts"><span>95% hydrocarbon select.</span><span>72 h stable operation</span><span>Edge sites are active</span></div>
+  <div class="term"><b>Term to know</b><span><em>Selective Passivized Catalysis:</em> Intentional deactivation of specific catalyst sites to suppress undesired reactions while preserving activity at other sites.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Ki</i>Chemical Kinetics</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Selective Passivized Catalysis in Nonoxidative Coupling of Methane over Pt Nanolayer/Mo 2 TiC 2 MXene: Insights from Reaction–Diffusion Analysis and Active Site Identification</div>
+    <div class="au">Corresponding: Yue Wu, Yang J. Xiao · 6 authors · doi.org/10.1002/smll.77223</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">16 / 52</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:13;background:#F0E442"></i><i style="flex:29;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Photocatalysis</span><span class="jt big">J. Am. Chem. Soc. <b>Q1</b></span></div>
+  <h2>Hetero‑motif junctions enable charge separation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>South China Normal University · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Hetero‑motif junctions</div><div style="--c:#F0E442">Short‑range charge flow</div><div style="--c:#F0E442">High‑density active sites</div></div>
+  <div class="for"><b>For</b> Photocatalysis and materials chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Integrating two energy‑level‑matched oxidative and reductive motifs into periodic frameworks <strong>enables short‑range charge transfer</strong> and <strong>suppresses recombination</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Spatial proximity and periodic ordering <strong>allow rapid utilization of photogenerated charges</strong>, while intrinsic porosity <strong>facilitates substrate adsorption</strong>.</p></div></div>
+  <div class="facts"><span>Hetero‑motif junctions</span><span>Short‑range charge flow</span><span>High‑density active sites</span></div>
+  <div class="term"><b>Term to know</b><span><em>hetero‑motif molecular junction:</em> A crystalline framework that combines matched oxidative and reductive motifs to create adjacent sites for fast charge separation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of the American Chemical Society</div><div class="ti">Hetero-Motif Molecular Junction: An Insight into Heterogeneous Molecular Photocatalysts</div>
+    <div class="au">Corresponding: Ya-Qian Lan · 2 authors · doi.org/10.1021/jacs.6c20561</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">17 / 52</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:14;background:#E69F00"></i><i style="flex:28;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Homogeneous catalysis</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>Nickel‑catalyzed ipso/ortho carboamination of arenes</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Ministry of Education of the People's Republic of China · Nanjing University <em>+4</em> · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">ortho amination</div><div style="--c:#E69F00">ipso carbon install</div><div style="--c:#E69F00">aryl halide or boroxine</div></div>
+  <div class="for"><b>For</b> Synthetic organic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A nickel catalyst triggers a <strong>through‑space 1,4‑Ni/H shift</strong>, delivering an <strong>ortho amino group</strong> and an <strong>ipso carbon substituent</strong> in a single migratory coupling.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The method gives <strong>high regio‑and stereocontrol</strong>, works with aryl halides or arylboroxines under reductive or redox‑neutral conditions, and provides <strong>broad functional‑group tolerance</strong>.</p></div></div>
+  <div class="facts"><span>ortho amination</span><span>ipso carbon install</span><span>aryl halide or boroxine</span></div>
+  <div class="term"><b>Term to know</b><span><em>1,4‑Ni/H shift:</em> A migratory insertion where nickel moves from a carbon to a hydrogen across four atoms, enabling remote functionalization.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Sy</i>Synthetic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift</div>
+    <div class="au">Corresponding: Yu Lan, You Wang, Shaolin Zhu · 6 authors · doi.org/10.1002/anie.9493647</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">18 / 52</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:15;background:#8b97b5"></i><i style="flex:27;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Org. Lett. <b>Q1</b></span></div>
+  <h2>Electrochemical azido‑oxygenation of acrylic acids</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>China Agricultural University · Ltd · China</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Electro decarboxylation</div><div style="--c:#8b97b5">Azido‑oxygenation</div><div style="--c:#8b97b5">Gram‑scale synthesis</div></div>
+  <div class="for"><b>For</b> Synthetic organic &amp; electrochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The method <strong>combines electrochemical decarboxylation with vicinal azido‑oxygenation</strong>, delivering <strong>α‑azido ketones</strong> from acrylic acids under constant‑current, metal‑free conditions.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>It provides a <strong>direct route to α‑azido ketones</strong> <strong>without external oxidants</strong>, tolerating many aryl and alkyl substituents and enabling gram‑scale synthesis.</p></div></div>
+  <div class="facts"><span>Electro decarboxylation</span><span>Azido‑oxygenation</span><span>Gram‑scale synthesis</span></div>
+  <div class="term"><b>Term to know</b><span><em>vicinal difunctionalization:</em> Simultaneous addition of two different groups to adjacent carbons of an alkene.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Organic Letters</div><div class="ti">Electrochemical Decarboxylative Azido-Oxygenation of Acrylic Acids: Bridging Alkene Difunctionalization and Decarboxylation</div>
+    <div class="au">Corresponding: Yunfei Zhang · 6 authors · doi.org/10.1021/acs.orglett.6c05096</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">19 / 52</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:16;background:#E69F00"></i><i style="flex:26;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Homogeneous catalysis</span><span class="jt big">Org. Lett. <b>Q1</b></span></div>
+  <h2>Iridium-catalyzed borylation of two secondary C–H bonds</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Keio University · Japan</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Two C–H bonds borylated</div><div style="--c:#E69F00">β,γ‑ or β,δ‑position</div><div style="--c:#E69F00">Boryl → diverse groups</div></div>
+  <div class="for"><b>For</b> Catalysis and heterocyclic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Iridium phenoxyimine catalyst <strong>borylates two nonequivalent secondary C–H bonds</strong> in one step, giving <strong>β,γ- or β,δ‑borylated alkylpyridines</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Provides direct access to two distinct boryl sites without needing an alkene, enabling <strong>diverse downstream functionalization</strong> from a single substrate.</p></div></div>
+  <div class="facts"><span>Two C–H bonds borylated</span><span>β,γ‑ or β,δ‑position</span><span>Boryl → diverse groups</span></div>
+  <div class="term"><b>Term to know</b><span><em>Phenoxyimine ligand:</em> bidentate ligand combining phenoxy and imine donors, stabilizing Ir for C–H borylation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Organic Letters</div><div class="ti">Iridium-Catalyzed Borylation of Two Nonequivalent Unactivated Secondary C–H Bonds in 2-Alkylpyridines without an Alkene Intermediate</div>
+    <div class="au">Corresponding: Fumitoshi Kakiuchi · 5 authors · doi.org/10.1021/acs.orglett.6c05366</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">20 / 52</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:17;background:#2FC19A"></i><i style="flex:25;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Organocatalysis</span><span class="jt big">Org. Lett. <b>Q1</b></span></div>
+  <h2>Organocatalytic Wittig gives heterobiaryl atropisomers</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Capital Medical University · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Atropisomeric heterobiaryls</div><div style="--c:#2FC19A">Quinoline &amp; N‑oxide scope</div><div style="--c:#2FC19A">Up to 88:12 er observed</div></div>
+  <div class="for"><b>For</b> Asymmetric synthesis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Organocatalyst <strong>controls axial chirality</strong> in a Wittig reaction of heterobiaryl aldehydes with phosphorus ylides, delivering ortho‑alkenyl heterobiaryl atropisomers.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The dynamic kinetic resolution <strong>sets stereochemistry at a non‑reacting site</strong>, expanding asymmetric Wittig methods for axially chiral compounds.</p></div></div>
+  <div class="facts"><span>Atropisomeric heterobiaryls</span><span>Quinoline &amp; N‑oxide scope</span><span>Up to 88:12 er observed</span></div>
+  <div class="term"><b>Term to know</b><span><em>dynamic kinetic resolution:</em> A process that couples a racemization pathway with a selective reaction, converting a mixture of enantiomers into a single stereoisomer.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Organic Letters</div><div class="ti">Organocatalytic Atroposelective Synthesis of Axially Chiral Heterobiaryl Alkenes via a Dynamic Kinetic Wittig Reaction</div>
+    <div class="au">Corresponding: Yating Hu, Dan Li · 7 authors · doi.org/10.1021/acs.orglett.6c04871</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">21 / 52</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:18;background:#F0E442"></i><i style="flex:24;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Photocatalysis</span><span class="jt big">Org. Lett. <b>Q1</b></span></div>
+  <h2>Photoredox XAT 1,3‑alkenyl‑carboxylation to (E)-hex‑5‑enoates</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Qingdao University of Science and Technology · Yunnan Minzu University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">1,3‑alkenyl‑carboxylation</div><div style="--c:#F0E442">Site‑selective C–H difunc</div><div style="--c:#F0E442">(E)-hex‑5‑enoates</div></div>
+  <div class="for"><b>For</b> Photochemists &amp; synthetic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Aminoalkyl radicals <strong>act as XAT agents</strong> under visible light, enabling <strong>halogen atom transfer</strong> and successive dual HAT to alkenylate and carboxylate nonadjacent C(sp3)–H bonds.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The iodoarene directs <strong>site‑selective 1,3‑functionalization</strong>, giving <strong>(E)-hex‑5‑enoates</strong> with high chemoselectivity and stereoselectivity, useful for building unsaturated esters.</p></div></div>
+  <div class="facts"><span>1,3‑alkenyl‑carboxylation</span><span>Site‑selective C–H difunc</span><span>(E)-hex‑5‑enoates</span></div>
+  <div class="term"><b>Term to know</b><span><em>Halogen atom transfer (XAT):</em> Transfer of a halogen atom between molecules via a radical pathway.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Or</i>Organic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Organic Letters</div><div class="ti">XAT Catalysis for Photoredox 1,3-Alkenyl-carboxylation of o -Iodo-aryl Alkanes with Alkynes and CO2: Entry to ( E )-Hex-5-enoates</div>
+    <div class="au">Corresponding: Liang Zeng, Yan-Tao Li, Jin-Heng Li · 7 authors · doi.org/10.1021/acs.orglett.6c04771</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">22 / 52</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:19;background:#FF7A3D"></i><i style="flex:23;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Asymmetric catalysis</span><span class="jt big">Org. Lett. <b>Q1</b></span></div>
+  <h2>Enantioselective allylic alkylation of acids</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Central Drug Research Institute · National Chemical Laboratory <em>+3</em> · India · China</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">ppm Ir catalyst</div><div style="--c:#FF7A3D">high selectivity</div><div style="--c:#FF7A3D">vinyl β‑oxygenated amines</div></div>
+  <div class="for"><b>For</b> Asymmetric catalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Using ppm‑level Ir catalyst, <strong>high regio‑ and enantioselectivity</strong> is achieved in allylic substitution of vinyl aziridines with unactivated carboxylic acids as oxygen nucleophiles.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>DFT studies reveal an <strong>outer‑sphere mechanism</strong>, explaining the <strong>origins of stereocontrol</strong> and supporting the sustainable, atom‑economic route to chiral vinyl β‑oxygenated amines.</p></div></div>
+  <div class="facts"><span>ppm Ir catalyst</span><span>high selectivity</span><span>vinyl β‑oxygenated amines</span></div>
+  <div class="term"><b>Term to know</b><span><em>outer‑sphere mechanism:</em> A pathway where the catalyst interacts with the substrate without forming a direct bond to the reactive center.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Organic Letters</div><div class="ti">Enantioselective Allylic Alkylation of Carboxylic Acids by Vinyl Aziridines at Parts-per-Million Loadings of an Iridium Catalyst</div>
+    <div class="au">Corresponding: Nilanjana Majumdar · 6 authors · doi.org/10.1021/acs.orglett.6c05011</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">23 / 52</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:20;background:#E69F00"></i><i style="flex:22;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">20</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Homogeneous catalysis</span><span class="jt big">ACS Catal. <b>Q1</b></span></div>
+  <h2>Ni–halide vs Ni–phenyl give polymerization</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Qingdao University of Science and Technology · China University of Petroleum, East China · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Ni–halide axial interaction</div><div style="--c:#E69F00">Ni–phenyl axial η³</div><div style="--c:#E69F00">UHMWPE Mw 4.00×10⁶</div></div>
+  <div class="for"><b>For</b> Polymerization and organometallic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Stereoconformation of chiral ligands <strong>directs axial Ni–halide or Ni–phenyl interactions</strong>, which create distinct coordination environments and <strong>produce UHMWPE with Mw up to 4.00 × 10⁶ g mol⁻¹</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Axial Ni–halide complexes show higher activity and polymer molecular weight than Ni–phenyl analogues, likely because the halide reduces steric congestion and is more electron‑withdrawing.</p></div></div>
+  <div class="facts"><span>Ni–halide axial interaction</span><span>Ni–phenyl axial η³</span><span>UHMWPE Mw 4.00×10⁶</span></div>
+  <div class="term"><b>Term to know</b><span><em>axial η³ interaction:</em> Axial η³ interaction: a three‑center bond where a phenyl ring binds to a metal through three contiguous carbon atoms.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Catalysis</div><div class="ti">Stereoconformation-Directed Axial Ni–Halide versus Ni–Phenyl Interactions in α-Diimine Nickel Complexes: Structural Divergence and Distinct Ethylene Polymerization Behavior</div>
+    <div class="au">Corresponding: Xiaohua Wang, Lishuang Ma, Heng Liu · 6 authors · doi.org/10.1021/acscatal.6c08488</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">24 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:21;background:#CC79A7"></i><i style="flex:21;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">21</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="free">Free to read</span><span class="jt big">Inorg. Chem. Front. <b>Q1</b></span></div>
+  <h2>Air-Stable Hydrogen Evolution by Pd-Selenourea Complexes through cis…</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Inorganic Chemistry Frontiers</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Pd‑Se covalency</div><div style="--c:#CC79A7">Air‑stable catalyst</div><div style="--c:#CC79A7">Inorg. Chem. Front.</div></div>
+  <div class="for"><b>For</b> Inorganic &amp; catalytic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Pd‑selenourea complexes <strong>catalyze electrochemical proton reduction</strong> under aerobic conditions, delivering <strong>high efficiency</strong> hydrogen evolution.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Maintaining activity in air <strong>avoids catalyst deactivation</strong>, making these complexes attractive for practical hydrogen production where <strong>oxygen tolerance</strong> is required.</p></div></div>
+  <div class="facts"><span>Pd‑Se covalency</span><span>Air‑stable catalyst</span><span>Inorg. Chem. Front.</span></div>
+  <div class="term"><b>Term to know</b><span><em>PCET:</em> Proton‑coupled electron transfer, simultaneous transfer of a proton and an electron in a redox step.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Inorganic Chemistry Frontiers</div><div class="ti">Air-Stable Hydrogen Evolution by Pd-Selenourea Complexes through cis Se-Pd-Se Covalency and PCET-Induced Reorganization</div>
+    <div class="au">Corresponding: Junhyeok Seo · 5 authors · doi.org/10.1039/d6qi02561g</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">25 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:22;background:#56B4E9"></i><i style="flex:20;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">22</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Fe 10 BN 20‑SAC gives 1.764 min⁻¹ ofloxacin degradation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shandong University · Shandong Normal University <em>+4</em> · China · France</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">B/N co‑doped Fe SAC</div><div style="--c:#56B4E9">1.764 min⁻¹ ofloxacin rate</div><div style="--c:#56B4E9">Enhanced ETP over radicals</div></div>
+  <div class="for"><b>For</b> Catalysis and inorganic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>B/N co‑doping <strong>reduces electron transfer from Fe to the support</strong> and <strong>weakens Fe‑N₂B₂ EMSI</strong>, accelerating ofloxacin degradation (k = 1.764 min⁻¹).</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Weaker EMSI <strong>modifies the crystal field</strong> of Fe sites, aligning Fe electronic levels with PMS orbitals and favoring <strong>electron‑transfer pathways</strong> over radical routes, improving stability and selectivity.</p></div></div>
+  <div class="facts"><span>B/N co‑doped Fe SAC</span><span>1.764 min⁻¹ ofloxacin rate</span><span>Enhanced ETP over radicals</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electronic metal‑support interaction (EMSI):</em> EMSI: electronic coupling between a metal atom and its support that alters charge transfer and catalytic behavior.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Cooperative Regulation and Enhancement of the Interfacial Activity‐Stability‐Selectivity for Atomic‐level Fenton‐Like Catalysis Based on Electronic Metal‐Support Interactions</div>
+    <div class="au">Corresponding: Qian Li · 10 authors · doi.org/10.1002/adfm.80588</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">26 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:23;background:#56B4E9"></i><i style="flex:19;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">23</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Fe‑single‑atom catalyst removes 90% GAT in 30 min</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hangzhou Dianzi University · South China Normal University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Fe–Nₓ single atoms</div><div style="--c:#56B4E9">90% GAT removal 30 min</div><div style="--c:#56B4E9">Singlet O₂ major oxidant</div></div>
+  <div class="for"><b>For</b> Environmental &amp; catalytic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Fe–Nₓ sites <strong>activate peroxymonosulfate</strong>, generating radicals that <strong>produce singlet oxygen</strong>, which drives rapid gatifloxacin removal.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Tailoring the Fe–N coordination tunes the electronic structure, optimizing PMS dissociation and enhancing 1O2 formation, leading to efficient pharmaceutical wastewater treatment.</p></div></div>
+  <div class="facts"><span>Fe–Nₓ single atoms</span><span>90% GAT removal 30 min</span><span>Singlet O₂ major oxidant</span></div>
+  <div class="term"><b>Term to know</b><span><em>single‑atom catalyst:</em> A catalyst where individual metal atoms are isolated on a support, providing uniform active sites.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Tailoring Under‐Coordinated Fe–N x Sites on N‐Doped Carbon for Peroxymonosulfate Activation and Singlet Oxygen Evolution</div>
+    <div class="au">Corresponding: Huanxuan Li, Shaodan Xu · 9 authors · doi.org/10.1002/smll.77515</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">27 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:24;background:#56B4E9"></i><i style="flex:18;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">24</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>SiO2‑coated CuZnO gives &gt;90% methanol selectivity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sungkyunkwan University · South Korea</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">SiO2 overlayer coating</div><div style="--c:#56B4E9">Cuⁿ⁺ sites stabilized</div><div style="--c:#56B4E9">&gt;90% methanol selectivity</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; nanomaterial scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>SiO2 overlayer <strong>modulates oxidation states</strong> of Cu‑ZnO interfacial species and <strong>stabilizes Cuⁿ⁺ sites</strong>, enhancing CO₂ activation and methanol formation.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The SiO2 shell creates <strong>spatial confinement</strong>, optimizing CO₂ and H₂ adsorption and <strong>suppressing the reverse water‑gas shift</strong>, directing hydrogenation toward methanol.</p></div></div>
+  <div class="facts"><span>SiO2 overlayer coating</span><span>Cuⁿ⁺ sites stabilized</span><span>&gt;90% methanol selectivity</span></div>
+  <div class="term"><b>Term to know</b><span><em>RWGS:</em> the catalytic conversion of CO₂ and H₂ to CO and H₂O, competing with methanol synthesis.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Modulated Oxidation States of SiO 2 ‐Encapsulated Cu‐ZnO Nanoparticles for Selective CO 2 Hydrogenation to Methanol</div>
+    <div class="au">Corresponding: Eunjoo Jang, Jong Wook Bae · 3 authors · doi.org/10.1002/smll.77475</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">28 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:25;background:#CC79A7"></i><i style="flex:17;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">25</span><span class="awb" style="--c:#d9a8ff">Mechanism of the day</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Catalyst loss starts at corners and spreads inward</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Tennessee at Knoxville · Plug Power (United States) · USA</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Loss starts at corners</div><div style="--c:#CC79A7">Macroscopic front inward</div><div style="--c:#CC79A7">Potential tweak cuts loss 84%</div></div>
+  <div class="for"><b>For</b> Electrolyzer designers &amp; durability researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We show <strong>catalyst loss initiates at sharp corners</strong> and <strong>propagates inward as a macroscopic degradation front</strong> across the electrode.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Geometry creates <strong>current hotspots</strong> that accelerate loss; <strong>redistributing the local potential reduces the degradation rate by ~84%</strong>.</p></div></div>
+  <div class="facts"><span>Loss starts at corners</span><span>Macroscopic front inward</span><span>Potential tweak cuts loss 84%</span></div>
+  <div class="term"><b>Term to know</b><span><em>degradation front:</em> a moving boundary on an electrode where catalyst material is progressively lost.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Coupled Catalyst‐Loss Fronts and Bubble Dynamics Reveal an Electrode‐Scale Degradation Mechanism in Water Electrolysis</div>
+    <div class="au">Corresponding: Feng‐Yuan Zhang · 11 authors · doi.org/10.1002/smll.77488</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">29 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:26;background:#56B4E9"></i><i style="flex:16;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">26</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Amide-linked COF‑Ni boosts visible‑light C–S coupling</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Westlake University · Zhejiang Shuren University <em>+2</em> · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Amide links boost absorb</div><div style="--c:#56B4E9">Higher C–S coupling light</div><div style="--c:#56B4E9">Works for aryl &amp; heteroaryl</div></div>
+  <div class="for"><b>For</b> Heterogeneous photocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Conversion of imine to amide <strong>enhances visible‑light absorption</strong> and <strong>improves charge separation</strong>, giving Am‑COF‑Ni markedly higher C–S coupling activity than the imine analogue.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Linkage transformation <strong>tunes the framework’s electronic properties</strong> and <strong>facilitates communication between Ni sites and photosensitizers</strong>, enabling more efficient metallaphotoredox catalysis.</p></div></div>
+  <div class="facts"><span>Amide links boost absorb</span><span>Higher C–S coupling light</span><span>Works for aryl &amp; heteroaryl</span></div>
+  <div class="term"><b>Term to know</b><span><em>Metallaphotoredox:</em> A catalytic cycle combining a metal catalyst with a photocatalyst to enable light‑driven bond formation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Linkage Transformation Enhances Light‐Driven C‐S and C‐P Cross‐Coupling in a COF‐Ni Metallaphotocatalyst</div>
+    <div class="au">Corresponding: Wenbin Lin · 6 authors · doi.org/10.1002/smll.77436</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">30 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:27;background:#CC79A7"></i><i style="flex:15;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">27</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="free">Free to read</span><span class="jt big">ACS Sustain. Chem. Eng. <b>Q1</b></span></div>
+  <h2>Zn‑doped NiFe LDH gives 237 mV overpotential at 10 mA cm⁻²</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Dalian Institute of Chemical Physics · Chinese Academy of Sciences <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">237 mV at 10 mA cm⁻²</div><div style="--c:#CC79A7">3000 mA cm⁻² at 2.0 V</div><div style="--c:#CC79A7">750 h stability at 250 mA cm⁻²</div></div>
+  <div class="for"><b>For</b> Electrocatalysis researchers &amp; engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A sol‑gel route produced a homogeneous <strong>Zn‑doped NiFe LDH</strong> with sub‑3 nm nanosheets, combining Zn incorporation and <strong>size reduction</strong> to tune intermediate adsorption.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Zn introduces <strong>electron redistribution</strong> while smaller sheets adjust metal‑oxygen bonds, together <strong>lowering the kinetic barrier</strong> and enhancing intrinsic OER kinetics.</p></div></div>
+  <div class="facts"><span>237 mV at 10 mA cm⁻²</span><span>3000 mA cm⁻² at 2.0 V</span><span>750 h stability at 250 mA cm⁻²</span></div>
+  <div class="term"><b>Term to know</b><span><em>layered double hydroxide:</em> A class of positively charged metal hydroxide layers balanced by interlayer anions, often used as tunable electrocatalysts.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Sustainable Chemistry &amp; Engineering</div><div class="ti">Dual-Modulation Engineering of Sub-3 nm Zn-Doped NiFe Layered Double Hydroxide for Sustainable Anion Exchange Membrane Water Electrolysis</div>
+    <div class="au">Corresponding: Hongmei Yu, Zhigang Shao · 9 authors · doi.org/10.1021/acssuschemeng.6c10944</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">31 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:28;background:#CC79A7"></i><i style="flex:14;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">28</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">ChemCatChem <b>Q1</b></span></div>
+  <h2>Amorphous PdCuCoNiBi anode gives 2.00 mA cm⁻² GOR</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Lanzhou Jiaotong University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Amorphous PdCuCoNiBi alloy</div><div style="--c:#CC79A7">Peak current 2.00 mA cm⁻²</div><div style="--c:#CC79A7">Peak power 49.97 mW cm⁻²</div></div>
+  <div class="for"><b>For</b> Fuel‑cell researchers &amp; electrocatalysis chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The PdCuCoNiBi alloy nanoparticles <strong>form an amorphous multicomponent structure</strong> on carbon cloth, giving <strong>enhanced glycerol oxidation activity</strong> and durability with only ~20% of the Pd used.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Reduced Pd loading <strong>lowers cost</strong> while the high‑entropy‑inspired composition <strong>improves resistance to poisoning</strong>, leading to higher current and power densities in direct glycerol fuel cells.</p></div></div>
+  <div class="facts"><span>Amorphous PdCuCoNiBi alloy</span><span>Peak current 2.00 mA cm⁻²</span><span>Peak power 49.97 mW cm⁻²</span></div>
+  <div class="term"><b>Term to know</b><span><em>high-entropy alloy:</em> A solid solution containing five or more principal elements in near‑equal proportions, yielding unique structural and catalytic properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemCatChem</div><div class="ti">Developing a Low‐Pd, High‐Entropy‐Inspired Amorphous PdCuCoNiBi Alloy as an Efficient Anode for Direct Glycerol Fuel Cells</div>
+    <div class="au">Corresponding: Wei Wang · 6 authors · doi.org/10.1002/cctc.71256</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">32 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:29;background:#56B4E9"></i><i style="flex:13;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">29</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">ChemCatChem <b>Q1</b></span></div>
+  <h2>99% conversion, 99.5% selectivity to furfuryl alcohol</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Henan Polytechnic University · Cardiff University <em>+1</em> · China · UK</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">~99% furfural conversion</div><div style="--c:#56B4E9">99.5% selectivity</div><div style="--c:#56B4E9">W addition changes kinetics</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; students</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Tungsten-modified Co–Zn oxide catalyst <strong>gives ~99% furfural conversion</strong> and <strong>99.5% furfuryl alcohol selectivity</strong> at 160 °C, 3 MPa H₂ in 2 h.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>W addition <strong>reduces particle size</strong> and <strong>limits cobalt reduction</strong>, altering surface sites and increasing activation energy, which raises furfural order and improves selectivity.</p></div></div>
+  <div class="facts"><span>~99% furfural conversion</span><span>99.5% selectivity</span><span>W addition changes kinetics</span></div>
+  <div class="term"><b>Term to know</b><span><em>apparent activation energy:</em> The effective energy barrier derived from the temperature dependence of the reaction rate.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemCatChem</div><div class="ti">Selective Hydrogenation of Furfural to Furfuryl Alcohol Over Tungsten‐Modified Cobalt–Zinc Catalysts</div>
+    <div class="au">Corresponding: Meenakshisundaram Sankar · 9 authors · doi.org/10.1002/cctc.71265</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">33 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:30;background:#56B4E9"></i><i style="flex:12;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">30</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">ChemCatChem <b>Q1</b></span></div>
+  <h2>Sn‑ZSM‑11 converts fructose → 5‑HMF, 61.5% selectivity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>National Technological University · Universitat Politècnica de València · Argentina · Spain</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">90% conversion</div><div style="--c:#56B4E9">61.5% HMF selectivity</div><div style="--c:#56B4E9">Fructose dehydration</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; biomass chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>WI‑Sn‑Z catalyst achieves <strong>90% sugar conversion</strong> and <strong>61.5% 5‑HMF selectivity</strong> in aqueous fructose dehydration, thanks to well‑balanced Lewis/Brønsted sites and high Sn dispersion.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The catalyst’s Sn incorporation and dispersion create <strong>optimal acid site ratios</strong>, reducing side reactions and enabling <strong>efficient dehydration</strong> of hexoses in water.</p></div></div>
+  <div class="facts"><span>90% conversion</span><span>61.5% HMF selectivity</span><span>Fructose dehydration</span></div>
+  <div class="term"><b>Term to know</b><span><em>Lewis/Brønsted acid sites:</em> Acid sites that donate electron pairs (Lewis) or protons (Brønsted) on a catalyst surface.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ChemCatChem</div><div class="ti">Selective Conversion of Hexoses to 5‐HMF Catalyzed by Tin‐Containing ZSM‐11 Zeolites</div>
+    <div class="au">Corresponding: Marcelo E. Domine · 4 authors · doi.org/10.1002/cctc.71261</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">34 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:31;background:#CC79A7"></i><i style="flex:11;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">31</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Org. Lett. <b>Q1</b></span></div>
+  <h2>Ce/Ni electrocatalysis yields 1,4‑dienes from butadiene</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Chinese Academy of Sciences · Institute of Chemistry <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Dual Ce/Ni electrocatalysis</div><div style="--c:#CC79A7">1,4‑alkenylation of diene</div><div style="--c:#CC79A7">Acids &amp; vinyl halides</div></div>
+  <div class="for"><b>For</b> Organic &amp; electrochemical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A dual Ce/Ni electrocatalytic system <strong>joins aliphatic carboxylic acids with vinyl halides</strong> to <strong>functionalize 1,3‑butadiene at the 1,4‑positions</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The method <strong>tolerates primary, secondary, tertiary and complex natural acids</strong>, giving versatile <strong>skipped dienes</strong> that appear in many natural products and bioactive molecules.</p></div></div>
+  <div class="facts"><span>Dual Ce/Ni electrocatalysis</span><span>1,4‑alkenylation of diene</span><span>Acids &amp; vinyl halides</span></div>
+  <div class="term"><b>Term to know</b><span><em>electrocatalysis:</em> Use of electrical current to drive a catalytic chemical transformation.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Or</i>Organic Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Organic Letters</div><div class="ti">Dual Transition Metal Electrocatalysis for 1,4-Carboalkenylation of Butadiene with Aliphatic Carboxylic Acids and Vinyl Halides</div>
+    <div class="au">Corresponding: Niankai Fu · 2 authors · doi.org/10.1021/acs.orglett.6c05078</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">35 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:32;background:#CC79A7"></i><i style="flex:10;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">32</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Applied Catalysis B: Environment and Energy <b>Q1</b></span></div>
+  <h2>NiFe‑NiSe heterojunction enables alkaline water oxidation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Applied Catalysis B: Environment and Energy</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">NiFe‑NiSe heterojunction</div><div style="--c:#CC79A7">Built‑in electronic field</div><div style="--c:#CC79A7">Hydroxyl pump for OER</div></div>
+  <div class="for"><b>For</b> Electrocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A NiFe‑NiSe heterojunction with built‑in electronic field and hydroxyl pump <strong>facilitates charge separation</strong> and <strong>enhances alkaline water oxidation</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The built‑in field drives electrons toward the NiFe side while the hydroxyl pump supplies OH⁻, <strong>improving OER kinetics</strong> and <strong>reducing overpotential</strong>.</p></div></div>
+  <div class="facts"><span>NiFe‑NiSe heterojunction</span><span>Built‑in electronic field</span><span>Hydroxyl pump for OER</span></div>
+  <div class="term"><b>Term to know</b><span><em>heterojunction:</em> Interface between two different semiconductor materials that facilitates charge separation across the junction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Applied Catalysis B: Environment and Energy</div><div class="ti">A NiFe-NiSe Heterojunction with Built-in Electronic Field and Hydroxyl Pump for Efficient Alkaline Water Oxidation</div>
+    <div class="au">Corresponding: Jianfeng Jia · 10 authors · doi.org/10.1016/j.apcatb.2026.127994</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">36 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:33;background:#CC79A7"></i><i style="flex:9;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">33</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Three‑stage framework for chloride‑resistant OER anodes</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Tianjin University · Peoples' Friendship University of Russia · China · Russia</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Stage I: ionic control</div><div style="--c:#CC79A7">Stage II: contact suppression</div><div style="--c:#CC79A7">Stage III: structural tolerance</div></div>
+  <div class="for"><b>For</b> Electrochemists and materials designers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The review groups chloride‑resistance methods into <strong>Stage I ionic control</strong>, <strong>Stage II contact suppression</strong>, and <strong>Stage III structural tolerance</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding where protection acts helps <strong>diagnose failure</strong>, <strong>design targeted materials</strong>, and standardize stability tests for seawater electrolysis.</p></div></div>
+  <div class="facts"><span>Stage I: ionic control</span><span>Stage II: contact suppression</span><span>Stage III: structural tolerance</span></div>
+  <div class="term"><b>Term to know</b><span><em>chloride ingress pathway:</em> The route by which chloride ions migrate from bulk seawater to the anode surface, causing corrosion and performance loss.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Chloride‐Resistant Oxygen Evolution Anodes for Direct Seawater Electrolysis: A Three‐Stage Protection Framework</div>
+    <div class="au">Corresponding: Jianli Kang · 9 authors · doi.org/10.1002/smll.77489</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">37 / 52</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:34;background:#E69F00"></i><i style="flex:8;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">34</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Homogeneous catalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Strategies to reveal SAR in rare‑earth cluster CO₂ catalysis</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nankai University · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Cluster assembly families</div><div style="--c:#E69F00">Structural modulation</div><div style="--c:#E69F00">Combined exp‑theo analysis</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; graduate students</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>They <strong>assemble related rare‑earth clusters</strong> and <strong>modulate structures</strong> to compare catalytic behavior.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding which molecular features control CO₂ conversion enables <strong>predictive catalyst design</strong> and <strong>expansion to new products</strong>.</p></div></div>
+  <div class="facts"><span>Cluster assembly families</span><span>Structural modulation</span><span>Combined exp‑theo analysis</span></div>
+  <div class="term"><b>Term to know</b><span><em>Cooperative interaction:</em> Simultaneous involvement of multiple metal sites in a catalytic step, enhancing activity or selectivity.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Strategies for Disclosing Structure–Activity Relationships in Rare‐Earth‐Cluster‐Catalyzed CO 2 Conversion</div>
+    <div class="au">Corresponding: Hang Xu · 3 authors · doi.org/10.1002/smll.77208</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">38 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:35;background:#CC79A7"></i><i style="flex:7;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">35</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Spin states dictate MnO2 OER activity and stability</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanjing Forestry University · Hangzhou Polytechnic <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Mn spin ↔ activity</div><div style="--c:#CC79A7">Spin ↔ stability</div><div style="--c:#CC79A7">Spin‑engineering strategies</div></div>
+  <div class="for"><b>For</b> Electrochemists and inorganic material scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The review links <strong>Mn spin configurations</strong> to orbital occupancy, exchange interactions and metal‑oxygen bonding, showing how these affect OER energetics, <strong>O‑O coupling</strong> and catalyst evolution.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding <strong>spin‑dependent electronic interactions</strong> helps rationally design Mn‑based OER catalysts that balance <strong>high activity with long‑term durability</strong>.</p></div></div>
+  <div class="facts"><span>Mn spin ↔ activity</span><span>Spin ↔ stability</span><span>Spin‑engineering strategies</span></div>
+  <div class="term"><b>Term to know</b><span><em>spin‑dependent electronic interactions:</em> Variations in electronic properties that change with the spin state of a metal center.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Spin‐Activity‐Stability Nexus in Manganese Oxides for Oxygen Evolution Electrocatalysis</div>
+    <div class="au">Corresponding: Xiaozhong Zheng, Dechao Chen · 4 authors · doi.org/10.1002/smll.77487</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">39 / 52</div></footer></section>
+<section class="art nochips" style="--b:#8b97b5">
+  <div class="prog"><i style="flex:36;background:#8b97b5"></i><i style="flex:6;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">36</span><span class="chip"><i class="dot" style="background:#8b97b5"></i>Other</span><span class="jt big">Chem. Rev. <b>Q1</b></span></div>
+  <h2>2D-IR spectroscopy reveals catalyst dynamics</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Ottawa · Oakland University · Canada · USA</span></div>
+  <div class="tiles"><div style="--c:#8b97b5">Vibrational dynamics probed</div><div style="--c:#8b97b5">Alternative pathways identified</div><div style="--c:#8b97b5">Solvation effects observed</div></div>
+  <div class="for"><b>For</b> Catalysis researchers and spectroscopists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>2D-IR <strong>captures vibrational dynamics</strong> of catalysts, showing <strong>alternative pathways with lower barriers</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding fast structural changes helps design more efficient catalysts; <strong>solvation effects and transition states become observable</strong>.</p></div></div>
+  <div class="facts"><span>Vibrational dynamics probed</span><span>Alternative pathways identified</span><span>Solvation effects observed</span></div>
+  <div class="term"><b>Term to know</b><span><em>2D-IR spectroscopy:</em> A technique correlating infrared frequencies over two dimensions to monitor ultrafast vibrational changes.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ki</i>Chemical Kinetics</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Reviews</div><div class="ti">Applications of Multidimensional Infrared Spectroscopy to Chemical Catalysis</div>
+    <div class="au">Corresponding: Kevin J. Kubarych · 3 authors · doi.org/10.1021/acs.chemrev.6c00499</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">40 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:37;background:#CC79A7"></i><i style="flex:5;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">37</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>Phosphidation-reconstructed Mn–WS2 nanosheets with NGQD for alkaline HER</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Power Sources</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Mn–WS2 phosphidated</div><div style="--c:#CC79A7">NGQD interfaces added</div><div style="--c:#CC79A7">Alkaline HER tested</div></div>
+  <div class="for"><b>For</b> Researchers in electrocatalysis</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Phosphidation <strong>reconstructs</strong> Mn–WS2 nanosheets and adds <strong>NGQD interfaces</strong>, enabling alkaline hydrogen evolution.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The modified nanosheets improve <strong>catalytic activity</strong> in <strong>alkaline media</strong>, demonstrating the advantage of heterostructure design.</p></div></div>
+  <div class="facts"><span>Mn–WS2 phosphidated</span><span>NGQD interfaces added</span><span>Alkaline HER tested</span></div>
+  <div class="term"><b>Term to know</b><span><em>NGQD:</em> Nitrogen‑doped graphene quantum dots, small carbon nanostructures with nitrogen atoms that enhance electronic properties.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">Phosphidation-reconstructed Mn–WS2 nanosheets with NGQD interfaces for alkaline hydrogen evolution</div>
+    <div class="au">Corresponding: Jooheon Kim · 5 authors · doi.org/10.1016/j.jpowsour.2026.242346</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">41 / 52</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:38;background:#F0E442"></i><i style="flex:4;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">38</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Photocatalysis</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>Porous g-C3N4/CoNi-MOF heterojunction with bimetallic synergy…</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Power Sources</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Porous heterojunction</div><div style="--c:#F0E442">CoNi bimetallic synergy</div><div style="--c:#F0E442">Journal of Power Sources</div></div>
+  <div class="for"><b>For</b> Photocatalysis and energy chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A porous g‑C₃N₄/CoNi‑MOF heterojunction <strong>combines g‑C₃N₄ and CoNi‑MOF</strong> to create <strong>bimetallic synergy</strong> that enhances photocatalytic hydrogen evolution.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The synergy between cobalt and nickel sites improves charge separation, while the porous structure increases surface area, together <strong>raising H₂ production rates</strong> under light.</p></div></div>
+  <div class="facts"><span>Porous heterojunction</span><span>CoNi bimetallic synergy</span><span>Journal of Power Sources</span></div>
+  <div class="term"><b>Term to know</b><span><em>heterojunction:</em> interface between two different semiconductor materials that facilitates charge transfer.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">Porous g-C3N4/CoNi-MOF heterojunction with bimetallic synergy for boosted photocatalytic hydrogen evolution</div>
+    <div class="au">Corresponding: Jie Yao · 9 authors · doi.org/10.1016/j.jpowsour.2026.242368</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">42 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:39;background:#56B4E9"></i><i style="flex:3;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">39</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>Particle size tunes activity &amp; durability L12‑Pt3Co@Pt</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Journal of Power Sources</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Size ↔ activity</div><div style="--c:#56B4E9">Size ↔ durability</div><div style="--c:#56B4E9">Half‑cell ↔ PEMFC</div></div>
+  <div class="for"><b>For</b> Fuel‑cell researchers &amp; catalyst developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Changing particle size <strong>modifies the activity–durability balance</strong> of L12‑Pt3Co@Pt intermetallic catalysts from half‑cell tests to PEM fuel cells.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Particle‑size effects influence both catalytic activity and long‑term stability, so optimizing size can <strong>balance performance</strong> across testing scales.</p></div></div>
+  <div class="facts"><span>Size ↔ activity</span><span>Size ↔ durability</span><span>Half‑cell ↔ PEMFC</span></div>
+  <div class="term"><b>Term to know</b><span><em>intermetallic:</em> ordered alloy of two metals with defined stoichiometry and crystal structure.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">Particle-size-dependent activity–durability balance of L12-Pt3Co@Pt intermetallic catalysts from half-cell to PEMFC</div>
+    <div class="au">Corresponding: Gu-Gon Park · 8 authors · doi.org/10.1016/j.jpowsour.2026.242377</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">43 / 52</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:40;background:#F0E442"></i><i style="flex:2;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">40</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Photocatalysis</span><span class="jt big">Applied Surface Science <b>Q1</b></span></div>
+  <h2>CsPbBr3@ZIF-8 heterojunction enables decoupled photoredox</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Jiangsu University of Science and Technology · Wuhan University · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Weak CsPbBr3@ZIF-8 link</div><div style="--c:#F0E442">Strain‑relaxed orbitals</div><div style="--c:#F0E442">Decoupled photoredox</div></div>
+  <div class="for"><b>For</b> Materials and photochemistry researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A weakly coupled CsPbBr3@ZIF-8 van der Waals heterojunction <strong>relaxes strain</strong> and <strong>maintains orbital fidelity</strong>, allowing photoredox reactions to occur <strong>spatially decoupled</strong> from the semiconductor.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Decoupling the photoredox site from the perovskite reduces recombination and enables independent tuning of catalytic and light‑absorbing functions.</p></div></div>
+  <div class="facts"><span>Weak CsPbBr3@ZIF-8 link</span><span>Strain‑relaxed orbitals</span><span>Decoupled photoredox</span></div>
+  <div class="term"><b>Term to know</b><span><em>van der Waals heterojunction:</em> A junction of two materials held together by weak van der Waals forces, allowing limited electronic coupling.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Applied Surface Science</div><div class="ti">Strain-relaxed orbital fidelity in a weakly coupled CsPbBr3@ZIF-8 van der Waals heterojunction enables spatially decoupled photoredox catalysis</div>
+    <div class="au">Corresponding: Qian-qian Jia · 8 authors · doi.org/10.1016/j.apsusc.2026.169451</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">44 / 52</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:41;background:#56B4E9"></i><i style="flex:1;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">41</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Heterogeneous catalysis</span><span class="jt big">Coordination Chemistry Reviews <b>Q1</b></span></div>
+  <h2>Mn-based mullite oxides tuned for robust VOC elimination</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Coordination Chemistry Reviews</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Mn‑based mullite oxides</div><div style="--c:#56B4E9">Bulk composition tuned</div><div style="--c:#56B4E9">Surface chemistry tuned</div></div>
+  <div class="for"><b>For</b> Catalysis and environmental researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The review discusses how altering bulk composition and surface chemistry of Mn‑based mullite oxides <strong>enhances catalytic VOC elimination</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Robust VOC removal is needed for air quality; <strong>Mn‑based mullite oxides offer stable performance under harsh conditions</strong>.</p></div></div>
+  <div class="facts"><span>Mn‑based mullite oxides</span><span>Bulk composition tuned</span><span>Surface chemistry tuned</span></div>
+  <div class="term"><b>Term to know</b><span><em>Mullite:</em> A silicate mineral (3Al2O3·2SiO2) used as a high‑temperature ceramic oxide.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span><span class="ap"><i>Ev</i>Environmental Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Coordination Chemistry Reviews</div><div class="ti">Manipulating the bulk composition and surface chemistry of Mn-based mullite oxides for robust catalytic elimination of VOCs: A review</div>
+    <div class="au">Corresponding: Caiting Li · 12 authors · doi.org/10.1016/j.ccr.2026.218979</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">45 / 52</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:42;background:#CC79A7"></i><i style="flex:0;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">42</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Electrocatalysis</span><span class="jt big">Coordination Chemistry Reviews <b>Q1</b></span></div>
+  <h2>MOFs enable nitrate electroreduction to ammonia</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Coordination Chemistry Reviews</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">MOFs studied</div><div style="--c:#CC79A7">Structure‑activity mapping</div><div style="--c:#CC79A7">Nitrate → ammonia</div></div>
+  <div class="for"><b>For</b> Electrocatalysis and MOF researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The study <strong>tailors structure‑activity relationships</strong> in MOFs and their derivatives to improve <strong>nitrate electroreduction to ammonia</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Linking MOF structural features to catalytic performance <strong>guides design of efficient electrocatalysts</strong> for converting nitrate into ammonia.</p></div></div>
+  <div class="facts"><span>MOFs studied</span><span>Structure‑activity mapping</span><span>Nitrate → ammonia</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electroreduction:</em> Reduction of a substrate driven by an applied electric potential at an electrode.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Coordination Chemistry Reviews</div><div class="ti">Tailoring structure-activity relationships in MOFs and their derivatives for nitrate electroreduction to ammonia</div>
+    <div class="au">Corresponding: Chunju Li · 7 authors · doi.org/10.1016/j.ccr.2026.218982</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">46 / 52</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/3</div>
+  <h2>79 institutions · 13 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>21 papers · 42 inst.</span></span><span class="ic"><b>Fuzhou University</b><i style="color:#CC79A7">04</i><i style="color:#CC79A7">08</i><i style="color:#CC79A7">35</i></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#CC79A7">27</i><i style="color:#CC79A7">31</i></span><span class="ic"><b>Nankai University</b><i style="color:#E69F00">14</i><i style="color:#E69F00">34</i></span><span class="ic"><b>Qingdao University of Science and Technology</b><i style="color:#F0E442">18</i><i style="color:#E69F00">20</i></span><span class="ic"><b>South China Normal University</b><i style="color:#F0E442">13</i><i style="color:#56B4E9">23</i></span><span class="ic"><b>University of Chinese Academy of Sciences</b><i style="color:#CC79A7">27</i><i style="color:#CC79A7">31</i></span><span class="ic"><b>Capital Medical University</b><i style="color:#2FC19A">17</i></span><span class="ic"><b>Changzhou University</b><i style="color:#CC79A7">08</i></span><span class="ic"><b>China Agricultural University</b><i style="color:#8b97b5">15</i></span><span class="ic"><b>China University of Petroleum, East China</b><i style="color:#E69F00">20</i></span><span class="ic"><b>Dalian Institute of Chemical Physics</b><i style="color:#CC79A7">27</i></span><span class="ic"><b>Hangzhou Dianzi University</b><i style="color:#56B4E9">23</i></span><span class="ic"><b>Hangzhou Normal University</b><i style="color:#E69F00">14</i></span><span class="ic"><b>Hangzhou Polytechnic</b><i style="color:#CC79A7">35</i></span><span class="ic"><b>Harbin Institute of Technology</b><i style="color:#CC79A7">05</i></span><span class="ic"><b>Henan Normal University</b><i style="color:#F0E442">18</i></span><span class="ic"><b>Institute of Chemistry</b><i style="color:#CC79A7">31</i></span><span class="ic"><b>Jiangsu Collaborative Innovation Center of Biomedical Functional Materials</b><i style="color:#CC79A7">07</i></span><span class="ic"><b>Jiangsu University of Science and Technology</b><i style="color:#F0E442">40</i></span><span class="ic"><b>Jining University</b><i style="color:#CC79A7">10</i></span><span class="ic"><b>Lanzhou Jiaotong University</b><i style="color:#CC79A7">28</i></span><span class="ic"><b>Lanzhou University of Technology</b><i style="color:#CC79A7">05</i></span><span class="ic"><b>Ltd</b><i style="color:#8b97b5">15</i></span><span class="ic"><b>Ltd  Shenzhen China</b><i style="color:#CC79A7">06</i></span><span class="ic"><b>Ministry of Education of the People's Republic of China</b><i style="color:#E69F00">14</i></span><span class="ic"><b>Nanjing Forestry University</b><i style="color:#CC79A7">35</i></span><span class="ic"><b>Nanjing Normal University</b><i style="color:#CC79A7">07</i></span><span class="ic"><b>Nanjing University</b><i style="color:#E69F00">14</i></span><span class="ic"><b>Nanjing University of Science and Technology</b><i style="color:#CC79A7">06</i></span><span class="ic"><b>Ningbo University</b><i style="color:#56B4E9">26</i></span><span class="ic"><b>South China University of Technology</b><i style="color:#56B4E9">02</i></span><span class="ic"><b>Southeast University</b><i style="color:#CC79A7">07</i></span><span class="ic"><b>State Key Laboratory of Elemental Organic Chemistry</b><i style="color:#E69F00">14</i></span><span class="ic"><b>State Key Laboratory of Luminescent Materials and Devices</b><i style="color:#56B4E9">02</i></span><span class="ic"><b>University of Science and Technology of China</b><i style="color:#CC79A7">08</i></span><span class="ic"><b>Westlake University</b><i style="color:#56B4E9">26</i></span><span class="ic"><b>Wuhan University</b><i style="color:#F0E442">40</i></span><span class="ic"><b>Wuhan University of Technology</b><i style="color:#CC79A7">06</i></span><span class="ic"><b>Xi'an Jiaotong University</b><i style="color:#56B4E9">26</i></span><span class="ic"><b>Yunnan Minzu University</b><i style="color:#F0E442">18</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">47 / 52</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/3</div>
+  <h2>79 institutions · 13 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <i>continued</i> <span>21 papers · 42 inst.</span></span><span class="ic"><b>Zhejiang Shuren University</b><i style="color:#56B4E9">26</i></span><span class="ic"><b>Zhengzhou University</b><i style="color:#E69F00">14</i></span></div><div class="tcb"><span class="tcn">China · UK <span>2 papers · 8 inst.</span></span><span class="ic"><b>Beijing Graphene Institute</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Cardiff University</b><i style="color:#56B4E9">29</i></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#56B4E9">29</i></span><span class="ic"><b>Henan Polytechnic University</b><i style="color:#56B4E9">29</i></span><span class="ic"><b>Hunan University</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Peking University</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>Soochow University</b><i style="color:#CC79A7">03</i></span><span class="ic"><b>University College London</b><i style="color:#CC79A7">03</i></span></div><div class="tcb"><span class="tcn">USA <span>2 papers · 4 inst.</span></span><span class="ic"><b>Iowa State University</b><i style="color:#56B4E9">12</i></span><span class="ic"><b>Louisiana Tech University</b><i style="color:#56B4E9">12</i></span><span class="ic"><b>Plug Power (United States)</b><i style="color:#CC79A7">25</i></span><span class="ic"><b>University of Tennessee at Knoxville</b><i style="color:#CC79A7">25</i></span></div><div class="tcb"><span class="tcn">China · Germany <span>1 paper · 3 inst.</span></span><span class="ic"><b>East China Normal University</b><i style="color:#56B4E9">01</i></span><span class="ic"><b>East China University of Science and Technology</b><i style="color:#56B4E9">01</i></span><span class="ic"><b>Leibniz University Hannover</b><i style="color:#56B4E9">01</i></span></div><div class="tcb"><span class="tcn">China · Taiwan <span>1 paper · 5 inst.</span></span><span class="ic"><b>Guangdong Key Laboratory of Solid Waste Pollution Control and Recycling</b><i style="color:#56B4E9">09</i></span><span class="ic"><b>Guangdong Provincial Key Laboratory of Atmospheric Environment and Pollution Control</b><i style="color:#56B4E9">09</i></span><span class="ic"><b>National Synchrotron Radiation Research Center</b><i style="color:#56B4E9">09</i></span><span class="ic"><b>South China University of Technology</b><i style="color:#56B4E9">09</i></span><span class="ic"><b>State Key Laboratory of Luminescent Materials and Devices</b><i style="color:#56B4E9">09</i></span></div><div class="tcb"><span class="tcn">South Korea · Canada <span>1 paper · 4 inst.</span></span><span class="ic"><b>Chonnam National University</b><i style="color:#CC79A7">11</i></span><span class="ic"><b>Korea Institute of Energy Technology</b><i style="color:#CC79A7">11</i></span><span class="ic"><b>McGill University</b><i style="color:#CC79A7">11</i></span><span class="ic"><b>Sungkyunkwan University</b><i style="color:#CC79A7">11</i></span></div><div class="tcb"><span class="tcn">Japan <span>1 paper · 1 inst.</span></span><span class="ic"><b>Keio University</b><i style="color:#E69F00">16</i></span></div><div class="tcb"><span class="tcn">India · China <span>1 paper · 5 inst.</span></span><span class="ic"><b>Academy of Scientific and Innovative Research</b><i style="color:#FF7A3D">19</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">48 / 52</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 3/3</div>
+  <h2>79 institutions · 13 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">India · China <i>continued</i> <span>1 paper · 5 inst.</span></span><span class="ic"><b>Central Drug Research Institute</b><i style="color:#FF7A3D">19</i></span><span class="ic"><b>National Chemical Laboratory</b><i style="color:#FF7A3D">19</i></span><span class="ic"><b>Tianjin University</b><i style="color:#FF7A3D">19</i></span><span class="ic"><b>Xinjiang University</b><i style="color:#FF7A3D">19</i></span></div><div class="tcb"><span class="tcn">China · France <span>1 paper · 6 inst.</span></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#56B4E9">22</i></span><span class="ic"><b>Institut des Sciences Moléculaires</b><i style="color:#56B4E9">22</i></span><span class="ic"><b>Marine Biomedical Research Institute of Qingdao</b><i style="color:#56B4E9">22</i></span><span class="ic"><b>Ocean University of China</b><i style="color:#56B4E9">22</i></span><span class="ic"><b>Shandong Normal University</b><i style="color:#56B4E9">22</i></span><span class="ic"><b>Shandong University</b><i style="color:#56B4E9">22</i></span></div><div class="tcb"><span class="tcn">South Korea <span>1 paper · 1 inst.</span></span><span class="ic"><b>Sungkyunkwan University</b><i style="color:#56B4E9">24</i></span></div><div class="tcb"><span class="tcn">Argentina · Spain <span>1 paper · 2 inst.</span></span><span class="ic"><b>National Technological University</b><i style="color:#56B4E9">30</i></span><span class="ic"><b>Universitat Politècnica de València</b><i style="color:#56B4E9">30</i></span></div><div class="tcb"><span class="tcn">China · Russia <span>1 paper · 2 inst.</span></span><span class="ic"><b>Peoples' Friendship University of Russia</b><i style="color:#CC79A7">33</i></span><span class="ic"><b>Tianjin University</b><i style="color:#CC79A7">33</i></span></div><div class="tcb"><span class="tcn">Canada · USA <span>1 paper · 2 inst.</span></span><span class="ic"><b>Oakland University</b><i style="color:#8b97b5">36</i></span><span class="ic"><b>University of Ottawa</b><i style="color:#8b97b5">36</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">49 / 52</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>What i‑butane conversion percentage was reported for the Pt‑Zn/WO3@MFI membrane reactor?</h2><div class="qos"><div class="qo"><span>A</span>80%</div><div class="qo"><span>B</span>50%</div><div class="qo"><span>C</span>64%</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">50 / 52</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>C · 64%</h2><div class="qos"><div class="qo no"><span>A</span>80%</div><div class="qo no"><span>B</span>50%</div><div class="qo ok"><span>C</span>64%</div></div>
+    <p class="qwhy">The paper states a 64 % i‑butane conversion. <span class="qref">Paper 01 is on slide 05 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">51 / 52</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 42 papers, with clickable links: <span class="u">chemisters.com/catalytic-chemistry/2027-01-01</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="on">Ct</i></div>
+    <div><b>Not quite catalytic chemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Ct · Catalytic Chemistry</div><div class="num">52 / 52</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function squeeze(el, limit, minZ){ if(!el||!limit) return 1; const W0=el.getBoundingClientRect().width, lim=limit.getBoundingClientRect().top-22; let z=1; while(el.getBoundingClientRect().bottom>lim&&z>minZ){ z=Math.round((z-0.02)*100)/100; el.style.zoom=z; el.style.width=(W0/z)+'px'; } return z; }
+function fit(){
+  document.querySelectorAll('section.cel').forEach(sec=>{ const end=sec.querySelector('.covend')||sec.querySelector('footer'), b=sec.querySelector('.cb'), wb=sec.querySelector('.wbox');
+    if(b&&squeeze(b,end,0.6)===1) grow(b,end,1.22);
+    sec.querySelectorAll('h1,h2').forEach(h=>{ let f=parseFloat(getComputedStyle(h).fontSize); while(h.scrollWidth>h.clientWidth+1&&f>28){ f-=2; h.style.fontSize=f+'px'; } });
+    if(wb){ let fs=24; while(wb.getBoundingClientRect().bottom>end.getBoundingClientRect().top-22&&fs>13){ fs-=0.5; wb.style.fontSize=fs+'px'; } while(wb.getBoundingClientRect().bottom<end.getBoundingClientRect().top-60&&fs<(wb.querySelectorAll('.wb').length<4?52:32)){ fs+=0.5; wb.style.fontSize=fs+'px'; } if(wb.getBoundingClientRect().bottom>end.getBoundingClientRect().top-22) wb.style.fontSize=(fs-0.5)+'px'; } });
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>

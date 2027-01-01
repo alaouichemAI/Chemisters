@@ -1,0 +1,1006 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Nanochemistry · 44 new Q1 papers · Fri, 1 Jan 2027</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#7df2c7;--a2:#89d5f0;--tile:#0e2a29;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36'><circle cx='18' cy='18' r='2' fill='%237df2c7' fill-opacity='0.16'/></svg>") 0 0/36px 36px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tiles:has(>div:nth-child(2):last-child){grid-template-columns:1fr 1fr}.tiles:has(>div:only-child){grid-template-columns:1fr}.tiles:empty{display:none}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">Nc</div><div class="eyebrow">Chemisters Daily<br>Fri, 1 Jan 2027</div></div>
+    <h1>Redox‑responsive rigid LNPs improve tumor suppression</h1>
+    
+    <div class="stats"><div><b>44</b><span>new papers</span></div><div><b>3</b><span>driven by visible light</span></div><div><b>10</b><span>countries</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#CC79A7"><div class="t3n">01</div><div class="t3t">Rigid GSH‑responsive lipid LNP</div><div class="t3j"><i class="dot" style="background:#CC79A7"></i>Angew Chem Int Ed</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">02</div><div class="t3t">Glass-embedded CsPbBr3 QDs emit green</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Chem. Mater.</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">03</div><div class="t3t">High‑efficiency CP‑QD LED via chiral spin filter</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Adv Funct Materials</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#F0E442"></i><span class="ix">04</span><span class="t">Humidity‑adaptive visual sensor</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">05</span><span class="t">WOx interfacial layer enables HZO integration</span><span class="jt">ACS Nano</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">06</span><span class="t">WS2 nanosheets give high‑purity single photons</span><span class="jt">Nano Lett.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">07</span><span class="t">Fe‑N‑Se single‑atom catalyst for ORR</span><span class="fr">FREE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">08</span><span class="t">Pt‑CeOx‑TiO2 interface stops Pt over‑oxidation</span><span class="jt">Small</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">09</span><span class="t">Al2O3 NPs improve perovskite cell efficiency</span><span class="jt">Small</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">10</span><span class="t">Self-supported WN‑Ni3N‑Ru for seawater HER</span><span class="jt">Small</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">11</span><span class="t">Self-doped CQDs with intraband optics</span><span class="jt">Acc. Chem. Res.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">12</span><span class="t">NiTe2@MoS2 sensor: 3‑fold NO2 boost</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">13</span><span class="t">EMI shielding hydrogel with 0.267 wt% MXene</span><span class="jt">Adv Funct Materials</span></li></ol><div class="more">+ 31 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Nanoparticles <b>3</b></span><span><i class="dot" style="background:#56B4E9"></i>Quantum dots <b>3</b></span><span><i class="dot" style="background:#2FC19A"></i>Carbon nanomaterials <b>6</b></span><span><i class="dot" style="background:#F0E442"></i>2D materials <b>12</b></span><span><i class="dot" style="background:#CC79A7"></i>Nanomedicine <b>5</b></span><span><i class="dot" style="background:#FF7A3D"></i>Nanocatalysis <b>6</b></span><span><i class="dot" style="background:#3D9BE0"></i>Self-assembly <b>9</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe">Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">01 / 53</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">14</span><span class="t">Lipid‑raft‑mimetic heterojunction for amine sensing</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">15</span><span class="t">rGO-coated Gel nanofibers enhance output</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">16</span><span class="t">ML predicts temperature‑dependent shapes</span><span class="fr">FREE</span><span class="jt">ACS Nano</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">17</span><span class="t">Anion–anion reactions form high‑charge clusters</span><span class="jt">ACS Nano</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">18</span><span class="t">Colorimetric tracking of endosome dynamics</span><span class="jt">Small</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">19</span><span class="t">Solvent controls chirality vs column order</span><span class="jt">Small</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">20</span><span class="t">Fe‑SA on N‑C activates PMS for GAT degradation</span><span class="jt">Small</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">21</span><span class="t">Dual‑responsive MnS nanoplatform for gas‑immune therapy</span><span class="jt">Small</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">22</span><span class="t">MXene‑NiCo2Se4 for glucose sensing</span><span class="jt">Small</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">23</span><span class="t">Charge‑retaining cellulose hydrogel sensor</span><span class="jt">Small</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">24</span><span class="t">SiO2‑coated CuZnO &gt;90% methanol selectivity</span><span class="jt">Small</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">25</span><span class="t">Durable superhydrophobic anti‑corrosion coating</span><span class="jt">Small</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">26</span><span class="t">IPA‑exfoliated α‑In₂Se₃ for stable memristors</span><span class="jt">Small</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">27</span><span class="t">MXene anodes: surface &amp; interface design</span><span class="jt">Small</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">28</span><span class="t">Mn‑doped carbon dots in PVC ionogel for sensing</span><span class="jt">Small</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">29</span><span class="t">Metalloporphyrin placement on DNA origami</span><span class="jt">Small</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">30</span><span class="t">Nb-Mo MXene‑Histatin‑1 membrane for bone repair</span><span class="jt">Small</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">31</span><span class="t">Alkyl position decides virucidal BP‑fucoidan</span><span class="fr">FREE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">32</span><span class="t">Mn‑doped spinel nanozyme with cascade SOD/CAT</span><span class="jt">Small</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">33</span><span class="t">Light‑triggered release &amp; metal capture</span><span class="jt">Small</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">02 / 53</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">34</span><span class="t">LSNPs enhance seed germination under mercury</span><span class="fr">FREE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">35</span><span class="t">Eco-friendly N-doped carbon dots as co-reactants</span><span class="jt">Nanoscale</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">36</span><span class="t">Graphene encapsulated with Cu3BHT layers</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">37</span><span class="t">PGNPs link cores to polymer shells</span><span class="jt">Chem. Rev.</span></li><li><i class="dot" style="background:#3D9BE0"></i><span class="ix">38</span><span class="t">COF-grown ZnO in stretchable SEBS nanofibers</span><span class="jt">Journal of Power Sources</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">39</span><span class="t">Fluorescent nanoprobes detect plant bioactives</span><span class="jt">Coordination Chemistry Reviews</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">40</span><span class="t">Probe for vulnerable atherosclerotic plaques</span><span class="jt">Coordination Chemistry Reviews</span></li><li><i class="dot" style="background:#FF7A3D"></i><span class="ix">41</span><span class="t">Metal nanozymes for active packaging</span><span class="jt">Coordination Chemistry Reviews</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">42</span><span class="t">Magnetic iron oxide NPs for bone disease</span><span class="fr">FREE</span><span class="jt">Small</span></li><li><i class="dot" style="background:#E69F00"></i><span class="ix">43</span><span class="t">Ethanol tunes perovskite nanocrystal size</span><span class="jt">Nanoscale</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">44</span><span class="t">Synergistic effects of MXene and BaTiO₃/ZnO…</span><span class="jt">Nanoscale</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">03 / 53</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Today's papers show that engineering rigidity or defect passivation boosts performance: a rigid ionizable lipid LNP enhances tumor suppression, CsPbBr3 quantum dots in glass reach 48% internal QE, and a donut‑like Fe‑N‑Se/C catalyst delivers 0.89 V ORR half‑wave.</p>
+  <div class="bar"><div style="flex:3;background:#E69F00"><span>3</span></div><div style="flex:3;background:#56B4E9"><span>3</span></div><div style="flex:6;background:#2FC19A"><span>6</span></div><div style="flex:12;background:#F0E442"><span>12</span></div><div style="flex:5;background:#CC79A7"><span>5</span></div><div style="flex:6;background:#FF7A3D"><span>6</span></div><div style="flex:9;background:#3D9BE0"><span>9</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Nanoparticles <b>3</b></span><span><i class="dot" style="background:#56B4E9"></i>Quantum dots <b>3</b></span><span><i class="dot" style="background:#2FC19A"></i>Carbon nanomaterials <b>6</b></span><span><i class="dot" style="background:#F0E442"></i>2D materials <b>12</b></span><span><i class="dot" style="background:#CC79A7"></i>Nanomedicine <b>5</b></span><span><i class="dot" style="background:#FF7A3D"></i>Nanocatalysis <b>6</b></span><span><i class="dot" style="background:#3D9BE0"></i>Self-assembly <b>9</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ff8a7a"><div class="awl">Breakthrough</div><div class="awt">WS2 nanosheets give high‑purity single photons</div><div class="aws">slide 10 →</div></div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Rigid GSH‑responsive lipid LNP</div><div class="aws">slide 05 →</div></div><div class="awn">No record, mechanism today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">04 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:1;background:#CC79A7"></i><i style="flex:43;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Nanomedicine</span><span class="jt big">Angew Chem Int Ed <b>Q1</b></span></div>
+  <h2>Rigid ionizable lipid LNP suppresses tumor growth</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Harbin Medical University · Shanghai Jiao Tong University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Rigid aromatic backbone</div><div style="--c:#CC79A7">GSH‑responsive disassembly</div><div style="--c:#CC79A7">Co‑delivers drug &amp; siRNA</div></div>
+  <div class="for"><b>For</b> Nanomedicine researchers &amp; drug developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The S‑S‑r lipid <strong>adds a rigid aromatic backbone</strong> that stiffens LNPs and <strong>enables GSH‑triggered disulfide cleavage</strong>, leading to intracellular disassembly and cargo release.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Stiffer particles are taken up more efficiently (<strong>enhanced cellular uptake</strong>) and the redox‑responsive breakdown releases doxorubicin and Survivin siRNA, (<strong>overcoming chemoresistance</strong>) and suppressing tumor growth.</p></div></div>
+  <div class="facts"><span>Rigid aromatic backbone</span><span>GSH‑responsive disassembly</span><span>Co‑delivers drug &amp; siRNA</span></div>
+  <div class="term"><b>Term to know</b><span><em>disulfide linkage:</em> A covalent bond between two sulfur atoms that can be cleaved reductively, e.g., by glutathione.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Me</i>Medicinal Chemistry</span><span class="ap"><i>Dd</i>Drug Discovery</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Angewandte Chemie International Edition</div><div class="ti">Programming Lipid Nanoparticle Mechanics and Responsiveness for Combined Chemo‐Gene Therapy of Oral Squamous Cell Carcinoma</div>
+    <div class="au">Corresponding: Ruijiao Dong, Bing Liu · 13 authors · doi.org/10.1002/anie-26-28783</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">05 / 53</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:2;background:#56B4E9"></i><i style="flex:42;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Quantum dots</span><span class="jt big">Chem. Mater. <b>Q1</b></span></div>
+  <h2>CsPbBr3 QDs in glass give 48% internal QE green light</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>South China Agricultural University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">48% internal QE</div><div style="--c:#56B4E9">In‑situ QD formation</div><div style="--c:#56B4E9">Phosphate/F⁻ passivation</div></div>
+  <div class="for"><b>For</b> Display engineers &amp; QD researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A high Al₂O₃ fluorophosphate glass <strong>induces in‑situ CsPbBr3 QD crystallization</strong> during cooling, and <strong>phosphate and F⁻ groups passivate Pb defects</strong>, giving strong green emission.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Stabilizing QDs in glass <strong>prevents thermal and photodegradation</strong>, while defect passivation <strong>reduces non‑radiative recombination</strong>, enabling high quantum efficiencies and long‑term operation under LED driving.</p></div></div>
+  <div class="facts"><span>48% internal QE</span><span>In‑situ QD formation</span><span>Phosphate/F⁻ passivation</span></div>
+  <div class="term"><b>Term to know</b><span><em>non‑radiative recombination:</em> Loss of excited‑state energy as heat rather than light, reducing luminescence efficiency.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemistry of Materials</div><div class="ti">Self-Crystallization and Surface Passivation Synergistically Stabilize CsPbBr3 Quantum Dot Glass Composites for Wide-Color-Gamut Liquid Crystal Displays</div>
+    <div class="au">Corresponding: Bingfu Lei, Xuejie Zhang · 12 authors · doi.org/10.1021/acs.chemmater.6c02379</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">06 / 53</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:3;background:#56B4E9"></i><i style="flex:41;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Quantum dots</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>QD LED with chiral perovskite spin filter gives 22.5% EQE</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Fujian Science and Technology Innovation Laboratory for Optoelectronic Information of China · Fuzhou University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">22.5% EQE</div><div style="--c:#56B4E9">gCP‑EL +2.97×10⁻2</div><div style="--c:#56B4E9">gCP‑EL -3.79×10⁻2</div></div>
+  <div class="for"><b>For</b> LED designers &amp; spintronic researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A chiral R/S‑(MBA)₂PbI₄ interlayer <strong>provides handedness‑dependent spin‑selective transport</strong>, while a Langmuir‑Blodgett‑patterned QD layer <strong>directs carriers to emissive regions</strong>, yielding efficient CP‑EL.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Combining <strong>spin‑selective transport</strong> with <strong>spatial current‑path regulation</strong> improves carrier utilization and enables opposite circular polarization from R and S devices, crucial for filter‑free polarized displays.</p></div></div>
+  <div class="facts"><span>22.5% EQE</span><span>gCP‑EL +2.97×10⁻2</span><span>gCP‑EL -3.79×10⁻2</span></div>
+  <div class="term"><b>Term to know</b><span><em>Dissymmetry factor:</em> A measure (g) of the difference between left‑ and right‑circularly polarized emission intensity.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">High‐Efficiency Circularly Polarized Quantum‐Dot LEDs Enabled by Chiral Perovskite Spin Filtering and Langmuir‐Blodgett‐Patterned Recombination Control</div>
+    <div class="au">Corresponding: Enguo Chen, Yun Ye · 9 authors · doi.org/10.1002/adfm.80390</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">07 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:4;background:#F0E442"></i><i style="flex:40;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Humidity‑driven In4/3P2S6 shows 2 A cm⁻2 photocurrent</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hangzhou Dianzi University · Yancheng Institute of Technology · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Humidity‑dependent photocurrent</div><div style="--c:#F0E442">400‑1100 nm response</div><div style="--c:#F0E442">12 000‑cycle stability</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; sensor engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Water adsorption <strong>reconfigures local bonding and lattice symmetry</strong>, creating polar asymmetry and <strong>yielding a three‑orders‑of‑magnitude photocurrent increase</strong> under zero bias.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>photoassisted hydration‑driven symmetry engineering</strong> lets humidity modulate signal output, while the <strong>broad 400–1100 nm response</strong> enables multispectral image encoding.</p></div></div>
+  <div class="facts"><span>Humidity‑dependent photocurrent</span><span>400‑1100 nm response</span><span>12 000‑cycle stability</span></div>
+  <div class="term"><b>Term to know</b><span><em>photoassisted hydration‑driven symmetry engineering:</em> Using light‑induced water uptake to alter a crystal’s symmetry and electronic properties.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Hydration‐Engineered Layered In 4/3 P 2 S 6 for Humidity‐Adaptive Visual Sensing and Multispectral Information Processing</div>
+    <div class="au">Corresponding: Liang Hu · 10 authors · doi.org/10.1002/adfm.80543</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">08 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:5;background:#F0E442"></i><i style="flex:39;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">ACS Nano <b>Q1</b></span></div>
+  <h2>UV‑ozone creates WOx layer for HZO on WSe2</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Seoul National University · Pohang University of Science and Technology · South Korea</span></div>
+  <div class="tiles"><div style="--c:#F0E442">2 nm WOx interfacial layer</div><div style="--c:#F0E442">6.5 nm HZO grown</div><div style="--c:#F0E442">1.84 V memory window</div></div>
+  <div class="for"><b>For</b> Researchers of 2D ferroelectric devices</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>UV‑ozone treatment forms ~2 nm WOx on WSe2, providing W–O sites for ALD nucleation and <strong>enhancing hole transport via charge‑transfer doping</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The WOx layer <strong>allows conformal 6.5 nm HZO growth</strong> and preserves p‑type channel, giving ferroelectric FETs with a 1.84 V memory window and 93.6 % recognition accuracy.</p></div></div>
+  <div class="facts"><span>2 nm WOx interfacial layer</span><span>6.5 nm HZO grown</span><span>1.84 V memory window</span></div>
+  <div class="term"><b>Term to know</b><span><em>charge‑transfer doping:</em> Doping where electrons are transferred between a substrate and an overlayer, modifying carrier concentration without introducing impurity atoms.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Nano</div><div class="ti">Interfacial Native Oxide Enables Direct Integration of Ultrathin Hf0.5Zr0.5O2 with p -Type WSe2 Ferroelectric Field-Effect Transistors</div>
+    <div class="au">Corresponding: Min Hyuk Park, Jihyun Kim · 9 authors · doi.org/10.1021/acsnano.6c20818</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">09 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:6;background:#F0E442"></i><i style="flex:38;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="awb" style="--c:#ff8a7a">Breakthrough of the day</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Nano Lett. <b>Q1</b></span></div>
+  <h2>Colloidal WS2 nanosheets emit single photons</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Tübingen · Reutlingen University <em>+2</em> · Germany</span></div>
+  <div class="tiles"><div style="--c:#F0E442">14 ± 6 nm WS2 nanosheets</div><div style="--c:#F0E442">Single‑photon purity g2(0)=0.07</div><div style="--c:#F0E442">No blinking, low diffusion</div></div>
+  <div class="for"><b>For</b> Quantum optics &amp; nanomaterial researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Wet‑chemical WS2 nanosheets <strong>emit single photons</strong> without defect engineering, showing exciton (2.02 eV), trion (1.94 eV) and defect‑state (1.85 eV) photoluminescence.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Fast emission lifetimes (τ1 &lt; 0.2 ns, τ2 = 3.2 ns) enable <strong>high repetition excitation</strong> and <strong>minimal blinking</strong>, meeting demands for quantum photonic devices.</p></div></div>
+  <div class="facts"><span>14 ± 6 nm WS2 nanosheets</span><span>Single‑photon purity g2(0)=0.07</span><span>No blinking, low diffusion</span></div>
+  <div class="term"><b>Term to know</b><span><em>trion:</em> A charged exciton consisting of two electrons and one hole (or two holes and one electron) in a semiconductor.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nano Letters</div><div class="ti">Colloidal 2D WS2 Nanosheets Exhibiting High-Purity Single Photon Emission</div>
+    <div class="au">Corresponding: Jannika Lauth · 7 authors · doi.org/10.1021/acs.nanolett.6c05276</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">10 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:7;background:#2FC19A"></i><i style="flex:37;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Carbon nanomaterials</span><span class="free">Free to read</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Donut-like Fe‑N‑Se/C gives 0.89 V ORR half‑wave</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Science and Technology of China · Changzhou University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Donut‑like Fe‑N‑Se/C</div><div style="--c:#2FC19A">0.89 V half‑wave</div><div style="--c:#2FC19A">Small</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; energy engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A donut‑shaped carbon matrix with Se‑doped Fe‑N₄ sites <strong>raises the ORR half‑wave potential to 0.89 V</strong> and <strong>maintains 96.8% current after 15 h</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Curved carbon and Se doping <strong>tune Fe electronic structure</strong>, weakening *OH adsorption and <strong>enhancing ORR activity</strong>.</p></div></div>
+  <div class="facts"><span>Donut‑like Fe‑N‑Se/C</span><span>0.89 V half‑wave</span><span>Small</span></div>
+  <div class="term"><b>Term to know</b><span><em>single‑atom catalyst:</em> Single‑atom catalyst: a material where isolated metal atoms are dispersed on a support, providing uniform active sites.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Synergistic Modulation of Fe Atom Electronic Structure by Curved Substrate and Se‐Doping for Boosting Oxygen Reduction</div>
+    <div class="au">Corresponding: Jian Rong, Yuzhe Zhang, Zhongyu Li · 10 authors · doi.org/10.1002/smll.77520</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">11 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:8;background:#FF7A3D"></i><i style="flex:36;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Nanocatalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Pt‑CeOx‑TiO2 interface prevents Pt oxidation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Guangdong Provincial Key Laboratory of Atmospheric Environment and Pollution Control · South China University of Technology <em>+3</em> · China · Taiwan</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">H‑quench makes O vacancies</div><div style="--c:#FF7A3D">Pt clusters stay metallic</div><div style="--c:#FF7A3D">Room‑temp CO oxidation</div></div>
+  <div class="for"><b>For</b> Heterogeneous catalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Hydrogen‑quenching creates <strong>CeOₓ nano‑islands with O vacancies</strong> and anchors sub‑nanometer Pt clusters that <strong>stay metallic</strong> and boost lattice‑oxygen reactivity.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The <strong>reactive surface lattice oxygen</strong> enables Mars‑van Krevelen CO oxidation at room temperature without O₂ and <strong>protecting Pt</strong> by spatially decoupling CO adsorption from O₂ activation.</p></div></div>
+  <div class="facts"><span>H‑quench makes O vacancies</span><span>Pt clusters stay metallic</span><span>Room‑temp CO oxidation</span></div>
+  <div class="term"><b>Term to know</b><span><em>Mars‑van Krevelen mechanism:</em> Catalytic cycle where lattice oxygen participates in oxidation and is regenerated by gas‑phase oxidant.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Suppressing Pt Over‐Oxidation in CO Oxidation via Defect‐Rich Interfaces Engineered by Hydrogen Atmosphere Quenching</div>
+    <div class="au">Corresponding: Guangxu Chen · 9 authors · doi.org/10.1002/smll.77407</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">12 / 53</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:9;background:#E69F00"></i><i style="flex:35;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Nanoparticles</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Al2O3 nanoparticles raise PSC to 23.25% and TSC to 29.5%</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Soochow University · Collaborative Innovation Center of Suzhou Nano Science and Technology <em>+4</em> · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">23.25% PSC efficiency</div><div style="--c:#E69F00">29.5% all‑perovskite TSC</div><div style="--c:#E69F00">Al2O3 NPs boost stability</div></div>
+  <div class="for"><b>For</b> Perovskite solar cell researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Al2O3 nanoparticles <strong>provide fixed negative charges</strong> that give field‑effect passivation and <strong>modulate interfacial potential</strong>, improving carrier extraction at the perovskite/PEDOT:PSS interface.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The charges also <strong>enhance perovskite film quality</strong> by promoting nucleation, crystal orientation and lowering trap density, while the nanoparticles increase thermal conductivity, giving better stability.</p></div></div>
+  <div class="facts"><span>23.25% PSC efficiency</span><span>29.5% all‑perovskite TSC</span><span>Al2O3 NPs boost stability</span></div>
+  <div class="term"><b>Term to know</b><span><em>field‑effect passivation:</em> Reduction of recombination by using an electric field from fixed charges to repel carriers from defect sites.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Electrical‐Thermal Performance Synergy via Localized Passivating Contacts of Aluminum‐Oxide Nanoparticles for Efficient and Stable Perovskite Cells and Tandems</div>
+    <div class="au">Corresponding: Tianshu Ma, Changlei Wang, Guoyang Cao · 16 authors · doi.org/10.1002/smll.77362</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">13 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:10;background:#FF7A3D"></i><i style="flex:34;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Nanocatalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>WN‑Ni3N‑Ru cathode needs 132 mV for 100 mA cm⁻² in seawater</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Jining University · China</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">132 mV at 100 mA cm⁻²</div><div style="--c:#FF7A3D">Stable 100 h operation</div><div style="--c:#FF7A3D">1 A cm⁻² at 2.32 V, 60 °C</div></div>
+  <div class="for"><b>For</b> Electrocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Constructed a self‑supported WN‑Ni₃N‑Ru heterostructure that <strong>modulates interfacial electronic environment</strong> and <strong>enhances charge transfer</strong> for alkaline HER.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Electronic modulation at WN/Ni₃N/Ru interfaces <strong>accelerates hydrogen evolution</strong> and lowers overpotential, enabling efficient seawater electrolysis.</p></div></div>
+  <div class="facts"><span>132 mV at 100 mA cm⁻²</span><span>Stable 100 h operation</span><span>1 A cm⁻² at 2.32 V, 60 °C</span></div>
+  <div class="term"><b>Term to know</b><span><em>interfacial electronic modulation:</em> Adjustment of electron density at a material interface to improve catalytic charge transfer.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Interfacial Electronic Modulation of Self‐Supported WN‐Ni 3 N‐Ru Heterostructures for Alkaline Seawater Hydrogen Evolution</div>
+    <div class="au">Corresponding: Ji‐Sen Li · 5 authors · doi.org/10.1002/smll.77533</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">14 / 53</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="flex:11;background:#56B4E9"></i><i style="flex:33;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Quantum dots</span><span class="jt big">Acc. Chem. Res. <b>Q1</b></span></div>
+  <h2>Self-doped CQDs show dominant intraband transition</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Korea University · Institute for Basic Science <em>+1</em> · South Korea</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Self-doping during synthesis</div><div style="--c:#56B4E9">Intra‑band transition dominant</div><div style="--c:#56B4E9">Hundreds‑ps relaxation</div></div>
+  <div class="for"><b>For</b> Quantum dot researchers &amp; photochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Excess carriers are introduced <strong>during nanocrystal synthesis</strong>, permanently occupying discrete states and making the <strong>intraband transition the dominant electronic transition</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Intraband transitions access spectral regions unavailable to bandgap transitions and exhibit <strong>hundreds‑picosecond carrier relaxation</strong>, enabling mid‑infrared photoluminescence studies.</p></div></div>
+  <div class="facts"><span>Self-doping during synthesis</span><span>Intra‑band transition dominant</span><span>Hundreds‑ps relaxation</span></div>
+  <div class="term"><b>Term to know</b><span><em>intraband transition:</em> optical transition within the same band, occurring when carriers already occupy the band.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Accounts of Chemical Research</div><div class="ti">Self-Doped Colloidal Quantum Dots</div>
+    <div class="au">Corresponding: Kwang Seob Jeong · 5 authors · doi.org/10.1021/acs.accounts.6c00738</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">15 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:12;background:#F0E442"></i><i style="flex:32;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Dynamic light NiTe2@MoS2 sensor gives 3‑fold NO2 boost</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Korea Advanced Institute of Science and Technology · Dalian University of Technology · China · South Korea</span></div>
+  <div class="tiles"><div style="--c:#F0E442">3‑fold NO₂ response boost</div><div style="--c:#F0E442">Response time 12 s</div><div style="--c:#F0E442">Recovery time 103 s</div></div>
+  <div class="for"><b>For</b> Sensor developers &amp; nanomaterial scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Red‑light illumination <strong>triples the NO₂ response</strong> of the NiTe₂@MoS₂ heterostructure and <strong>shortens response/recovery times</strong> to 12 s/103 s.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Dynamic modulation creates distinct photo‑activated transients that serve as signatures for <strong>interference‑resilient NO₂ detection</strong>, even under humidity changes.</p></div></div>
+  <div class="facts"><span>3‑fold NO₂ response boost</span><span>Response time 12 s</span><span>Recovery time 103 s</span></div>
+  <div class="term"><b>Term to know</b><span><em>heterostructure:</em> A layered material composed of two different crystalline components forming an interface.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Dynamic Red‐Light Modulation Enabled NiTe 2 @MoS 2 Heterostructure for Room‐Temperature NO 2 Sensing and Interference‐Resilient Recognition</div>
+    <div class="au">Corresponding: Xiaogan Li, Inkyu Park · 9 authors · doi.org/10.1002/adfm.80014</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">16 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:13;background:#F0E442"></i><i style="flex:31;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>0.267 wt% MXene hydrogel gives 54.9 dB X-band shielding</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Yunnan University · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">0.267 wt% MXene loading</div><div style="--c:#F0E442">54.9 dB X‑band shielding</div><div style="--c:#F0E442">Rapid self‑healing</div></div>
+  <div class="for"><b>For</b> Hydrogel and EMI shielding researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A single freeze‑thaw cycle creates a PVA/CMC/PA/MXene hydrogel where <strong>CMC disperses MXene uniformly</strong> and <strong>PA adds dynamic ionic interactions</strong>, yielding an absorption‑dominated EMI shield.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Low MXene loading preserves hydrogel flexibility and self‑healing while the combined electronic conduction, ionic polarization and interfacial attenuation provide high shielding efficiency.</p></div></div>
+  <div class="facts"><span>0.267 wt% MXene loading</span><span>54.9 dB X‑band shielding</span><span>Rapid self‑healing</span></div>
+  <div class="term"><b>Term to know</b><span><em>freeze‑thaw cycle:</em> repeated freezing and thawing to induce physical cross‑links in polymer networks.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Interfacial Utilization Amplification of Ultralow MXene for Efficient Electromagnetic Shielding and Multifunctional Dynamic Hydrogels</div>
+    <div class="au">Corresponding: Hongtao Guan · 9 authors · doi.org/10.1002/adfm.80589</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">17 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:14;background:#3D9BE0"></i><i style="flex:30;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Self-assembly</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Biomimetic heterojunction routes excitons, senses amines</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Tongji University · China</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Core‑satellite architecture</div><div style="--c:#3D9BE0">Built‑in electric field</div><div style="--c:#3D9BE0">Three fluorescence outputs</div></div>
+  <div class="for"><b>For</b> Researchers in optoelectronics &amp; sensors</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Electrostatic in situ growth of a triazine‑based HOF on PCN‑224 creates a core‑satellite heterostructure with a built‑in electric field that <strong>programs exciton routing</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Chemical stimuli reconfigure the interfacial energy landscape, directing exciton flow into distinct radiative or non‑radiative pathways, which yields <strong>three separate fluorescence responses</strong> for different amine analytes.</p></div></div>
+  <div class="facts"><span>Core‑satellite architecture</span><span>Built‑in electric field</span><span>Three fluorescence outputs</span></div>
+  <div class="term"><b>Term to know</b><span><em>Hydrogen‑bonded organic framework (HOF):</em> A crystalline porous material assembled by hydrogen bonds between organic molecules.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Bioinspired Lipid‐Raft‐Mimetic Optoelectronic Heterostructures for Programmable Exciton Routing and Orthogonal Multi‐Amine Sensing</div>
+    <div class="au">Corresponding: Bing Yan · 3 authors · doi.org/10.1002/adfm.80637</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">18 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:15;background:#2FC19A"></i><i style="flex:29;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Carbon nanomaterials</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>rGO-coated gelatin nanofibers boost neural repair</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Jinan · Shandong University <em>+2</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">rGO captures charge</div><div style="--c:#2FC19A">Degradation slowed</div><div style="--c:#2FC19A">Neuronal differentiation ↑</div></div>
+  <div class="for"><b>For</b> Neuro‑engineers and biomaterials scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>rGO layers on gelatin nanofibers <strong>capture charges</strong> and <strong>slow degradation</strong>, increasing detectable electrical output under ultrasound and promoting neuronal differentiation of NSCs.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Enhanced charge collection improves electrical cues that drive stem‑cell neural differentiation, while slower scaffold loss matches differentiation timing.</p></div></div>
+  <div class="facts"><span>rGO captures charge</span><span>Degradation slowed</span><span>Neuronal differentiation ↑</span></div>
+  <div class="term"><b>Term to know</b><span><em>piezoelectric:</em> material generating electric charge under mechanical stress.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Graphene Nano‐Electrodes Enhance Charge Collection and Electrical Output of Gelatin Nanofibers for Spinal Cord Injury Repair</div>
+    <div class="au">Corresponding: Jingang Wang · 11 authors · doi.org/10.1002/adfm.80547</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">19 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:16;background:#FF7A3D"></i><i style="flex:28;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Nanocatalysis</span><span class="free">Free to read</span><span class="jt big">ACS Nano <b>Q1</b></span></div>
+  <h2>ML reveals temperature‑dependent shapes of Pd and Pt</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Pennsylvania State University · USA</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Entropy drives shapes</div><div style="--c:#FF7A3D">Pt lacks usual motifs</div><div style="--c:#FF7A3D">Six Pt shape classes</div></div>
+  <div class="for"><b>For</b> Nanocatalysis researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A Deep Potential ML potential <strong>trained on DFT data</strong> enables long‑time free‑energy sampling and <strong>captures temperature‑dependent equilibrium shapes</strong> of ultrasmall Pd and Pt clusters.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding shape diversity helps link structure to catalytic performance; <strong>entropy is shown to dominate shape selection</strong> for both metals, especially Pt.</p></div></div>
+  <div class="facts"><span>Entropy drives shapes</span><span>Pt lacks usual motifs</span><span>Six Pt shape classes</span></div>
+  <div class="term"><b>Term to know</b><span><em>Deep Potential:</em> A machine‑learning interatomic potential trained on quantum‑chemical data to reproduce energies and forces.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Nano</div><div class="ti">Uncovering Temperature-Dependent Shape Diversity in Ultrasmall Pd and Pt Nanoparticles Using Machine Learning</div>
+    <div class="au">Corresponding: Kristen A. Fichthorn · 3 authors · doi.org/10.1021/acsnano.6c15242</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">20 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:17;background:#3D9BE0"></i><i style="flex:27;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Self-assembly</span><span class="jt big">ACS Nano <b>Q1</b></span></div>
+  <h2>Controlled buildup of charged anionic clusters</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Leipzig University · Leibniz Institute of Surface Engineering · Germany</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Anion‑anion binding</div><div style="--c:#3D9BE0">Seq. deposition mixes</div><div style="--c:#3D9BE0">Stable –7 charge observed</div></div>
+  <div class="for"><b>For</b> Surface chemists &amp; nanochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Reactive gaseous anions <strong>bind to surface‑balanced anions</strong> at a vacuum‑layer interface, and <strong>sequential deposition</strong> yields controlled mixed oligomers, including stable −7 charge states.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach creates <strong>highly charged anionic oligomers</strong> beyond known limits, giving insight into charge stabilization in nanosized units and enabling new functionalities for memory, electrodes, and optics.</p></div></div>
+  <div class="facts"><span>Anion‑anion binding</span><span>Seq. deposition mixes</span><span>Stable –7 charge observed</span></div>
+  <div class="term"><b>Term to know</b><span><em>metastable:</em> species that persists for a measurable time despite being thermodynamically unstable.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Rx</i>Chemical Structure &amp; Reactivity</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">ACS Nano</div><div class="ti">Controlled Buildup of Multiply Charged Anionic Clusters at Interfaces Using Anion–Anion Reactions</div>
+    <div class="au">Corresponding: Jonas Warneke · 8 authors · doi.org/10.1021/acsnano.6c18759</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">21 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:18;background:#CC79A7"></i><i style="flex:26;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">18</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Nanomedicine</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Gold plasmonic probes track endosomal growth and escape</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of Seoul · South Korea</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Color shift green→red</div><div style="--c:#CC79A7">Endosome growth detected</div><div style="--c:#CC79A7">Escape efficiency 81.8%</div></div>
+  <div class="for"><b>For</b> Cell biologists &amp; nanomedicine researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Cell‑penetrating peptide‑gold nanoparticles <strong>change scattering color</strong> as they cluster in endosomes, <strong>shifting from green to red</strong>, allowing real‑time, label‑free monitoring of endosomal growth and escape.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding intracellular trafficking improves drug delivery; this method <strong>provides high‑spatial, colorimetric imaging</strong> of endosomal processes in single cells, and identifies 570–610 nm light as most effective for escape.</p></div></div>
+  <div class="facts"><span>Color shift green→red</span><span>Endosome growth detected</span><span>Escape efficiency 81.8%</span></div>
+  <div class="term"><b>Term to know</b><span><em>plasmonic coupling:</em> Interaction of nearby metal nanoparticles causing collective oscillation shift, changing optical scattering.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">High‐Spatial and Colorimetric Imaging of Endosomal Growth and Escape Using Plasmonic Nanoprobes in a Single Cell</div>
+    <div class="au">Corresponding: Inhee Choi · 2 authors · doi.org/10.1002/smll.77452</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">22 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:19;background:#3D9BE0"></i><i style="flex:25;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">19</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Self-assembly</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Solvent choice decouples hexagonal order and helicity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>National Taiwan University · National Synchrotron Radiation Research Center · Taiwan</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">THF organogel hexagonal</div><div style="--c:#3D9BE0">Chlorobenzene retains helicity</div><div style="--c:#3D9BE0">TD forms AIE aggregates</div></div>
+  <div class="for"><b>For</b> Self‑assembly and supramolecular chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>In THF, PD forms <strong>organogels with 1D columns</strong> that pack into a 2D hexagonal lattice and assemble into homochiral (M) helical superstructures; in chlorobenzene the xerogels <strong>retain helicity but lose hexagonal packing</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Solvent‑dependent <strong>hydrogen‑bonding and aromatic stacking</strong> set primary columns, while peripheral‑chain solvation governs intercolumnar registry; choosing a solvent can therefore <strong>switch on/off long‑range hexagonal order</strong> without changing helical handedness.</p></div></div>
+  <div class="facts"><span>THF organogel hexagonal</span><span>Chlorobenzene retains helicity</span><span>TD forms AIE aggregates</span></div>
+  <div class="term"><b>Term to know</b><span><em>Aggregation-induced emission:</em> Luminescence that appears when molecules aggregate, often due to restricted intramolecular motions.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Solvent‐Controlled Decoupling of 2D Hexagonal Columnar Order and Chirality Amplification in Homochiral Helical Superstructures</div>
+    <div class="au">Corresponding: Chien‐Lung Wang · 6 authors · doi.org/10.1002/smll.77518</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">23 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:20;background:#2FC19A"></i><i style="flex:24;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">20</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Carbon nanomaterials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Fe‑single‑atom catalyst removes 90% GAT in 30 min</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hangzhou Dianzi University · South China Normal University · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Fe–Nₓ single atoms</div><div style="--c:#2FC19A">90% GAT removal 30 min</div><div style="--c:#2FC19A">Singlet O₂ major oxidant</div></div>
+  <div class="for"><b>For</b> Environmental &amp; catalytic chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Fe–Nₓ sites <strong>activate peroxymonosulfate</strong>, generating radicals that <strong>produce singlet oxygen</strong>, which drives rapid gatifloxacin removal.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Tailoring the Fe–N coordination tunes the electronic structure, optimizing PMS dissociation and enhancing 1O2 formation, leading to efficient pharmaceutical wastewater treatment.</p></div></div>
+  <div class="facts"><span>Fe–Nₓ single atoms</span><span>90% GAT removal 30 min</span><span>Singlet O₂ major oxidant</span></div>
+  <div class="term"><b>Term to know</b><span><em>single‑atom catalyst:</em> A catalyst where individual metal atoms are isolated on a support, providing uniform active sites.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Tailoring Under‐Coordinated Fe–N x Sites on N‐Doped Carbon for Peroxymonosulfate Activation and Singlet Oxygen Evolution</div>
+    <div class="au">Corresponding: Huanxuan Li, Shaodan Xu · 9 authors · doi.org/10.1002/smll.77515</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">24 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:21;background:#CC79A7"></i><i style="flex:23;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">21</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Nanomedicine</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>MnS‑ICG‑Lipo releases H2S &amp; Mn2+ suppressing tumors</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shanghai Jiao Tong University · XinHua Hospital <em>+2</em> · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Acidic pH releases H2S</div><div style="--c:#CC79A7">Mn2+ activates STING</div><div style="--c:#CC79A7">808 nm light boosts release</div></div>
+  <div class="for"><b>For</b> Nanomedicine researchers &amp; immunologists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Acidic tumor pH triggers MnS core to emit <strong>H₂S gas</strong> and <strong>Mn²⁺ ions</strong>, while 808 nm light adds photothermal‑enhanced release.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Combined gas‑therapy induces apoptosis and Mn²⁺ activates cGAS‑STING, maturing dendritic cells and raising pro‑inflammatory cytokines, giving synergistic tumor suppression.</p></div></div>
+  <div class="facts"><span>Acidic pH releases H2S</span><span>Mn2+ activates STING</span><span>808 nm light boosts release</span></div>
+  <div class="term"><b>Term to know</b><span><em>cGAS‑STING pathway:</em> Cytosolic DNA sensing cascade that triggers interferon production and innate immune activation.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">A Dual‐Responsive MnS Nanoplatform Enables Spatiotemporally Controlled Gas–Immune Synergistic Therapy</div>
+    <div class="au">Corresponding: Shihui Wen, Zhixiang Bian, Qian Chen · 9 authors · doi.org/10.1002/smll.77418</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">25 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:22;background:#F0E442"></i><i style="flex:22;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">22</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>MXene‑NiCo2Se4 sensor gives 4167 µA·mM⁻¹·cm⁻²</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shandong Jianzhu University · Hanyang University · South Korea · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">4167 µA·mM⁻¹·cm⁻² sens</div><div style="--c:#F0E442">0.05–3.0 mM linear range</div><div style="--c:#F0E442">Response &lt;2 s</div></div>
+  <div class="for"><b>For</b> Electrochemists &amp; sensor developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Electrodeposited <strong>NiCo2Se4 provides abundant active sites</strong> and MXene nanosheets <strong>facilitate rapid electron transport</strong>, giving a fast current response.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Porous structures enable efficient electrolyte infiltration, and the MXene‑NiCo2Se4 synergy <strong>yields high sensitivity and selectivity</strong> for glucose detection.</p></div></div>
+  <div class="facts"><span>4167 µA·mM⁻¹·cm⁻² sens</span><span>0.05–3.0 mM linear range</span><span>Response &lt;2 s</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electrochemical deposition:</em> A method that forms a solid film on an electrode by applying an electric current to drive a redox reaction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>An</i>Analytical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Facile and Scalable Fabrication of MXene‐NiCo 2 Se 4 Nanocomposites for Nonenzymatic Glucose Sensing</div>
+    <div class="au">Corresponding: Min Jae Ko · 5 authors · doi.org/10.1002/smll.77457</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">26 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:23;background:#3D9BE0"></i><i style="flex:21;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">23</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Self-assembly</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Charge‑retaining cellulose hydrogel for multimodal sensing</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Northeast Forestry University · Harbin Institute of Technology <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">1.5 mS cm⁻¹ conductivity</div><div style="--c:#3D9BE0">2400 % fracture strain</div><div style="--c:#3D9BE0">GF 2.79</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; sensor engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Quaternized cellulose nanofibrils with <strong>–COO− and –N+(CH3)3</strong> are crosslinked into a polyacrylamide organohydrogel (PQG) with ZnSO4, creating <strong>dynamic charge associations</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Fixed charges <strong>bind Zn2+/SO4²⁻</strong>, linking ion transport to mechanical deformation, so tension, compression or heat each generate <strong>distinct electrical signals</strong>.</p></div></div>
+  <div class="facts"><span>1.5 mS cm⁻¹ conductivity</span><span>2400 % fracture strain</span><span>GF 2.79</span></div>
+  <div class="term"><b>Term to know</b><span><em>Amphoteric nanointerface:</em> A nanoscale surface bearing both positive and negative fixed charges.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">A Charge‐Retaining Amphoteric Cellulose Nanointerface Strategy for Multimodal Iontronic Sensing</div>
+    <div class="au">Corresponding: Tian Bai, Yiying Yue, Wanli Cheng · 11 authors · doi.org/10.1002/smll.77508</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">27 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:24;background:#FF7A3D"></i><i style="flex:20;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">24</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Nanocatalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>SiO2‑coated CuZnO gives &gt;90% methanol selectivity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sungkyunkwan University · South Korea</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">SiO2 overlayer coating</div><div style="--c:#FF7A3D">Cuⁿ⁺ sites stabilized</div><div style="--c:#FF7A3D">&gt;90% methanol selectivity</div></div>
+  <div class="for"><b>For</b> Catalysis researchers &amp; nanomaterial scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>SiO2 overlayer <strong>modulates oxidation states</strong> of Cu‑ZnO interfacial species and <strong>stabilizes Cuⁿ⁺ sites</strong>, enhancing CO₂ activation and methanol formation.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The SiO2 shell creates <strong>spatial confinement</strong>, optimizing CO₂ and H₂ adsorption and <strong>suppressing the reverse water‑gas shift</strong>, directing hydrogenation toward methanol.</p></div></div>
+  <div class="facts"><span>SiO2 overlayer coating</span><span>Cuⁿ⁺ sites stabilized</span><span>&gt;90% methanol selectivity</span></div>
+  <div class="term"><b>Term to know</b><span><em>RWGS:</em> the catalytic conversion of CO₂ and H₂ to CO and H₂O, competing with methanol synthesis.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ct</i>Catalytic Chemistry</span><span class="ap"><i>Eg</i>Energy Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Modulated Oxidation States of SiO 2 ‐Encapsulated Cu‐ZnO Nanoparticles for Selective CO 2 Hydrogenation to Methanol</div>
+    <div class="au">Corresponding: Eunjoo Jang, Jong Wook Bae · 3 authors · doi.org/10.1002/smll.77475</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">28 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:25;background:#2FC19A"></i><i style="flex:19;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">25</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Carbon nanomaterials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Superhydrophobic coating resists corrosion 2500 cycles</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>State Key Laboratory of Chemistry for NBC Hazards Protection  Beijing People's Republic of China · Taiyuan University of Technology · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">2500 abrasion cycles</div><div style="--c:#2FC19A">120 day NaCl immersion</div><div style="--c:#2FC19A">Small</div></div>
+  <div class="for"><b>For</b> Coating scientists &amp; materials engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The coating is built by <strong>sequential uniform stacking</strong> of an epoxy‑acrylate resin and <strong>armor‑functionalized particles</strong> containing carbon foam and fluorinated h‑BN.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Mechanical durability comes from the rigid carbon‑foam skeleton, while the fluorinated h‑BN provides an impermeable barrier and low surface energy for superhydrophobicity.</p></div></div>
+  <div class="facts"><span>2500 abrasion cycles</span><span>120 day NaCl immersion</span><span>Small</span></div>
+  <div class="term"><b>Term to know</b><span><em>h‑BN:</em> 2D material of boron and nitrogen with a hexagonal lattice, used here as an impermeable barrier.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Sf</i>Surface Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Hierarchical Armor‐Functionalized Particles and Composite Resin for Robust, Multifunctional Superhydrophobic Anti‐Corrosion Coatings</div>
+    <div class="au">Corresponding: Feiyan Fu · 12 authors · doi.org/10.1002/smll.77272</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">29 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:26;background:#F0E442"></i><i style="flex:18;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">26</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>α‑In₂Se₃ nanosheets from IPA give &gt;150‑cycle memristors</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Manipal Academy of Higher Education · Centre for Nano and Soft Matter Sciences <em>+2</em> · India</span></div>
+  <div class="tiles"><div style="--c:#F0E442">IPA keeps α‑phase</div><div style="--c:#F0E442">Langmuir‑Schaefer film</div><div style="--c:#F0E442">5‑bit states</div></div>
+  <div class="for"><b>For</b> 2D materials and device engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Liquid‑phase exfoliation in isopropanol <strong>preserves the α‑phase</strong> of In₂Se₃, producing stable nanosheets that are <strong>assembled into thin films</strong> for memristor fabrication.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Avoiding high‑boiling solvents prevents phase transformation and selenium loss, enabling <strong>high cyclic stability</strong> and <strong>analogue‑like conductance states</strong> suitable for neuromorphic synapses.</p></div></div>
+  <div class="facts"><span>IPA keeps α‑phase</span><span>Langmuir‑Schaefer film</span><span>5‑bit states</span></div>
+  <div class="term"><b>Term to know</b><span><em>Langmuir‑Schaefer:</em> A technique to transfer a monolayer from a liquid surface onto a substrate by horizontal lifting.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Solution Processing of α‐In 2 Se 3 for Memristive Applications: Exfoliation, Dispersion Kinetics, and Interfacial Assembly</div>
+    <div class="au">Corresponding: H. S. S. Ramakrishna Matte · 5 authors · doi.org/10.1002/smll.77296</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">30 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:27;background:#F0E442"></i><i style="flex:17;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">27</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Engineering MXene anodes boosts Na‑ion performance</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Zhengzhou University · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Surface termination control</div><div style="--c:#F0E442">Elemental doping of MXene</div><div style="--c:#F0E442">Metal/carbon interfaces</div></div>
+  <div class="for"><b>For</b> Researchers in MXene batteries</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Surface engineering <strong>modulates electronic structure</strong> via termination control, elemental doping and defect creation; interfacial engineering <strong>adds heterointerfaces</strong> to speed charge transfer and reinforce structure.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Uniform terminations and dopants improve Na⁺ adsorption/desorption kinetics, while heterointerfaces generate built‑in electric fields that mitigate restacking and SEI degradation.</p></div></div>
+  <div class="facts"><span>Surface termination control</span><span>Elemental doping of MXene</span><span>Metal/carbon interfaces</span></div>
+  <div class="term"><b>Term to know</b><span><em>termination control:</em> deliberate modification of surface functional groups to tune electronic and ionic properties of a material.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Eg</i>Energy Chemistry</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Surface and Interfacial Engineering of MXene‐Based Anodes for Sodium‐Ion Batteries: Progress, Mechanisms, and Perspectives</div>
+    <div class="au">Corresponding: Chaoliang Geng, Huicong Xia · 6 authors · doi.org/10.1002/smll.77481</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">31 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:28;background:#2FC19A"></i><i style="flex:16;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">28</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Carbon nanomaterials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Mn‑doped carbon dots in PVC ionogel for strain sensing</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Guangxi University · Zhejiang University <em>+3</em> · China · Hong Kong SAR China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Fluorescence 4.6×10⁶ a.u.</div><div style="--c:#2FC19A">Fracture strain ~415%</div><div style="--c:#2FC19A">Resistive sensing on stretch</div></div>
+  <div class="for"><b>For</b> Polymer &amp; nanomaterials researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Mn‑doped carbon dots are dispersed in a PVC ionogel using an ionic liquid, <strong>reducing aggregation</strong> and giving <strong>solid‑state fluorescence of 4.6 × 10⁶ a.u.</strong>; stretching lowers intensity while resistance changes repeatably.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Combining <strong>fluorescent carbon dots</strong> with ionic conduction provides <strong>simultaneous optical and electrical strain readouts</strong>, enabling visual deformation indication alongside resistive sensing.</p></div></div>
+  <div class="facts"><span>Fluorescence 4.6×10⁶ a.u.</span><span>Fracture strain ~415%</span><span>Resistive sensing on stretch</span></div>
+  <div class="term"><b>Term to know</b><span><em>ionogel:</em> A gel containing a large amount of ionic liquid, providing ionic conductivity in a solid matrix.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Ionic Liquid‐Assisted Incorporation of Manganese‐Doped Carbon Dots Into Poly(Vinyl Chloride) Ionogels for Flexible Dual‐Mode Fluorescence and Strain Sensing</div>
+    <div class="au">Corresponding: Tianyun Dong · 8 authors · doi.org/10.1002/smll.77477</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">32 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:29;background:#3D9BE0"></i><i style="flex:15;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">29</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Self-assembly</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Metalloporphyrins on DNA origami via G‑quadruplexes</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Aarhus University · Denmark</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Metalloporphyrins on DNA</div><div style="--c:#3D9BE0">G4 handles orthogonal</div><div style="--c:#3D9BE0">Fluorescence ↑ with handles</div></div>
+  <div class="for"><b>For</b> DNA nanotech &amp; magnet researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>We <strong>incorporate metalloporphyrin‑DNA conjugates</strong> into 2D DNA origami using <strong>tetramolecular G‑quadruplex handles</strong> that project orthogonally from the surface.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach enables <strong>precise orientation</strong> of single‑molecule magnets on a nanoscale scaffold, facilitating <strong>programmable arrays</strong> for quantum and spintronic applications.</p></div></div>
+  <div class="facts"><span>Metalloporphyrins on DNA</span><span>G4 handles orthogonal</span><span>Fluorescence ↑ with handles</span></div>
+  <div class="term"><b>Term to know</b><span><em>G‑quadruplex:</em> A four‑stranded DNA structure formed by stacked guanine tetrads stabilized by monovalent cations.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Toward Nanoscale Organization of Single‐Molecule Magnets Using G‐Quadruplex‐Functionalized DNA Origami</div>
+    <div class="au">Corresponding: Kurt V. Gothelf · 9 authors · doi.org/10.1002/smll.77340</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">33 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:30;background:#F0E442"></i><i style="flex:14;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">30</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Nb-Mo MXene‑Histatin‑1 membrane boosts bone regeneration</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sichuan University · State Key Laboratory of Oral Diseases <em>+3</em> · China · New Zealand</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Nb-Mo MXene membrane</div><div style="--c:#F0E442">Histatin‑1 peptide release</div><div style="--c:#F0E442">Enhanced bone regeneration</div></div>
+  <div class="for"><b>For</b> Researchers in bone tissue engineering</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The Nb₂Mo₂C₃ MXene membrane loaded with Histatin‑1 <strong>provides structural stability</strong> and <strong>sustained peptide release</strong>, leading to enhanced bone regeneration in an inflammatory mandibular defect model.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The membrane <strong>reshapes dendritic cell–T cell crosstalk</strong>, promoting regulatory and type‑2 helper T cells while suppressing type‑1/‑17 responses, creating an immune‑conditioned milieu that boosts stem‑cell proliferation and osteogenesis.</p></div></div>
+  <div class="facts"><span>Nb-Mo MXene membrane</span><span>Histatin‑1 peptide release</span><span>Enhanced bone regeneration</span></div>
+  <div class="term"><b>Term to know</b><span><em>MXene:</em> MXene: a family of 2D transition‑metal carbides/nitrides with conductive sheets.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Dual‐Transition‐Metal Niobium‐Molybdenum MXene‐Histatin‐1 Membranes Remodel the Immune Microenvironment for Inflammatory Bone Regeneration</div>
+    <div class="au">Corresponding: Yu Li, Fei Yu · 11 authors · doi.org/10.1002/smll.77506</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">34 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:31;background:#F0E442"></i><i style="flex:13;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">31</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="free">Free to read</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Alkyl chain position gives BP‑fucoidan virucidal effect</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Freie Universität Berlin · Federal Institute For Materials Research and Testing <em>+1</em> · Germany · USA</span></div>
+  <div class="tiles"><div style="--c:#F0E442">BP‑fucoidan virustatic &lt;1 µg/mL</div><div style="--c:#F0E442">Triazine‑linked alkyl chains inactive</div><div style="--c:#F0E442">Fucoidan‑linked alkyl chains virucidal</div></div>
+  <div class="for"><b>For</b> Nanochemists and antiviral drug developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Attaching aliphatic chains to BP through a triazine linker <strong>does not produce virucidal activity</strong>, while conjugation to fucoidan <strong>irreversibly inactivates multiple enveloped viruses</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The covalent attachment site of hydrophobic chains determines whether the nanomaterial acts as a virustatic inhibitor or a broad‑spectrum virucidal agent, highlighting the importance of functionalization strategy for antiviral nanomedicines.</p></div></div>
+  <div class="facts"><span>BP‑fucoidan virustatic &lt;1 µg/mL</span><span>Triazine‑linked alkyl chains inactive</span><span>Fucoidan‑linked alkyl chains virucidal</span></div>
+  <div class="term"><b>Term to know</b><span><em>Fucoidan:</em> Sulfated polysaccharide from brown algae used as a biocompatible coating.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Bo</i>Bioorganic Chemistry</span><span class="ap"><i>Me</i>Medicinal Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Influence of Covalent Alkyl Chain Functionalization Strategies on Virucidal Activity in Black Phosphorus–Fucoidan Nanomaterials</div>
+    <div class="au">Corresponding: Ievgen S. Donskyi · 14 authors · doi.org/10.1002/smll.77450</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">35 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:32;background:#FF7A3D"></i><i style="flex:12;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">32</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Nanocatalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Mn‑doped CoFe0.5Mn1.5O4 matches SOD‑CAT kinetics</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Harbin Engineering University · Harbin Medical University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Mn²⁺/Mn³⁺ redox couple</div><div style="--c:#FF7A3D">SOD‑CAT kinetic matching</div><div style="--c:#FF7A3D">Alleviates colitis</div></div>
+  <div class="for"><b>For</b> Nanomedicine researchers &amp; IBD chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Mn incorporation creates Mn²⁺/Mn³⁺ redox couple, tunes Co/Fe redox equilibria and oxygen vacancies, enabling <strong>kinetic matching of SOD‑like superoxide dismutation and CAT‑like H₂O₂ decomposition</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Cascade elimination of ROS restores oxidative stress balance, reduces inflammation and preserves intestinal barrier, offering a <strong>nanomedicine strategy for IBD</strong>.</p></div></div>
+  <div class="facts"><span>Mn²⁺/Mn³⁺ redox couple</span><span>SOD‑CAT kinetic matching</span><span>Alleviates colitis</span></div>
+  <div class="term"><b>Term to know</b><span><em>oxygen vacancy:</em> Missing oxygen atom in a crystal lattice that creates an active site for adsorption and redox reactions.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Me</i>Medicinal Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Mn‐Engineered Spinel Cascade Nanozyme Enables Oxidative Stress Mitigation and Immune Homeostasis Regulation for Oral Therapy of Inflammatory Bowel Disease</div>
+    <div class="au">Corresponding: Jun Liu, He Ding, Piaoping Yang · 9 authors · doi.org/10.1002/smll.77529</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">36 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:33;background:#3D9BE0"></i><i style="flex:11;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">33</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Self-assembly</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Light‑triggered agrochemical releases Hy captures Cu²⁺/Pb²⁺</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Inner Mongolia Agricultural University · Nankai University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Light‑triggered Hy release</div><div style="--c:#3D9BE0">pH‑triggered ZIF‑8 breakdown</div><div style="--c:#3D9BE0">Cu²⁺/Pb²⁺ sequestration</div></div>
+  <div class="for"><b>For</b> Agri chemists &amp; nanomaterials researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Photolysis of the Cs‑o‑NBA coating <strong>generates acid</strong>, which <strong>induces pH‑responsive degradation of ZIF‑8</strong> to release hymexazol.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Controlled Hy delivery improves wheat growth and stress tolerance, while the residual carrier <strong>binds Cu²⁺ and Pb²⁺</strong> reducing toxicity.</p></div></div>
+  <div class="facts"><span>Light‑triggered Hy release</span><span>pH‑triggered ZIF‑8 breakdown</span><span>Cu²⁺/Pb²⁺ sequestration</span></div>
+  <div class="term"><b>Term to know</b><span><em>photoacid generator:</em> A compound that releases acid upon light irradiation, used to trigger downstream reactions.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Pc</i>Photochemistry</span><span class="ap"><i>Su</i>Supramolecular Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Light‐Triggered Supramolecular Nanoagrochemical for Cascade On‐Demand Release and Heavy Metal Sequestration</div>
+    <div class="au">Corresponding: Yu‐Hui Zhang · 9 authors · doi.org/10.1002/smll.77535</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">37 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:34;background:#3D9BE0"></i><i style="flex:10;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">34</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Self-assembly</span><span class="free">Free to read</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Lignin‑sulfur nanoparticles aid germination under Hg</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Universitat Rovira i Virgili · Spain</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">LSNPs from lignin &amp; sulfur</div><div style="--c:#3D9BE0">Stabilizer‑free nanoparticles</div><div style="--c:#3D9BE0">Germination ↑ 82% under Hg</div></div>
+  <div class="for"><b>For</b> Agricultural chemists &amp; nanotech</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Inverse vulcanization</strong> of lignin esters with sulfur forms soluble hybrid polymers that <strong>self‑assemble into LSNPs</strong> without added stabilizers.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Sulfur‑rich LSNPs bind mercury</strong> reducing toxicity and enabling <strong>faster, higher germination</strong> of Brassica napus seeds under stress.</p></div></div>
+  <div class="facts"><span>LSNPs from lignin &amp; sulfur</span><span>Stabilizer‑free nanoparticles</span><span>Germination ↑ 82% under Hg</span></div>
+  <div class="term"><b>Term to know</b><span><em>inverse vulcanization:</em> A polymerization where elemental sulfur reacts with unsaturated organic compounds, forming sulfur‑rich networks.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ev</i>Environmental Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Lignin‐Sulfur Hybrid Nanoparticles for Mitigating Mercury‐Induced Stress During Seed Germination</div>
+    <div class="au">Corresponding: Gerard Lligadas, Adrian Moreno · 5 authors · doi.org/10.1002/smll.77417</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">38 / 53</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="flex:35;background:#2FC19A"></i><i style="flex:9;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">35</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>Carbon nanomaterials</span><span class="jt big">Nanoscale <b>Q1</b></span></div>
+  <h2>N-doped carbon dots power portable dual-biomarker ECL</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanoscale</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">N-doped carbon dots</div><div style="--c:#2FC19A">Single-electrode ECL</div><div style="--c:#2FC19A">Dual biomarker detection</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; sensor developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The N-doped carbon dots act as <strong>efficient</strong> and <strong>greener</strong> co-reactants in a portable single-electrode electrochemiluminescence platform for simultaneous detection of two biomarkers.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Their abundant surface groups and nitrogen doping give strong electrochemical activity, allowing sensitive ECL signals without toxic reagents, which benefits point-of-care diagnostics.</p></div></div>
+  <div class="facts"><span>N-doped carbon dots</span><span>Single-electrode ECL</span><span>Dual biomarker detection</span></div>
+  <div class="term"><b>Term to know</b><span><em>Co-reactant:</em> Species that participates in an electrochemiluminescence reaction to generate the excited state emitting light.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>An</i>Analytical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nanoscale</div><div class="ti">Eco-Valorised Nanoarchitectured Nitrogen-Doped Carbon Dots as Efficient and Greener Co-reactants for a Portable Single-Electrode Electrochemiluminescence Platform toward Dual Biomarker Detection</div>
+    <div class="au">Corresponding: Shanmugam Senthil Kumar · 4 authors · doi.org/10.1039/d6nr03372e</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">39 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:36;background:#F0E442"></i><i style="flex:8;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">36</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Graphene p‑type doped by Cu3BHT encapsulation</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>IMDEA Nanoscience · Universidad Autónoma de Madrid <em>+4</em> · Germany · Spain</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Additive p‑type doping</div><div style="--c:#F0E442">Transport unchanged</div><div style="--c:#F0E442">Oxidation protection</div></div>
+  <div class="for"><b>For</b> Materials scientists &amp; nanochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Raman shows each Cu3BHT layer <strong>adds p‑type doping</strong> to graphene; temperature‑dependent resistivity indicates <strong>intrinsic transport unchanged</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Encapsulation protects graphene from oxidation and provides <strong>weak interlayer coupling</strong>, making Cu3BHT a useful protective 2D polymer.</p></div></div>
+  <div class="facts"><span>Additive p‑type doping</span><span>Transport unchanged</span><span>Oxidation protection</span></div>
+  <div class="term"><b>Term to know</b><span><em>van der Waals heterostructure:</em> A stack of atomically thin layers held together by van der Waals forces, without covalent bonds between layers.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Mr</i>Chemistry of Materials</span><span class="ap"><i>Io</i>Inorganic Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Electrical Properties of Graphene Encapsulated With Cu 3 BHT 2D Conjugated Coordination Polymers</div>
+    <div class="au">Corresponding: Xinliang Feng · 11 authors · doi.org/10.1002/adfm.80337</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">40 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:37;background:#3D9BE0"></i><i style="flex:7;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">37</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Self-assembly</span><span class="jt big">Chem. Rev. <b>Q1</b></span></div>
+  <h2>Review links PGNP design, assembly pathways, functions</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Fudan University · China</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">Core &amp; polymer set corona</div><div style="--c:#3D9BE0">Grafting‑to vs grafting‑from methods</div><div style="--c:#3D9BE0">Assembly by interactions</div></div>
+  <div class="for"><b>For</b> Polymer scientists and nanomaterial engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The review shows how core composition, polymer architecture, grafting density and anchoring chemistry <strong>shape corona conformation</strong>, which <strong>controls dispersion and assembly pathways</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding these relationships enables rational design of PGNPs for <strong>mechanical, optical, catalytic and energy‑storage applications</strong> and highlights the need for <strong>quantitative characterization during processing</strong>.</p></div></div>
+  <div class="facts"><span>Core &amp; polymer set corona</span><span>Grafting‑to vs grafting‑from methods</span><span>Assembly by interactions</span></div>
+  <div class="term"><b>Term to know</b><span><em>grafting-from:</em> Polymer chains grown from initiators attached to the nanoparticle surface.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span><span class="ap"><i>Mr</i>Chemistry of Materials</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Reviews</div><div class="ti">Polymer-Grafted Nanoparticles: Connecting Interfacial Design, Assembly Pathways, and Emergent Functions</div>
+    <div class="au">Corresponding: Yutao Sang, Zhihong Nie · 4 authors · doi.org/10.1021/acs.chemrev.6c00707</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">41 / 53</div></footer></section>
+<section class="art nochips" style="--b:#3D9BE0">
+  <div class="prog"><i style="flex:38;background:#3D9BE0"></i><i style="flex:6;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">38</span><span class="chip"><i class="dot" style="background:#3D9BE0"></i>Self-assembly</span><span class="jt big">Journal of Power Sources <b>Q1</b></span></div>
+  <h2>COF‑mediated ZnO growth in SEBS piezo generators</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sichuan University · China</span></div>
+  <div class="tiles"><div style="--c:#3D9BE0">COF directs ZnO growth</div><div style="--c:#3D9BE0">SEBS nanofiber is stretchable</div><div style="--c:#3D9BE0">Self‑powered piezo skin</div></div>
+  <div class="for"><b>For</b> Materials scientists, wearable engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>COF scaffolds <strong>direct ZnO nucleation</strong> inside stretchable SEBS fibers, forming a <strong>piezoelectric nanogenerator</strong> for self‑powered wearable skin.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The in situ growth yields a <strong>flexible, high‑output device</strong> that converts mechanical motion into electricity, enabling <strong>self‑powered electronic skin</strong>.</p></div></div>
+  <div class="facts"><span>COF directs ZnO growth</span><span>SEBS nanofiber is stretchable</span><span>Self‑powered piezo skin</span></div>
+  <div class="term"><b>Term to know</b><span><em>COF:</em> crystalline porous polymer network built from covalent bonds, used as scaffold.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Power Sources</div><div class="ti">COF-mediated in situ growth of ZnO in stretchable SEBS nanofiber piezoelectric nanogenerators for self-powered wearable electronic skin</div>
+    <div class="au">Corresponding: Jihai Zhang, Aimin Zhang · 6 authors · doi.org/10.1016/j.jpowsour.2026.242355</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">42 / 53</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:39;background:#E69F00"></i><i style="flex:5;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">39</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Nanoparticles</span><span class="jt big">Coordination Chemistry Reviews <b>Q1</b></span></div>
+  <h2>Fluorescent nanoprobes detect and track plant bioactives</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Northeast Agricultural University · China</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Fluorescent detection</div><div style="--c:#E69F00">Spatial tracking</div><div style="--c:#E69F00">Plant bioactives</div></div>
+  <div class="for"><b>For</b> Plant chemists and analytical researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Fluorescent nanoprobes <strong>emit light upon binding</strong> to bioactive substances, allowing <strong>real‑time detection and spatial tracking in plant tissues</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Monitoring plant metabolites helps understand physiology and stress responses; fluorescent nanoprobes provide a non‑destructive, sensitive method for <strong>in‑situ analysis</strong>.</p></div></div>
+  <div class="facts"><span>Fluorescent detection</span><span>Spatial tracking</span><span>Plant bioactives</span></div>
+  <div class="term"><b>Term to know</b><span><em>Bioactive substance:</em> A molecule that influences biological activity in plants, such as hormones, metabolites, or signaling compounds.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>An</i>Analytical Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Coordination Chemistry Reviews</div><div class="ti">Fluorescent nanoprobes for detecting and tracking bioactive substances in plants</div>
+    <div class="au">Corresponding: Ying Fu, Fei Ye · 4 authors · doi.org/10.1016/j.ccr.2026.218980</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">43 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:40;background:#CC79A7"></i><i style="flex:4;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">40</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Nanomedicine</span><span class="jt big">Coordination Chemistry Reviews <b>Q1</b></span></div>
+  <h2>Molecular probes recognize and image vulnerable plaques</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Coordination Chemistry Reviews</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Probe recognizes plaques</div><div style="--c:#CC79A7">Enables plaque imaging</div><div style="--c:#CC79A7">Guides intervention</div></div>
+  <div class="for"><b>For</b> Cardiovascular researchers &amp; chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Engineered probes <strong>recognize vulnerable atherosclerotic plaques</strong> and <strong>provide imaging</strong> for potential therapeutic intervention.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Targeted imaging helps locate high‑risk plaques, enabling timely <strong>intervention</strong> and improving cardiovascular treatment strategies.</p></div></div>
+  <div class="facts"><span>Probe recognizes plaques</span><span>Enables plaque imaging</span><span>Guides intervention</span></div>
+  <div class="term"><b>Term to know</b><span><em>vulnerable plaque:</em> an atherosclerotic lesion prone to rupture, causing thrombosis.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Me</i>Medicinal Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Coordination Chemistry Reviews</div><div class="ti">Molecular probe engineering for vulnerable atherosclerotic plaques: recognition, imaging, and intervention</div>
+    <div class="au">Corresponding: Hongliang He · 8 authors · doi.org/10.1016/j.ccr.2026.218975</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">44 / 53</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="flex:41;background:#FF7A3D"></i><i style="flex:3;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">41</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Nanocatalysis</span><span class="jt big">Coordination Chemistry Reviews <b>Q1</b></span></div>
+  <h2>Metal‑based nanozymes for active food packaging</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Coordination Chemistry Reviews</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">Metal nanozyme catalysts</div><div style="--c:#FF7A3D">Catalytic preservation</div><div style="--c:#FF7A3D">Spoilage monitoring</div></div>
+  <div class="for"><b>For</b> Food packaging developers &amp; nanochemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Designed <strong>metal‑based nanozymes</strong> that <strong>catalyze preservation reactions</strong> within food packaging and provide <strong>real‑time monitoring</strong> of spoilage indicators.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Active packaging needs catalytic control of degradation and sensors for safety; nanozyme integration offers both functions, addressing scalability and regulatory hurdles.</p></div></div>
+  <div class="facts"><span>Metal nanozyme catalysts</span><span>Catalytic preservation</span><span>Spoilage monitoring</span></div>
+  <div class="term"><b>Term to know</b><span><em>nanozyme:</em> A nanomaterial that mimics enzyme catalytic activity.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Fd</i>Food Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Coordination Chemistry Reviews</div><div class="ti">Metal-based nanozymes for active food packaging: Catalytic design, intelligent monitoring, and translational challenges</div>
+    <div class="au">Corresponding: Soo-Jin Park · 9 authors · doi.org/10.1016/j.ccr.2026.218978</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">45 / 53</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="flex:42;background:#CC79A7"></i><i style="flex:2;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">42</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Nanomedicine</span><span class="free">Free to read</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>Design criteria for IONPs targeting OA, OP, and IVDD</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shaanxi University of Chinese Medicine · Tsinghua University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Disease‑specific IONP design</div><div style="--c:#CC79A7">Magnetic imaging &amp; delivery</div><div style="--c:#CC79A7">Challenges to clinical translation</div></div>
+  <div class="for"><b>For</b> Nanochemists and musculoskeletal researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The review outlines how <strong>composition, size, and surface engineering</strong> of Fe3O4 or γ‑Fe2O3 nanoparticles can be tuned for <strong>disease‑specific transport, imaging, and tissue regeneration</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Targeted IONP design addresses the shared inflammation and oxidative stress of OA, OP, and IVDD while respecting each disease’s unique iron handling, enabling more effective <strong>immune regulation and bone/cartilage repair</strong>.</p></div></div>
+  <div class="facts"><span>Disease‑specific IONP design</span><span>Magnetic imaging &amp; delivery</span><span>Challenges to clinical translation</span></div>
+  <div class="term"><b>Term to know</b><span><em>magnetically actuated:</em> Using an external magnetic field to trigger a functional response of the nanoparticle.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Me</i>Medicinal Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Magnetic Iron Oxide Nanoparticles for Osteoarthritis, Osteoporosis, and Intervertebral Disc Degeneration: Disease‐Specific Design and Preclinical Evidence</div>
+    <div class="au">Corresponding: Fei Gao, Yajun Shi, Lingyun Zhao · 5 authors · doi.org/10.1002/smll.77243</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">46 / 53</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="flex:43;background:#E69F00"></i><i style="flex:1;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">43</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Nanoparticles</span><span class="jt big">Nanoscale <b>Q1</b></span></div>
+  <h2>Ethanol and halide control perovskite NC shape</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanoscale</span></div>
+  <div class="tiles"><div style="--c:#E69F00">Ethanol size control</div><div style="--c:#E69F00">Halide‑dependent shape</div><div style="--c:#E69F00">Stage optical change</div></div>
+  <div class="for"><b>For</b> Nanochemists &amp; perovskite researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Ethanol treatment <strong>regulates nanocrystal size</strong> and can <strong>induce anisotropic growth</strong>, with the outcome varying by reaction stage, ethanol dosage, and halide composition.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Understanding how <strong>solvent amount and halide identity</strong> affect morphology and optical properties enables rational design of perovskite nanomaterials for optoelectronic applications.</p></div></div>
+  <div class="facts"><span>Ethanol size control</span><span>Halide‑dependent shape</span><span>Stage optical change</span></div>
+  <div class="term"><b>Term to know</b><span><em>anisotropic growth:</em> Growth that proceeds at different rates along different crystallographic directions, giving non‑spherical particles.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nanoscale</div><div class="ti">Ethanol-Driven Evolution of Perovskite Nanocrystals: Stage-, Dosage-, and Halide-Dependent Morphological and Optical Transitions</div>
+    <div class="au">Corresponding: Junkai Wang · 5 authors · doi.org/10.1039/d6nr04098e</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">47 / 53</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="flex:44;background:#F0E442"></i><i style="flex:0;background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">44</span><span class="chip"><i class="dot" style="background:#F0E442"></i>2D materials</span><span class="jt big">Nanoscale <b>Q1</b></span></div>
+  <h2>Synergistic effects of MXene and BaTiO₃/ZnO in electrospun PVDF…</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanoscale</span></div>
+  <div class="tiles"><div style="--c:#F0E442">MXene conductive filler</div><div style="--c:#F0E442">Wireless gait detection</div><div style="--c:#F0E442">Nanoscale</div></div>
+  <div class="for"><b>For</b> Wearable sensor developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The bilayer electrospun PVDF device combines MXene conductive filler with BaTiO₃/ZnO piezoelectric particles, <strong>enhancing charge induction</strong> while <strong>reducing loss</strong>, enabling wireless gait recognition.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Synergistic MXene and BaTiO₃/ZnO <strong>enhance output</strong> and <strong>stability</strong>, making the TENG suitable for wearable self‑powered sensors that detect gait patterns.</p></div></div>
+  <div class="facts"><span>MXene conductive filler</span><span>Wireless gait detection</span><span>Nanoscale</span></div>
+  <div class="term"><b>Term to know</b><span><em>Triboelectric nanogenerator:</em> A device that converts mechanical motion into electricity via contact‑induced charge transfer.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nanoscale</div><div class="ti">Synergistic effects of MXene and BaTiO₃/ZnO in electrospun PVDF bilayer triboelectric nanogenerator for wireless gait recognition</div>
+    <div class="au">Corresponding: Dan Lu · 12 authors · doi.org/10.1039/d6nr04045d</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">48 / 53</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/4</div>
+  <h2>89 institutions · 10 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>21 papers · 41 inst.</span></span><span class="ic"><b>Fuzhou University</b><i style="color:#56B4E9">03</i><i style="color:#2FC19A">07</i></span><span class="ic"><b>Hangzhou Dianzi University</b><i style="color:#F0E442">04</i><i style="color:#2FC19A">20</i></span><span class="ic"><b>Harbin Medical University</b><i style="color:#CC79A7">01</i><i style="color:#FF7A3D">32</i></span><span class="ic"><b>Ningbo Institute of Industrial Technology</b><i style="color:#E69F00">09</i><i style="color:#CC79A7">21</i></span><span class="ic"><b>Shanghai Jiao Tong University</b><i style="color:#CC79A7">01</i><i style="color:#CC79A7">21</i></span><span class="ic"><b>Tongji University</b><i style="color:#3D9BE0">14</i><i style="color:#CC79A7">21</i></span><span class="ic"><b>Changzhou University</b><i style="color:#2FC19A">07</i></span><span class="ic"><b>Chinese Academy of Sciences</b><i style="color:#E69F00">09</i></span><span class="ic"><b>Collaborative Innovation Center of Suzhou Nano Science and Technology</b><i style="color:#E69F00">09</i></span><span class="ic"><b>First Affiliated Hospital of Harbin Medical University</b><i style="color:#CC79A7">01</i></span><span class="ic"><b>Fudan University</b><i style="color:#3D9BE0">37</i></span><span class="ic"><b>Fujian Science and Technology Innovation Laboratory for Optoelectronic Information of China</b><i style="color:#56B4E9">03</i></span><span class="ic"><b>Harbin Engineering University</b><i style="color:#FF7A3D">32</i></span><span class="ic"><b>Harbin Institute of Technology</b><i style="color:#3D9BE0">23</i></span><span class="ic"><b>Inner Mongolia Agricultural University</b><i style="color:#3D9BE0">33</i></span><span class="ic"><b>Jining University</b><i style="color:#FF7A3D">10</i></span><span class="ic"><b>Key Lab of Modern Optical Technologies of Education Ministry of China</b><i style="color:#E69F00">09</i></span><span class="ic"><b>Nanjing Forestry University</b><i style="color:#3D9BE0">23</i></span><span class="ic"><b>Nankai University</b><i style="color:#3D9BE0">33</i></span><span class="ic"><b>Northeast Agricultural University</b><i style="color:#E69F00">39</i></span><span class="ic"><b>Northeast Forestry University</b><i style="color:#3D9BE0">23</i></span><span class="ic"><b>Qilu Hospital of Shandong University</b><i style="color:#2FC19A">15</i></span><span class="ic"><b>Shaanxi University of Chinese Medicine</b><i style="color:#CC79A7">42</i></span><span class="ic"><b>Shandong University</b><i style="color:#2FC19A">15</i></span><span class="ic"><b>Sichuan University</b><i style="color:#3D9BE0">38</i></span><span class="ic"><b>Soochow University</b><i style="color:#E69F00">09</i></span><span class="ic"><b>South China Agricultural University</b><i style="color:#56B4E9">02</i></span><span class="ic"><b>South China Normal University</b><i style="color:#2FC19A">20</i></span><span class="ic"><b>State Key Laboratory of Chemistry for NBC Hazards Protection  Beijing People's Republic of China</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>State Key Laboratory of Crystal Materials</b><i style="color:#2FC19A">15</i></span><span class="ic"><b>State Key Laboratory of Elemental Organic Chemistry</b><i style="color:#3D9BE0">33</i></span><span class="ic"><b>Taiyuan University of Technology</b><i style="color:#2FC19A">25</i></span><span class="ic"><b>Taizhou University</b><i style="color:#E69F00">09</i></span><span class="ic"><b>Third Affiliated Hospital of Harbin Medical University</b><i style="color:#FF7A3D">32</i></span><span class="ic"><b>Tsinghua University</b><i style="color:#CC79A7">42</i></span><span class="ic"><b>University of Jinan</b><i style="color:#2FC19A">15</i></span><span class="ic"><b>University of Science and Technology of China</b><i style="color:#2FC19A">07</i></span><span class="ic"><b>XinHua Hospital</b><i style="color:#CC79A7">21</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">49 / 53</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/4</div>
+  <h2>89 institutions · 10 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <i>continued</i> <span>21 papers · 41 inst.</span></span><span class="ic"><b>Yancheng Institute of Technology</b><i style="color:#F0E442">04</i></span><span class="ic"><b>Yunnan University</b><i style="color:#F0E442">13</i></span><span class="ic"><b>Zhengzhou University</b><i style="color:#F0E442">27</i></span></div><div class="tcb"><span class="tcn">South Korea <span>4 papers · 7 inst.</span></span><span class="ic"><b>Institute for Basic Science</b><i style="color:#56B4E9">11</i></span><span class="ic"><b>Korea University</b><i style="color:#56B4E9">11</i></span><span class="ic"><b>Pohang University of Science and Technology</b><i style="color:#F0E442">05</i></span><span class="ic"><b>Seoul National University</b><i style="color:#F0E442">05</i></span><span class="ic"><b>Seoul Women's University</b><i style="color:#56B4E9">11</i></span><span class="ic"><b>Sungkyunkwan University</b><i style="color:#FF7A3D">24</i></span><span class="ic"><b>University of Seoul</b><i style="color:#CC79A7">18</i></span></div><div class="tcb"><span class="tcn">Germany <span>2 papers · 6 inst.</span></span><span class="ic"><b>Cluster of Excellence PhoenixD (Photonics</b><i style="color:#F0E442">06</i></span><span class="ic"><b>Leibniz Institute of Surface Engineering</b><i style="color:#3D9BE0">17</i></span><span class="ic"><b>Leibniz University Hannover</b><i style="color:#F0E442">06</i></span><span class="ic"><b>Leipzig University</b><i style="color:#3D9BE0">17</i></span><span class="ic"><b>Reutlingen University</b><i style="color:#F0E442">06</i></span><span class="ic"><b>University of Tübingen</b><i style="color:#F0E442">06</i></span></div><div class="tcb"><span class="tcn">China · Taiwan <span>1 paper · 5 inst.</span></span><span class="ic"><b>Guangdong Key Laboratory of Solid Waste Pollution Control and Recycling</b><i style="color:#FF7A3D">08</i></span><span class="ic"><b>Guangdong Provincial Key Laboratory of Atmospheric Environment and Pollution Control</b><i style="color:#FF7A3D">08</i></span><span class="ic"><b>National Synchrotron Radiation Research Center</b><i style="color:#FF7A3D">08</i></span><span class="ic"><b>South China University of Technology</b><i style="color:#FF7A3D">08</i></span><span class="ic"><b>State Key Laboratory of Luminescent Materials and Devices</b><i style="color:#FF7A3D">08</i></span></div><div class="tcb"><span class="tcn">China · South Korea <span>1 paper · 2 inst.</span></span><span class="ic"><b>Dalian University of Technology</b><i style="color:#F0E442">12</i></span><span class="ic"><b>Korea Advanced Institute of Science and Technology</b><i style="color:#F0E442">12</i></span></div><div class="tcb"><span class="tcn">USA <span>1 paper · 1 inst.</span></span><span class="ic"><b>Pennsylvania State University</b><i style="color:#FF7A3D">16</i></span></div><div class="tcb"><span class="tcn">Taiwan <span>1 paper · 2 inst.</span></span><span class="ic"><b>National Synchrotron Radiation Research Center</b><i style="color:#3D9BE0">19</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">50 / 53</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 3/4</div>
+  <h2>89 institutions · 10 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Taiwan <i>continued</i> <span>1 paper · 2 inst.</span></span><span class="ic"><b>National Taiwan University</b><i style="color:#3D9BE0">19</i></span></div><div class="tcb"><span class="tcn">South Korea · China <span>1 paper · 2 inst.</span></span><span class="ic"><b>Hanyang University</b><i style="color:#F0E442">22</i></span><span class="ic"><b>Shandong Jianzhu University</b><i style="color:#F0E442">22</i></span></div><div class="tcb"><span class="tcn">India <span>1 paper · 4 inst.</span></span><span class="ic"><b>Academy of Scientific and Innovative Research</b><i style="color:#F0E442">26</i></span><span class="ic"><b>Centre for Nano and Soft Matter Sciences</b><i style="color:#F0E442">26</i></span><span class="ic"><b>Indian Institute of Science Education and Research Berhampur</b><i style="color:#F0E442">26</i></span><span class="ic"><b>Manipal Academy of Higher Education</b><i style="color:#F0E442">26</i></span></div><div class="tcb"><span class="tcn">China · Hong Kong SAR China <span>1 paper · 5 inst.</span></span><span class="ic"><b>Guangxi University</b><i style="color:#2FC19A">28</i></span><span class="ic"><b>Guilin University of Technology</b><i style="color:#2FC19A">28</i></span><span class="ic"><b>Hong Kong Polytechnic University</b><i style="color:#2FC19A">28</i></span><span class="ic"><b>State Key Laboratory Fluid Power and Mechatronic Systems</b><i style="color:#2FC19A">28</i></span><span class="ic"><b>Zhejiang University</b><i style="color:#2FC19A">28</i></span></div><div class="tcb"><span class="tcn">Denmark <span>1 paper · 1 inst.</span></span><span class="ic"><b>Aarhus University</b><i style="color:#3D9BE0">29</i></span></div><div class="tcb"><span class="tcn">China · New Zealand <span>1 paper · 5 inst.</span></span><span class="ic"><b>Sichuan University</b><i style="color:#F0E442">30</i></span><span class="ic"><b>State Key Laboratory of Oral Diseases</b><i style="color:#F0E442">30</i></span><span class="ic"><b>Stomatology Hospital</b><i style="color:#F0E442">30</i></span><span class="ic"><b>University of Otago</b><i style="color:#F0E442">30</i></span><span class="ic"><b>Zhejiang University Medical College Affiliated Stomatological Hospital</b><i style="color:#F0E442">30</i></span></div><div class="tcb"><span class="tcn">Germany · USA <span>1 paper · 3 inst.</span></span><span class="ic"><b>Federal Institute For Materials Research and Testing</b><i style="color:#F0E442">31</i></span><span class="ic"><b>Freie Universität Berlin</b><i style="color:#F0E442">31</i></span><span class="ic"><b>Kansas State University</b><i style="color:#F0E442">31</i></span></div><div class="tcb"><span class="tcn">Spain <span>1 paper · 1 inst.</span></span><span class="ic"><b>Universitat Rovira i Virgili</b><i style="color:#3D9BE0">34</i></span></div><div class="tcb"><span class="tcn">Germany · Spain <span>1 paper · 6 inst.</span></span><span class="ic"><b>Center for Advanced Systems Understanding</b><i style="color:#F0E442">36</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">51 / 53</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 4/4</div>
+  <h2>89 institutions · 10 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Germany · Spain <i>continued</i> <span>1 paper · 6 inst.</span></span><span class="ic"><b>Helmholtz-Zentrum Dresden-Rossendorf</b><i style="color:#F0E442">36</i></span><span class="ic"><b>IMDEA Nanoscience</b><i style="color:#F0E442">36</i></span><span class="ic"><b>Max Planck Institute of Microstructure Physics</b><i style="color:#F0E442">36</i></span><span class="ic"><b>Technische Universität Dresden</b><i style="color:#F0E442">36</i></span><span class="ic"><b>Universidad Autónoma de Madrid</b><i style="color:#F0E442">36</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">52 / 53</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 44 papers, with clickable links: <span class="u">chemisters.com/nanochemistry/2027-01-01</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="on">Nc</i></div>
+    <div><b>Not quite nanochemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nc · Nanochemistry</div><div class="num">53 / 53</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function squeeze(el, limit, minZ){ if(!el||!limit) return 1; const W0=el.getBoundingClientRect().width, lim=limit.getBoundingClientRect().top-22; let z=1; while(el.getBoundingClientRect().bottom>lim&&z>minZ){ z=Math.round((z-0.02)*100)/100; el.style.zoom=z; el.style.width=(W0/z)+'px'; } return z; }
+function fit(){
+  document.querySelectorAll('section.cel').forEach(sec=>{ const end=sec.querySelector('.covend')||sec.querySelector('footer'), b=sec.querySelector('.cb'), wb=sec.querySelector('.wbox');
+    if(b&&squeeze(b,end,0.6)===1) grow(b,end,1.22);
+    sec.querySelectorAll('h1,h2').forEach(h=>{ let f=parseFloat(getComputedStyle(h).fontSize); while(h.scrollWidth>h.clientWidth+1&&f>28){ f-=2; h.style.fontSize=f+'px'; } });
+    if(wb){ let fs=24; while(wb.getBoundingClientRect().bottom>end.getBoundingClientRect().top-22&&fs>13){ fs-=0.5; wb.style.fontSize=fs+'px'; } while(wb.getBoundingClientRect().bottom<end.getBoundingClientRect().top-60&&fs<(wb.querySelectorAll('.wb').length<4?52:32)){ fs+=0.5; wb.style.fontSize=fs+'px'; } if(wb.getBoundingClientRect().bottom>end.getBoundingClientRect().top-22) wb.style.fontSize=(fs-0.5)+'px'; } });
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>

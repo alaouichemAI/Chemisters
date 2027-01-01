@@ -1,0 +1,570 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Analytical Chemistry · 17 new Q1 papers · Fri, 1 Jan 2027</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#7dacf2;--a2:#a189f0;--tile:#15213d;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40'><path d='M0 20c15-18 45-18 60 0s45 18 60 0' stroke='%237dacf2' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/120px 40px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tiles:has(>div:nth-child(2):last-child){grid-template-columns:1fr 1fr}.tiles:has(>div:only-child){grid-template-columns:1fr}.tiles:empty{display:none}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cover c2">
+  <div class="c2top"><div class="c2l">
+    <div class="c2eye"><div class="mtile">An</div><div class="eyebrow">Chemisters Daily<br>Fri, 1 Jan 2027</div></div>
+    <h1>Six‑protein panel classifies bodily fluids</h1>
+    
+    <div class="stats"><div><b>17</b><span>new papers</span></div><div><b>8</b><span>countries</span></div><div><b>34</b><span>institutions</span></div></div>
+  </div><div class="hero" data-w="today"><div class="hl">#1 today</div><div class="hm"></div><div class="hc"></div></div></div>
+  <div class="cbody"><div class="top3"><div class="t3" style="--b:#FF7A3D"><div class="t3n">01</div><div class="t3t">Proteomic panel for fluid source ID</div><div class="t3j"><i class="dot" style="background:#FF7A3D"></i>Anal. Chem.</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">02</div><div class="t3t">Orthogonal chemoproteomics for DTIs</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Anal. Chem.</div></div><div class="t3" style="--b:#56B4E9"><div class="t3n">03</div><div class="t3t">Leak‑free DNA walker amplifies ctDNA</div><div class="t3j"><i class="dot" style="background:#56B4E9"></i>Anal. Chem.</div></div></div>
+  <div class="index cmp"><div class="lbl"><span>Everything else today · one slide each</span><span class="q1"><b>Q1</b> journals only · top 25% of their field</span></div>
+    <ol><li><i class="dot" style="background:#E69F00"></i><span class="ix">04</span><span class="t">Nanoflow LC‑MS + UVPD for plasma GPLs</span><span class="fr">FREE</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">05</span><span class="t">Cardiac FXN measured by UHPLC‑MRM/MS</span><span class="fr">FREE</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">06</span><span class="t">One‑pot SCP prep, hydrogel encapsulation</span><span class="fr">FREE</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#56B4E9"></i><span class="ix">07</span><span class="t">4D LC‑TIMS‑PASEF enables oxCE ID</span><span class="fr">FREE</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">08</span><span class="t">T‑SRS C–H stretch profiling of serum</span><span class="fr">FREE</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">09</span><span class="t">Engineered Cas13a nanosensor for miRNA imaging</span><span class="jt">Anal. Chem.</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">10</span><span class="t">Bio-derived polyester counterion for PEDOT</span><span class="fr">FREE</span><span class="jt">Adv Funct Materials</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">11</span><span class="t">MXene‑NiCo2Se4 for glucose sensing</span><span class="jt">Small</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">12</span><span class="t">Eco-friendly N-doped carbon dots as co-reactants</span><span class="jt">Nanoscale</span></li><li><i class="dot" style="background:#CC79A7"></i><span class="ix">13</span><span class="t">Accurate element maps in heterogeneous leaves</span><span class="fr">FREE</span><span class="jt">Anal. Chem.</span></li></ol><div class="more">+ 4 more on the next slide</div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Chromatography <b>1</b></span><span><i class="dot" style="background:#56B4E9"></i>Mass spectrometry <b>5</b></span><span><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy <b>3</b></span><span><i class="dot" style="background:#F0E442"></i>Electroanalysis <b>5</b></span><span><i class="dot" style="background:#CC79A7"></i>Classical analysis <b>2</b></span><span><i class="dot" style="background:#FF7A3D"></i>Forensic &amp; environmental analysis <b>1</b></span></div></div></div>
+  <div class="banner"><div><b>Published in an indexed journal?</b> We feature researchers' work on our pages, <b>free</b>.</div><div class="url">chemisters.com/publish →</div></div>
+  <div class="swipe"><span class="qchip">Quiz inside</span>Swipe →</div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">01 / 25</div></footer></section>
+<section class="cover idx"><div class="eyebrow">Index, continued</div><div class="index"><ol><li><i class="dot" style="background:#CC79A7"></i><span class="ix">14</span><span class="t">Instrument-free visual dopamine quantification</span><span class="jt">Talanta</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">15</span><span class="t">Flavonol glycosides detect E. coli</span><span class="jt">Sensors and Actuators B: Chemical</span></li><li><i class="dot" style="background:#F0E442"></i><span class="ix">16</span><span class="t">Nanomolar voltammetric levodropropizine sensor</span><span class="jt">Electrochimica Acta</span></li><li><i class="dot" style="background:#2FC19A"></i><span class="ix">17</span><span class="t">Fluorescent nanoprobes detect plant bioactives</span><span class="jt">Coordination Chemistry Reviews</span></li></ol></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">02 / 25</div></footer></section>
+<section class="glance"><div class="eyebrow">Today at a glance</div>
+  <div class="gbody"><p class="sum">Today's papers highlight label‑free proteomics for forensic fluid typing, affinity‑purification MS for precise drug‑target EC50s, and a leak‑free DNA walker achieving 7.64 fmol L⁻¹ ctDNA detection, illustrating advances in specificity, sensitivity, and quantitative reliability.</p>
+  <div class="bar"><div style="flex:1;background:#E69F00"><span>1</span></div><div style="flex:5;background:#56B4E9"><span>5</span></div><div style="flex:3;background:#2FC19A"><span>3</span></div><div style="flex:5;background:#F0E442"><span>5</span></div><div style="flex:2;background:#CC79A7"><span>2</span></div><div style="flex:1;background:#FF7A3D"><span>1</span></div></div><div class="legend"><span><i class="dot" style="background:#E69F00"></i>Chromatography <b>1</b></span><span><i class="dot" style="background:#56B4E9"></i>Mass spectrometry <b>5</b></span><span><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy <b>3</b></span><span><i class="dot" style="background:#F0E442"></i>Electroanalysis <b>5</b></span><span><i class="dot" style="background:#CC79A7"></i>Classical analysis <b>2</b></span><span><i class="dot" style="background:#FF7A3D"></i>Forensic &amp; environmental analysis <b>1</b></span></div>
+  
+  <div class="awards"><div class="awh">Today's awards</div><div class="aw" style="--c:#ffd36e"><div class="awl">New method</div><div class="awt">Proteomic panel for fluid source ID</div><div class="aws">slide 04 →</div></div><div class="awn">No breakthrough, record, mechanism today: we only award what the papers show.</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">03 / 25</div></footer></section>
+<section class="art nochips" style="--b:#FF7A3D">
+  <div class="prog"><i style="background:#FF7A3D"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">01</span><span class="awb" style="--c:#ffd36e">Method of the day</span><span class="chip"><i class="dot" style="background:#FF7A3D"></i>Forensic &amp; environmental analysis</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Six-protein panel classifies saliva, semen, vaginal</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Guangdong Medical College · Southern Medical University <em>+2</em> · China</span></div>
+  <div class="tiles"><div style="--c:#FF7A3D">5175 proteins profiled</div><div style="--c:#FF7A3D">Six protein forensic panel</div><div style="--c:#FF7A3D">Macro-F1 up to 1.000</div></div>
+  <div class="for"><b>For</b> Forensic analysts &amp; proteomics researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Four‑dimensional label‑free quantitation <strong>identified 5175 proteins</strong> and <strong>455 were differentially expressed</strong>, leading to a six‑protein panel selected by source‑constrained criteria.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Interpretable machine‑learning models <strong>achieved macro‑F1 up to 1.000</strong> and <strong>95 % accuracy</strong> on independent tests, with SHAP explaining each protein’s contribution.</p></div></div>
+  <div class="facts"><span>5175 proteins profiled</span><span>Six protein forensic panel</span><span>Macro-F1 up to 1.000</span></div>
+  <div class="term"><b>Term to know</b><span><em>SHAP:</em> SHAP (SHapley Additive exPlanations) quantifies each feature’s contribution to a model’s prediction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ai</i>The Artificial Intelligence</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">An Interpretable Discovery-to-Validation Proteomic Analytical Framework Integrating a Six-Protein Panel and Machine Learning for Non-Blood Body Fluid Source Attribution</div>
+    <div class="au">Corresponding: Bofeng Zhu, Yanfang Liu · 8 authors · doi.org/10.1021/acs.analchem.6c06078</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">04 / 25</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">02</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Mass spectrometry</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>OPTIC quantifies olaparib EC50s for PARP1/2</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Fudan University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">PARP1 EC50 0.14 nM</div><div style="--c:#56B4E9">PARP2 EC50 15.74 nM</div><div style="--c:#56B4E9">Anal. Chem.</div></div>
+  <div class="for"><b>For</b> Proteomics &amp; drug discovery scientists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>OPTIC <strong>integrates affinity purification‑mass spectrometry with competitive binding assays</strong> to improve specificity and rescue dose‑response curves.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate DTI profiling <strong>reveals true target affinities</strong> and uncovers off‑target complexes, aiding drug design.</p></div></div>
+  <div class="facts"><span>PARP1 EC50 0.14 nM</span><span>PARP2 EC50 15.74 nM</span><span>Anal. Chem.</span></div>
+  <div class="term"><b>Term to know</b><span><em>R2‑Gain Score:</em> Regression metric weighting data points by fit quality to penalize outliers.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ci</i>Chemoinformatics</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Orthogonal Chemoproteomic Profiling of Drug−Target Interactions and Affinities</div>
+    <div class="au">Corresponding: Wei Liu, Shun Shen, Chunhui Deng · 5 authors · doi.org/10.1021/acs.analchem.6c07330</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">05 / 25</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">03</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Mass spectrometry</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Leak‑free DNA walker detects ctDNA at 7.64 fmol L⁻¹</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Wuhan University · Zhongnan Hospital of Wuhan University · China</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">Leak‑free DNA walker</div><div style="--c:#56B4E9">159Tb ICP‑MS readout</div><div style="--c:#56B4E9">7.64 fmol L⁻¹ detection</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; molecular diagnosticians</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Target ctDNA converts dumbbell Probe B into a <strong>circular bipedal walker</strong>, which via Nt.BstNBI cleaves hairpin Probe A on beads, releasing D‑DNA that forms a DNAzyme to <strong>cleave 159Tb‑labeled substrate</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p><strong>Leak‑free design</strong> suppresses background leakage, providing an <strong>ultra‑low detection limit</strong> and reliable quantification in serum, comparable to qPCR.</p></div></div>
+  <div class="facts"><span>Leak‑free DNA walker</span><span>159Tb ICP‑MS readout</span><span>7.64 fmol L⁻¹ detection</span></div>
+  <div class="term"><b>Term to know</b><span><em>bipedal DNA walker:</em> A DNA nanomachine with two walking arms that moves along a track, enabling cascade reactions.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Leak-Free by Design: A Nucleation- and Stem-Gated Bipedal DNA Walker Cascade Amplification for Element-Labeled ICP−MS Analysis of Circulating Tumor DNA</div>
+    <div class="au">Corresponding: Beibei Chen · 5 authors · doi.org/10.1021/acs.analchem.6c07666</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">06 / 25</div></footer></section>
+<section class="art nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#E69F00"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">04</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Chromatography</span><span class="free">Free to read</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Nanoflow LC‑MS with UVPD boosts GPL sensitivity</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>The University of Texas at Austin · USA</span></div>
+  <div class="tiles"><div style="--c:#E69F00">~2900‑fold sensitivity boost</div><div style="--c:#E69F00">Only 5 ng sample needed</div><div style="--c:#E69F00">2.25‑fold resolution gain</div></div>
+  <div class="for"><b>For</b> Clinical lipidomics researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Nanoflow LC‑MS provided <strong>~2900‑fold higher intact‑mass sensitivity</strong>, needing only 5 ng versus 12 µg for microbore, and gave <strong>~2.25‑fold better peak resolution</strong> for ten lipids.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The approach gave <strong>double‑bond localization</strong> for 16 GPLs in controls and up to 14 GPLs in COVID patients, aiding study of infection‑related lipid changes.</p></div></div>
+  <div class="facts"><span>~2900‑fold sensitivity boost</span><span>Only 5 ng sample needed</span><span>2.25‑fold resolution gain</span></div>
+  <div class="term"><b>Term to know</b><span><em>Nanoflow LC:</em> Nanoflow LC: liquid chromatography at nanoliter per minute flow rates, giving higher sensitivity for limited samples.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Enhancing Glycerophospholipid Characterization in COVID-19 Patient Plasma by Combining Nanoflow Liquid Chromatography with Ultraviolet Photodissociation Mass Spectrometry</div>
+    <div class="au">Corresponding: Jennifer S. Brodbelt · 5 authors · doi.org/10.1021/acs.analchem.6c03113</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">07 / 25</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">05</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Mass spectrometry</span><span class="free">Free to read</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Validated quantification of cardiac FXN by UHPLC‑MRM/MS</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Children's Hospital of Philadelphia · University of Pennsylvania · USA</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">FXN‑M quantified in heart</div><div style="--c:#56B4E9">99.4% decrease in FRDA</div><div style="--c:#56B4E9">Parallel curves to buffer</div></div>
+  <div class="for"><b>For</b> Clinical and analytical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Spiked FXN‑M in FRDA and control heart homogenates gave response curves <strong>parallel to buffer</strong>, with slope ratios near 1, and the assay measured a <strong>99.4% decrease</strong> in FXN‑M in FRDA hearts.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Because the analytical response is <strong>independent of matrix</strong>, standard‑addition regressions confirm accurate quantification, showing the method reliably detects the severe FXN‑M deficit in affected tissue.</p></div></div>
+  <div class="facts"><span>FXN‑M quantified in heart</span><span>99.4% decrease in FRDA</span><span>Parallel curves to buffer</span></div>
+  <div class="term"><b>Term to know</b><span><em>standard addition:</em> Quantification method adding known analyte amounts to sample to extrapolate native concentration.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Validated Quantification of Mature Frataxin in Control and Friedreich’s Ataxia Heart by Immunoaffinity Stable Isotope Dilution UHPLC-MRM/MS</div>
+    <div class="au">Corresponding: Ian A. Blair · 4 authors · doi.org/10.1021/acs.analchem.6c06475</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">08 / 25</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">06</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Mass spectrometry</span><span class="free">Free to read</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>One‑pot protocol gives 1312 proteins per cell</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>University of California, Berkeley · Biohub <em>+1</em> · USA</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">1312 proteins/cell</div><div style="--c:#56B4E9">1098 proteins/cell</div><div style="--c:#56B4E9">Hydrogel lysate capture</div></div>
+  <div class="for"><b>For</b> Single‑cell proteomics researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Developed an aqueous <strong>one‑pot preparation</strong> for label‑free bottom‑up SCP and combined it with a <strong>hydrogel encapsulation</strong> device (“ProteoParcel”) that captures, digests and releases peptides from single cells.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Enables <strong>traceable delivery</strong> of single‑cell peptide digests to LC‑MS/MS while <strong>preserving subcellular coverage</strong>, and allows lysate archiving and selective cell pooling.</p></div></div>
+  <div class="facts"><span>1312 proteins/cell</span><span>1098 proteins/cell</span><span>Hydrogel lysate capture</span></div>
+  <div class="term"><b>Term to know</b><span><em>Hydrogel lysate‑encapsulation:</em> Embedding cell lysate in a polymer gel for fixation, digestion, and peptide release.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">One-Pot and Hydrogel Encapsulation for Single-Cell Mass Spectrometry Proteomics</div>
+    <div class="au">Corresponding: Amy E. Herr · 7 authors · doi.org/10.1021/acs.analchem.6c05356</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">09 / 25</div></footer></section>
+<section class="art nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#56B4E9"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">07</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Mass spectrometry</span><span class="free">Free to read</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>4D LC‑TIMS‑PASEF-MS builds oxCE ID library</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Technische Hochschule Mannheim · Universidade de São Paulo <em>+3</em> · Germany · Brazil</span></div>
+  <div class="tiles"><div style="--c:#56B4E9">4D LC‑TIMS‑PASEF workflow</div><div style="--c:#56B4E9">CCS RSD &lt;1 % interday</div><div style="--c:#56B4E9">oxCE library with CCS &amp; RT</div></div>
+  <div class="for"><b>For</b> Lipidomics researchers &amp; analytical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The 4D‑LC‑TIMS‑PASEF workflow <strong>separates oxCE isomers</strong> and records collisional cross‑section values, providing <strong>high‑confidence identification as sodium adducts</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Accurate oxCE profiling is needed because these species are linked to cancer, atherosclerosis and diabetes; the library <strong>offers CCS, retention time and fragment data</strong> for reliable annotation.</p></div></div>
+  <div class="facts"><span>4D LC‑TIMS‑PASEF workflow</span><span>CCS RSD &lt;1 % interday</span><span>oxCE library with CCS &amp; RT</span></div>
+  <div class="term"><b>Term to know</b><span><em>trapped ion mobility spectrometry (TIMS):</em> TIMS separates ions by mobility in a trapped gas phase before mass analysis, providing collisional cross‑section information.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">A Four-Dimensional Library for Confident Identification of Oxidized Cholesteryl Esters Using 4D-LC-TIMS-PASEF-MS</div>
+    <div class="au">Corresponding: Carsten Hopf · 5 authors · doi.org/10.1021/acs.analchem.6c05403</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">10 / 25</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">08</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="free">Free to read</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>High‑throughput T‑SRS serum C–H stretch biomarkers</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Peking University · Peking University Third Hospital · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">2212 serum spectra</div><div style="--c:#2FC19A">11 biomarkers &gt;0.7 R</div><div style="--c:#2FC19A">&gt;83 % abnormal detection</div></div>
+  <div class="for"><b>For</b> Clinical chemists &amp; diagnostic researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>T‑SRS spectra of the 2800–3150 cm⁻¹ C–H region <strong>quantify up to 11 serum biomarkers</strong> with PLS models; <strong>abnormal protein and cholesterol</strong> are detected with &gt;83 % accuracy.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The narrow C–H stretch window contains enough information for <strong>both quantitative and qualitative serum analysis</strong>, enabling rapid, low‑complexity clinical screening.</p></div></div>
+  <div class="facts"><span>2212 serum spectra</span><span>11 biomarkers &gt;0.7 R</span><span>&gt;83 % abnormal detection</span></div>
+  <div class="term"><b>Term to know</b><span><em>Partial least squares regression:</em> Statistical method linking spectral data to concentrations via latent variables.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">High-Throughput Serum Biochemical Profiling and Abnormality Discrimination with Serum C−H Stretching Raman Spectroscopy</div>
+    <div class="au">Corresponding: Hanqing Xiong · 8 authors · doi.org/10.1021/acs.analchem.6c03673</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">11 / 25</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">09</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Motif‑engineered Cas13a nanosensor enables miRNA imaging</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Wuhan University · Fujian Medical University <em>+1</em> · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Hairpin crRNA boosts bind</div><div style="--c:#2FC19A">Reporter cut RNase leak</div><div style="--c:#2FC19A">miR‑208a imaging cells</div></div>
+  <div class="for"><b>For</b> RNA biologists &amp; analytical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A 3′‑extended hairpin crRNA <strong>increases target‑binding affinity</strong> and drives Cas13a into an active state, <strong>amplifying collateral cleavage</strong> for strong fluorescent output.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Reporter motif reprogramming <strong>reduces susceptibility to cellular RNases</strong>, eliminating background fluorescence and allowing precise intracellular miRNA detection.</p></div></div>
+  <div class="facts"><span>Hairpin crRNA boosts bind</span><span>Reporter cut RNase leak</span><span>miR‑208a imaging cells</span></div>
+  <div class="term"><b>Term to know</b><span><em>collateral cleavage:</em> Cleavage of non-target RNAs activated by Cas13a after binding its specific RNA target.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Motif-Engineered CRISPR-Cas13a Enables Robust Intracellular MicroRNA Imaging</div>
+    <div class="au">Corresponding: Yanbing Yang, Quan Yuan · 8 authors · doi.org/10.1021/acs.analchem.6c07550</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">12 / 25</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">10</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Electroanalysis</span><span class="free">Free to read</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>Citric acid polyester gives biodegradable PEDOT OECTs</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Johannes Kepler University of Linz · Regional Centre of Advanced Technologies and Materials <em>+1</em> · Austria · Czechia</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Conductivity 6 S cm⁻¹</div><div style="--c:#F0E442">Flexible OECT sensors</div><div style="--c:#F0E442">Biodegradable polyester</div></div>
+  <div class="for"><b>For</b> Polymer, bioelectronics &amp; sensor researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A water‑soluble citric‑acid‑based sulfonated polyester <strong>served as a biodegradable polyanionic counterion</strong> in the in situ oxidative polymerization of EDOT, yielding PEDOT composites with conductivities up to 6 S cm⁻¹.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The biodegradable counterion improves environmental compatibility while maintaining high electronic performance, enabling stable OECT operation and selective Na⁺/K⁺ sensing in flexible devices.</p></div></div>
+  <div class="facts"><span>Conductivity 6 S cm⁻¹</span><span>Flexible OECT sensors</span><span>Biodegradable polyester</span></div>
+  <div class="term"><b>Term to know</b><span><em>Organic electrochemical transistor (OECT):</em> A transistor that modulates current via ionic penetration into a mixed ionic‑electronic conducting channel.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Py</i>Polymer Chemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Citric Acid‐Based Polyester:PEDOT OECTs: From Flexible Sensors to a Portable Biosensing Platform</div>
+    <div class="au">Corresponding: Serpil Tekoglu · 14 authors · doi.org/10.1002/adfm.80497</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">13 / 25</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">11</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Electroanalysis</span><span class="jt big">Small <b>Q1</b></span></div>
+  <h2>MXene‑NiCo2Se4 sensor gives 4167 µA·mM⁻¹·cm⁻²</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Shandong Jianzhu University · Hanyang University · South Korea · China</span></div>
+  <div class="tiles"><div style="--c:#F0E442">4167 µA·mM⁻¹·cm⁻² sens</div><div style="--c:#F0E442">0.05–3.0 mM linear range</div><div style="--c:#F0E442">Response &lt;2 s</div></div>
+  <div class="for"><b>For</b> Electrochemists &amp; sensor developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Electrodeposited <strong>NiCo2Se4 provides abundant active sites</strong> and MXene nanosheets <strong>facilitate rapid electron transport</strong>, giving a fast current response.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Porous structures enable efficient electrolyte infiltration, and the MXene‑NiCo2Se4 synergy <strong>yields high sensitivity and selectivity</strong> for glucose detection.</p></div></div>
+  <div class="facts"><span>4167 µA·mM⁻¹·cm⁻² sens</span><span>0.05–3.0 mM linear range</span><span>Response &lt;2 s</span></div>
+  <div class="term"><b>Term to know</b><span><em>Electrochemical deposition:</em> A method that forms a solid film on an electrode by applying an electric current to drive a redox reaction.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Small</div><div class="ti">Facile and Scalable Fabrication of MXene‐NiCo 2 Se 4 Nanocomposites for Nonenzymatic Glucose Sensing</div>
+    <div class="au">Corresponding: Min Jae Ko · 5 authors · doi.org/10.1002/smll.77457</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">14 / 25</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">12</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Electroanalysis</span><span class="jt big">Nanoscale <b>Q1</b></span></div>
+  <h2>N-doped carbon dots power portable dual-biomarker ECL</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Nanoscale</span></div>
+  <div class="tiles"><div style="--c:#F0E442">N-doped carbon dots</div><div style="--c:#F0E442">Single-electrode ECL</div><div style="--c:#F0E442">Dual biomarker detection</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; sensor developers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>The N-doped carbon dots act as <strong>efficient</strong> and <strong>greener</strong> co-reactants in a portable single-electrode electrochemiluminescence platform for simultaneous detection of two biomarkers.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Their abundant surface groups and nitrogen doping give strong electrochemical activity, allowing sensitive ECL signals without toxic reagents, which benefits point-of-care diagnostics.</p></div></div>
+  <div class="facts"><span>N-doped carbon dots</span><span>Single-electrode ECL</span><span>Dual biomarker detection</span></div>
+  <div class="term"><b>Term to know</b><span><em>Co-reactant:</em> Species that participates in an electrochemiluminescence reaction to generate the excited state emitting light.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nanoscale</div><div class="ti">Eco-Valorised Nanoarchitectured Nitrogen-Doped Carbon Dots as Efficient and Greener Co-reactants for a Portable Single-Electrode Electrochemiluminescence Platform toward Dual Biomarker Detection</div>
+    <div class="au">Corresponding: Shanmugam Senthil Kumar · 4 authors · doi.org/10.1039/d6nr03372e</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">15 / 25</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">13</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Classical analysis</span><span class="free">Free to read</span><span class="jt big">Anal. Chem. <b>Q1</b></span></div>
+  <h2>Thickness‑corrected 2D μXRF maps of plant leaves</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sewanee: The University of the South · Czech Academy of Sciences · Czechia · USA</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Ti standard below sample</div><div style="--c:#CC79A7">Absorption correction used</div><div style="--c:#CC79A7">Accurate maps to 1 mm thick</div></div>
+  <div class="for"><b>For</b> Plant physiologists &amp; analytical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>A gas‑permeable Ti standard placed beneath the sample <strong>provides spatial thickness information</strong>, enabling <strong>element‑specific absorption correction</strong> for μXRF mapping.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Thickness variations cause over‑estimated vein concentrations; correcting thickness <strong>yields more accurate elemental distributions</strong> and can alter biological interpretations.</p></div></div>
+  <div class="facts"><span>Ti standard below sample</span><span>Absorption correction used</span><span>Accurate maps to 1 mm thick</span></div>
+  <div class="term"><b>Term to know</b><span><em>μXRF:</em> Micro‑X‑ray fluorescence mapping that detects elemental distribution via emitted X‑rays.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Analytical Chemistry</div><div class="ti">Toward Quantitative 2D-XRF-Mapping of Biological Samples with Variable Thickness</div>
+    <div class="au">Corresponding: Hendrik Küpper, Filis Morina · 3 authors · doi.org/10.1021/acs.analchem.6c07023</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">16 / 25</div></footer></section>
+<section class="art nochips" style="--b:#CC79A7">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#CC79A7"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">14</span><span class="chip"><i class="dot" style="background:#CC79A7"></i>Classical analysis</span><span class="jt big">Talanta <b>Q1</b></span></div>
+  <h2>Dopamine measured by Cu2+-triggered gel‑sol transition</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Hunan University · Northeast Normal University · China</span></div>
+  <div class="tiles"><div style="--c:#CC79A7">Cu2+ triggers gel‑sol</div><div style="--c:#CC79A7">Visual distance read</div><div style="--c:#CC79A7">No instrument needed</div></div>
+  <div class="for"><b>For</b> Analytical chemists</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Cu2+ triggers alginate gel‑sol transition that <strong>creates a measurable distance</strong></p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>The distance read on a ruler gives <strong>instrument‑free visual quantification</strong> of dopamine</p></div></div>
+  <div class="facts"><span>Cu2+ triggers gel‑sol</span><span>Visual distance read</span><span>No instrument needed</span></div>
+  
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Talanta</div><div class="ti">Instrument-free visual quantification of dopamine via Cu2+-Triggered alginate gel–sol transition and ruler-readable distance output</div>
+    <div class="au">Corresponding: Liande Zhu, Li Yang · 4 authors · doi.org/10.1016/j.talanta.2026.131175</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">17 / 25</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">15</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Electroanalysis</span><span class="jt big">Sensors and Actuators B: Chemical <b>Q1</b></span></div>
+  <h2>Flavonol glycosides enable chip detection of E. coli</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Sensors and Actuators B: Chemical</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Flavonol glycosides used</div><div style="--c:#F0E442">Microfluidic chip format</div><div style="--c:#F0E442">Detects E. coli</div></div>
+  <div class="for"><b>For</b> Analytical chemists &amp; sensor engineers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Natural <strong>flavonol glycosides</strong> are used on a <strong>microfluidic chip</strong> for portable detection of Escherichia coli.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Detecting E. coli <strong>quickly on site</strong> aids food safety and clinical diagnostics; a <strong>portable chip</strong> with natural sensors offers a simple, low‑cost alternative to laboratory methods.</p></div></div>
+  <div class="facts"><span>Flavonol glycosides used</span><span>Microfluidic chip format</span><span>Detects E. coli</span></div>
+  <div class="term"><b>Term to know</b><span><em>flavonol glycoside:</em> Flavonol glycoside: a flavonoid molecule bearing a sugar moiety, often found in plants.</span></div>
+  
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Sensors and Actuators B: Chemical</div><div class="ti">Natural flavonol glycosides for microfluidic chip-based portable detection of Escherichia coli</div>
+    <div class="au">Corresponding: Qiaosheng Pu · 9 authors · doi.org/10.1016/j.snb.2026.141528</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">18 / 25</div></footer></section>
+<section class="art nochips" style="--b:#F0E442">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#F0E442"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="k">16</span><span class="chip"><i class="dot" style="background:#F0E442"></i>Electroanalysis</span><span class="jt big">Electrochimica Acta <b>Q1</b></span></div>
+  <h2>Nanomolar voltammetric detection of levodropropizine</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Ankara University · Atatürk University · Turkey</span></div>
+  <div class="tiles"><div style="--c:#F0E442">Voltammetric sensor</div><div style="--c:#F0E442">Nanomolar detection</div><div style="--c:#F0E442">Levodropropizine analyzed</div></div>
+  <div class="for"><b>For</b> Analytical &amp; electrochemistry researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Developed a voltammetric sensor that <strong>detects levodropropizine at nanomolar levels</strong> using experimental electrochemistry, simulations, and modeling.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Nanomolar sensitivity enables <strong>trace analysis of levodropropizine</strong> in pharmaceutical samples, supporting quality control.</p></div></div>
+  <div class="facts"><span>Voltammetric sensor</span><span>Nanomolar detection</span><span>Levodropropizine analyzed</span></div>
+  <div class="term"><b>Term to know</b><span><em>Finite element simulation:</em> Numerical method dividing a system into small elements to solve electrochemical behavior.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Ec</i>Electrochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Electrochimica Acta</div><div class="ti">Nanomolar voltammetric sensing of levodropropizine: experimental electrochemistry, finite element simulation, and molecular modeling</div>
+    <div class="au">Corresponding: Selva Bilge · 5 authors · doi.org/10.1016/j.electacta.2026.150695</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">19 / 25</div></footer></section>
+<section class="art nochips" style="--b:#2FC19A">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#2FC19A"></i></div>
+  <div class="meta"><span class="k">17</span><span class="chip"><i class="dot" style="background:#2FC19A"></i>UV–visible &amp; IR spectroscopy</span><span class="jt big">Coordination Chemistry Reviews <b>Q1</b></span></div>
+  <h2>Fluorescent nanoprobes detect and track plant bioactives</h2>
+  <div class="inst"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7v7H5v-7z" fill="currentColor"/></svg><span>Northeast Agricultural University · China</span></div>
+  <div class="tiles"><div style="--c:#2FC19A">Fluorescent detection</div><div style="--c:#2FC19A">Spatial tracking</div><div style="--c:#2FC19A">Plant bioactives</div></div>
+  <div class="for"><b>For</b> Plant chemists and analytical researchers</div><div class="txt"><div class="blk"><div class="bl">What they did</div><p>Fluorescent nanoprobes <strong>emit light upon binding</strong> to bioactive substances, allowing <strong>real‑time detection and spatial tracking in plant tissues</strong>.</p></div>
+  <div class="blk"><div class="bl">Why it matters</div><p>Monitoring plant metabolites helps understand physiology and stress responses; fluorescent nanoprobes provide a non‑destructive, sensitive method for <strong>in‑situ analysis</strong>.</p></div></div>
+  <div class="facts"><span>Fluorescent detection</span><span>Spatial tracking</span><span>Plant bioactives</span></div>
+  <div class="term"><b>Term to know</b><span><em>Bioactive substance:</em> A molecule that influences biological activity in plants, such as hormones, metabolites, or signaling compounds.</span></div>
+  <div class="also"><span class="al">Also on</span><span class="ap"><i>Nc</i>Nanochemistry</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Coordination Chemistry Reviews</div><div class="ti">Fluorescent nanoprobes for detecting and tracking bioactive substances in plants</div>
+    <div class="au">Corresponding: Ying Fu, Fei Ye · 4 authors · doi.org/10.1016/j.ccr.2026.218980</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">20 / 25</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 1/2</div>
+  <h2>34 institutions · 8 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">China <span>7 papers · 14 inst.</span></span><span class="ic"><b>Wuhan University</b><i style="color:#56B4E9">03</i><i style="color:#2FC19A">09</i></span><span class="ic"><b>Fudan University</b><i style="color:#56B4E9">02</i></span><span class="ic"><b>Fujian Medical University</b><i style="color:#2FC19A">09</i></span><span class="ic"><b>Guangdong Medical College</b><i style="color:#FF7A3D">01</i></span><span class="ic"><b>Henan University of Science and Technology</b><i style="color:#FF7A3D">01</i></span><span class="ic"><b>Hunan University</b><i style="color:#CC79A7">14</i></span><span class="ic"><b>Northeast Agricultural University</b><i style="color:#2FC19A">17</i></span><span class="ic"><b>Northeast Normal University</b><i style="color:#CC79A7">14</i></span><span class="ic"><b>Peking University</b><i style="color:#2FC19A">08</i></span><span class="ic"><b>Peking University Third Hospital</b><i style="color:#2FC19A">08</i></span><span class="ic"><b>Shanxi Medical University</b><i style="color:#FF7A3D">01</i></span><span class="ic"><b>Southern Medical University</b><i style="color:#FF7A3D">01</i></span><span class="ic"><b>Zhengzhou University</b><i style="color:#2FC19A">09</i></span><span class="ic"><b>Zhongnan Hospital of Wuhan University</b><i style="color:#56B4E9">03</i></span></div><div class="tcb"><span class="tcn">USA <span>3 papers · 6 inst.</span></span><span class="ic"><b>Biohub</b><i style="color:#56B4E9">06</i></span><span class="ic"><b>Chan Zuckerberg Biohub Chicago</b><i style="color:#56B4E9">06</i></span><span class="ic"><b>Children's Hospital of Philadelphia</b><i style="color:#56B4E9">05</i></span><span class="ic"><b>The University of Texas at Austin</b><i style="color:#E69F00">04</i></span><span class="ic"><b>University of California, Berkeley</b><i style="color:#56B4E9">06</i></span><span class="ic"><b>University of Pennsylvania</b><i style="color:#56B4E9">05</i></span></div><div class="tcb"><span class="tcn">Germany · Brazil <span>1 paper · 5 inst.</span></span><span class="ic"><b>German Center for Lung Research</b><i style="color:#56B4E9">07</i></span><span class="ic"><b>Heidelberg University</b><i style="color:#56B4E9">07</i></span><span class="ic"><b>Technische Hochschule Mannheim</b><i style="color:#56B4E9">07</i></span><span class="ic"><b>Universidade de São Paulo</b><i style="color:#56B4E9">07</i></span><span class="ic"><b>University Hospital Heidelberg</b><i style="color:#56B4E9">07</i></span></div><div class="tcb"><span class="tcn">Austria · Czechia <span>1 paper · 3 inst.</span></span><span class="ic"><b>Johannes Kepler University of Linz</b><i style="color:#F0E442">10</i></span><span class="ic"><b>Palacký University Olomouc</b><i style="color:#F0E442">10</i></span><span class="ic"><b>Regional Centre of Advanced Technologies and Materials</b><i style="color:#F0E442">10</i></span></div><div class="tcb"><span class="tcn">South Korea · China <span>1 paper · 2 inst.</span></span><span class="ic"><b>Hanyang University</b><i style="color:#F0E442">11</i></span><span class="ic"><b>Shandong Jianzhu University</b><i style="color:#F0E442">11</i></span></div><div class="tcb"><span class="tcn">Czechia · USA <span>1 paper · 2 inst.</span></span><span class="ic"><b>Czech Academy of Sciences</b><i style="color:#CC79A7">13</i></span><span class="ic"><b>Sewanee: The University of the South</b><i style="color:#CC79A7">13</i></span></div><div class="tcb"><span class="tcn">Turkey <span>1 paper · 2 inst.</span></span><span class="ic"><b>Ankara University</b><i style="color:#F0E442">16</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">21 / 25</div></footer></section>
+<section class="teams"><div class="eyebrow">The people behind today's papers · 2/2</div>
+  <h2>34 institutions · 8 countries</h2><div class="tlegend">Small numbers = the paper&rsquo;s number in this carousel</div><div class="tcs"><div class="tcb"><span class="tcn">Turkey <i>continued</i> <span>1 paper · 2 inst.</span></span><span class="ic"><b>Atatürk University</b><i style="color:#F0E442">16</i></span></div></div>
+  <div class="tagme">Know one of these teams? <b>Tag them in the comments</b> so they see their work featured.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">22 / 25</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>What generates the measurable signal in the leak‑free DNA walker assay?</h2><div class="qos"><div class="qo"><span>A</span>Ligase ligation</div><div class="qo"><span>B</span>DNAzyme cleavage of Tb‑labeled substrate</div><div class="qo"><span>C</span>Polymerase extension</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">23 / 25</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>B · DNAzyme cleavage of Tb‑labeled substrate</h2><div class="qos"><div class="qo no"><span>A</span>Ligase ligation</div><div class="qo ok"><span>B</span>DNAzyme cleavage of Tb‑labeled substrate</div><div class="qo no"><span>C</span>Polymerase extension</div></div>
+    <p class="qwhy">The released D‑DNA forms a DNAzyme that cleaves a 159Tb‑labeled substrate, producing the detection signal. <span class="qref">Paper 03 is on slide 06 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">24 / 25</div></footer></section>
+<section class="cta">
+  <div class="eyebrow">Feature your research</div>
+  <h2>Your published work deserves this audience.</h2>
+  <p class="lead">Chemisters features researchers' articles from <b>peer-reviewed, indexed journals</b> across its chemistry pages. In your own words, and <b>free of charge</b>.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Read the guidelines</b> and prepare your post with the built-in checker.<div class="u">chemisters.com/publish</div></div></li>
+    <li><span>2</span><div><b>Send it to this page</b> as a LinkedIn message, with everything the guidelines list.</div></li>
+    <li><span>3</span><div><b>We check it and publish it</b> exactly as you wrote it, with you and your co-authors tagged.</div></li>
+  </ol>
+  <div class="save"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b>Save this post.</b> All 17 papers, with clickable links: <span class="u">chemisters.com/analytical-chemistry/2027-01-01</span></div></div>
+  <div class="table"><div class="minitable"><i class="">Or</i><i class="">Ph</i><i class="on">An</i><i class="">Tr</i><i class="">St</i><i class="">Ki</i><i class="">Td</i><i class="">En</i><i class="">So</i><i class="">Rx</i><i class="">Sy</i><i class="">Hc</i></div>
+    <div><b>Not quite analytical chemistry?</b> Every field of chemistry has its own Chemisters page. Find the one that fits your work in the periodic table at <span class="u">chemisters.com</span></div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">An · Analytical Chemistry</div><div class="num">25 / 25</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function squeeze(el, limit, minZ){ if(!el||!limit) return 1; const W0=el.getBoundingClientRect().width, lim=limit.getBoundingClientRect().top-22; let z=1; while(el.getBoundingClientRect().bottom>lim&&z>minZ){ z=Math.round((z-0.02)*100)/100; el.style.zoom=z; el.style.width=(W0/z)+'px'; } return z; }
+function fit(){
+  document.querySelectorAll('section.cel').forEach(sec=>{ const end=sec.querySelector('.covend')||sec.querySelector('footer'), b=sec.querySelector('.cb'), wb=sec.querySelector('.wbox');
+    if(b&&squeeze(b,end,0.6)===1) grow(b,end,1.22);
+    sec.querySelectorAll('h1,h2').forEach(h=>{ let f=parseFloat(getComputedStyle(h).fontSize); while(h.scrollWidth>h.clientWidth+1&&f>28){ f-=2; h.style.fontSize=f+'px'; } });
+    if(wb){ let fs=24; while(wb.getBoundingClientRect().bottom>end.getBoundingClientRect().top-22&&fs>13){ fs-=0.5; wb.style.fontSize=fs+'px'; } while(wb.getBoundingClientRect().bottom<end.getBoundingClientRect().top-60&&fs<(wb.querySelectorAll('.wb').length<4?52:32)){ fs+=0.5; wb.style.fontSize=fs+'px'; } if(wb.getBoundingClientRect().bottom>end.getBoundingClientRect().top-22) wb.style.fontSize=(fs-0.5)+'px'; } });
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>
