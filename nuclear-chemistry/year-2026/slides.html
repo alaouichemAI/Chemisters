@@ -1,0 +1,471 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Nuclear Chemistry · Best of the year · 2026</title><style>@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@100..800&display=block');
+:root{--a:#7dd7f2;--a2:#8997f0;--tile:#0e2a29;--bg:#070b16;--card:#111a30;--line:#1f2a45;--tx:#e9eefc;--mu:#93a0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1080px 1350px;margin:0}
+body{background:#000;font-family:Figtree,'Segoe UI',sans-serif;color:var(--tx)}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;padding:76px 84px 124px;display:flex;flex-direction:column;
+  background:radial-gradient(900px 620px at 0% 0%,color-mix(in srgb,var(--a) 24%,transparent),transparent 65%),
+  radial-gradient(760px 640px at 110% 105%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 62%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='90' height='90'><circle cx='45' cy='45' r='14' stroke='%237dd7f2' stroke-opacity='0.10' fill='none' stroke-width='1.4'/><circle cx='45' cy='45' r='30' stroke='%237dd7f2' stroke-opacity='0.10' fill='none' stroke-width='1.4'/></svg>") 0 0/90px 90px,var(--bg)}
+.eyebrow{font:600 21px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+footer{position:absolute;left:84px;right:84px;bottom:44px;display:flex;align-items:center;justify-content:space-between;font:500 21px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .brand{display:flex;align-items:center;gap:12px;color:var(--tx)}footer img{width:38px;height:38px;border-radius:9px}footer .num{color:var(--a2)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}
+.jt{font:500 18px 'JetBrains Mono';color:var(--mu);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap}
+.jt b{color:#0b1020;background:#ffd36e;border-radius:5px;padding:0 6px;margin-left:4px;font-weight:700}
+.tile{width:184px;height:184px;flex:none;border-radius:24px;padding:18px 20px;display:flex;flex-direction:column;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--a) 38%,transparent)}
+.tile .z{font:600 22px 'JetBrains Mono';color:var(--a2)}.tile .s{font:700 82px/1 Unbounded;margin-top:6px}.tile .n{font:600 17px/1.15 Figtree;margin-top:auto;color:#cdd6ee}
+/* cover */
+.cover .top{display:flex;gap:38px;align-items:center}
+.cover h1{font:800 50px/1.08 Unbounded;margin:12px 0 18px;letter-spacing:-.015em;
+  background:linear-gradient(90deg,#fff 40%,var(--a2));-webkit-background-clip:text;color:transparent}
+.stats{display:flex;gap:12px}.stats div{background:color-mix(in srgb,var(--a) 12%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);border-radius:14px;padding:8px 14px;display:flex;align-items:baseline;gap:8px}
+.stats b{font:800 32px Unbounded;color:var(--a2)}.stats span{font:600 17px/1.1 Figtree;color:#cdd6ee;max-width:120px}
+.index{margin-top:30px}
+.index .lbl{display:flex;justify-content:space-between;align-items:center;font:600 19px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.q1{font:500 18px 'JetBrains Mono';letter-spacing:0;text-transform:none;color:var(--mu)}.q1 b{color:#0b1020;background:#ffd36e;border-radius:6px;padding:1px 8px;margin-right:4px}
+.index ol{list-style:none;border-top:1px solid var(--line)}
+.index li{display:flex;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:25px;font-weight:500}
+.index .ix{font:600 20px 'JetBrains Mono';color:var(--mu);width:32px}.index .t{flex:1}
+.more{margin-top:12px;font:500 21px 'JetBrains Mono';color:var(--a2)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font:500 19px Figtree;color:#cdd6ee}.legend span{display:flex;align-items:center;gap:8px}.legend b{color:#fff}
+.banner{position:absolute;left:84px;right:84px;bottom:108px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 55%,transparent);border-radius:18px;padding:18px 24px;font-size:23px;line-height:1.35}
+.banner .url{font:600 21px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.swipe{position:absolute;right:84px;bottom:50px;font:700 22px Unbounded;color:var(--a2)}
+.cover footer{display:none}
+/* glance */
+.sum{font:600 36px/1.32 Figtree;color:#fff;margin:22px 0 30px}
+.bar{display:flex;gap:4px;height:46px;border-radius:12px;overflow:hidden}.bar div{display:flex;align-items:center;justify-content:center;font:800 20px Unbounded;color:#0b1020}
+.glance .legend{margin:14px 0 30px}
+.cards{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:20px 26px}
+.card .cl{font:700 19px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.card p{font-size:26px;line-height:1.4}.card .ref{font:500 18px 'JetBrains Mono';color:var(--mu);margin-top:8px}
+/* article */
+.prog{display:flex;gap:6px;margin-bottom:30px}.prog i{flex:1;height:7px;border-radius:4px}
+.art .meta{display:flex;align-items:center;gap:16px}
+.art .k{font:800 40px Unbounded;color:var(--b)}
+.chip{flex:none;white-space:nowrap;display:flex;align-items:center;gap:10px;font:600 18px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1px solid color-mix(in srgb,var(--b) 60%,transparent);background:color-mix(in srgb,var(--b) 16%,transparent);border-radius:999px;padding:8px 18px}
+.jt.big{flex:none;margin-left:auto;font-size:19px;padding:6px 12px}
+.art h2{font:800 46px/1.13 Unbounded;margin:22px 0 26px;letter-spacing:-.015em}
+.scheme{background:#f7f8fc;border-radius:22px;padding:14px 18px 16px;margin-bottom:26px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.scheme .row{display:flex;align-items:center;gap:4px;width:max-content;margin:0 auto}
+.scheme .mol svg{display:block}
+.scheme .op{font:600 34px Figtree;color:#1b2440;padding:0 4px}
+.scheme .reagent{font:600 21px Figtree;color:#39435c;max-width:130px;text-align:center;line-height:1.2}
+.scheme .arrow{display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.scheme .cond{font:600 18px Figtree;color:#39435c;text-align:center;max-width:190px;line-height:1.2;margin-bottom:4px}
+.change{display:flex;align-items:center;gap:10px;justify-content:center;font:700 21px Figtree;color:#1b2440;margin-top:2px}
+.change i{width:30px;height:12px;border-radius:6px;opacity:.75}
+.bigfact{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:22px;padding:30px 36px;margin-bottom:26px}
+.bigfact .v{font:800 120px/1 Unbounded;color:var(--c)}.bigfact .l{font:600 30px Figtree;color:#dbe2f5;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.tiles div{min-height:250px;display:flex;align-items:flex-end;padding:22px;border-radius:20px;font:700 33px/1.18 Figtree;color:#fff;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.txt{display:flex;flex-direction:column;gap:18px}
+.bl{font:700 18px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+.blk p{font-size:28px;line-height:1.4;color:#dbe2f5}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts span{font:600 22px Figtree;background:#16203a;border:1px solid var(--line);border-radius:12px;padding:9px 16px}
+.grow{flex:1}
+.src{border-top:1px solid var(--line);padding-top:16px}
+.jn{font:700 21px Figtree;color:#fff}.ti{font-size:19px;line-height:1.35;color:var(--mu);margin:5px 0;font-style:italic}.au{font:500 17px 'JetBrains Mono';color:var(--mu)}
+
+.art h2{margin-bottom:14px}
+.inst{display:flex;align-items:center;gap:12px;font:600 24px Figtree;color:#cdd6ee;margin-bottom:24px}.inst svg{color:var(--b);flex:none}.inst em{font-style:normal;color:var(--mu)}
+.free{flex:none;white-space:nowrap;font:700 16px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;color:#062b1d;background:#5be3a8;border-radius:999px;padding:7px 14px;margin-left:auto}
+.free + .jt.big{margin-left:0}
+.fr{font:700 15px 'JetBrains Mono';color:#062b1d;background:#5be3a8;border-radius:6px;padding:2px 8px}
+
+.dy{font:600 16px 'JetBrains Mono';color:var(--mu)}
+.wk{font:600 17px 'JetBrains Mono';color:var(--mu);white-space:nowrap}
+.pd{margin:0 0 26px}.pdl{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.pdc{display:flex;gap:14px;align-items:flex-end;height:150px}.pdc div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pdc i{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--a2),var(--a))}.pdc b{font:800 20px Unbounded;color:#fff}.pdc span{font:600 17px 'JetBrains Mono';color:var(--mu)}
+
+.wkg .sum{font-size:29px;margin:16px 0 18px}.wkg .legend{margin:10px 0 20px}
+.wkg .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wkg .card{padding:16px 18px}.wkg .card p{font-size:21px;line-height:1.36}.wkg .card .cl{font-size:16px}.wkg .card .ref{font-size:15px}
+.wkg .pdc{height:130px}
+
+.c2top{display:flex;gap:26px;align-items:stretch}.c2l{flex:1;min-width:0}
+.c2eye{display:flex;align-items:center;gap:16px}.mtile{width:76px;height:76px;flex:none;border-radius:16px;display:grid;place-items:center;font:800 36px Unbounded;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 42%,var(--tile)),var(--tile));border:2px solid color-mix(in srgb,var(--a) 65%,transparent);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent)}
+.c2 .eyebrow{font-size:18px;line-height:1.45}
+.c2 h1{font-size:48px;margin:18px 0 12px}
+.trend{display:inline-flex;align-items:center;gap:10px;font:700 21px Figtree;color:#ffd36e;background:rgba(255,211,110,.10);border:1px solid rgba(255,211,110,.35);border-radius:12px;padding:7px 14px;margin-bottom:14px}
+.c2 .stats div{padding:7px 12px}.c2 .stats b{font-size:28px}.c2 .stats span{font-size:15px;max-width:100px}
+.hero{width:330px;flex:none;background:#f7f8fc;border-radius:22px;padding:14px 12px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero .hl{align-self:flex-start;font:800 18px Unbounded;color:#0b1020;background:#ffd36e;border-radius:8px;padding:3px 10px}
+.hero .hm{flex:1;display:flex;align-items:center}.hero .hm svg{width:300px;height:auto}
+.hero .hc{font:700 18px/1.25 Figtree;color:#1b2440;text-align:center}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.t3{background:linear-gradient(160deg,color-mix(in srgb,var(--b) 22%,#0f1830),#0f1830);border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.t3n{font:800 30px Unbounded;color:var(--b);display:flex;justify-content:space-between;align-items:center}
+.t3t{font:700 23px/1.2 Figtree;color:#fff;flex:1}.t3j{display:flex;align-items:center;gap:8px;font:500 16px 'JetBrains Mono';color:var(--mu)}
+.cmp{margin-top:20px}.cmp .lbl{font-size:16px;margin-bottom:6px}.cmp li{font-size:20px;padding:4px 0;gap:12px}.cmp .ix{font-size:16px;width:26px}.cmp .jt{font-size:14px;padding:1px 8px}.cmp .dot{width:11px;height:11px}
+.c2 .legend{font-size:16px;margin-top:10px;gap:6px 18px}
+.for{font:600 21px Figtree;color:#cdd6ee;margin:-6px 0 18px}.for b{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-right:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}.al{font:700 16px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ap{display:inline-flex;align-items:center;gap:8px;font:600 19px Figtree;color:#dbe2f5;border:1px solid var(--line);border-radius:10px;padding:4px 12px 4px 4px;background:#111a30}
+.ap i{font:800 15px/30px Unbounded;font-style:normal;width:34px;height:30px;text-align:center;border-radius:7px;background:color-mix(in srgb,var(--a) 30%,#1a2440);color:#fff}
+
+.art h2{font-size:44px;margin:20px 0 12px}.art .inst{margin-bottom:16px}.art .scheme{margin-bottom:20px}.art .bigfact,.art .tiles{margin-bottom:20px}
+.art .txt{gap:12px}.art .facts{margin-top:16px}.art .also{margin-top:14px}.art .for{margin:-2px 0 12px}
+.ti{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tiles:has(>div:nth-child(2):last-child){grid-template-columns:1fr 1fr}.tiles:has(>div:only-child){grid-template-columns:1fr}.tiles:empty{display:none}
+
+.term{display:flex;gap:12px;align-items:baseline;margin-top:14px;background:rgba(255,211,110,.07);border:1px dashed rgba(255,211,110,.4);border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.35;color:#dbe2f5}
+.term b{flex:none;font:700 14px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:#ffd36e}.term em{font-style:normal;font-weight:700;color:#fff}
+.quiz h2{font:800 46px/1.15 Unbounded;margin:22px 0 34px;letter-spacing:-.015em}
+.qos{display:flex;flex-direction:column;gap:16px}
+.qo{display:flex;align-items:center;gap:22px;font:700 32px Figtree;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 26px}
+.qo span{width:58px;height:58px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 28px Unbounded;background:color-mix(in srgb,var(--a) 30%,#1a2440)}
+.qo.ok{border-color:#2FC19A;background:rgba(47,193,154,.12)}.qo.ok span{background:#2FC19A;color:#062b1d}.qo.no{opacity:.45}
+.qhint{margin-top:auto;font:700 26px Unbounded;color:var(--a2);text-align:right}
+.qwhy{font-size:28px;line-height:1.45;color:#dbe2f5;margin-top:30px}
+.qprompt{margin-top:auto;font:700 28px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:22px 26px}
+.save{display:flex;gap:16px;align-items:center;font-size:24px;line-height:1.4;color:#dbe2f5;margin:-8px 0 26px}.save svg{color:var(--a2);flex:none}.save .u{font-size:21px}
+.cta .steps{margin:28px 0}.cta .steps li{padding:18px 24px;font-size:26px}
+
+.teams h2{font:800 46px/1.1 Unbounded;margin:16px 0 22px}
+.tcs{display:flex;flex-direction:column;gap:10px}
+.tcn{font:800 22px Unbounded;color:var(--a2);margin-bottom:4px}.tcb{font-size:19px;line-height:1.55;padding-bottom:8px;border-bottom:1px solid var(--line)}.tcb .tcn{display:inline;font-size:1.05em;margin-right:12px}.tcb .tcn span{font-size:0.7em}
+.ic{display:inline-block;white-space:nowrap;margin-right:16px}.ic b{color:#eef2fb;font-weight:600}.ic i{font:600 0.72em 'JetBrains Mono';font-style:normal;margin-left:5px}
+.tlegend{font:500 15px 'JetBrains Mono';color:var(--mu);margin:-6px 0 12px}.tcn i{font:italic 500 16px Figtree;color:var(--mu)}.tcn span{font:600 18px 'JetBrains Mono';color:var(--mu);margin-left:6px}
+.tr{display:flex;align-items:center;gap:12px;font-size:21px;line-height:1.3;padding:4px 0;border-bottom:1px solid var(--line)}.tk{font:600 16px 'JetBrains Mono';color:var(--mu);width:24px}.ti2 b{color:#fff}.ti2{color:#cdd6ee}
+.top3.rows{grid-template-columns:1fr;gap:12px}.t3.r1{flex-direction:row;align-items:flex-start;gap:20px;min-height:0;padding:18px 22px}
+.r1 .t3n{font-size:34px;flex:none}.r1b{flex:1;display:flex;flex-direction:column;gap:8px}.r1 .t3t{font-size:27px}.r1h{font:500 21px/1.3 Figtree;color:#cdd6ee}
+.r1 .t3j{flex-wrap:wrap;font-size:16px}.r1 .t3j .fr{margin-left:10px}
+.r1d{font:400 20px/1.4 Figtree;color:#dfe6f7}.r1d strong{color:#fff}.r1f{display:flex;flex-wrap:wrap;gap:8px}.r1f span{font:600 16px Figtree;color:#fff;background:color-mix(in srgb,var(--b) 25%,transparent);border:1px solid color-mix(in srgb,var(--b) 55%,transparent);border-radius:10px;padding:4px 10px}
+.tr.d{align-items:flex-start}.tr.d .dot{margin-top:9px}.tr.d .tk{margin-top:4px}.ti2 .tp{display:block;font-size:17px;color:var(--mu);margin-top:2px}.ti2 em{color:var(--mu);font-style:normal}
+.tagme{margin-top:auto;font:600 26px/1.35 Figtree;color:#fff;background:color-mix(in srgb,var(--a) 18%,#0c1324);border:1px solid color-mix(in srgb,var(--a) 50%,transparent);border-radius:18px;padding:20px 24px}.tagme b{color:var(--a2)}
+
+.blk p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b) 38%,transparent) 62%)}
+.qref{font:700 22px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.c2 h1{font-size:54px;line-height:1.04}
+
+.awards{margin-top:30px;display:flex;flex-direction:column;gap:14px}.awh{font:700 17px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.aw{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:18px 22px}
+.awl{font:700 17px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--c);width:190px;flex:none}.awt{font:700 25px/1.25 Figtree;color:#fff;flex:1}.aws{font:700 19px 'JetBrains Mono';color:var(--a2);white-space:nowrap}
+.awn{font:500 19px Figtree;color:var(--mu);font-style:italic}
+.awb{flex:none;white-space:nowrap;font:700 15px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:#0b1020;background:var(--c);border-radius:999px;padding:7px 14px}
+.qchip{font:700 16px 'JetBrains Mono';color:#0b1020;background:#ffd36e;border-radius:999px;padding:5px 12px;margin-right:14px;vertical-align:middle}
+.motif .mol{display:flex;flex-direction:column;align-items:center}.motif .mn{font:700 17px 'JetBrains Mono';color:#39435c;margin-top:-6px}
+/* cta */
+.cta h2{font:800 58px/1.08 Unbounded;margin:20px 0 24px;letter-spacing:-.015em}
+.cta .lead{font-size:30px;line-height:1.45;color:#dbe2f5}
+.steps{list-style:none;margin:36px 0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:24px;align-items:flex-start;font-size:28px;line-height:1.38;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.steps li>span{flex:none;width:52px;height:52px;border-radius:14px;background:var(--a);color:#0b1020;font:800 28px/52px Unbounded;text-align:center}
+.u{font:600 24px 'JetBrains Mono';color:var(--a2);margin-top:6px}
+.cta .table{display:flex;gap:28px;align-items:center;font-size:27px;line-height:1.42;color:#dbe2f5;margin-top:auto}
+.minitable{flex:none;display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.minitable i{font:700 18px/52px Unbounded;font-style:normal;text-align:center;border-radius:9px;color:#cdd6ee;background:#141d36;border:1px solid var(--line)}
+.minitable i.on{background:var(--a);color:#0b1020;box-shadow:0 0 30px var(--a)}
+.art.nochips .facts{display:none}.tr.more2{color:var(--mu);font-style:italic}
+section.cel{--g:#ffd36e}
+.cel .eyebrow{color:var(--g)}
+.cel .cb{flex:none}section.art.cel .meta{flex-wrap:wrap;row-gap:12px}
+.cel h1,.cel .hh{font:800 66px/1.07 Unbounded;letter-spacing:-.02em;color:#fff}.cel h1 em,.cel .hh em{font-style:normal;color:var(--g);white-space:nowrap}
+.cel h1,.cel h2,.cel .hh{text-wrap:balance}.cel p,.cel .own,.cel .inv,.cel .so,.cel .ww{text-wrap:pretty}
+.cel .celtop{display:flex;align-items:center;gap:18px;margin-bottom:34px}.cel .celtop .mtile{flex:none}
+.cel.cov h1{margin-bottom:34px}
+.dots svg{display:block;width:100%;height:auto}.dots p{font:500 23px/1.4 Figtree;color:#cdd6ee;margin-top:16px}.dots p b{color:#fff}.dots p b.g{color:var(--g)}
+.yr{margin:0 0 26px -4px}.yr svg{display:block;width:100%;height:auto;overflow:visible}
+.yp{font:500 27px/1.42 Figtree;color:#cdd6ee}.yp b{color:#fff}.yp b.g{color:var(--g)}
+.cited{font:500 23px/1.3 Figtree;color:#e9eefc;margin:-10px 0 22px 27px}.cited b{font-weight:800;color:var(--g)}
+.wns{margin-top:36px;display:flex;flex-direction:column}
+.wn{padding:20px 0;border-top:1px solid color-mix(in srgb,var(--g) 38%,transparent)}.wn:last-child{border-bottom:1px solid color-mix(in srgb,var(--g) 38%,transparent)}
+.wn .wl{font:700 19px Figtree;color:var(--g);margin-bottom:5px}.wn .wp{font:800 33px/1.16 Figtree;color:#fff;letter-spacing:-.005em}.wn .wi{font:500 21px/1.35 Figtree;color:#aeb9d6;margin-top:4px}
+.covend{position:absolute;left:84px;right:84px;bottom:48px;display:flex;align-items:flex-end;justify-content:space-between;gap:30px;font:600 23px/1.35 Figtree;color:#dbe2f5}.covend .sw{font:800 24px Unbounded;color:var(--g);white-space:nowrap}
+.cel.cov footer{display:none}
+.awds{display:flex;flex-direction:column;gap:22px;margin-top:34px}
+.awd{display:flex;gap:28px;align-items:flex-start;border:2px solid color-mix(in srgb,var(--g) 60%,transparent);border-radius:26px;padding:28px 30px;background:linear-gradient(150deg,color-mix(in srgb,var(--g) 13%,#0c1324),#0b1120 62%)}
+.awd .em{flex:none;width:132px}.awd .em svg{display:block;width:132px;height:132px}
+.awd .ab{flex:1;min-width:0}.awd .wl{display:flex;justify-content:space-between;gap:16px;font:700 21px Figtree;color:var(--g);margin-bottom:6px}.awd .wl span{font:600 18px 'JetBrains Mono';color:#aeb9d6;white-space:nowrap}
+.awd .wp{font:800 34px/1.16 Figtree;color:#fff}.awd .wi{font:500 20px/1.35 Figtree;color:#aeb9d6;margin:4px 0 12px}.awd .ww{font:500 26px/1.36 Figtree;color:#e9eefc}
+.awnote{font:500 21px Figtree;color:var(--mu);margin-top:22px}
+section.art.cel h2{font-size:42px;line-height:1.14;margin:22px 0 18px}
+.ppl{border-left:5px solid var(--g);padding:2px 0 2px 22px;margin-bottom:24px}.ppl .wp{font:800 35px/1.18 Figtree;color:#fff}.ppl .wp i{font-style:normal;font-weight:500;color:#cdd6ee}.ppl .wi{font:500 22px/1.36 Figtree;color:#aeb9d6;margin-top:5px}
+section.art.cel .tiles div{min-height:150px;font-size:29px;text-wrap:balance}section.art.cel .tiles:has(>div:nth-child(2):last-child){grid-template-columns:1fr 1fr}section.art.cel .tiles:has(>div:only-child){grid-template-columns:1fr}section.art.cel .tiles:empty{display:none}
+section.art.cel .ti{-webkit-line-clamp:3}
+section.art.cel .bigfact{padding:22px 32px}section.art.cel .bigfact .v{font-size:92px}
+section.art.cel .bl{font:700 21px Figtree;letter-spacing:0;text-transform:none;color:var(--g);margin-bottom:3px}
+section.art.cel .so{font:600 31px/1.36 Figtree;color:#fff;margin-bottom:18px}
+section.art.win::after{content:'';position:absolute;inset:22px;border:3px solid var(--g);border-radius:34px;pointer-events:none}
+.rib{flex:none;white-space:nowrap;font:800 20px Figtree;color:#0b1020;background:var(--g);border-radius:999px;padding:8px 18px}
+.wall h2{font:800 50px/1.08 Unbounded;letter-spacing:-.02em;margin:14px 0 8px}.wall h2 em{font-style:normal;color:var(--g)}.wall .wsub{font:500 24px/1.4 Figtree;color:#cdd6ee;margin-bottom:24px}
+.wbox{display:flex;flex-direction:column;gap:.62em;font-size:24px}
+.wb .wh{font:600 .8em/1.3 Figtree;color:#aeb9d6}.wb .wh b{font:700 1em 'JetBrains Mono';color:var(--g);margin-right:.5em}.wb .wa{font:500 1em/1.4 Figtree;color:#fff;margin-top:.1em}.wb .wa b{font-weight:800;color:var(--g)}
+.fin h2{font:800 70px/1.06 Unbounded;letter-spacing:-.02em;margin:22px 0 26px}.fin h2 em{font-style:normal;color:var(--g)}
+.fin .lead{font:500 32px/1.45 Figtree;color:#e9eefc;margin-bottom:34px}
+.fin .own{border:2px solid color-mix(in srgb,var(--g) 60%,transparent);border-radius:24px;padding:28px 32px;font:500 28px/1.42 Figtree;color:#e9eefc;background:color-mix(in srgb,var(--g) 9%,#0c1324)}.fin .own b{color:#fff}
+.fin .inv{margin-top:34px;font:500 25px/1.45 Figtree;color:#cdd6ee}.fin .inv b{color:#fff}.fin .inv .u,.fin .lk .u{font:600 23px 'JetBrains Mono';color:var(--a2);margin:0}
+.fin .lk{margin-top:18px;font:500 25px/1.45 Figtree;color:#cdd6ee}</style>
+<script>window.__RDKIT_WASM="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.wasm";</script><script src="https://cdn.jsdelivr.net/npm/@rdkit/rdkit@2026.9.2/dist/RDKit_minimal.js"></script></head><body><section class="cel cov"><div class="celtop"><div class="mtile">Nu</div><div class="eyebrow">Nuclear Chemistry<br>Best of the year · 2026</div></div>
+  <div class="cb"><div class="yr"><svg viewBox="0 0 912 206" role="img" aria-label="2026"><text x="0" y="196" font-family="Unbounded" font-weight="800" font-size="262" textLength="904" lengthAdjust="spacing" fill="#ffd36e">2026</text></svg></div><h1>The 10 nuclear chemistry papers <em>of the year</em></h1>
+  <p class="yp"><b>148,827</b> papers came out in 2026 in the 85 Q1 journals we follow. These are the <b class="g">10 papers on nuclear chemistry</b> that other research teams cited most in these same journals.</p>
+  
+  <div class="wns"><div class="wn"><div class="wl">Most cited of the year</div><div class="wp">Yachao Xu, Shaojun Guo and team</div><div class="wi">Peking University · Harbin Normal University +1</div></div><div class="wn"><div class="wl">Method of the year</div><div class="wp">Chen Wang, Jianjun Wang and team</div><div class="wi">North China Electric Power University · Huaneng Clean Energy Research Institute +1</div></div></div></div>
+  <div class="covend"><div>Congratulations to all 79 authors.</div><div class="sw">Meet them →</div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">01 / 17</div></footer></section>
+<section class="cel awl2"><div class="eyebrow">The awards · 2026</div><div class="cb"><h2 class="hh" style="font-size:54px;margin-top:14px">And the awards go to</h2>
+  <div class="awds"><div class="awd"><div class="em"><svg viewBox="0 0 132 132"><ellipse cx="73.2" cy="118.5" rx="4.4" ry="9.8" transform="rotate(-122.0 73.2 118.5)" fill="#ffd36e"/><ellipse cx="55.2" cy="117.9" rx="4.7" ry="10.3" transform="rotate(-102.0 55.2 117.9)" fill="#ffd36e"/><ellipse cx="38.4" cy="111.1" rx="4.9" ry="10.9" transform="rotate(-82.0 38.4 111.1)" fill="#ffd36e"/><ellipse cx="25.0" cy="99.0" rx="5.2" ry="11.5" transform="rotate(-62.0 25.0 99.0)" fill="#ffd36e"/><ellipse cx="16.5" cy="83.1" rx="4.9" ry="10.9" transform="rotate(-42.0 16.5 83.1)" fill="#ffd36e"/><ellipse cx="14.0" cy="65.2" rx="4.7" ry="10.3" transform="rotate(-22.0 14.0 65.2)" fill="#ffd36e"/><ellipse cx="17.8" cy="47.5" rx="4.4" ry="9.8" transform="rotate(-2.0 17.8 47.5)" fill="#ffd36e"/><ellipse cx="27.4" cy="32.2" rx="4.2" ry="9.2" transform="rotate(18.0 27.4 32.2)" fill="#ffd36e"/><ellipse cx="58.8" cy="118.5" rx="4.4" ry="9.8" transform="rotate(122.0 58.8 118.5)" fill="#ffd36e"/><ellipse cx="76.8" cy="117.9" rx="4.7" ry="10.3" transform="rotate(102.0 76.8 117.9)" fill="#ffd36e"/><ellipse cx="93.6" cy="111.1" rx="4.9" ry="10.9" transform="rotate(82.0 93.6 111.1)" fill="#ffd36e"/><ellipse cx="107.0" cy="99.0" rx="5.2" ry="11.5" transform="rotate(62.0 107.0 99.0)" fill="#ffd36e"/><ellipse cx="115.5" cy="83.1" rx="4.9" ry="10.9" transform="rotate(42.0 115.5 83.1)" fill="#ffd36e"/><ellipse cx="118.0" cy="65.2" rx="4.7" ry="10.3" transform="rotate(22.0 118.0 65.2)" fill="#ffd36e"/><ellipse cx="114.2" cy="47.5" rx="4.4" ry="9.8" transform="rotate(2.0 114.2 47.5)" fill="#ffd36e"/><ellipse cx="104.6" cy="32.2" rx="4.2" ry="9.2" transform="rotate(-18.0 104.6 32.2)" fill="#ffd36e"/><rect x="37" y="37" width="58" height="58" rx="13" fill="none" stroke="#ffd36e" stroke-width="2.5"/><text x="66" y="76" text-anchor="middle" font-family="Unbounded" font-weight="800" font-size="26" fill="#fff">Nu</text></svg></div><div class="ab"><div class="wl">Most cited of the year<span>slide 03 →</span></div><div class="wp">Yachao Xu, Shaojun Guo and team</div><div class="wi">Peking University · Harbin Normal University +1</div><div class="ww">A fluorine-treated material that uses light to pull uranium from wastewater. Partial fluorine makes electrons less tightly held, so charge separates better and more reactive oxygen forms.</div></div></div><div class="awd"><div class="em"><svg viewBox="0 0 132 132"><ellipse cx="73.2" cy="118.5" rx="4.4" ry="9.8" transform="rotate(-122.0 73.2 118.5)" fill="#ffd36e"/><ellipse cx="55.2" cy="117.9" rx="4.7" ry="10.3" transform="rotate(-102.0 55.2 117.9)" fill="#ffd36e"/><ellipse cx="38.4" cy="111.1" rx="4.9" ry="10.9" transform="rotate(-82.0 38.4 111.1)" fill="#ffd36e"/><ellipse cx="25.0" cy="99.0" rx="5.2" ry="11.5" transform="rotate(-62.0 25.0 99.0)" fill="#ffd36e"/><ellipse cx="16.5" cy="83.1" rx="4.9" ry="10.9" transform="rotate(-42.0 16.5 83.1)" fill="#ffd36e"/><ellipse cx="14.0" cy="65.2" rx="4.7" ry="10.3" transform="rotate(-22.0 14.0 65.2)" fill="#ffd36e"/><ellipse cx="17.8" cy="47.5" rx="4.4" ry="9.8" transform="rotate(-2.0 17.8 47.5)" fill="#ffd36e"/><ellipse cx="27.4" cy="32.2" rx="4.2" ry="9.2" transform="rotate(18.0 27.4 32.2)" fill="#ffd36e"/><ellipse cx="58.8" cy="118.5" rx="4.4" ry="9.8" transform="rotate(122.0 58.8 118.5)" fill="#ffd36e"/><ellipse cx="76.8" cy="117.9" rx="4.7" ry="10.3" transform="rotate(102.0 76.8 117.9)" fill="#ffd36e"/><ellipse cx="93.6" cy="111.1" rx="4.9" ry="10.9" transform="rotate(82.0 93.6 111.1)" fill="#ffd36e"/><ellipse cx="107.0" cy="99.0" rx="5.2" ry="11.5" transform="rotate(62.0 107.0 99.0)" fill="#ffd36e"/><ellipse cx="115.5" cy="83.1" rx="4.9" ry="10.9" transform="rotate(42.0 115.5 83.1)" fill="#ffd36e"/><ellipse cx="118.0" cy="65.2" rx="4.7" ry="10.3" transform="rotate(22.0 118.0 65.2)" fill="#ffd36e"/><ellipse cx="114.2" cy="47.5" rx="4.4" ry="9.8" transform="rotate(2.0 114.2 47.5)" fill="#ffd36e"/><ellipse cx="104.6" cy="32.2" rx="4.2" ry="9.2" transform="rotate(-18.0 104.6 32.2)" fill="#ffd36e"/><rect x="37" y="37" width="58" height="58" rx="13" fill="none" stroke="#ffd36e" stroke-width="2.5"/><text x="66" y="76" text-anchor="middle" font-family="Unbounded" font-weight="800" font-size="26" fill="#fff">Nu</text></svg></div><div class="ab"><div class="wl">Method of the year<span>slide 05 →</span></div><div class="wp">Chen Wang, Jianjun Wang and team</div><div class="wi">North China Electric Power University · Huaneng Clean Energy Research Institute +1</div><div class="ww">A porous material that turns captured uranium into a solid peroxide. Light drives the change after the porous host grabs uranium, so the metal can leave water as a solid.</div></div></div></div>
+  </div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">02 / 17</div></footer></section>
+<section class="art cel nochips win" style="--b:#E69F00">
+  <div class="prog"><i style="background:#ffd36e"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="rib">Most cited of the year</span><span class="chip"><i class="dot" style="background:#E69F00"></i>Nuclear waste</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>A fluorine-treated material that uses light to pull uranium from wastewater</h2>
+  <div class="ppl"><div class="wp">Yachao Xu, Shaojun Guo <i>and 7 co-authors</i></div><div class="wi">Peking University · Harbin Normal University · Beijing University of Chemical Technology · China</div></div>
+  <div class="cited">Cited in <b>18 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#E69F00">1.52% S‑to‑C efficiency</div><div style="--c:#E69F00">100% U removal pH 3‑6</div><div style="--c:#E69F00">281.3 g m⁻² day⁻¹ capacity</div></div>
+  <div class="bl">Why it matters</div><div class="so">Partial fluorine makes electrons less tightly held, so charge separates better and more reactive oxygen forms.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p>Partial fluorination creates <strong>weakly localized electrons</strong>, producing <strong>enhanced electronic coherence</strong> that improves charge separation and directional electron transport for uranium precipitation.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p><strong>Stronger charge separation</strong> yields <strong>more reactive oxygen species</strong>, accelerating uranium precipitation; the flow‑type reactor further raises removal capacity to meet WHO limits.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>electronic coherence:</em> the degree to which electronic wavefunctions maintain a fixed phase relationship, facilitating efficient charge transport.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Weak localized electrons enhance electronic coherence for efficient photocatalytic uranium removal from nuclear wastewater</div><div class="au">published 27 Feb · doi.org/10.1038/s41467-026-69178-6</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">03 / 17</div></footer></section>
+<section class="art cel nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:#ffd36e"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="chip"><i class="dot" style="background:#56B4E9"></i>Environmental radioactivity</span><span class="free">Free to read</span><span class="jt big">Adv Funct Materials <b>Q1</b></span></div>
+  <h2>A fast electric method that recovers uranium from wastewater and seawater</h2>
+  <div class="ppl"><div class="wp">Rui Xiao, Xinlong Tian <i>and 7 co-authors</i></div><div class="wi">Hainan University · Southeast University · China</div></div>
+  <div class="cited">Cited in <b>16 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#56B4E9">Rapid uranium recovery</div><div style="--c:#56B4E9">Works in seawater</div><div style="--c:#56B4E9">Tailored electrodes</div></div>
+  <div class="bl">Why it matters</div><div class="so">The electrodes are designed to work despite other ions that crowd the water, even in seawater.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p>Electrochemical methods <strong>recover uranium rapidly</strong> from low‑concentration water, using tailored electrode materials to <strong>overcome competing ions</strong>.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p>Growing nuclear demand and wastewater concerns <strong>drive need for efficient recovery</strong>; electrochemical approach offers <strong>fast extraction</strong>.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>Electrochemical uranium extraction (EUE):</em> Using an applied electric potential to adsorb uranium ions onto a specialized electrode from dilute aqueous media.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Advanced Functional Materials</div><div class="ti">Electrochemical Uranium Extraction from Wastewater and Seawater</div><div class="au">published 28 Jan · doi.org/10.1002/adfm.202529094</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">04 / 17</div></footer></section>
+<section class="art cel nochips win" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#ffd36e"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="rib">Method of the year</span><span class="chip"><i class="dot" style="background:#56B4E9"></i>Environmental radioactivity</span><span class="jt big">Applied Catalysis B: Environment and Energy <b>Q1</b></span></div>
+  <h2>A porous material that turns captured uranium into a solid peroxide</h2>
+  <div class="ppl"><div class="wp">Chen Wang, Jianjun Wang <i>and 5 co-authors</i></div><div class="wi">North China Electric Power University · Huaneng Clean Energy Research Institute · China Huaneng Group Co., Ltd. (China) · China</div></div>
+  <div class="cited">Cited in <b>13 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#56B4E9">Photocatalytic U capture</div><div style="--c:#56B4E9">Adsorption‑reduction</div><div style="--c:#56B4E9">U peroxide precipitation</div></div>
+  <div class="bl">Why it matters</div><div class="so">Light drives the change after the porous host grabs uranium, so the metal can leave water as a solid.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p>The phosphorylated MOF@COF <strong>adsorbs uranium and reduces it</strong>, then the resulting species <strong>precipitates as uranium peroxide</strong>.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p>Combining photocatalysis with a functionalized porous host enables simultaneous <strong>U capture and conversion</strong> to peroxide solids.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>MOF@COF:</em> A composite material where a metal‑organic framework (MOF) is integrated with a covalent organic framework (COF) for combined properties.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Applied Catalysis B: Environment and Energy</div><div class="ti">Photocatalytic capture of uranium via phosphorylated MOF@COF: Unveiling the dual functions from adsorption-reduction to uranium peroxide precipitation</div><div class="au">published 11 Feb · doi.org/10.1016/j.apcatb.2026.126561</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">05 / 17</div></footer></section>
+<section class="art cel nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#ffd36e"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="chip"><i class="dot" style="background:#56B4E9"></i>Environmental radioactivity</span><span class="jt big">Applied Catalysis B: Environment and Energy <b>Q1</b></span></div>
+  <h2>A polymer framework that moves uranium quickly to its active sites</h2>
+  <div class="ppl"><div class="wp">Zhibin Zhang, Yunhai Liu <i>and 5 co-authors</i></div><div class="wi">East China University of Technology · Sichuan University of Science and Engineering · China</div></div>
+  <div class="cited">Cited in <b>11 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#56B4E9">Polyimide COF material</div><div style="--c:#56B4E9">Enhanced mass transfer</div><div style="--c:#56B4E9">Uranium capture</div></div>
+  <div class="bl">Why it matters</div><div class="so">Uranium meets the working spots more easily, so more of it is caught when light is on.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p>The polyimide covalent organic framework <strong>facilitates interfacial mass transfer</strong>, enabling <strong>adsorptive‑photocatalytic capture of uranium</strong> from solution.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p>Efficient mass transfer <strong>increases contact between uranium species and active sites</strong>, improving overall extraction efficiency.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>Covalent organic framework:</em> Crystalline porous polymer where building blocks are linked by strong covalent bonds, forming an ordered network.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Applied Catalysis B: Environment and Energy</div><div class="ti">Harnessing efficient interfacial mass transfer in polyimide covalent organic frameworks for enhanced adsorptive-photocatalytic uranium extraction</div><div class="au">published 7 Mar · doi.org/10.1016/j.apcatb.2026.126649</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">06 / 17</div></footer></section>
+<section class="art cel nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#ffd36e"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="chip"><i class="dot" style="background:#56B4E9"></i>Environmental radioactivity</span><span class="jt big">Applied Catalysis B: Environment and Energy <b>Q1</b></span></div>
+  <h2>A defect-rich iron porous material that catches uranium and helps reduce it</h2>
+  <div class="ppl"><div class="wp">Xiyan Xu <i>and 7 co-authors</i></div><div class="wi">Beijing Institute of Technology · Soochow University · State Key Laboratory of Radiation Medicine and Protection · China</div></div>
+  <div class="cited">Cited in <b>10 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#56B4E9">Phosphate‑Fe‑MOF</div><div style="--c:#56B4E9">Enhanced U adsorption</div><div style="--c:#56B4E9">Photocatalytic U reduction</div></div>
+  <div class="bl">Why it matters</div><div class="so">Phosphate groups make tiny gaps in the material, giving uranium more places to stick and react under light.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p><strong>Phosphate groups</strong> were introduced into Fe‑based MOFs to create defects that increase uranium uptake and enable <strong>photocatalytic reduction</strong>.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p>Defect engineering <strong>enhances adsorption capacity</strong> and <strong>facilitates photocatalytic reduction</strong> of uranium.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>defect engineering:</em> deliberate creation of structural imperfections to modify material properties.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Applied Catalysis B: Environment and Energy</div><div class="ti">Break the net of Fe-based MOFs: Enhanced uranium adsorptive-photocatalytic capture and reduction by phosphate-functionalized defect engineering</div><div class="au">published 16 Feb · doi.org/10.1016/j.apcatb.2026.126578</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">07 / 17</div></footer></section>
+<section class="art cel nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#ffd36e"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="chip"><i class="dot" style="background:#56B4E9"></i>Environmental radioactivity</span><span class="jt big">Journal of Hazardous Materials <b>Q1</b></span></div>
+  <h2>A dense polymer net with two kinds of grips for uranium in water</h2>
+  <div class="ppl"><div class="wp">Yang Li, Ze-Yi Yan <i>and 6 co-authors</i></div><div class="wi">Lanzhou University · East China University of Technology · China</div></div>
+  <div class="cited">Cited in <b>8 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#56B4E9">Phosphate/carboxyl polymer</div><div style="--c:#56B4E9">Hyper‑cross‑linked network</div><div style="--c:#56B4E9">Efficient U removal</div></div>
+  <div class="bl">Why it matters</div><div class="so">A solvent helps build it, and its two chemical groups work together to hold uranium ions.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p>Solvent mediates assembly of phosphate and carboxyl groups into hyper‑cross‑linked polymer network that <strong>captures uranium ions</strong> from water.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p>The bifunctional design enables <strong>efficient removal</strong> of uranium and the polymer network provides <strong>high performance</strong> in aqueous solutions.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>hyper-cross-linked polymer:</em> A polymer where chains are linked by many covalent bridges, creating a rigid, highly porous network.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Journal of Hazardous Materials</div><div class="ti">Solvent-mediated construction of phosphate/carboxyl bifunctional hyper-cross-linked polymers for highly efficient uranium removal from aqueous solutions</div><div class="au">published 8 Jan · doi.org/10.1016/j.jhazmat.2026.141094</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">08 / 17</div></footer></section>
+<section class="art cel nochips" style="--b:#E69F00">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#ffd36e"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="chip"><i class="dot" style="background:#E69F00"></i>Nuclear waste</span><span class="jt big">Chemical Engineering Journal <b>Q1</b></span></div>
+  <h2>A light-driven porous material with broken symmetry for uranium cleanup</h2>
+  <div class="ppl"><div class="wp">Fengtao Yu, Chengshuai Liu <i>and 4 co-authors</i></div><div class="wi">South China Agricultural University · Hunan Institute of Engineering · East China University of Technology · China</div></div>
+  <div class="cited">Cited in <b>8 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#E69F00">Broken site symmetry</div><div style="--c:#E69F00">Long-lived shallow trap</div><div style="--c:#E69F00">Uranium wastewater</div></div>
+  <div class="bl">Why it matters</div><div class="so">Breaking the symmetry of its active spots makes temporary holding spots for electrical charge last longer, so light can clean the water.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p>Breaking symmetry of active sites to <strong>enable long-lived shallow trapping</strong> in COFs for photocatalytic remediation of uranium‑contaminated wastewater.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p><strong>Breaking symmetry of active sites</strong> and <strong>long-lived shallow trapping</strong> are central to photocatalytic remediation of uranium‑contaminated wastewater.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>COF:</em> Covalent organic framework, a porous crystalline polymer built from strong covalent bonds.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Engineering Journal</div><div class="ti">Breaking symmetry of active sites to enable long-lived shallow trapping in COFs for photocatalytic remediation of uranium-contaminated wastewater</div><div class="au">published 9 Mar · doi.org/10.1016/j.cej.2026.175001</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">09 / 17</div></footer></section>
+<section class="art cel nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#ffd36e"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="chip"><i class="dot" style="background:#56B4E9"></i>Environmental radioactivity</span><span class="jt big">Chemical Engineering Journal <b>Q1</b></span></div>
+  <h2>A treated sheet with tiny iron particles that catches and reduces uranium</h2>
+  <div class="ppl"><div class="wp">Baowei Hu, Sen Yang <i>and 8 co-authors</i></div><div class="wi">Shaoxing University · Zhejiang Huiyu Environmental Engineering Co. Ltd. · China</div></div>
+  <div class="cited">Cited in <b>8 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#56B4E9">Phytic‑acid MXene support</div><div style="--c:#56B4E9">nZVI particles</div><div style="--c:#56B4E9">U(VI) adsorption‑reduction</div></div>
+  <div class="bl">Why it matters</div><div class="so">The sheet holds uranium while the iron particles change it chemically, so the two actions help each other.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p>The material <strong>phytic‑acid‑modified MXene supporting nZVI</strong> <strong>adsorbs and reduces U(VI)</strong>, achieving enhanced removal from water.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p>Combining adsorption on MXene with reductive precipitation by nZVI provides a <strong>synergistic effect</strong>.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>nZVI:</em> nano‑zero‑valent iron particles that act as strong reductants in water.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Chemical Engineering Journal</div><div class="ti">Enhanced uranium (VI) removal in aqueous solutions via synergistic adsorption-reduction by phytic acid-modified MXene supported nZVI</div><div class="au">published 11 Feb · doi.org/10.1016/j.cej.2026.174064</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">10 / 17</div></footer></section>
+<section class="art cel nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#ffd36e"></i><i style="background:rgba(255,255,255,.13)"></i></div>
+  <div class="meta"><span class="chip"><i class="dot" style="background:#56B4E9"></i>Environmental radioactivity</span><span class="jt big">Water Research <b>Q1</b></span></div>
+  <h2>A lotus-stalk-inspired porous electrode that pulls uranium from seawater</h2>
+  <div class="ppl"><div class="wp">Chen Xu, Jun Wen <i>and 5 co-authors</i></div><div class="wi">China Academy of Engineering Physics · China</div></div>
+  <div class="cited">Cited in <b>8 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#56B4E9">Lotus‑petiole design</div><div style="--c:#56B4E9">Porous zwitterion</div><div style="--c:#56B4E9">Electrochemical U capture</div></div>
+  <div class="bl">Why it matters</div><div class="so">Its porous, charged surface helps the electric process work well even in salty water.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p>The lotus‑petiole inspired porous zwitterion electrode <strong>extracts uranium</strong> from seawater via electrochemical process.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p>The electrode provides <strong>efficient electrochemical extraction</strong> of uranium from seawater.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>zwitterion:</em> Molecule bearing both positive and negative charges but overall neutral.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Water Research</div><div class="ti">Lotus-petiole inspired porous zwitterions electrode for efficient electrochemical uranium extraction from seawater</div><div class="au">published 7 Jan · doi.org/10.1016/j.watres.2026.125347</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">11 / 17</div></footer></section>
+<section class="art cel nochips" style="--b:#56B4E9">
+  <div class="prog"><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:rgba(255,255,255,.13)"></i><i style="background:#ffd36e"></i></div>
+  <div class="meta"><span class="chip"><i class="dot" style="background:#56B4E9"></i>Environmental radioactivity</span><span class="free">Free to read</span><span class="jt big">Nat Commun <b>Q1</b></span></div>
+  <h2>A hollow reactor that makes peroxide inside and catches uranium outside</h2>
+  <div class="ppl"><div class="wp">Yihui Yuan, Ning Wang <i>and 6 co-authors</i></div><div class="wi">Hainan University · State Key Laboratory of Marine Resource Utilization in South China Sea · China</div></div>
+  <div class="cited">Cited in <b>7 papers</b> of other research teams in the 85 Q1 journals we follow</div>
+  <div class="tiles"><div style="--c:#56B4E9">25.1 mg g⁻¹ U uptake</div><div style="--c:#56B4E9">Hollow COF microcavity</div><div style="--c:#56B4E9">Bidirectional flux coupling</div></div>
+  <div class="bl">Why it matters</div><div class="so">Keeping the two ingredients apart until they meet at the surface lets solid particles keep forming in very dilute seawater.</div>
+  <div class="txt"><div class="blk"><div class="bl">What they did</div><p>A hollow hierarchical COF microcavity reactor <strong>generates H2O2 inside</strong> and <strong>captures uranyl on the outer layer</strong>, creating a high‑concentration interface for uranium peroxide formation.</p></div>
+  <div class="blk"><div class="bl">In detail</div><p>Separating H2O2 production from uranyl adsorption <strong>overcomes the solubility‑product barrier</strong> and <strong>maintains supersaturation</strong>, enabling continuous precipitation of insoluble uranium peroxide in ultra‑dilute seawater.</p></div></div>
+  <div class="term"><b>Term to know</b><span><em>Amidoxime:</em> Amidoxime: functional group (–C(=NOH)NH2) that strongly binds uranyl ions.</span></div>
+  <div class="grow"></div>
+  <div class="src"><div class="jn">Nature Communications</div><div class="ti">Bidirectional reactant flux coupling in hollow hierarchical covalent organic framework enabling efficient uranium extraction from seawater</div><div class="au">published 19 Jun · doi.org/10.1038/s41467-026-74724-3</div></div>
+<footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">12 / 17</div></footer></section>
+<section class="cel wall"><div class="eyebrow">Wall of honour · 1/2</div>
+  <h2><em>79 names</em> behind these 10 papers</h2>
+  <p class="wsub">20 institutions, 1 country. Thank you to every one of you.</p>
+  <div class="wbox"><div class="wb"><div class="wh"><b>01</b>Peking University · Harbin Normal University · Beijing University of Chemical Technology</div><div class="wa"><b>Yachao&nbsp;Xu</b>, Ruolan&nbsp;Zhao, Youxing&nbsp;Liu, Ying&nbsp;Wang, Zheng&nbsp;Lin, Zongqiang&nbsp;Sun, Peng&nbsp;Yu, Mingchuan&nbsp;Luo, <b>Shaojun&nbsp;Guo</b></div></div><div class="wb"><div class="wh"><b>02</b>Hainan University · Southeast University</div><div class="wa">Beichen&nbsp;Xue, Yilin&nbsp;Ji, Haitao&nbsp;Yi, Yaowen&nbsp;Liu, Xin&nbsp;Huang, Chao&nbsp;Liu, Jing&nbsp;Li, <b>Rui&nbsp;Xiao</b>, <b>Xinlong&nbsp;Tian</b></div></div><div class="wb"><div class="wh"><b>03</b>North China Electric Power University · Huaneng Clean Energy Research Institute · China Huaneng Group Co., Ltd. (China)</div><div class="wa"><b>Chen&nbsp;Wang</b>, Meiyi&nbsp;Li, Maoning&nbsp;Xu, Ye&nbsp;Li, Quanqi&nbsp;Yang, Wanjing&nbsp;Jia, <b>Jianjun&nbsp;Wang</b></div></div><div class="wb"><div class="wh"><b>04</b>East China University of Technology · Sichuan University of Science and Engineering</div><div class="wa">Chang&nbsp;Liu, Ting&nbsp;Han, Yaoxuan&nbsp;Wang, Zhimin&nbsp;Dong, Xiaohong&nbsp;Cao, <b>Zhibin&nbsp;Zhang</b>, <b>Yunhai&nbsp;Liu</b></div></div><div class="wb"><div class="wh"><b>05</b>Beijing Institute of Technology · Soochow University · State Key Laboratory of Radiation Medicine and Protection</div><div class="wa">Tengfei&nbsp;Gao, Zhiren&nbsp;Guo, Xiao&nbsp;Zhang, Shidi&nbsp;Li, Jinlei&nbsp;Song, <b>Xiyan&nbsp;Xu</b>, Xiuhui&nbsp;Zhang, Shuao&nbsp;Wang</div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">13 / 17</div></footer></section>
+<section class="cel wall"><div class="eyebrow">Wall of honour · 2/2</div>
+  <h2><em>79 names</em> behind these 10 papers</h2>
+  <p class="wsub">20 institutions, 1 country. Thank you to every one of you.</p>
+  <div class="wbox"><div class="wb"><div class="wh"><b>06</b>Lanzhou University · East China University of Technology</div><div class="wa">Ze-Yang&nbsp;Wang, Xin-Long&nbsp;Chen, Xu-Xin&nbsp;Li, Feng&nbsp;Zhang, Wei-Jia&nbsp;Wang, Ze-Yu&nbsp;Ren, <b>Yang&nbsp;Li</b>, <b>Ze-Yi&nbsp;Yan</b></div></div><div class="wb"><div class="wh"><b>07</b>South China Agricultural University · Hunan Institute of Engineering · East China University of Technology</div><div class="wa">Weijie&nbsp;Zhang, Xinxu&nbsp;Deng, Yuting&nbsp;Zhu, Hai&nbsp;Yang, <b>Fengtao&nbsp;Yu</b>, <b>Chengshuai&nbsp;Liu</b></div></div><div class="wb"><div class="wh"><b>08</b>Shaoxing University · Zhejiang Huiyu Environmental Engineering Co. Ltd.</div><div class="wa">Huaichang&nbsp;Yu, Mengqi&nbsp;Ma, Sisi&nbsp;Chu, Juanjuan&nbsp;Jiang, Linshan&nbsp;Fang, Tingting&nbsp;Sheng, Xiaoyu&nbsp;Li, Chuhan&nbsp;Qiu, <b>Baowei&nbsp;Hu</b>, <b>Sen&nbsp;Yang</b></div></div><div class="wb"><div class="wh"><b>09</b>China Academy of Engineering Physics</div><div class="wa">Hao&nbsp;Li, Xingrui&nbsp;Tang, Qiang&nbsp;Xian, Shibing&nbsp;Zuo, Yiyang&nbsp;Zeng, <b>Chen&nbsp;Xu</b>, <b>Jun&nbsp;Wen</b></div></div><div class="wb"><div class="wh"><b>10</b>Hainan University · State Key Laboratory of Marine Resource Utilization in South China Sea</div><div class="wa">Jiacheng&nbsp;Zhang, Xuewen&nbsp;Cao, Jun&nbsp;Zhang, Xuefeng&nbsp;Tian, Jianfei&nbsp;Du, Rui&nbsp;Huang, <b>Yihui&nbsp;Yuan</b>, <b>Ning&nbsp;Wang</b></div></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">14 / 17</div></footer></section>
+<section class="quiz"><div class="eyebrow">Your turn · quick check</div><h2>What does partial fluorination do in the uranium‑removal catalyst?</h2><div class="qos"><div class="qo"><span>A</span>increases the surface area</div><div class="qo"><span>B</span>adds magnetic properties</div><div class="qo"><span>C</span>creates weakly localized electrons</div></div>
+    <div class="qhint">Comment your letter, then swipe for the answer →</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">15 / 17</div></footer></section>
+<section class="quiz ans"><div class="eyebrow">The answer</div><h2>C · creates weakly localized electrons</h2><div class="qos"><div class="qo no"><span>A</span>increases the surface area</div><div class="qo no"><span>B</span>adds magnetic properties</div><div class="qo ok"><span>C</span>creates weakly localized electrons</div></div>
+    <p class="qwhy">The study states partial fluorination creates weakly localized electrons that enhance electronic coherence. <span class="qref">Paper 01 is on slide 03 →</span></p><div class="qprompt">Got it right? Say so in the comments, and tag a team you know from these papers.</div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">16 / 17</div></footer></section>
+<section class="cel fin"><div class="eyebrow">To the teams of 2026</div><div class="cb">
+  <h2><em>Congratulations</em> to all 79 of you.</h2>
+  <p class="lead">We are proud to show your work. It deserves to be seen, understood and shared.</p>
+  <div class="own"><b>Is your name in this carousel?</b> Save your slide and share it with your team and your family. You earned it.</div>
+  <div class="lk"><b style="color:#fff">All 10 papers, with their links:</b><br><span class="u">chemisters.com/nuclear-chemistry/year-2026</span></div>
+  <div class="inv"><b>Published in an indexed journal?</b> We would be proud to feature your work too, in your own words and for free:<br><span class="u">chemisters.com/publish</span></div></div><footer><div class="brand"><img src="https://chemisters.com/images/chemisters-logo-128.png"><span>chemisters.com</span></div>
+  <div class="pg">Nu · Nuclear Chemistry</div><div class="num">17 / 17</div></footer></section><style>body.viewer{background:#070b16;padding:24px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.sv{width:540px;height:675px;position:relative;flex:none}.sv section{transform:scale(.5);transform-origin:top left;position:absolute;left:0;top:0}
+.dl{margin-top:8px;font:700 14px 'JetBrains Mono',monospace;color:#0b1020;background:#b49bff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.svw{display:flex;flex-direction:column;align-items:center}.svw:target .sv{outline:4px solid #ffd36e;outline-offset:6px}</style>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>(function(){const t=setInterval(()=>{if(document.body.dataset.ready!=='1')return;clearInterval(t);
+const secs=[...document.querySelectorAll('section')];secs.forEach((s,i)=>{const n=String(i+1).padStart(2,'0');const w=document.createElement('div');w.className='svw';w.id='s'+n;const sv=document.createElement('div');sv.className='sv';s.parentNode.insertBefore(w,s);sv.appendChild(s);w.appendChild(sv);
+const b=document.createElement('button');b.className='dl';b.textContent='Download slide '+n;b.onclick=()=>htmlToImage.toPng(s,{width:1080,height:1350,pixelRatio:1,style:{transform:'none',position:'static'}}).then(u=>{const a=document.createElement('a');a.href=u;a.download='chemisters-slide-'+n+'.png';a.click();});w.appendChild(b);});
+document.body.classList.add('viewer');if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}},200);})();</script><script>
+(function(){
+function withLabels(smi, labels){ if(!labels||!labels.length) return smi; const t=smi.match(/\[[^\]]+\]|Cl|Br|[BCNOPSFI]|[bcnosp]|\*/g)||[]; let k=0; return smi+' |$'+t.map(x=>x==='*'?(labels[k++]||'R'):'').join(';')+'$|'; }
+function hex(h){ return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); }
+function draw(R, m, hlSmarts, color){
+  const mol=R.get_mol(withLabels(m.smi, m.labels)); if(!mol||!mol.is_valid()) throw new Error('bad SMILES '+m.smi);
+  const L=mol.get_molblock().split('\n'), na=+L[3].slice(0,3); let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<na;i++){const x=+L[4+i].slice(0,10),y=+L[4+i].slice(10,20);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const BL=36/1.5, o={width:Math.round((x1-x0)*BL+110),height:Math.max(200,Math.round((y1-y0)*BL+90)),bondLineWidth:2.4,fixedBondLength:36,clearBackground:false,padding:0.14,minFontSize:19,maxFontSize:27,addStereoAnnotation:false};
+  if(hlSmarts){ const q=R.get_qmol(hlSmarts); if(q){ const mt=JSON.parse(mol.get_substruct_match(q)||'{}'); if(mt.atoms&&mt.atoms.length){ Object.assign(o,{atoms:mt.atoms,bonds:mt.bonds||[],highlightColour:[...hex(color),0.45],highlightBondWidthMultiplier:14,highlightRadius:0.38}); } q.delete(); } }
+  const svg=mol.get_svg_with_highlights(JSON.stringify(o)); mol.delete(); return svg;
+}
+function fallback(vis){ const t=vis.nextElementSibling; const sec=vis.closest('section'); if(t&&t.tagName==='TEMPLATE'){ vis.insertAdjacentHTML('afterend', t.innerHTML); t.remove(); } vis.remove(); if(sec) sec.classList.add('nochips'); }
+function squeeze(el, limit, minZ){ if(!el||!limit) return 1; const W0=el.getBoundingClientRect().width, lim=limit.getBoundingClientRect().top-22; let z=1; while(el.getBoundingClientRect().bottom>lim&&z>minZ){ z=Math.round((z-0.02)*100)/100; el.style.zoom=z; el.style.width=(W0/z)+'px'; } return z; }
+function fit(){
+  document.querySelectorAll('section.cel').forEach(sec=>{ const end=sec.querySelector('.covend')||sec.querySelector('footer'), b=sec.querySelector('.cb'), wb=sec.querySelector('.wbox');
+    if(b&&squeeze(b,end,0.6)===1) grow(b,end,1.22);
+    sec.querySelectorAll('h1,h2').forEach(h=>{ let f=parseFloat(getComputedStyle(h).fontSize); while(h.scrollWidth>h.clientWidth+1&&f>28){ f-=2; h.style.fontSize=f+'px'; } });
+    if(wb){ let fs=24; while(wb.getBoundingClientRect().bottom>end.getBoundingClientRect().top-22&&fs>13){ fs-=0.5; wb.style.fontSize=fs+'px'; } while(wb.getBoundingClientRect().bottom<end.getBoundingClientRect().top-60&&fs<(wb.querySelectorAll('.wb').length<4?52:32)){ fs+=0.5; wb.style.fontSize=fs+'px'; } if(wb.getBoundingClientRect().bottom>end.getBoundingClientRect().top-22) wb.style.fontSize=(fs-0.5)+'px'; } });
+  document.querySelectorAll('.scheme .row').forEach(r=>{ const sc=r.parentElement; const avail=sc.clientWidth-36; const w=r.offsetWidth; if(w>avail) r.style.zoom=(avail/w).toFixed(3); });
+  document.querySelectorAll('section.art').forEach(sec=>{
+    const h=sec.querySelector('h2'); let hs=44; while(h.getBoundingClientRect().height>44*1.13*2+4&&hs>36){hs-=2;h.style.fontSize=hs+'px';}
+    const foot=sec.querySelector('footer').getBoundingClientRect().top-14, src=sec.querySelector('.src'); let f=28,g=0; const t=sec.querySelector('.term');
+    while(src.getBoundingClientRect().bottom>foot&&f>21){f-=1;sec.querySelectorAll('.blk p').forEach(p=>p.style.fontSize=f+'px');}
+    while(src.getBoundingClientRect().bottom>foot&&g<4){g++;const sc=sec.querySelector('.scheme .row');if(sc){sc.style.zoom=((parseFloat(sc.style.zoom)||1)*0.9).toFixed(3)}else break;}
+    if(src.getBoundingClientRect().bottom>foot&&t) t.remove();
+    if(src.getBoundingClientRect().bottom>foot){ const al=sec.querySelector('.also'); if(al) al.remove(); }
+  });
+  const c=document.querySelector('section.cover .index.cmp'), b=document.querySelector('section.cover .banner');
+  if(c&&b){ let fs=20; while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-8&&fs>15){fs--; c.querySelectorAll('li').forEach(li=>{li.style.fontSize=fs+'px';li.style.paddingTop=li.style.paddingBottom='2px';});} }
+  // sparse slides (few papers): enlarge the content to fill the slide, then centre what is left of the space
+  grow(document.querySelector('section.cover .cbody'), b, 1.6);
+  document.querySelectorAll('section.glance').forEach(sec=>grow(sec.querySelector('.gbody'), sec.querySelector('footer'), 1.35));
+  document.querySelectorAll('section.teams').forEach(sec=>{ const t=sec.querySelector('.tcs'), g=sec.querySelector('.tagme'); let fs=21;
+    while(t.getBoundingClientRect().bottom>g.getBoundingClientRect().top-12&&fs>13){ fs--; t.querySelectorAll('.tr,.ics').forEach(r=>{r.style.fontSize=fs+'px';}); }
+    grow(t, g, 1.7); });
+}
+function grow(el, limit, maxZ){
+  if(!el||!limit) return;
+  const lim=()=>limit.getBoundingClientRect().top-30, W0=el.getBoundingClientRect().width;
+  if(el.getBoundingClientRect().bottom>lim()) return;
+  const set=v=>{ el.style.zoom=v; el.style.width=(W0/v)+'px'; };
+  let z=1;
+  while(z<maxZ){ const nz=Math.round((z+0.03)*100)/100; set(nz); if(el.getBoundingClientRect().bottom>lim()){ set(z); break; } z=nz; }
+  const gap=lim()-el.getBoundingClientRect().bottom;
+  if(gap>30){ const sp=document.createElement('div'); sp.style.height=Math.round(gap*0.3)+'px'; sp.style.flex='none'; el.parentNode.insertBefore(sp,el); }
+}
+const race=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timed out after '+ms/1000+' s')),ms))]);
+async function boot(){
+  const report={schemes:0,passed:0,failed:[]};
+  let R=null;
+  try{ R=await race(window.initRDKitModule({locateFile:()=>window.__RDKIT_WASM}),60000); }catch(e){ report.rdkit='unavailable: '+e.message; }
+  document.querySelectorAll('.vis').forEach(vis=>{
+    const chk=JSON.parse(vis.dataset.check||'{}'); report.schemes++;
+    try{
+      if(!R) throw new Error('RDKit not loaded');
+      const prod=vis.querySelector('.prod .mol');
+      if(prod&&chk.keeps){ const pm=JSON.parse(prod.dataset.m); const p=R.get_mol(pm.smi); const q=R.get_qmol(chk.keeps); const ok=p&&q&&JSON.parse(p.get_substruct_match(q)||'{}').atoms; if(p)p.delete(); if(q)q.delete(); if(!ok) throw new Error('product lacks '+chk.keeps); }
+      else if(prod&&!chk.keeps) throw new Error('no conserved pattern');
+      vis.querySelectorAll('.mol').forEach(el=>{ const m=JSON.parse(el.dataset.m); const isProd=!!el.closest('.prod'); el.innerHTML=draw(R,m,isProd?chk.hl:'',chk.color)+(el.dataset.name?'<div class="mn">'+el.dataset.name+'</div>':''); });
+      report.passed++; vis.classList.add('ok');
+    }catch(e){ report.failed.push(e.message); fallback(vis); }
+  });
+  const hero=document.querySelector('.hero');
+  if(hero){ const first=document.querySelector('section.art .scheme.ok .prod .mol svg, section.art .scheme.motif.ok .mol svg');
+    if(first){ hero.querySelector('.hm').appendChild(first.cloneNode(true)); const sec=first.closest('section'); const h2=sec.querySelector('h2'); hero.querySelector('.hc').textContent=h2?h2.textContent:''; const k=sec.querySelector('.k'); if(k) hero.querySelector('.hl').textContent='#'+parseInt(k.textContent.replace(/[^0-9]/g,''),10)+' '+hero.dataset.w; }
+    else { hero.remove(); } }
+  try{ await race(document.fonts.ready,20000); }catch(e){ report.fonts='not all fonts loaded'; }
+  fit();
+  window.__report=report; document.body.dataset.ready='1';
+}
+// start when everything has loaded, or at the latest 40 s after the page itself is ready (a slow image or font never blocks it)
+let __booted=false; const __go=()=>{ if(!__booted){ __booted=true; boot(); } };
+window.addEventListener('load', __go);
+if(document.readyState==='complete') __go(); else document.addEventListener('DOMContentLoaded',()=>setTimeout(__go,40000));
+})();</script></body></html>
